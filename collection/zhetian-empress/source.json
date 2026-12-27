@@ -1,0 +1,38 @@
+{
+  "id": "zhetian-empress",
+  "name": "狠人大帝 · 一念花开",
+  "dark": true,
+  "background": "#0b151b",
+  "keywords": "遮天 遮天动画 辰东 狠人大帝 狠人女帝 白衣女帝 吞天大帝 南岭天帝 荒主 小囡囡 荒古禁地 红尘仙 一念花开 君临天下 飞仙诀 万化圣诀 吞天魔功 吞天魔罐 大道宝瓶 青铜指环 鬼脸面具 不为成仙 Zhe Tian Shrouding the Heavens Ruthless Empress Hen Ren Dadi",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "zhetian-empress",
+    "music": "reunion",
+    "ambient": "space",
+    "effects": "bell",
+    "primary": "#f1cea0",
+    "secondary": "#93dacc"
+  },
+  "styles": ["folio", "zhetian-empress.theme"],
+  "media": [
+    "assets/themes/zhetian-empress/imperial.webp",
+    "assets/themes/zhetian-empress/jar.webp",
+    "assets/themes/zhetian-empress/vessel.webp",
+    "themeCovers/art/zhetian-empress-2.webp",
+    "themeCovers/art/zhetian-empress-3.webp",
+    "themeCovers/art/zhetian-empress-4.webp",
+    "themeCovers/art/zhetian-empress-5.webp",
+    "themeCovers/art/zhetian-empress-6.webp"
+  ],
+  "audio": ["space", "bell", "rustle", "altar", "skyfall"],
+  "cues": { "wheel": "rustle", "circle": "skyfall", "middle": "altar" },
+  "sidebar": 80,
+  "writing": true,
+  "hint": "empressHint",
+  "gallery": "replay"
+}

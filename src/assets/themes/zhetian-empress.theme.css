@@ -1,0 +1,152 @@
+@font-face {
+  font-family: 'Empress Brush';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0b151b;
+  --editorColor: #d5e1df;
+  --sideBarBgColor: #081015;
+  --themeColor: #f1cea0;
+  --folio-ink: #fff1d9;
+  --folio-soft: #b6c8c7;
+  --folio-rule: #30444a;
+  --folio-print: #d5a66f;
+  --folio-second: #9fd9cd;
+  --folio-tint: #16272d;
+  --folio-quote: #112027;
+  --folio-inline: #a7e2d7;
+  --folio-literal: #ece0ae;
+  --folio-mark: #684441;
+  --folio-mark-ink: #fff4d9;
+  --folio-prose-spacing: 0.03em;
+  --folio-heading-spacing: 0.055em;
+  --folio-code-radius: 4px;
+  --selectionColor: #425858;
+  --codeBgColor: #1c3036;
+  --h1Color: #fff6e5;
+  --h2Color: #f1cea0;
+  --h3Color: #9cd7cd;
+  --h4Color: #efbcae;
+  --h5Color: #b4cbd8;
+  --h6Color: #aebeba;
+  --proseHeadingFont: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;
+  --cover-art: url('./zhetian-empress/imperial.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #091217;
+  --cover-veil: transparent;
+  --cover-caption: '壹　·　荒 古';
+  --cover-caption-2: '贰　·　仙 葩';
+  --cover-caption-3: '叁　·　吞 天';
+  --cover-caption-4: '肆　·　飞 仙';
+  --cover-caption-5: '伍　·　旧 物';
+  --cover-caption-6: '陆　·　红 尘';
+  --empress-flower: url('./zhetian-empress/flower.svg?inline');
+}
+
+.theme-sidebar::before {
+  aspect-ratio: 2 / 3;
+  max-height: 59%;
+  background: var(--am-art-6) 80% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #0009 44%, #000);
+  opacity: 0.56;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-width: 100%;
+    --am-align: 0;
+    --am-extension: none;
+    --am-feather: none;
+    --am-color-1: #ffd596;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    margin-block: 1.5rem 1.25rem;
+    padding: 6cqi 54% 6cqi 6%;
+    font: 400 var(--am-title-size, clamp(21px, 8.3cqi, 82px)) / 1.2 'Empress Brush', KaiTi, 'Kaiti SC', var(--proseHeadingFont);
+    letter-spacing: 0.04em;
+    text-shadow: 0 2px 5px #000d, 0 0 20px #01070a;
+    background: var(--cover-sky);
+    box-shadow: 0 8px 22px #0003;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #03090e75, #040b1066 29%, transparent 57%),
+      var(--am-picture, var(--cover-art)) center / 100% 100% no-repeat;
+    box-shadow: inset 0 1px #ffd8a345, inset 0 -1px #ffd8a339;
+    animation: none;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    position: relative;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {
+    content: var(--am-caption, var(--cover-caption));
+    bottom: calc(100% + 1.35cqi);
+    left: 0.3cqi;
+    padding-left: 4.4cqi;
+    white-space: nowrap;
+    color: var(--am-color, var(--themeColor));
+    font: 600 clamp(9px, 1.55cqi, 18px) / 2 var(--proseHeadingFont);
+    background: var(--empress-flower) left center / 3.1cqi no-repeat;
+    letter-spacing: 0.22em;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::after {
+    content: '';
+    left: 0.6cqi;
+    top: calc(100% + 2.3cqi);
+    width: 30cqi;
+    height: 1cqi;
+    background:
+      linear-gradient(45deg, transparent 25%, var(--am-color) 25% 75%, transparent 75%) left center / 1cqi 1cqi no-repeat,
+      linear-gradient(90deg, var(--am-color), transparent) right center / 94% 1px no-repeat;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    display: block;
+    padding-right: 43%;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.55em;
+    background: linear-gradient(90deg, #d2a87194, #41535a60 60%, transparent) right bottom / calc(100% - 1.55em) 1px no-repeat;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.12em auto auto 0;
+    width: 1.16em;
+    height: 1.16em;
+    background: var(--empress-flower) center / contain no-repeat;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    border-left: 2px solid var(--folio-print);
+    padding-right: 4em;
+    background:
+      var(--empress-flower) right 1.35em center / 1.55em auto no-repeat,
+      linear-gradient(105deg, #1d2c2e, var(--folio-quote) 82%);
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {
+    background: none;
+  }
+
+  @container (width < 430px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 4% 50%;
+      letter-spacing: 0;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {
+      font-size: 8px;
+      bottom: 100%;
+      letter-spacing: 0.06em;
+    }
+  }
+}

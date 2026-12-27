@@ -1,4 +1,5 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
+import { checkEmpress, checkEmpressGallery } from './zhetian-empress.mjs'
 import { createRequire } from 'node:module'
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
 import { join, resolve, dirname } from 'node:path'
@@ -30,11 +31,12 @@ for(const release of releases){
 }
 writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
 // Fit the whole fixture in one document window so its scrollbar won't resize the plugin mid-gesture.
-const extraChapters = manifests.has('phantom') || manifests.has('naruto')
+const sixChapters = manifests.has('naruto') || manifests.has('zhetian-empress')
+const extraChapters = manifests.has('phantom') || sixChapters
 const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
   (extraChapters ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') +
-  (manifests.has('naruto') ? '\n\nChapter 6\n=========' : '') +
-  '\n\nA paragraph with **leaves**.'.repeat(manifests.has('naruto') ? 12 : manifests.has('phantom') ? 11 : 20)
+  (sixChapters ? '\n\nChapter 6\n=========' : '') +
+  '\n\nA paragraph with **leaves**.'.repeat(sixChapters ? 12 : manifests.has('phantom') ? 11 : 20)
 const markdown = releases.length === 1 && releases[0].id === 'katakuri'
   ? manifests.get('katakuri').options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
   : sharedSample
@@ -372,6 +374,7 @@ try{
         await expect(frame.locator('[data-response="charge"]')).toHaveCount(0)
       }
       if (name === 'boa-hancock') await checkHancock(frame, manifest)
+      if (name === 'zhetian-empress') await checkEmpress(page, frame, expect)
       if(manifest.options.cover){
         await expect(page.locator('.mu-container > h1').nth(1)).toHaveCSS('--am-slot','2',{timeout:1400})
         const preview=await page.locator('.mu-container > h1').nth(1).evaluate(el=>getComputedStyle(el).getPropertyValue('--am-picture'))
@@ -388,6 +391,7 @@ try{
         const gallery=page.frameLocator(selector('gallery'))
         await expect(gallery.locator('dialog[open] canvas').first()).toBeVisible({timeout:2200})
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
+        if (name === 'zhetian-empress') await checkEmpressGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))
       }

@@ -1,0 +1,17 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/zhetian-empress.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/zhetian-empress/blades.ts",
+  "src/themeInteraction/zhetian-empress/effects.ts",
+  "src/themeInteraction/zhetian-empress/gallery.ts",
+  "src/themeInteraction/zhetian-empress/host.ts",
+  "src/themeInteraction/zhetian-empress/ink.ts",
+  "src/themeInteraction/zhetian-empress/input.ts",
+  "src/themeInteraction/zhetian-empress/main.ts",
+  "src/themeInteraction/zhetian-empress/motion.ts",
+  "src/themeInteraction/zhetian-empress/player.ts",
+  "src/themeInteraction/zhetian-empress/rituals.ts"
+]

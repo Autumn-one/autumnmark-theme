@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "experience": {
+      "empressHint": "左击绽开仙葩，右击以万化圣诀消解符纹，中键结大道宝瓶印。按住左键聚拢仙刃，松开施展飞仙诀。移动鼠标牵引花瓣，无需按键，顺时针画圈发动一念花开，逆时针画圈唤出吞天魔罐。进入正文展开金轮，离开时万点星光归于青铜指环。"
+    },
+    "covers": {
+      "zhetian-empress": { "1": "白衣临世", "2": "一念花开", "3": "吞天魔功", "4": "飞仙诀", "5": "青铜指环", "6": "红尘等归" }
+    }
+  },
+  "en": {
+    "experience": {
+      "empressHint": "Click to bloom, right-click to dissolve the seals, or middle-click to form the Great Dao Vessel. Hold to gather blades and release for Flying Immortal. Move to trail petals. Trace a circle without pressing a button. Clockwise unfolds a field of blossoms. Counterclockwise summons the Heaven-Devouring Jar. Enter for a golden halo and leave to draw starlight into the bronze ring."
+    },
+    "covers": {
+      "zhetian-empress": { "1": "Empress in White", "2": "A Thought in Bloom", "3": "Devouring Heaven", "4": "Flying Immortal", "5": "The Bronze Ring", "6": "Waiting at Dusk" }
+    }
+  }
+}
