@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="gold" x2=".2" y2="1">
+      <stop stop-color="#ffd790"/><stop offset=".52" stop-color="#fff0b3"/><stop offset="1" stop-color="#bc772f"/>
+    </linearGradient>
+    <path id="horn" d="M40 61 22 50Q8 49 3 21q8 13 18 11L13 17l19 17 7 16-13-11-12-3q5 9 13 9Z"/>
+  </defs>
+  <circle cx="40" cy="40" r="31" fill="#0b1b2b" stroke="#dfa955" stroke-width="1.5"/>
+  <circle cx="40" cy="40" r="34" stroke="#f6c983" stroke-width="3" stroke-dasharray="2 19.36" fill="none"/>
+  <g fill="url(#gold)">
+    <use href="#horn"/><use href="#horn" transform="translate(80) scale(-1 1)"/>
+    <path d="m40 6 8 23-8 15-8-15Zm0 49 7 7-7 15-7-15Z"/>
+  </g>
+  <path fill="#6af5db" d="m40 17 4 12-4 8-4-8Z"/>
+</svg>

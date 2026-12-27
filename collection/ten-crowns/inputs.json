@@ -1,0 +1,18 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/anime.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/ten-crowns.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/ten-crowns/dragon.ts",
+  "src/themeInteraction/ten-crowns/effects.ts",
+  "src/themeInteraction/ten-crowns/gallery.ts",
+  "src/themeInteraction/ten-crowns/gestures.ts",
+  "src/themeInteraction/ten-crowns/light.ts",
+  "src/themeInteraction/ten-crowns/main.ts",
+  "src/themeInteraction/ten-crowns/motion.ts",
+  "src/themeInteraction/ten-crowns/stage.ts",
+  "src/themeInteraction/ten-crowns/tree.ts"
+]

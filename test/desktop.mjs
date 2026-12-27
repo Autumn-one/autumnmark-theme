@@ -41,6 +41,47 @@ let name = ''
 page.on('pageerror', error=>{ errors.push([name,error.message,error.stack?.slice(0,280)]) })
 page.on('console', msg=>{if(msg.type()==='error'&&/am-theme:|Content Security Policy/.test(msg.text()))errors.push([name,msg.text().slice(0,250)])})
 
+async function checkTenCrowns(frame, motion, manifest) {
+  const host = page.locator('.editor-wrapper')
+  for (const layer of [frame, motion]) {
+    await expect(layer.locator('html')).toHaveCSS('color-scheme', 'dark')
+  }
+  assert.equal(manifest.options.cover.slots.length, 5)
+  const images = Object.values(manifest.files).filter(file => /\/ten-crowns(?:-[2-5])?\.webp$/.test(file.path))
+  assert.equal(new Set(images.map(file => file.sha256)).size, 5)
+  const response = kind => frame.locator('canvas[data-response="' + kind + '"]')
+  await host.evaluate(el => {
+    const r = el.getBoundingClientRect()
+    el.dispatchEvent(new PointerEvent('pointerdown', {
+      clientX: r.left + 80, clientY: r.top + 90, pointerType: 'mouse', isPrimary: true, buttons: 1
+    }))
+  })
+  await expect(response('charge')).toBeAttached()
+  await host.evaluate(el => {
+    const r = el.getBoundingClientRect()
+    const p = { clientX: r.left + 80, clientY: r.top + 90, pointerType: 'mouse', isPrimary: true }
+    el.dispatchEvent(new PointerEvent('pointerup', p))
+    el.dispatchEvent(new MouseEvent('click', { ...p, detail: 1 }))
+  })
+  await expect(response('release')).toBeAttached()
+  await expect(response('click')).toHaveCount(0)
+  for (const spin of [1, -1]) {
+    await host.evaluate((el, sign) => {
+      const r = el.getBoundingClientRect()
+      for (let i = 0; i <= 48; i++) {
+        const angle = sign * Math.PI * i / 24
+        el.dispatchEvent(new PointerEvent('pointermove', {
+          clientX: r.left + r.width / 2 + Math.cos(angle) * 88,
+          clientY: r.top + r.height / 2 + Math.sin(angle) * 88,
+          pointerType: 'mouse', isPrimary: true
+        }))
+      }
+    }, spin)
+    await expect(response('circle')).toHaveAttribute('data-direction', spin === 1 ? 'clockwise' : 'counterclockwise')
+    await expect(response('circle')).toHaveCount(0, { timeout: 6500 })
+  }
+}
+
 async function checkSasuke(frame) {
   const host = page.locator('.editor-wrapper')
   const circle = frame.locator('canvas[data-response="circle"]')
@@ -114,6 +155,7 @@ try{
   // Isolate Playwright's mouse from the system cursor. Simulate focus without taking over the desktop.
   await app.evaluate(({ BrowserWindow }) => {
     const win = BrowserWindow.getAllWindows()[0]
+    win.webContents.setBackgroundThrottling(false)
     win.setIgnoreMouseEvents(true)
     win.blur()
   })
@@ -191,6 +233,7 @@ try{
       await page.mouse.wheel(0, -120)
       await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBe(0)
       await expect(wheel).toBeAttached({timeout:1500})
+      if (name === 'ten-crowns') await checkTenCrowns(frame, motion, manifest)
       if (name === 'sasuke') await checkSasuke(frame)
       if (name === 'orochimaru') {
         const { checkOrochimaru } = await import('./orochimaru.mjs')

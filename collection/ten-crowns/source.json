@@ -1,0 +1,36 @@
+{
+  "id": "ten-crowns",
+  "name": "十冠王 · 龙吟仙古",
+  "keywords": "完美世界 天子 十冠王 十世称冠 真龙宝术 龙拳 世界树幼苗 三道仙气 仙古擂台 死亡之海 龍吟仙古 真龍寶術 世界樹 Perfect World Tianzi Tian Zi Ten Crown King True Dragon World Tree",
+  "revision": 1,
+  "author": "AutumnMark",
+  "dark": true,
+  "background": "#08121f",
+  "standalone": true,
+  "fullWidth": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "tenCrowns",
+    "music": "rift",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#f2c47e",
+    "secondary": "#83e6cb"
+  },
+  "styles": ["folio", "after-school", "anime", "ten-crowns.theme"],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "assets/themes/anime/ten-crowns.webp",
+    "themeCovers/art/ten-crowns-2.webp",
+    "themeCovers/art/ten-crowns-3.webp",
+    "themeCovers/art/ten-crowns-4.webp",
+    "themeCovers/art/ten-crowns-5.webp",
+    "themeInteraction/ten-crowns/dragon.webp"
+  ],
+  "audio": ["space", "spark"],
+  "sidebar": 78,
+  "writing": true,
+  "hint": "tenCrownsHint",
+  "gallery": "replay"
+}

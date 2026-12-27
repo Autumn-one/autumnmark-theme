@@ -1,0 +1,145 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #08121f;
+  --editorColor: #d7e1ed;
+  --sideBarBgColor: #080f1c;
+  --themeColor: #f2c47e;
+  --folio-ink: #ffdfa8;
+  --folio-soft: #9bb1c9;
+  --folio-rule: #364659;
+  --folio-print: #ce974d;
+  --folio-second: #83e6cb;
+  --folio-tint: #12243a;
+  --folio-quote: #132536;
+  --folio-inline: #9fe8dc;
+  --folio-literal: #a3ebda;
+  --folio-mark: #ffe2a9;
+  --folio-mark-ink: #452812;
+  --quote-ink: #e7d5af;
+  --h1Color: #fff1cc;
+  --cover-sky: #07101c;
+  --cover-veil: #060f1c8c;
+  --cover-shadow: 0 2px 5px #020916, 0 0 16px #071020cc;
+  --cover-art: url('./anime/ten-crowns.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-series: '完美世界';
+  --cover-seal: '天子';
+  --cover-caption: '壹　十世称冠';
+  --cover-caption-2: '贰　真龙出渊';
+  --cover-caption-3: '叁　一叶一界';
+  --cover-caption-4: '肆　三气化龙';
+  --cover-caption-5: '伍　仙古擂台';
+  --am-color-1: #b7dcff;
+  --cover-size: 8.2cqi;
+  --cover-tilt: -3deg;
+  --cover-radius: 6px;
+  --seal-room: 0.59em;
+  --chapter-icon: url('./anime/ten-crowns-seal.svg?inline');
+  --chapter-end: url('./anime/ten-crowns-branch.svg?inline');
+  --quote-symbol: var(--chapter-icon);
+  --scene-side: var(--am-art-3);
+  --selectionColor: #96e5da42;
+  --chapter-rule: linear-gradient(90deg, #bd9053, #bd905350 84%, transparent);
+}
+.theme-sidebar {
+  --ink: var(--sideBarColor);
+  --paper: var(--sideBarBgColor);
+  --accent: var(--themeColor);
+  --line: var(--folio-rule);
+  --secondary: var(--sideBarTextColor);
+  --wash: var(--sideBarItemHoverBgColor);
+  --gold: var(--folio-ink);
+}
+.theme-sidebar::before {
+  aspect-ratio: 1 / 1.6;
+  background-position: 79% bottom;
+  opacity: 0.47;
+}
+@media screen {
+  .editor-wrapper, #preview-tab {
+    background:
+      radial-gradient(ellipse at 94% 20%, #2d586726, transparent 51%),
+      radial-gradient(ellipse at 6% 90%, #223e652e, transparent 46%),
+      var(--editorBgColor);
+  }
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0;
+    --am-width: 100%;
+    --am-extension: none;
+    --am-feather: none;
+    --am-glow: none;
+    padding-inline: 6% 54%;
+    box-shadow: 0 8px 22px #0004, inset 0 0 0 1px #d5b27b45;
+    line-height: 1.18;
+    letter-spacing: 0.025em;
+    text-shadow: var(--cover-shadow);
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    inset: 0;
+    height: 100%;
+    background:
+      linear-gradient(90deg, #050d19b3, #050d194f 34%, transparent 56%),
+      var(--am-picture, var(--cover-art)) 67% center / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #ecc88552;
+    outline: 1px solid #ffdfac31;
+    outline-offset: -0.95cqi;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    color: #f6d59b;
+    font: 600 clamp(9px, 1.42cqi, 18px) / 1.25 var(--story-font);
+    letter-spacing: 0.36em;
+    padding-left: 5.5cqi;
+    background: linear-gradient(90deg, var(--am-color, #f6d59b), #f8c468) left center / 4cqi 1px no-repeat;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {
+    color: #ffe6b0;
+    background: #902d20;
+    border-color: #f5c487;
+    border-radius: 2px;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    color: var(--am-color, #cde4ff);
+    font: 600 clamp(9px, 1.5cqi, 17px) / 1.35 var(--story-font);
+    letter-spacing: 0.27em;
+    margin-top: 1.7cqi;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {
+    width: 4em;
+  }
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    color: var(--folio-second);
+  }
+  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {
+    background: linear-gradient(transparent 78%, #ffc56038 78%);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {
+    background:
+      var(--chapter-icon) left 1em center / 1.6em auto no-repeat,
+      linear-gradient(98deg, #213142, #12283bea 65%, #08121fb0),
+      var(--scene-side) right center / 42% auto no-repeat;
+    padding: 0.82em 1em 0.82em 3.6em;
+    border-left: 2px solid var(--themeColor);
+    border-radius: 0 5px 5px 0;
+  }
+  @container (width < 480px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 51%;
+    }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      letter-spacing: 0.09em;
+    }
+  }
+  @container (width < 340px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {
+      padding-top: 0.24em;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {
+      padding-right: 0;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {
+      display: none;
+    }
+  }
+}

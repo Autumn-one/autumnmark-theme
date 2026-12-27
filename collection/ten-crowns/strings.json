@@ -1,0 +1,44 @@
+{
+  "zh-CN": {
+    "covers": {
+      "ten-crowns": {
+        "1": "十世天子",
+        "2": "真龙出渊",
+        "3": "一叶一界",
+        "4": "三气化龙",
+        "5": "仙古擂台"
+      }
+    },
+    "experience": {
+      "tenCrownsHint": "左击出龙拳，右击扫出世界树枝。按住左键聚起十枚冠印，松开破空。中键唤三道仙气。鼠标空划一圈，顺时针真龙盘天，逆时针世界树开界。"
+    }
+  },
+  "zh-TW": {
+    "covers": {
+      "ten-crowns": {
+        "1": "十世天子",
+        "2": "真龍出淵",
+        "3": "一葉一界",
+        "4": "三氣化龍",
+        "5": "仙古擂台"
+      }
+    },
+    "experience": {
+      "tenCrownsHint": "左鍵出龍拳，右鍵掃出世界樹枝。按住左鍵聚起十枚冠印，鬆開破空。中鍵喚三道仙氣。滑鼠空畫一圈，順時針真龍盤天，逆時針世界樹開界。"
+    }
+  },
+  "en": {
+    "covers": {
+      "ten-crowns": {
+        "1": "Ten Crowns",
+        "2": "Dragon Fist",
+        "3": "A World in a Leaf",
+        "4": "Three Dragons",
+        "5": "The Ancient Arena"
+      }
+    },
+    "experience": {
+      "tenCrownsHint": "Click for Dragon Fist or right-click to sweep the World Tree. Hold and release to break the sky. Middle-click for three streams of immortal qi. Circle without pressing a button, clockwise for the dragon or counterclockwise for the World Tree."
+    }
+  }
+}
