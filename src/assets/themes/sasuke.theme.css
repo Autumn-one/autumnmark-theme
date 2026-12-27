@@ -1,0 +1,173 @@
+@font-face {
+  font-family: 'Sasuke Brush';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0b1020;
+  --editorColor: #d2d9ed;
+  --sideBarBgColor: #090c18;
+  --sideBarColor: #c0cbe8;
+  --themeColor: #87ceff;
+  --selectionColor: #786bc072;
+  --folio-ink: #f2f4ff;
+  --folio-soft: #b2bedb;
+  --folio-rule: #33415d;
+  --folio-print: #a193f5;
+  --folio-second: #cbb6ff;
+  --folio-tint: #141f38;
+  --folio-quote: #171d36;
+  --folio-inline: #a6e3ff;
+  --folio-literal: #ffafae;
+  --folio-mark: #6a2941;
+  --folio-mark-ink: #fff1ef;
+  --h1Color: #fffefb;
+  --h3Color: #cbb6ff;
+  --cover-font: 'Sasuke Brush', KaiTi, 'Kaiti SC', Georgia, serif;
+  --cover-art: url('./sasuke/chidori.webp?inline');
+  --cover-height: max(120px, 33.3333cqi);
+  --cover-sky: #0a1224;
+  --cover-veil: #05091baf;
+  --cover-shadow: 0 3px 10px #02040fdd;
+  --cover-caption: '壱　 千 鳥';
+  --cover-caption-2: '弐　 天 照';
+  --cover-caption-3: '参　 須 佐 能 乎';
+  --cover-caption-4: '肆　 麒 麟';
+  --cover-caption-5: '伍　 終 末 の 谷';
+  --am-color-1: #98dfff;
+  --chapter-icon: url('./sasuke/mangekyo.svg?inline');
+  --chapter-rule: linear-gradient(90deg, #fe4564, #7a74cb 24%, #4f83b957 56%, transparent);
+  --divider-icon: url('./shisui/fan.svg?inline');
+  --subheading-mark: linear-gradient(116deg, transparent 28%, #897ce6 29% 46%, transparent 47% 57%, #94d6ff 58% 66%, transparent 67%);
+  --quote-symbol: var(--divider-icon);
+  --quote-icon: none;
+}
+
+.theme-sidebar {
+  --sideBarTitleColor: #e7edff;
+  --sideBarTextColor: #bfcae7;
+  --sideBarIconColor: #a2aecf;
+  --sideBarBorderColor: #212943;
+  --sideBarItemHoverBgColor: #95aaff16;
+  --itemBgColor: #252b4a;
+}
+:root .theme-sidebar::before {
+  aspect-ratio: 3 / 5;
+  background: var(--am-art-5, var(--cover-art)) 82% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 60%, #000 80%, transparent);
+  opacity: 0.5;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0px;
+    --am-feather: none;
+    --am-extension: linear-gradient(100deg, #080f20, #111933);
+    padding: 3.5cqi 55% 3.5cqi 5.4%;
+    font: 400 var(--am-title-size, clamp(26px, 9.3cqi, 108px)) / 1.16 var(--cover-font);
+    letter-spacing: 0;
+    border-radius: 4px;
+    box-shadow: 0 8px 24px #01051238;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(:empty)::before {
+    width: 100%;
+    background:
+      linear-gradient(90deg, #03081592, #03071759 33%, transparent 55%),
+      var(--am-picture, var(--cover-art)) 66% center / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #e0efff1a;
+    z-index: -1;
+    pointer-events: none;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty) {
+    display: block;
+    position: relative;
+    width: fit-content;
+    max-width: 100%;
+    padding-top: max(5cqi, 21px);
+    text-wrap: balance;
+    letter-spacing: -0.016em;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    content: 'UCHIHA  SASUKE';
+    top: 0;
+    left: 0.12em;
+    padding-left: 2em;
+    background: var(--divider-icon) left center / 1.12em auto no-repeat;
+    white-space: nowrap;
+    font: 600 clamp(9px, 1.42cqi, 18px) / 1.75 Georgia, serif;
+    letter-spacing: 0.24em;
+    color: #e9edfc;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    content: var(--am-caption, var(--cover-caption));
+    margin: 1.6cqi 0 0 0.2em;
+    padding-left: 3.4em;
+    color: var(--am-color, #98dfff);
+    background: linear-gradient(currentColor, currentColor) left center / 2.5em 1px no-repeat;
+    font: 600 clamp(10px, 1.7cqi, 20px) / 1.45 'Songti SC', SimSun, serif;
+    letter-spacing: 0.08em;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    font: 600 clamp(20px, 4cqi, 46px) / 1.4 var(--story-font);
+    padding-right: 48%;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: 0.12em 0 0.51em 1.62em;
+    background: var(--chapter-rule) bottom left / 100% 1px no-repeat;
+    letter-spacing: 0.06em;
+    font-family: 'Source Han Serif SC', 'Songti SC', SimSun, Georgia, serif;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    top: calc(50% - 0.19em);
+    width: 1.17em;
+    height: 1.17em;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    background: transparent;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: none;
+  }
+  :scope .mu-paragraph {
+    line-height: max(1.91, var(--mu-line-height, 1.91));
+    --strong-color: #99dfff;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    --folio-quote: #161c35;
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1px #989fff14;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    background: linear-gradient(#ee455f, #a66bda, #74c8ff);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    background:
+      var(--quote-symbol) left 1em center / 1.14em auto no-repeat,
+      linear-gradient(112deg, #201932, #121f39 80%);
+    padding: 0.92em 1.4em 0.92em 3.1em;
+  }
+  :scope .mu-thematic-break:not(.mu-active)::after {
+    height: 1.8em;
+    top: calc(50% - 0.9em);
+  }
+  @container (width < 420px) {
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-left: 4%;
+      padding-right: 52%;
+    }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+      font-size: 8px;
+      letter-spacing: 0.12em;
+    }
+  }
+  @container (width < 260px) {
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty) {
+      padding-top: 0;
+    }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+      content: none;
+    }
+  }
+}

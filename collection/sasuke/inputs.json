@@ -1,0 +1,16 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/sasuke.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/sasuke/atmosphere.ts",
+  "src/themeInteraction/sasuke/gallery.ts",
+  "src/themeInteraction/sasuke/ink.ts",
+  "src/themeInteraction/sasuke/interaction.ts",
+  "src/themeInteraction/sasuke/main.ts",
+  "src/themeInteraction/sasuke/stage.ts",
+  "src/themeInteraction/sasuke/techniques.ts",
+  "src/themeInteraction/sasuke/ultimates.ts"
+]

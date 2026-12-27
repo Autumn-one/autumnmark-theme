@@ -1,0 +1,39 @@
+{
+  "id": "sasuke",
+  "name": "宇智波佐助 · 雷与焰",
+  "dark": true,
+  "background": "#0b1020",
+  "keywords": "火影忍者 疾风传 疾風傳 佐助 佐助傳 宇智波佐助 うちはサスケ 木叶 写轮眼 萬花筒寫輪眼 轮回眼 千鸟 千鳥 锐枪 麒麟 天照 加具土命 炎遁 天手力 须佐能乎 須佐能乎 因陀罗之矢 Naruto Shippuden Sasuke Uchiha Chidori Kirin Amaterasu Kagutsuchi Sharingan Rinnegan Amenotejikara Susanoo Indra",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "scene": {
+    "effect": "sasuke",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "spark",
+    "primary": "#88d5ff",
+    "secondary": "#c6a3ff"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "sasuke.theme"
+  ],
+  "media": [
+    "themeCovers/art/sasuke-2.webp",
+    "themeCovers/art/sasuke-3.webp",
+    "themeCovers/art/sasuke-4.webp",
+    "themeCovers/art/sasuke-5.webp"
+  ],
+  "audio": [
+    "midnight",
+    "rain",
+    "spark"
+  ],
+  "sidebar": 68,
+  "writing": true,
+  "hint": "sasukeHint",
+  "gallery": "replay",
+  "fitTitles": true
+}

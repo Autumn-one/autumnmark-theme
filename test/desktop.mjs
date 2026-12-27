@@ -39,6 +39,35 @@ let name = ''
 page.on('pageerror', error=>{ errors.push([name,error.message,error.stack?.slice(0,280)]) })
 page.on('console', msg=>{if(msg.type()==='error'&&/am-theme:|Content Security Policy/.test(msg.text()))errors.push([name,msg.text().slice(0,250)])})
 
+async function checkSasuke(frame) {
+  const host = page.locator('.editor-wrapper')
+  const circle = frame.locator('canvas[data-response="circle"]')
+  for (const [spin, technique] of [[1, 'indra'], [-1, 'kagutsuchi']]) {
+    await host.evaluate((el, direction) => {
+      const box = el.getBoundingClientRect()
+      for (let i = 0; i <= 40; i++) {
+        const angle = direction * Math.PI * i / 20
+        el.dispatchEvent(new PointerEvent('pointermove', {
+          clientX: box.left + box.width / 2 + 84 * Math.cos(angle),
+          clientY: box.top + box.height / 2 + 84 * Math.sin(angle),
+          pointerType: 'mouse', isPrimary: true
+        }))
+      }
+    }, spin)
+    await expect(circle).toHaveAttribute('data-technique', technique)
+  }
+  await host.evaluate(async el => {
+    const box = el.getBoundingClientRect()
+    const p = { clientX: box.left + 120, clientY: box.top + 150, pointerType: 'mouse', isPrimary: true }
+    el.dispatchEvent(new PointerEvent('pointerdown', { ...p, buttons: 1 }))
+    await new Promise(resolve => setTimeout(resolve, 1650))
+    el.dispatchEvent(new PointerEvent('pointerup', p))
+    el.dispatchEvent(new MouseEvent('click', p))
+  })
+  await expect(frame.locator('canvas[data-response="release"]')).toBeAttached()
+  await expect(frame.locator('canvas[data-response="charge"],canvas[data-response="click"]')).toHaveCount(0)
+}
+
 async function checkCrossing(frame, id) {
   const host = page.locator('.editor-wrapper')
   const arrival = frame.locator('canvas[data-response="arrival"]')
@@ -123,6 +152,7 @@ try{
       await page.mouse.wheel(0, -120)
       await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBe(0)
       await expect(wheel).toBeAttached({timeout:1500})
+      if (name === 'sasuke') await checkSasuke(frame)
       await line.evaluate(el=>{
         const bounds = el.getBoundingClientRect()
         const point = {clientX:bounds.left+25,clientY:bounds.top+6,bubbles:true, pointerId:1, isPrimary:true, pointerType:'mouse'}

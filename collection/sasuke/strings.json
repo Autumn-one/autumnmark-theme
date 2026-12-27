@@ -1,0 +1,58 @@
+{
+  "en": {
+    "experience": {
+      "sasukeHint": "Click for Chidori, right-click for Amaterasu, middle-click to swap places. Hold for 1.5 s and release for Kirin. Circle clockwise for Indra’s Arrow or counterclockwise for Kagutsuchi."
+    },
+    "covers": {
+      "sasuke": {
+        "1": "Chidori",
+        "2": "Amaterasu",
+        "3": "Susanoo",
+        "4": "Kirin",
+        "5": "Homeward"
+      }
+    }
+  },
+  "zh": {
+    "experience": {
+      "sasukeHint": "单击千鸟，右键天照，中键天手力。按住左键约 1.5 秒后松开引下麒麟。顺时针画圈释放因陀罗之矢，逆时针画圈施展炎遁·加具土命。"
+    },
+    "covers": {
+      "sasuke": {
+        "1": "雨夜千鸟",
+        "2": "天照黑炎",
+        "3": "紫甲须佐",
+        "4": "雷遁麒麟",
+        "5": "归途"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "sasukeHint": "點擊千鳥，右鍵天照，中鍵天手力。按住左鍵約 1.5 秒後放開引下麒麟。順時針畫圈釋放因陀羅之矢，逆時針畫圈施展炎遁·加具土命。"
+    },
+    "covers": {
+      "sasuke": {
+        "1": "雨夜千鳥",
+        "2": "天照黑炎",
+        "3": "紫甲須佐",
+        "4": "雷遁麒麟",
+        "5": "歸途"
+      }
+    }
+  },
+  "ja": {
+    "experience": {
+      "sasukeHint": "左クリックで千鳥、右クリックで天照、中クリックで天手力。約1.5秒長押しして離すと麒麟。時計回りに円を描くとインドラの矢、反時計回りで炎遁・加具土命。"
+    },
+    "covers": {
+      "sasuke": {
+        "1": "千鳥",
+        "2": "天照",
+        "3": "須佐能乎",
+        "4": "麒麟",
+        "5": "帰路"
+      }
+    }
+  }
+}
