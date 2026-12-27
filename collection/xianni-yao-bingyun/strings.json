@@ -1,0 +1,184 @@
+{
+  "zh-CN": {
+    "experience": {
+      "bingyunHint": "点击凝霜，右键落印，中键唤出寒凤。按住左键蓄力，松开击碎冰晶。移动鼠标顺时针画圈施展冰破，逆时针画圈封闭七窍。点击不同章节的封面，可重现对应的术法。"
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "寒凤出关",
+        "2": "缩地成寸",
+        "3": "冰破星河",
+        "4": "闭神锁念",
+        "5": "一念梦云"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "bingyunHint": "點擊凝霜，右鍵落印，中鍵喚出寒鳳。按住左鍵蓄力，放開擊碎冰晶。移動滑鼠順時針畫圈施展冰破，逆時針畫圈封閉七竅。點擊不同章節的封面，可重現對應的術法。"
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "寒鳳出關",
+        "2": "縮地成寸",
+        "3": "冰破星河",
+        "4": "閉神鎖念",
+        "5": "一念夢雲"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "bingyunHint": "Click to crystallize frost, right-click for the seal, or middle-click to summon the phoenix. Hold and release to shatter ice. Circle clockwise for Icebreak or counterclockwise to seal the seven gates. Each cover has its own spell."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Frost Phoenix",
+        "2": "A single step",
+        "3": "Icebreak",
+        "4": "Sealed senses",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "ja": {
+    "experience": {
+      "bingyunHint": "中クリックで寒鳳を呼び、長押しで力を溜めます。時計回りの円で氷破、反時計回りで閉神仙術を発動します。"
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "寒鳳",
+        "2": "縮地成寸",
+        "3": "氷破",
+        "4": "閉神仙術",
+        "5": "夢雲"
+      }
+    }
+  },
+  "ko": {
+    "experience": {
+      "bingyunHint": "가운데 버튼으로 한봉을 부릅니다. 시계 방향으로 원을 그리면 얼음이 깨지고 반시계 방향으로 그리면 봉인이 펼쳐집니다."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "한봉",
+        "2": "축지성촌",
+        "3": "빙파",
+        "4": "폐신선술",
+        "5": "몽운"
+      }
+    }
+  },
+  "de": {
+    "experience": {
+      "bingyunHint": "Mittelklick ruft den Eisphönix. Ein Kreis im Uhrzeigersinn bricht das Eis, gegen den Uhrzeigersinn verschließt er die Sinne."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Eisphönix",
+        "2": "Ein Schritt",
+        "3": "Eisbruch",
+        "4": "Versiegelung",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "es": {
+    "experience": {
+      "bingyunHint": "El botón central invoca al fénix. Dibuja un círculo en sentido horario para romper el hielo o en sentido antihorario para sellar los sentidos."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Fénix de hielo",
+        "2": "Un paso",
+        "3": "Deshielo",
+        "4": "Siete sellos",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "fr": {
+    "experience": {
+      "bingyunHint": "Le clic du milieu invoque le phénix. Tracez un cercle dans le sens horaire pour briser la glace ou dans l’autre sens pour sceller les sens."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Phénix de givre",
+        "2": "Un pas",
+        "3": "Brise-glace",
+        "4": "Sept sceaux",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "it": {
+    "experience": {
+      "bingyunHint": "Il tasto centrale evoca la fenice. Traccia un cerchio in senso orario per rompere il ghiaccio o in senso antiorario per sigillare i sensi."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Fenice di ghiaccio",
+        "2": "Un passo",
+        "3": "Frattura",
+        "4": "Sette sigilli",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "nl": {
+    "experience": {
+      "bingyunHint": "Klik met de middelste muisknop om de feniks op te roepen. Teken een cirkel met de klok mee om het ijs te breken of tegen de klok in om de zintuigen te verzegelen."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "IJsfeniks",
+        "2": "Eén stap",
+        "3": "IJsbreuk",
+        "4": "Zeven zegels",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "pt": {
+    "experience": {
+      "bingyunHint": "O botão do meio invoca a fênix. Faça um círculo no sentido horário para quebrar o gelo ou no sentido anti-horário para selar os sentidos."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Fênix de gelo",
+        "2": "Um passo",
+        "3": "Ruptura",
+        "4": "Sete selos",
+        "5": "Mengyun"
+      }
+    }
+  },
+  "ru": {
+    "experience": {
+      "bingyunHint": "Средняя кнопка вызывает феникса. Круг по часовой стрелке раскалывает лёд, а против часовой стрелки запечатывает чувства."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Ледяной феникс",
+        "2": "Один шаг",
+        "3": "Раскол льда",
+        "4": "Семь печатей",
+        "5": "Мэнъюнь"
+      }
+    }
+  },
+  "tr": {
+    "experience": {
+      "bingyunHint": "Orta tıklamayla anka kuşunu çağırın. Buzu kırmak için saat yönünde, duyuları mühürlemek için ters yönde daire çizin."
+    },
+    "covers": {
+      "xianni-yao-bingyun": {
+        "1": "Buz anka kuşu",
+        "2": "Tek adım",
+        "3": "Buz kırılması",
+        "4": "Yedi mühür",
+        "5": "Mengyun"
+      }
+    }
+  }
+}

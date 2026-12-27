@@ -1,0 +1,49 @@
+{
+  "id": "xianni-yao-bingyun",
+  "name": "姚冰云 · 寒凤",
+  "dark": true,
+  "background": "#0c1426",
+  "keywords": "仙逆 仙逆动画 姚家 姚冰云 姚冰雲 寒凤 寒鳳 罗天 寒冰星 冰破 闭神仙术 缩地成寸 姚梦云 Renegade Immortal Xian Ni Yao Bingyun Yao Bing Yun Frost Phoenix",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "frostPhoenix",
+    "music": "midnight",
+    "ambient": "space",
+    "effects": "chime",
+    "primary": "#96e7ff",
+    "secondary": "#ffc0d2"
+  },
+  "styles": [
+    "folio",
+    "yao-bingyun.theme"
+  ],
+  "media": [
+    "assets/themes/yao-bingyun/moon.webp",
+    "themeCovers/art/xianni-yao-bingyun-2.webp",
+    "themeCovers/art/xianni-yao-bingyun-3.webp",
+    "themeCovers/art/xianni-yao-bingyun-4.webp",
+    "themeCovers/art/xianni-yao-bingyun-5.webp",
+    "assets/themes/yao-bingyun/crest.webp"
+  ],
+  "audio": [
+    "midnight",
+    "space",
+    "chime",
+    "shatter",
+    "wing",
+    "altar"
+  ],
+  "cues": {
+    "wheel": "wing",
+    "circle": "shatter",
+    "middle": "altar"
+  },
+  "sidebar": 77,
+  "writing": true,
+  "hint": "bingyunHint",
+  "gallery": "replay"
+}

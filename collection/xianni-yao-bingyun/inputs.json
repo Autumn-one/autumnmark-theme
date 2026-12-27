@@ -1,0 +1,14 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/yao-bingyun.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/xianni-yao-bingyun/api.ts",
+  "src/themeInteraction/xianni-yao-bingyun/gallery.ts",
+  "src/themeInteraction/xianni-yao-bingyun/ice.ts",
+  "src/themeInteraction/xianni-yao-bingyun/interaction.ts",
+  "src/themeInteraction/xianni-yao-bingyun/main.ts",
+  "src/themeInteraction/xianni-yao-bingyun/motion.ts",
+  "src/themeInteraction/xianni-yao-bingyun/spells.ts"
+]

@@ -434,6 +434,27 @@
       }
     },
     {
+      "id": "xianni-yao-bingyun",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "姚冰云 · 寒凤",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#0c1426",
+      "keywords": "仙逆 仙逆动画 姚家 姚冰云 姚冰雲 寒凤 寒鳳 罗天 寒冰星 冰破 闭神仙术 缩地成寸 姚梦云 Renegade Immortal Xian Ni Yao Bingyun Yao Bing Yun Frost Phoenix",
+      "manifest": {
+        "path": "plugins/xianni-yao-bingyun/1/manifest.json",
+        "bytes": 36905,
+        "sha256": "ac4c8a79d7147d220aecbf409cf9754d44b3d75061c359f879da90e750b2a60e"
+      },
+      "preview": {
+        "path": "collection/xianni-yao-bingyun/preview.png",
+        "bytes": 720616,
+        "sha256": "8024ca4c25abf3d01cc8c8aefa68d7fb59a9d2e491c869b282ab2fade554f68f"
+      }
+    },
+    {
       "id": "xianni-moon",
       "revision": 2,
       "api": 1,
