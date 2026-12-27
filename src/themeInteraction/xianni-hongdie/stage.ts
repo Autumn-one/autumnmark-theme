@@ -1,6 +1,6 @@
 import { responseCanvas, type Point } from '../canvas'
 import { type Sample } from '../pointerPath'
-import { butterfly, flare, gold, ice, line, petal, seed, shard, tau } from './art'
+import { butterfly, clamp, flare, gold, ice, line, petal, seed, shard, tau } from './art'
 import { type Cast, type Spell, duration, paint } from './spells'
 
 export interface Heading {
@@ -157,6 +157,24 @@ export function silkTrail(host: HTMLElement, full: boolean) {
   return { add, stop }
 }
 
+// Face ellipses use the original 2172 × 724 pixels. Long titles crop the art around the CSS 74% 40% anchor.
+const portraits: Partial<Record<number, { x: number, y: number, rx: number, ry: number }>> = {
+  1: { x: 1634, y: 308, rx: 154, ry: 182 },
+  4: { x: 1626, y: 284, rx: 90, ry: 106 }
+}
+
+function portraitBounds(slot: number, width: number, height: number) {
+  const face = portraits[slot]
+  if (!face) return
+  const scale = Math.max(width / 2172, height / 724)
+  return {
+    x: (width - 2172 * scale) * 0.74 + face.x * scale,
+    y: (height - 724 * scale) * 0.4 + face.y * scale,
+    rx: face.rx * scale + 8,
+    ry: face.ry * scale + 8
+  }
+}
+
 export function snow(api: Api) {
   const background = api.layer === 'background'
   const canvas = document.createElement('canvas')
@@ -208,11 +226,17 @@ export function snow(api: Api) {
       c.beginPath()
       c.rect(0, 0, width, height)
       c.clip()
+      const face = portraitBounds(slot, width, height)
       for (let i = 0; i < (full ? 32 : 17); i++) {
         const u = (seed(i) + t * (0.052 + 0.06 * seed(i + 1))) % 1
         const px = width * (0.12 + 0.92 * u)
         const py = height * (seed(i + 5) + 0.12 * Math.sin(t * 0.9 + i))
         c.globalAlpha = Math.sin(Math.PI * u) * (full ? 0.85 : 0.57)
+        if (face) {
+          const distance = Math.hypot((px - face.x) / face.rx, (py - face.y) / face.ry)
+          if (distance <= 1) continue
+          c.globalAlpha *= clamp((distance - 1) * 3)
+        }
         if (i % 6 === 0) petal(c, px, py, 3 + 3 * seed(i + 12), t + i)
         else flare(c, px, py, 1.4 + seed(i) * 2.6, slot === 1 || slot === 3 ? ice : gold)
       }

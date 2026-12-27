@@ -540,7 +540,7 @@
     },
     {
       "id": "xianni-hongdie",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "红蝶 · 雪域绝情",
@@ -549,14 +549,14 @@
       "background": "#0c1523",
       "keywords": "仙逆 红蝶 雪域国 绝情意境 本命玫瑰 冰神 分神变 昆极鞭 Xian Ni Hong Die Hongdie Renegade Immortal",
       "manifest": {
-        "path": "plugins/xianni-hongdie/1/manifest.json",
+        "path": "plugins/xianni-hongdie/2/manifest.json",
         "bytes": 38122,
-        "sha256": "a34d2435e11770fc4a16b6c37a6bb87d39cf12eea45da74d8fc58cbc7afef479"
+        "sha256": "f6916d45f525d11fd7e6d0e06a2570523bf208911b9a518be2801156fc3da72f"
       },
       "preview": {
         "path": "collection/xianni-hongdie/preview.png",
-        "bytes": 326665,
-        "sha256": "4ad4d0358d983177da6ca32653c65f45d7fd03bdfbf3db38fb84efac6178e2cd"
+        "bytes": 329407,
+        "sha256": "029658bb70eec156e985c978b12c60b34282b5f38f569b7e073032e12e8d24c1"
       }
     },
     {
