@@ -37,8 +37,12 @@ const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
   (extraChapters ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') +
   (sixChapters ? '\n\nChapter 6\n=========' : '') +
   '\n\nA paragraph with **leaves**.'.repeat(sixChapters ? 12 : manifests.has('phantom') ? 11 : 20)
-const markdown = releases.length === 1 && releases[0].id === 'katakuri'
-  ? manifests.get('katakuri').options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
+const circles = new Map([
+  ['katakuri', ['circle', 'reverseCircle']],
+  ['chrollo', ['clockwise', 'counterclockwise']]
+])
+const markdown = releases.length === 1 && circles.has(releases[0].id)
+  ? manifests.get(releases[0].id).options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
   : sharedSample
 const { app, page } = await launchWithMarkdown(markdown, {
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
@@ -315,9 +319,13 @@ try{
         })
         await expect(technique('context')).toBeAttached()
       }
-      if (name === 'katakuri') {
-        const { checkKatakuri } = await import('./katakuri.mjs')
-        await checkKatakuri(page, frame, expect, releases.length === 1)
+      if (circles.has(name)) {
+        const { checkCoverGestures } = await import('./cover-gestures.mjs')
+        await checkCoverGestures(page, frame, expect, releases.length === 1, circles.get(name))
+      }
+      if (name === 'chrollo') {
+        const { checkChrollo } = await import('./chrollo.mjs')
+        await checkChrollo(page, frame, expect, releases.length === 1)
       }
       const editor = page.locator('.editor-component')
       await editor.hover()
@@ -399,6 +407,10 @@ try{
         await page.locator('.covers-menu .effects-trigger').click({timeout:1800})
         const gallery=page.frameLocator(selector('gallery'))
         await expect(gallery.locator('dialog[open] canvas').first()).toBeVisible({timeout:2200})
+        if (name === 'chrollo') {
+          await expect(gallery.locator('[data-effect]')).toHaveCount(24)
+          await expect(gallery.locator('[data-effect="scene"]')).toHaveCount(5)
+        }
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
         if (name === 'zhetian-empress') await checkEmpressGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})

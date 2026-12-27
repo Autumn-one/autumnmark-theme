@@ -1,0 +1,147 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #12111c;
+  --editorColor: #e4dfeb;
+  --sideBarBgColor: #0e0d16;
+  --sideBarColor: #ccc6da;
+  --itemBgColor: #28243c;
+  --themeColor: #88eddc;
+  --selectionColor: #507a836b;
+  --folio-ink: #fff1d9;
+  --folio-soft: #bdb5d2;
+  --folio-rule: #453952;
+  --folio-print: #c89162;
+  --folio-second: #e7ba7f;
+  --folio-tint: #272336;
+  --folio-quote: #1d192a;
+  --folio-inline: #9ce5d6;
+  --folio-literal: #d6bcec;
+  --folio-mark: #5c344a;
+  --folio-mark-ink: #ffe8ce;
+  --codeBgColor: #262136;
+  --footnoteBgColor: #2b2238;
+  --h1Color: #fff2da;
+  --h2Color: #f0c488;
+  --h3Color: #93e1d5;
+  --h4Color: #d3b1ec;
+  --h5Color: #e4bcca;
+  --h6Color: #b8aecb;
+  --proseHeadingFont: Georgia, 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;
+  --filigree: url('./chrollo/filigree.svg?inline');
+  --cover-art: url('./chrollo/secret.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #110e1d;
+  --cover-veil: #100c19;
+  --cover-caption-1: 'I    /    SKILL HUNTER';
+  --cover-caption-2: 'II    /    GHOSTWRITER';
+  --cover-caption-3: 'III    /    REQUIEM';
+  --cover-caption-4: 'IV    /    DOUBLE FACE';
+  --cover-caption-5: 'V    /    SUN AND MOON';
+}
+.theme-sidebar::before {
+  background-position: 83% center;
+  opacity: 0.31;
+  mask-image: linear-gradient(transparent, #000 74%, #0008);
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0px;
+    --am-feather: none;
+    --am-glow: none !important;
+    --am-extension: linear-gradient(100deg, #100d1a, #1c1628);
+    align-content: center;
+    padding: 8cqi 59% 7cqi 4%;
+    text-align: center;
+    font: 700 var(--am-title-size, clamp(18px, 6.4cqi, 78px)) / 1.2 var(--proseHeadingFont);
+    letter-spacing: 0.055em;
+    text-shadow: 0 2px 6px #080312, 0 0 22px #dfb18438;
+    border-radius: 4px;
+    box-shadow: 0 8px 26px #05020e45;
+    caret-color: #95eddd;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #100c1abb, #100d1cac 29%, transparent 53%),
+      var(--am-picture, var(--cover-art)) center / 100% auto no-repeat;
+    box-shadow: inset 0 0 0 1px #f9d9a542;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: var(--am-caption);
+    top: 5.1cqi;
+    left: 4%;
+    width: 37%;
+    font: bold clamp(8px, 1.42cqi, 18px) / 1.2 Georgia, serif;
+    letter-spacing: 0.21em;
+    color: #edca96;
+    white-space: pre;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {
+    content: '';
+    left: 11%;
+    width: 23%;
+    height: 3.5cqi;
+    bottom: 4.55cqi;
+    background: var(--filigree) center / contain no-repeat;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    font-size: clamp(18px, 4.2cqi, 46px);
+    text-align: start;
+    letter-spacing: normal;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: 0.15em 0 0.35em 1.3em;
+    letter-spacing: 0.04em;
+    background: linear-gradient(90deg, #b9935b, #695375 38%, transparent) left bottom / 100% 1px no-repeat;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.22em auto auto 0;
+    width: 0.78em;
+    height: 1.19em;
+    background: var(--filigree) center / auto 59% no-repeat, linear-gradient(115deg, #771d39, #391528);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  }
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.2em;
+    letter-spacing: 0.06em;
+  }
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    left: 0;
+    top: 0.33em;
+    width: 0.76em;
+    height: 0.8em;
+    background: var(--filigree) center / auto 100% no-repeat;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    background: linear-gradient(110deg, #2a2037, #1c192a 76%);
+    box-shadow: inset 0 0 0 1px #bc8b5933;
+    --proseHeadingFont: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;
+    --folio-soft: #ebd8c5;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    background: linear-gradient(#f0c991, #983247 24% 76%, #f0c991);
+  }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 22px;
+    background:
+      var(--filigree) center / 144px auto no-repeat,
+      linear-gradient(90deg, transparent, #906e56 calc(50% - 72px), transparent calc(50% - 72px) calc(50% + 72px), #906e56 calc(50% + 72px), transparent) center / 100% 1px no-repeat !important;
+  }
+  @container (width < 500px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      letter-spacing: 0.1em;
+      font-size: 1.85cqi;
+    }
+  }
+  @container (width < 340px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding: 0.66em 47% 0.66em 4%;
+      font-size: 17px;
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after,
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {
+      display: none;
+    }
+  }
+}

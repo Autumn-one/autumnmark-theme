@@ -1,0 +1,14 @@
+[
+  "src/assets/themes/chrollo.theme.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/chrollo/abilities.ts",
+  "src/themeInteraction/chrollo/art.ts",
+  "src/themeInteraction/chrollo/atmosphere.ts",
+  "src/themeInteraction/chrollo/effects.ts",
+  "src/themeInteraction/chrollo/gallery.ts",
+  "src/themeInteraction/chrollo/interact.ts",
+  "src/themeInteraction/chrollo/main.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

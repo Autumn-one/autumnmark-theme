@@ -581,6 +581,27 @@
       }
     },
     {
+      "id": "chrollo",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "库洛洛 · 盗贼的极意",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#12111c",
+      "keywords": "全职猎人 全職獵人 猎人 猎人×猎人 库洛洛 鲁西鲁 庫洛洛 魯西魯 团长 幻影旅团 盗贼的极意 盗贼极意 友克鑫 书签 成对的破坏者 日月 天使的自动笔记 动漫 HUNTER×HUNTER Hunter x Hunter HxH Chrollo Lucilfer Kuroro Phantom Troupe Skill Hunter クロロ 盗賊の極意",
+      "manifest": {
+        "path": "plugins/chrollo/1/manifest.json",
+        "bytes": 31742,
+        "sha256": "2cefae346cc5547a01337aa30a4038278aeb6278cdd30cb69c75139e2306c2d2"
+      },
+      "preview": {
+        "path": "collection/chrollo/preview.png",
+        "bytes": 795236,
+        "sha256": "b94d88aa9a13b46e1bd1399636d32056e1fe702db4f7e22661e92bb7ea63675a"
+      }
+    },
+    {
       "id": "jujutsu",
       "revision": 2,
       "api": 1,

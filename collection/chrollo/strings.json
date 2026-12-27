@@ -1,0 +1,30 @@
+{
+  "zh": {
+    "experience": {
+      "skillHunterHint": "单击留下掌印，右键唤出自动笔记，中键夹入书签。长按左键，等四道刻度亮起后松开。移动鼠标画圈，顺时针引爆日月双印，逆时针将散页收回书中。点击五幅封面，分别触发对应的念能力与场景。"
+    },
+    "covers": {
+      "chrollo": {
+        "1": "盗贼的极意",
+        "2": "天使的自动笔记",
+        "3": "友克鑫镇魂曲",
+        "4": "栞之主题",
+        "5": "成对的破坏者"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "skillHunterHint": "Click to imprint a palm, right-click for Lovely Ghostwriter or middle-click for Double Face. Hold until four marks light up and release. Circle clockwise to detonate Sun and Moon, counterclockwise to draw pages into the book. Each cover has its own scene."
+    },
+    "covers": {
+      "chrollo": {
+        "1": "Bandit’s Secret",
+        "2": "Lovely Ghostwriter",
+        "3": "Yorknew Requiem",
+        "4": "Double Face",
+        "5": "Sun and Moon"
+      }
+    }
+  }
+}
