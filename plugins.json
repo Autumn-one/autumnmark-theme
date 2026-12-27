@@ -497,6 +497,27 @@
       }
     },
     {
+      "id": "young-hao",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "小石昊 · 石村小不点",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#091b1e",
+      "keywords": "完美世界 动漫 石昊小时候 童年 小不点 小石昊 熊孩子 荒天帝 石村 柳神 青鳞鹰 银月 狻猊 兽奶 毛球 搬血境 虚神界 最爱吃兽奶 完美世界動畫 小不點 石昊小時候 青鱗鷹 虛神界 Shi Hao Little One Little Dot Stone Village Perfect World Wanmei Shijie",
+      "manifest": {
+        "path": "plugins/young-hao/1/manifest.json",
+        "bytes": 31279,
+        "sha256": "9cc216c13522de00b56e8dcd5dd1126c0c8a8a1a2cc10342a915c7d6cb322823"
+      },
+      "preview": {
+        "path": "collection/young-hao/preview.png",
+        "bytes": 922567,
+        "sha256": "fc2c4bc761355f62ff280a28f3c52e32f6085becf053002ae7e782aaf4e5c790"
+      }
+    },
+    {
       "id": "huang-tiandi",
       "revision": 3,
       "api": 1,

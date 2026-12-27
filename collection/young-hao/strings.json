@@ -1,0 +1,137 @@
+{
+  "en": {
+    "experience": {
+      "youngHaoHint": "Circle clockwise for the silver wings or counterclockwise for the Suanni thunder seal. Hold for 0.42 s and release within another 1.1 s to vary the lightning strike. Middle-click to drop the cauldron. Triple-click to leave a name.",
+      "youngHaoEffects": {
+        "click": "Tap · Silver crescent",
+        "context": "Right click · Willow ward",
+        "charge": "Hold · Lightning core",
+        "release": "Release · Suanni strike",
+        "middle": "Middle · Bronze cauldron",
+        "circle": "Clockwise · Moon wings",
+        "reverseCircle": "Counterclockwise · Thunder seal",
+        "arrival": "Enter · Willow canopy",
+        "departure": "Leave · Embers home",
+        "hover": "Move · Jade willow",
+        "wheel": "Wheel · Cloud peaks",
+        "dwell": "Hover · Beast milk",
+        "combo": "Triple click · Record stele",
+        "flick": "Flick · Diving feather",
+        "stroke": "Drag · Red scarf",
+        "selection": "Select · Leaf border",
+        "type": "Type · Bone sparks",
+        "double": "Double click · Split stone",
+        "reward": "Task · Milk splash",
+        "save": "Save · Bone inscription",
+        "open": "Open · Stone Village",
+        "leave": "Switch away · Passage"
+      },
+      "stop": "Stop",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "young-hao": {
+        "1": "Milk under the willow",
+        "2": "Moon of the azure eagle",
+        "3": "Thunder of Suanni",
+        "4": "A mighty cauldron",
+        "5": "A name in the Void God Realm"
+      },
+      "gallery": "Little Shi Hao · Techniques",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "youngHaoHint": "顺时针画圈展鹰翼，逆时针召狻猊雷印。按住左键 0.42 秒开始聚雷，再蓄 1.1 秒达满力，松手引雷。右键展柳枝，中键落鼎，三连击在虚神界留名。",
+      "youngHaoEffects": {
+        "click": "单击 · 银月斩",
+        "context": "右键 · 柳枝护界",
+        "charge": "蓄力 · 宝骨聚雷",
+        "release": "松开 · 狻猊雷击",
+        "middle": "中键 · 十万斤鼎",
+        "circle": "顺时针 · 鹰翼斩月",
+        "reverseCircle": "逆时针 · 狻猊雷印",
+        "arrival": "移入 · 柳枝迎客",
+        "departure": "移出 · 流萤归村",
+        "hover": "移动 · 柳叶流光",
+        "wheel": "滚轮 · 云海翻山",
+        "dwell": "悬停 · 偷喝兽奶",
+        "combo": "三连击 · 虚神界留名",
+        "flick": "甩动 · 鹰羽破空",
+        "stroke": "拖动 · 赤巾逐风",
+        "selection": "选区 · 双叶护文",
+        "type": "输入 · 骨纹星火",
+        "double": "双击 · 搬血碎石",
+        "reward": "勾选 · 兽奶飞溅",
+        "save": "保存 · 宝骨铭纹",
+        "open": "进入文档 · 石村初晓",
+        "leave": "离开文档 · 柳神渡界"
+      },
+      "stop": "停止播放",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "young-hao": {
+        "1": "石村 · 柳下偷奶",
+        "2": "青鳞鹰 · 银月初现",
+        "3": "狻猊 · 金雷破山",
+        "4": "搬血极境 · 单臂举鼎",
+        "5": "虚神界 · 最爱吃兽奶"
+      },
+      "gallery": "石村小不点 · 宝术图鉴",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "关闭"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "youngHaoHint": "順時針畫圈展鷹翼，逆時針召狻猊雷印。按住左鍵 0.42 秒開始聚雷，再蓄 1.1 秒達滿力，鬆手引雷。右鍵展柳枝，中鍵落鼎，三連擊在虛神界留名。",
+      "youngHaoEffects": {
+        "click": "單擊 · 銀月斬",
+        "context": "右鍵 · 柳枝護界",
+        "charge": "蓄力 · 寶骨聚雷",
+        "release": "鬆開 · 狻猊雷擊",
+        "middle": "中鍵 · 十萬斤鼎",
+        "circle": "順時針 · 鷹翼斬月",
+        "reverseCircle": "逆時針 · 狻猊雷印",
+        "arrival": "移入 · 柳枝迎客",
+        "departure": "移出 · 流螢歸村",
+        "hover": "移動 · 柳葉流光",
+        "wheel": "滾輪 · 雲海翻山",
+        "dwell": "懸停 · 偷喝獸奶",
+        "combo": "三連擊 · 虛神界留名",
+        "flick": "甩動 · 鷹羽破空",
+        "stroke": "拖動 · 赤巾逐風",
+        "selection": "選取 · 雙葉護文",
+        "type": "輸入 · 骨紋星火",
+        "double": "雙擊 · 搬血碎石",
+        "reward": "勾選 · 獸奶飛濺",
+        "save": "儲存 · 寶骨銘紋",
+        "open": "進入文件 · 石村初曉",
+        "leave": "離開文件 · 柳神渡界"
+      },
+      "stop": "停止播放",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "young-hao": {
+        "1": "石村 · 柳下偷奶",
+        "2": "青鱗鷹 · 銀月初現",
+        "3": "狻猊 · 金雷破山",
+        "4": "搬血極境 · 單臂舉鼎",
+        "5": "虛神界 · 最愛吃獸奶"
+      },
+      "gallery": "石村小不點 · 寶術圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    }
+  }
+}

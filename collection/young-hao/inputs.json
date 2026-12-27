@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/young-hao.theme.css",
+  "src/themeCovers/effectGallery.vue",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/youngHao/atmosphere.ts",
+  "src/themeInteraction/youngHao/ink.ts",
+  "src/themeInteraction/youngHao/rituals.ts",
+  "src/themeInteraction/youngHao/runtime.ts",
+  "src/themeInteraction/youngHao/stage.ts",
+  "src/themeInteraction/youngHao/techniques.ts",
+  "src/themeInteraction/youngHao/village.ts"
+]

@@ -1,0 +1,43 @@
+{
+  "id": "young-hao",
+  "name": "小石昊 · 石村小不点",
+  "dark": true,
+  "background": "#091b1e",
+  "keywords": "完美世界 动漫 石昊小时候 童年 小不点 小石昊 熊孩子 荒天帝 石村 柳神 青鳞鹰 银月 狻猊 兽奶 毛球 搬血境 虚神界 最爱吃兽奶 完美世界動畫 小不點 石昊小時候 青鱗鷹 虛神界 Shi Hao Little One Little Dot Stone Village Perfect World Wanmei Shijie",
+  "revision": 1,
+  "author": "AutumnMark",
+  "runtime": "./themeInteraction/youngHao/runtime",
+  "scene": {
+    "effect": "youngHao",
+    "music": "spring",
+    "ambient": "brook",
+    "effects": "spark",
+    "primary": "#80eac4",
+    "secondary": "#ffcc79"
+  },
+  "styles": [
+    "folio",
+    "young-hao.theme"
+  ],
+  "media": [
+    "assets/themes/young-hao/village.webp",
+    "themeCovers/art/young-hao-2.webp",
+    "themeCovers/art/young-hao-3.webp",
+    "themeCovers/art/young-hao-4.webp",
+    "themeCovers/art/young-hao-5.webp",
+    "themeInteraction/youngHao/suanni.webp",
+    "themeInteraction/youngHao/ding.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "paper",
+    "spring",
+    "spark"
+  ],
+  "sidebar": 72,
+  "writing": true,
+  "hint": "youngHaoHint",
+  "gallery": "replay",
+  "fullWidth": true
+}

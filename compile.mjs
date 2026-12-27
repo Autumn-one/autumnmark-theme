@@ -123,6 +123,7 @@ function component(path) {
 
 export async function compile(source, media) {
   const { id, gallery } = source
+  const runtime = source.runtime ?? './run'
   const entry = gallery === 'compare' ? 'bijuuGallery' : 'effectGallery'
   const styles = []
   const result = await build({
@@ -130,7 +131,7 @@ export async function compile(source, media) {
     stdin: {
       resolveDir: resolve('src'), loader: 'ts',
       contents: source.standalone ? `import { mount } from './themeInteraction/${id}/main'
-        mount(window.themePlugin)` : `import './run'
+        mount(window.themePlugin)` : `import ${JSON.stringify(runtime)}
       ${gallery ? `import { createApp } from 'vue'
       import Gallery from './themeCovers/${entry}.vue'
       if (window.themePlugin.layer === 'gallery') {
@@ -144,7 +145,7 @@ export async function compile(source, media) {
     bundle: true, metafile: true, write: false, logLevel: 'silent',
     plugins: [{ name: 'collection', setup(b) {
       b.onResolve({ filter: /^\.\.?\// }, args => {
-        if (!args.resolveDir || !args.importer || args.path === './run' || args.path.includes('?')) return
+        if (!args.resolveDir || !args.importer || args.path === runtime || args.path.includes('?')) return
         const base = resolve(args.resolveDir, args.path)
         if (!base.startsWith(resolve('src'))) return
         const path = [base + '.ts', resolve(base, 'index.ts')].find(existsSync)

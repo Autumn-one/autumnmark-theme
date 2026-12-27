@@ -44,7 +44,7 @@
         {{ t(compareCircles.label) }}
       </button>
       <button
-        v-if="base === 'gear-fourth' || base === 'youji' || base === 'six-paths' || base === 'madara' || base === 'seven-gods' || base === 'xianni-moon'"
+        v-if="base === 'gear-fourth' || base === 'youji' || base === 'six-paths' || base === 'madara' || base === 'seven-gods' || base === 'xianni-moon' || base === 'young-hao'"
         type="button"
         class="play-all"
         :aria-pressed="sequence"
@@ -125,10 +125,11 @@ import { prepareYouji } from '../themeInteraction/youji/sprites'
 import { appendSample, measureCircle, paintTrace, type CircleTrace } from '../themeInteraction/youji/trace'
 import type { Sample } from '../themeInteraction/pointerPath'
 import { sixPathPreviews } from '../themeInteraction/sixPaths'
+import { youngHaoPreviews } from '../themeInteraction/youngHao/techniques'
 import { chargeTime, durations, madaraEffects, prepareMadara, replayMadara } from '../themeInteraction/madara'
 import { sandEffects, paintSandEffect } from '../themeInteraction/sandBone/gallery'
 
-const props = defineProps<{ base: 'gear-fourth' | 'seven-gods' | 'dorothy' | 'monv' | 'youji' | 'six-paths' | 'madara' | 'sand-bone' | 'tempest' | 'shi-yi' | 'huo-linger' | 'twin-shi' | 'double-pupils' | 'huang-tiandi' | 'willow-god' | 'xianni-danxin' | 'xianni-moon' | 'berserk' }>()
+const props = defineProps<{ base: 'gear-fourth' | 'seven-gods' | 'dorothy' | 'monv' | 'youji' | 'six-paths' | 'madara' | 'sand-bone' | 'tempest' | 'shi-yi' | 'huo-linger' | 'twin-shi' | 'double-pupils' | 'huang-tiandi' | 'willow-god' | 'xianni-danxin' | 'xianni-moon' | 'berserk' | 'young-hao' }>()
 type Preview = { label: string; duration?: number; paint: (c: CanvasRenderingContext2D, t: number) => void }
 const danxinDurations: Partial<Record<typeof duelEffects[number], number>> = {
   ...timing, charge: timing.charge + timing.release, scene: 2120
@@ -164,6 +165,7 @@ function previews(): Preview[] {
     }))
   }
   if (base === 'youji') return youjiPreviews
+  if (base === 'young-hao') return youngHaoPreviews
   if (base === 'six-paths') return sixPathPreviews
   if (base === 'madara') {
     return madaraEffects.map(kind => ({
