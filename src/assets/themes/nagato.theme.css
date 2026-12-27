@@ -1,0 +1,152 @@
+@font-face {
+  font-family: 'Ame Brush';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --editorBgColor: #10131d;
+  --editorColor: #d7dcec;
+  --sideBarBgColor: #0b0f19;
+  --themeColor: #c4b5ff;
+  --folio-ink: #fff2dd;
+  --folio-soft: #b8bfd8;
+  --folio-rule: #393955;
+  --folio-print: #ed6e78;
+  --folio-second: #ff9a91;
+  --folio-tint: #202338;
+  --folio-quote: #191c2c;
+  --folio-inline: #b7e5ff;
+  --folio-literal: #96e8cf;
+  --folio-mark: #69354b;
+  --folio-mark-ink: #fff1d6;
+  --folio-prose-spacing: 0.03em;
+  --folio-heading-spacing: 0.065em;
+  --folio-code-radius: 5px;
+  --selectionColor: #534573;
+  --codeBgColor: #23283b;
+  --h1Color: #fff5e6;
+  --h2Color: #e4dbff;
+  --h3Color: #ff9791;
+  --h4Color: #badff4;
+  --h5Color: #eed5a7;
+  --h6Color: #b6c0db;
+  --proseHeadingFont: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;
+  --cover-art: url('./nagato/ame.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #0a0f1b;
+  --cover-veil: transparent;
+  --cover-caption: 'NAGATO';
+  --cover-caption-2: 'AKATSUKI';
+  --cover-caption-3: 'RINNEGAN';
+  --cover-caption-4: 'AMEGAKURE';
+  --cover-caption-5: 'CHIBAKU TENSEI';
+  --cover-caption-6: 'RINNE TENSEI';
+  --ame-rings: url('./nagato/rings.svg?inline');
+  --ame-rain: url('./nagato/rain.svg?inline');
+}
+
+.theme-sidebar::before {
+  aspect-ratio: 2 / 3;
+  max-height: 61%;
+  mask-image: linear-gradient(transparent, #000 49%, #000b);
+  background: var(--am-art-2) 81% bottom / cover no-repeat;
+  opacity: 0.52;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-width: 100%;
+    --am-align: 0;
+    --am-extension: none;
+    --am-feather: none;
+    --am-color-1: #ccbcff;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    margin-block: 1.35rem 1.2rem;
+    padding: 6cqi 50% 6cqi 5.8%;
+    font: 400 var(--am-title-size, clamp(20px, 8.3cqi, 78px)) / 1.21 'Ame Brush', KaiTi, 'Kaiti SC', var(--proseHeadingFont);
+    letter-spacing: 0.04em;
+    text-shadow: 0 2px 6px #000c, 0 0 18px #0009;
+    background: var(--cover-sky);
+    box-shadow: 0 8px 22px #03061242;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #080c16a8, #07091840 42%, transparent 61%),
+      var(--am-picture, var(--cover-art)) center / 100% 100% no-repeat;
+    box-shadow: inset 0 1px #e6eaff28, inset 0 -1px #b9b4dc38;
+    animation: none;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    position: relative;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {
+    content: var(--am-caption, var(--cover-caption));
+    left: 0;
+    bottom: calc(100% + 1.3cqi);
+    padding-left: 4.4cqi;
+    white-space: nowrap;
+    color: var(--am-color, #ccbcff);
+    background: var(--ame-rain) left center / 3cqi auto no-repeat;
+    font: 600 clamp(9px, 1.38cqi, 16px) / 2.2 Georgia, serif;
+    letter-spacing: 0.32em;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::after {
+    content: '';
+    left: 0;
+    top: calc(100% + 2cqi);
+    width: 31cqi;
+    height: 2px;
+    background: linear-gradient(90deg, var(--folio-print) 14%, transparent 14% 17%, var(--am-color) 17%, transparent);
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    display: block;
+    padding-right: 43%;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.62em;
+    background: linear-gradient(90deg, #aca2df99, transparent) right bottom / calc(100% - 1.62em) 1px no-repeat;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.15em auto auto 0;
+    width: 1.12em;
+    height: 1.12em;
+    background: var(--ame-rings) center / contain no-repeat;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    background:
+      var(--ame-rain) right 1.15em center / 1.65em auto no-repeat,
+      linear-gradient(100deg, #2b2030, var(--folio-quote) 68%);
+    border-left: 2px solid var(--folio-print);
+    padding-right: 4em;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {
+    background: none;
+  }
+
+  @container (width < 430px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-left: 4%;
+      padding-right: 43%;
+      letter-spacing: 0;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {
+      font-size: 8px;
+      letter-spacing: 0.11em;
+      bottom: 100%;
+    }
+  }
+}

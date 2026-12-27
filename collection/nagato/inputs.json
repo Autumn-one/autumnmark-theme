@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/nagato.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/nagato/effects.ts",
+  "src/themeInteraction/nagato/gallery.ts",
+  "src/themeInteraction/nagato/ink.ts",
+  "src/themeInteraction/nagato/input.ts",
+  "src/themeInteraction/nagato/main.ts",
+  "src/themeInteraction/nagato/orbits.ts",
+  "src/themeInteraction/nagato/paths.ts",
+  "src/themeInteraction/nagato/player.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "experience": {
+      "nagatoHint": "左击施展神罗天征，右击发动万象天引。按住左键蓄力，等六环收束后松手释放超·神罗天征。中键降下六道黑棒。移动鼠标唤雨，无需按键，顺时针画圈凝聚地爆天星，逆时针画圈施展外道·轮回天生。进入或离开正文、滚动和切换文档也有回应。"
+    },
+    "covers": {
+      "nagato": { "1": "雨中长门", "2": "三人同行", "3": "轮回眼", "4": "晓之残云", "5": "地爆天星", "6": "雨后天光" }
+    }
+  },
+  "en": {
+    "experience": {
+      "nagatoHint": "Click for Almighty Push, right-click for Universal Pull. Hold the left button until six rings converge, then release for a stronger wave. Middle-click drops six receivers. Move to summon rain. Without pressing, circle clockwise for Planetary Devastation or counterclockwise for Rinne Rebirth. Scroll, cross the editor boundary or change documents for more effects."
+    },
+    "covers": {
+      "nagato": { "1": "Nagato", "2": "Three Friends", "3": "Rinnegan", "4": "Red Clouds", "5": "Black Moon", "6": "After Rain" }
+    }
+  }
+}

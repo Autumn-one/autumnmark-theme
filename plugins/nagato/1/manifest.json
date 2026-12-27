@@ -1,0 +1,227 @@
+{
+  "id": "nagato",
+  "api": 1,
+  "revision": 1,
+  "options": {
+    "gallery": "replay",
+    "sidebar": 80,
+    "illustratedSample": false,
+    "writing": true,
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:1;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-1,var(--cover-caption));\n    --am-picture:var(--am-art-1,var(--cover-art));\n    --am-panorama:var(--am-wide-1,none);\n    --am-light:var(--am-light-1,center);\n    --am-color:var(--am-color-1,transparent);\n    \n    --am-frame-name:--am-original;\n    --am-glow:none;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:2;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-2,var(--cover-caption));\n    --am-picture:var(--am-art-2,var(--cover-art));\n    --am-panorama:var(--am-wide-2,none);\n    --am-light:var(--am-light-2,center);\n    --am-color:var(--am-color-2,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:3;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-3,var(--cover-caption));\n    --am-picture:var(--am-art-3,var(--cover-art));\n    --am-panorama:var(--am-wide-3,none);\n    --am-light:var(--am-light-3,center);\n    --am-color:var(--am-color-3,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:4;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-4,var(--cover-caption));\n    --am-picture:var(--am-art-4,var(--cover-art));\n    --am-panorama:var(--am-wide-4,none);\n    --am-light:var(--am-light-4,center);\n    --am-color:var(--am-color-4,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:5;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-5,var(--cover-caption));\n    --am-picture:var(--am-art-5,var(--cover-art));\n    --am-panorama:var(--am-wide-5,none);\n    --am-light:var(--am-light-5,center);\n    --am-color:var(--am-color-5,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:6;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-6,var(--cover-caption));\n    --am-picture:var(--am-art-6,var(--cover-art));\n    --am-panorama:var(--am-wide-6,none);\n    --am-light:var(--am-light-6,center);\n    --am-color:var(--am-color-6,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "matches": [],
+      "fit": true,
+      "long": "",
+      "vertical": "",
+      "wind": false,
+      "paper": ""
+    },
+    "labels": {
+      "zh": {
+        "hint": "左击施展神罗天征，右击发动万象天引。按住左键蓄力，等六环收束后松手释放超·神罗天征。中键降下六道黑棒。移动鼠标唤雨，无需按键，顺时针画圈凝聚地爆天星，逆时针画圈施展外道·轮回天生。进入或离开正文、滚动和切换文档也有回应。",
+        "names": {
+          "1": "雨中长门",
+          "2": "三人同行",
+          "3": "轮回眼",
+          "4": "晓之残云",
+          "5": "地爆天星",
+          "6": "雨后天光"
+        }
+      },
+      "en": {
+        "hint": "Click for Almighty Push, right-click for Universal Pull. Hold the left button until six rings converge, then release for a stronger wave. Middle-click drops six receivers. Move to summon rain. Without pressing, circle clockwise for Planetary Devastation or counterclockwise for Rinne Rebirth. Scroll, cross the editor boundary or change documents for more effects.",
+        "names": {
+          "1": "Nagato",
+          "2": "Three Friends",
+          "3": "Rinnegan",
+          "4": "Red Clouds",
+          "5": "Black Moon",
+          "6": "After Rain"
+        }
+      }
+    },
+    "samples": {
+      "en": "# Nagato\n\nRain rings out against the pipes. Nagato reaches beyond the eaves and remembers three children sharing an umbrella.\n\n## Rain Tiger at Will\n\nMove the pointer through the rain. **Click** to repel the droplets or **right-click** to pull the rubble back. Hold the left button until the six rings meet, then release.\n\n> He once believed that anyone who knew the ache of loss would turn away from war.\n\n# Three friends\n\nKonan folded a flower. Yahiko ran ahead along the pipeline and waved back. In those days, their hopes were simple.\n\n- [x] Find a teacher\n- [x] Defend the village together\n- [ ] Let the children of the Rain see a clear sky\n\n# Rinnegan\n\nTrace a circle without holding a button. Then try it in the opposite direction.\n\n| Gesture | Technique | Effect |\n| --- | --- | --- |\n| Clockwise | Planetary Devastation | Stones gather around a rising core |\n| Counterclockwise | Rinne Rebirth | Returning lights open a paper flower |\n| Middle click | Six Paths | Six black receivers strike the ground |\n\n# Red clouds\n\nThe rain never stopped for Nagato after he lost Yahiko. From the shadows, he watched the world through six pairs of eyes.\n\n## Receivers\n\nFlick to launch a black rod. Double-click to bring the rings into focus. Scroll to change the direction of the rain.\n\n# Black moon\n\nFirst the stones trembled, then the cliffs rose. When the dust settled, a second moon hung over the valley.\n\n# After rain\n\nSomeone finally gave Nagato a different answer. He gave the last of his chakra in return.\n\n> Konan gathered a bouquet of paper flowers. On the road home, the rain had almost stopped.\n",
+      "zh": "# 雨隐长门\n\n雨点敲在铁管上，水面一圈圈亮起来。长门把手伸出屋檐，想起很久以前，三个人挤在一把伞下的日子。\n\n## 雨虎自在之术\n\n在正文上移动鼠标，雨丝会沿着轨迹溅开。**左击**震开雨幕，**右击**将碎石吸回掌心。按住左键，等六道光环合拢后松开。\n\n> 他曾经相信，只要大家都尝过失去的滋味，就不会再有人想要战争。\n\n# 三人同行\n\n小南把纸折成了花。弥彦抢先跑上水管，回过头向他们挥手。那时的晓，只有一个朴素的愿望。\n\n- [x] 找到能教他们忍术的人\n- [x] 和同伴守住这座城\n- [ ] 让雨之国的孩子见到晴天\n\n# 轮回眼\n\n用鼠标在空中画一个圈，不必按键。顺着指针走完一圈，再反过来试一次。\n\n| 手势 | 忍术 | 所见 |\n| --- | --- | --- |\n| 顺时针 | 地爆天星 | 黑核升起，群岩合拢 |\n| 逆时针 | 外道·轮回天生 | 魂光回流，纸花绽放 |\n| 按中键 | 六道黑棒 | 六根黑棒依次钉入地面 |\n\n# 晓之残云\n\n失去弥彦的那天，长门心里的雨再也没有停过。此后他藏在阴影里，借六双眼睛注视着世界。\n\n## 黑棒与烙印\n\n快速划过页面，黑棒会沿着指尖飞出。双击唤出交叠的瞳纹，滚动时，雨幕也随之改变方向。\n\n# 地爆天星\n\n石块先是轻轻震动，接着一块一块地脱离地面。等到尘埃散去，天上多了一轮沉默的月亮。\n\n# 雨后天光\n\n那天，长门终于听见了一个不同的回答。他把最后的查克拉交了出去。\n\n> 小南托起一束纸花。来时的路上，雨已经小了。\n"
+    },
+    "scene": {
+      "effect": "nagato",
+      "music": "midnight",
+      "ambient": "rain",
+      "effects": "drop",
+      "primary": "#c4b5ff",
+      "secondary": "#ff7c7e"
+    },
+    "cues": {
+      "wheel": "drop",
+      "circle": "altar",
+      "middle": "shatter"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeThumbnailZoom: 0.46;\n  --themeThumbnailTitlePadding: 30px;\n  --themeThumbnailTitleWrap: normal;\n  --proseAccent: var(--themeColor);\n  --codeBlockBgColor: var(--folio-quote);\n  --codeBlockColor: var(--editorColor);\n  --inputBgColor: var(--folio-tint);\n  --iconColor: var(--folio-soft);\n  --headingColor: var(--folio-ink);\n  --h1-color: var(--h1Color);\n  --h2-color: var(--h2Color);\n  --h3-color: var(--h3Color);\n  --h4-color: var(--h4Color);\n  --h5-color: var(--h5Color);\n  --h6-color: var(--h6Color);\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --highlightColor: var(--folio-mark);\n  --selectionColor: var(--themeColor20);\n  --sideBarBorderColor: var(--folio-rule);\n  --sideBarColor: var(--editorColor);\n  --sideBarTitleColor: var(--folio-ink);\n  --sideBarTextColor: var(--folio-soft);\n  --sideBarIconColor: var(--folio-soft);\n  --sideBarItemHoverBgColor: var(--themeColor10);\n  --itemBgColor: var(--themeColor10);\n  --buttonPrimaryBgColor: var(--themeColor);\n  --buttonPrimaryBgColorHover: color-mix(in srgb, var(--themeColor), var(--folio-ink) 22%);\n  --buttonPrimaryFontColor: var(--editorBgColor);\n  --buttonPrimaryFontColorHover: var(--editorBgColor);\n  --buttonPrimaryBgColorActive: var(--buttonPrimaryBgColorHover);\n  --buttonPrimaryFontColorActive: var(--editorBgColor);\n  --floatBgColor: var(--folio-quote);\n  --floatFontColor: var(--editorColor);\n  --floatHoverColor: var(--themeColor10);\n  --floatBorderColor: var(--folio-rule);\n  --strongColor: var(--folio-ink);\n  --linkColor: var(--themeColor);\n  --emColor: var(--folio-second);\n  --blockquoteTextColor: var(--folio-soft);\n  --blockquoteBorderColor: var(--folio-print);\n  --hrColor: var(--folio-rule);\n  --listMarkerColor: var(--themeColor);\n  --tableBorderColor: var(--folio-rule);\n  --theme-color: var(--themeColor);\n  --editor-bg-color: var(--editorBgColor);\n  --editor-color: var(--editorColor);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --selection-color: var(--selectionColor);\n  --list-marker-color: var(--listMarkerColor);\n  --blockquote-text-color: var(--blockquoteTextColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n  --hr-color: var(--hrColor);\n}\n.side-bar,\n.title-bar-editor-bg {\n  --editorColor: var(--sideBarColor);\n}\n.side-bar .side-bar-file.active,\n.side-bar\n  .side-bar-toc\n  .el-tree--highlight-current\n  .el-tree-node.is-current\n  > .el-tree-node__content {\n  background: var(--itemBgColor);\n  color: var(--themeColor);\n  box-shadow: none;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    margin-block: 0.5em 0.72em;\n    font-family: var(--proseFont, var(--mu-font-family));\n    font-size: 1em;\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    letter-spacing: var(--folio-prose-spacing);\n    --strong-color: var(--folio-ink);\n    --link-color: var(--themeColor);\n  }\n  :scope .mu-tight-list > li > .mu-paragraph {\n    margin: 0;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    width: auto;\n    max-width: 100%;\n    margin-block: 1.25em 0.42em;\n    padding: 0;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n    font-weight: 700;\n    line-height: 1.45;\n    letter-spacing: var(--folio-heading-spacing);\n    text-align: start;\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background: none;\n    overflow-wrap: anywhere;\n    --strong-color: currentColor;\n    --link-color: currentColor;\n  }\n  :scope\n    :is(h1, h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > span.mu-content {\n    white-space: normal;\n    text-wrap: balance;\n    overflow: visible;\n    text-overflow: clip;\n    overflow-wrap: anywhere;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::after,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::after {\n    box-sizing: border-box;\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h1Color);\n    font-size: clamp(1.8em, 7.25cqi, 2.65em);\n    margin-block: 0.6em 0.5em;\n    line-height: 1.34;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h2Color);\n    font-size: 1.62em;\n    margin-block: 1.12em 0.46em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h3Color);\n    font-size: 1.34em;\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h4Color);\n    font-size: 1.16em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h5Color);\n    font-size: 1.06em;\n    font-weight: 650;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h6Color);\n    font-size: 0.96em;\n    font-weight: 600;\n    letter-spacing: 0.09em;\n  }\n  :scope .mu-atx-heading:not(.mu-active) .mu-header-tight-space {\n    margin-left: -0.22em;\n    letter-spacing: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.12em 1.32em;\n    border: 0;\n    border-radius: 0;\n    background: var(--folio-quote);\n  }\n  :scope\n    .mu-block-quote:not(.mu-github-alert):not(\n      :has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)\n    ) {\n    padding: 0.9em 1.36em 0.9em 1.7em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    inset: 0 auto 0 0;\n    width: 3px;\n    background: var(--folio-print);\n    border-radius: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-soft);\n    margin-block: 0.45em;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:first-child {\n    margin-top: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:last-child {\n    margin-bottom: 0;\n  }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker {\n    color: var(--themeColor);\n  }\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-underline-offset: 0.24em;\n    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);\n  }\n  :scope mark {\n    background: var(--folio-mark);\n    color: var(--folio-mark-ink);\n    border-radius: 0.15em;\n    padding: 0.02em 0.16em;\n    box-decoration-break: clone;\n  }\n  :scope code.mu-inline-rule {\n    background: var(--codeBgColor);\n    color: var(--folio-inline);\n    padding: 0.1em 0.32em;\n    font-size: 0.92em;\n    border-radius: 0.26em;\n    box-decoration-break: clone;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) code.mu-inline-rule {\n    padding: 0;\n    color: inherit;\n    background: transparent;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1px;\n    border: none !important;\n    background: var(--folio-rule) !important;\n  }\n  :scope .mu-content:not(.mu-hide)::selection,\n  :scope .mu-content :not(.mu-hide)::selection {\n    background: var(--themeColor30);\n    color: inherit;\n  }\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox::before {\n  border: 1px solid var(--themeColor);\n  background: var(--folio-tint);\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n  background: var(--themeColor);\n}\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: var(--folio-soft);\n}\n.mu-container .mu-table-inner {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n  font-variant-numeric: tabular-nums;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--folio-tint);\n  color: var(--folio-ink);\n}\n.mu-container .mu-code-block {\n  border: 1px solid var(--folio-rule);\n  border-radius: var(--folio-code-radius);\n}\n.mu-container .mu-code-panel {\n  --editor-color: var(--codeBlockColor);\n  --editor-color-50: var(--folio-soft);\n  --mu-code-line-highlight: var(--themeColor10);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n}\n.mu-container pre.mu-code-panel > code.mu-code {\n  color: var(--codeBlockColor);\n  text-shadow: none;\n}\n.mu-container pre.mu-code-panel .token {\n  text-shadow: none;\n}\n.mu-container\n  pre.mu-code-panel\n  .token:is(.keyword, .atrule, .tag, .function, .class-name, .selector) {\n  color: var(--themeColor);\n}\n.mu-container pre.mu-code-panel .token:is(.operator, .boolean, .number, .property, .variable) {\n  color: var(--folio-second);\n  background: transparent;\n}\n.mu-container pre.mu-code-panel .token:is(.comment, .prolog, .punctuation) {\n  color: var(--folio-soft);\n}\n.mu-container pre.mu-code-panel .token:is(.string, .char, .attr-value, .builtin) {\n  color: var(--folio-literal);\n}\n.source-code .CodeMirror[class] {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n}\n.source-code .CodeMirror[class] :is(.cm-header, .cm-link, .cm-url, .cm-keyword) {\n  color: var(--themeColor);\n}\n.source-code .CodeMirror[class] :is(.cm-comment, .cm-quote, .CodeMirror-linenumber) {\n  color: var(--folio-soft);\n}\n.source-code .CodeMirror[class] :is(.cm-string, .cm-string-2, .cm-variable-2) {\n  color: var(--folio-literal);\n}\n",
+    "@font-face {\n  font-family: 'Ame Brush';\n  src: am-file(assets/themes/gear-fourth/brush.woff2) format('woff2');\n  font-display: swap;\n}\n\n:root {\n  color-scheme: dark;\n  --editorBgColor: #10131d;\n  --editorColor: #d7dcec;\n  --sideBarBgColor: #0b0f19;\n  --themeColor: #c4b5ff;\n  --folio-ink: #fff2dd;\n  --folio-soft: #b8bfd8;\n  --folio-rule: #393955;\n  --folio-print: #ed6e78;\n  --folio-second: #ff9a91;\n  --folio-tint: #202338;\n  --folio-quote: #191c2c;\n  --folio-inline: #b7e5ff;\n  --folio-literal: #96e8cf;\n  --folio-mark: #69354b;\n  --folio-mark-ink: #fff1d6;\n  --folio-prose-spacing: 0.03em;\n  --folio-heading-spacing: 0.065em;\n  --folio-code-radius: 5px;\n  --selectionColor: #534573;\n  --codeBgColor: #23283b;\n  --h1Color: #fff5e6;\n  --h2Color: #e4dbff;\n  --h3Color: #ff9791;\n  --h4Color: #badff4;\n  --h5Color: #eed5a7;\n  --h6Color: #b6c0db;\n  --proseHeadingFont: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;\n  --cover-art: am-file(assets/themes/nagato/ame.webp);\n  --cover-height: calc(100cqi / 3);\n  --cover-sky: #0a0f1b;\n  --cover-veil: transparent;\n  --cover-caption: 'NAGATO';\n  --cover-caption-2: 'AKATSUKI';\n  --cover-caption-3: 'RINNEGAN';\n  --cover-caption-4: 'AMEGAKURE';\n  --cover-caption-5: 'CHIBAKU TENSEI';\n  --cover-caption-6: 'RINNE TENSEI';\n  --ame-rings: am-file(assets/themes/nagato/rings.svg);\n  --ame-rain: am-file(assets/themes/nagato/rain.svg);\n}\n\n.theme-sidebar::before {\n  aspect-ratio: 2 / 3;\n  max-height: 61%;\n  mask-image: linear-gradient(transparent, #000 49%, #000b);\n  background: var(--am-art-2) 81% bottom / cover no-repeat;\n  opacity: 0.52;\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-width: 100%;\n    --am-align: 0;\n    --am-extension: none;\n    --am-feather: none;\n    --am-color-1: #ccbcff;\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    align-content: center;\n    margin-block: 1.35rem 1.2rem;\n    padding: 6cqi 50% 6cqi 5.8%;\n    font: 400 var(--am-title-size, clamp(20px, 8.3cqi, 78px)) / 1.21 'Ame Brush', KaiTi, 'Kaiti SC', var(--proseHeadingFont);\n    letter-spacing: 0.04em;\n    text-shadow: 0 2px 6px #000c, 0 0 18px #0009;\n    background: var(--cover-sky);\n    box-shadow: 0 8px 22px #03061242;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    background:\n      linear-gradient(90deg, #080c16a8, #07091840 42%, transparent 61%),\n      var(--am-picture, var(--cover-art)) center / 100% 100% no-repeat;\n    box-shadow: inset 0 1px #e6eaff28, inset 0 -1px #b9b4dc38;\n    animation: none;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    position: relative;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {\n    content: var(--am-caption, var(--cover-caption));\n    left: 0;\n    bottom: calc(100% + 1.3cqi);\n    padding-left: 4.4cqi;\n    white-space: nowrap;\n    color: var(--am-color, #ccbcff);\n    background: var(--ame-rain) left center / 3cqi auto no-repeat;\n    font: 600 clamp(9px, 1.38cqi, 16px) / 2.2 Georgia, serif;\n    letter-spacing: 0.32em;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::after {\n    content: '';\n    left: 0;\n    top: calc(100% + 2cqi);\n    width: 31cqi;\n    height: 2px;\n    background: linear-gradient(90deg, var(--folio-print) 14%, transparent 14% 17%, var(--am-color) 17%, transparent);\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {\n    display: block;\n    padding-right: 43%;\n  }\n\n  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-left: 1.62em;\n    background: linear-gradient(90deg, #aca2df99, transparent) right bottom / calc(100% - 1.62em) 1px no-repeat;\n  }\n\n  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    inset: 0.15em auto auto 0;\n    width: 1.12em;\n    height: 1.12em;\n    background: var(--ame-rings) center / contain no-repeat;\n  }\n\n  :scope.mu-container .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n    background:\n      var(--ame-rain) right 1.15em center / 1.65em auto no-repeat,\n      linear-gradient(100deg, #2b2030, var(--folio-quote) 68%);\n    border-left: 2px solid var(--folio-print);\n    padding-right: 4em;\n  }\n\n  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {\n    background: none;\n  }\n\n  @container (width < 430px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-left: 4%;\n      padding-right: 43%;\n      letter-spacing: 0;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {\n      font-size: 8px;\n      letter-spacing: 0.11em;\n      bottom: 100%;\n    }\n  }\n}\n",
+    ":root {\n  --am-scene-anchor: --am-original;\n}\n@property --am-glint {\n  syntax: '<color>';\n  inherits: false;\n  initial-value: transparent;\n}\n@keyframes am-cover-glow {\n  0%, 100% { --am-glint: transparent; }\n  50% { --am-glint: color-mix(in srgb, var(--am-color) 45%, transparent); }\n}\n@media screen {\n  [data-motion-theme] .mu-container > h1:is(:first-of-type, :hover, .mu-active)::before {\n    animation: var(--am-glow, none) 4s ease-in-out infinite;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    /* Beyond the 10:1 panorama, grow the whole scene at its native aspect ratio. */\n    --am-height: var(--cover-height, max(10cqi, min(100cqi / 3, 15.4cqi + 73px, 210px)));\n    --am-width: calc(3 * var(--am-height));\n    --am-wash: transparent;\n    --am-tint: color-mix(in srgb, var(--cover-sky) 60%, transparent);\n    --am-landscape:\n      linear-gradient(var(--am-tint), var(--am-tint)),\n      var(--am-panorama, none) right center / auto var(--am-height) no-repeat;\n    min-height: var(--am-height);\n    margin-block: 22px 18px;\n    background: var(--am-extension, var(--am-landscape)) var(--cover-sky);\n    overflow-wrap: anywhere;\n  }\n\n  /* The 3:1 frame is also the anchor for effects when the title needs extra lines. */\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: calc(50% - var(--am-height) / 2) auto auto var(--am-align);\n    width: var(--am-width);\n    height: var(--am-height);\n    border-radius: inherit;\n    mask-image: var(--am-feather);\n    background:\n      radial-gradient(circle at var(--am-light, center), var(--am-glint, transparent), transparent 11%),\n      linear-gradient(var(--am-wash), var(--am-wash)), var(--am-picture, var(--cover-art)) center / contain no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type::before {\n    anchor-name: var(--am-gallery-anchor, var(--am-frame-name, --am-original));\n  }\n  @container (width < 440px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-feather: none;\n      --am-wash: color-mix(in srgb, var(--cover-veil) 52%, transparent);\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-wash: var(--cover-veil);\n      background: var(--cover-sky);\n    }\n  }\n}\n",
+    ":root{--am-art-1:var(--cover-art);--am-art-2:am-file(themeCovers/art/nagato-2.webp);--am-light-2:61% 30%;--am-color-2:#ffad83;--am-art-3:am-file(themeCovers/art/nagato-3.webp);--am-light-3:75% 48%;--am-color-3:#cbafff;--am-art-4:am-file(themeCovers/art/nagato-4.webp);--am-light-4:68% 37%;--am-color-4:#ff6d66;--am-art-5:am-file(themeCovers/art/nagato-5.webp);--am-light-5:76% 30%;--am-color-5:#ef91ff;--am-art-6:am-file(themeCovers/art/nagato-6.webp);--am-light-6:53% 72%;--am-color-6:#99ffce}"
+  ],
+  "files": {
+    "assets/themes/gear-fourth/brush.woff2": {
+      "path": "src/assets/themes/gear-fourth/brush.woff2",
+      "bytes": 1716288,
+      "sha256": "7ce43ef268a0288222bf9bd98a29a5c14b98e122bfdf64389c39917e111b3391"
+    },
+    "assets/themes/nagato/ame.webp": {
+      "path": "src/assets/themes/nagato/ame.webp",
+      "bytes": 61470,
+      "sha256": "f91179a7643887e4d77fa0483b85ae5ee4dba64d22a4e55ec848c458870e934a"
+    },
+    "assets/themes/nagato/rain.svg": {
+      "path": "src/assets/themes/nagato/rain.svg",
+      "bytes": 321,
+      "sha256": "b713cecc5f5483a1beef21eebc9808bac33af968d8c7b160f2741a9cf3cec108"
+    },
+    "assets/themes/nagato/rings.svg": {
+      "path": "src/assets/themes/nagato/rings.svg",
+      "bytes": 398,
+      "sha256": "2be44664059da7a4cceed7395049b3f726ce08123360e566cf0545ed870d7bda"
+    },
+    "main.js": {
+      "path": "plugins/nagato/1/main.js",
+      "bytes": 29348,
+      "sha256": "49a00dcc3c53f2ffda66bad7d9e4403573369303aa4b27e72cd32fba808d49ad"
+    },
+    "preview.png": {
+      "path": "collection/nagato/preview.png",
+      "bytes": 412429,
+      "sha256": "aada71fbdae4c8759e8aaff51426941ab5701711b7394deb5e9ff4ba91f8e22c"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/drop.ogg": {
+      "path": "src/themeAudio/sounds/drop.ogg",
+      "bytes": 6575,
+      "sha256": "f9199caef0a376fef47816a9356cbb6db64ec8054626fc6effd3bea804fc67cf"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/rain.ogg": {
+      "path": "src/themeAudio/sounds/rain.ogg",
+      "bytes": 56474,
+      "sha256": "a47fffc6d52261a94749e854a35b2a0bdb9e2be38baf8cb23b098af5806a9111"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeCovers/art/nagato-2.webp": {
+      "path": "src/themeCovers/art/nagato-2.webp",
+      "bytes": 63566,
+      "sha256": "9270c318f6dd8b05757cc0c98561f8c584f376de6c75a8d5571e1ff5f702c112"
+    },
+    "themeCovers/art/nagato-3.webp": {
+      "path": "src/themeCovers/art/nagato-3.webp",
+      "bytes": 42012,
+      "sha256": "aabf20f39a69a9333044b2f8e104caf367cbc76a1d30568b255fc13ecd6934c3"
+    },
+    "themeCovers/art/nagato-4.webp": {
+      "path": "src/themeCovers/art/nagato-4.webp",
+      "bytes": 87402,
+      "sha256": "9a4290764c146f63c15e81cb7c2064e0affca0e1077c5c8f1b400ac41749312e"
+    },
+    "themeCovers/art/nagato-5.webp": {
+      "path": "src/themeCovers/art/nagato-5.webp",
+      "bytes": 74866,
+      "sha256": "866ff02be32e27dd8de452ae6bba1169d20fa2f874466acecb9da0d0a5def580"
+    },
+    "themeCovers/art/nagato-6.webp": {
+      "path": "src/themeCovers/art/nagato-6.webp",
+      "bytes": 60296,
+      "sha256": "4b218bf8b75520abc77f8a770d3956ed25fe11c7b200c60e7f7504edf3c39e35"
+    }
+  }
+}

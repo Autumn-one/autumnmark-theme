@@ -1,0 +1,36 @@
+{
+  "id": "nagato",
+  "name": "长门 · 雨隐轮回",
+  "dark": true,
+  "background": "#10131d",
+  "keywords": "火影忍者 疾风传 长门 長門 漩涡长门 佩恩 佩因 六道 晓 弥彦 小南 雨隐 雨隱 轮回眼 輪迴眼 神罗天征 万象天引 地爆天星 外道轮回天生 Naruto Shippuden Nagato Pain Rinnegan Akatsuki Amegakure",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "nagato",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "drop",
+    "primary": "#c4b5ff",
+    "secondary": "#ff7c7e"
+  },
+  "styles": ["folio", "nagato.theme"],
+  "media": [
+    "assets/themes/nagato/ame.webp",
+    "themeCovers/art/nagato-2.webp",
+    "themeCovers/art/nagato-3.webp",
+    "themeCovers/art/nagato-4.webp",
+    "themeCovers/art/nagato-5.webp",
+    "themeCovers/art/nagato-6.webp"
+  ],
+  "audio": ["rain", "drop", "altar", "shatter"],
+  "cues": { "wheel": "drop", "circle": "altar", "middle": "shatter" },
+  "sidebar": 80,
+  "writing": true,
+  "hint": "nagatoHint",
+  "gallery": "replay"
+}

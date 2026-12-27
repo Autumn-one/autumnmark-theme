@@ -145,6 +145,27 @@
       }
     },
     {
+      "id": "nagato",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "长门 · 雨隐轮回",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#10131d",
+      "keywords": "火影忍者 疾风传 长门 長門 漩涡长门 佩恩 佩因 六道 晓 弥彦 小南 雨隐 雨隱 轮回眼 輪迴眼 神罗天征 万象天引 地爆天星 外道轮回天生 Naruto Shippuden Nagato Pain Rinnegan Akatsuki Amegakure",
+      "manifest": {
+        "path": "plugins/nagato/1/manifest.json",
+        "bytes": 34184,
+        "sha256": "dd2c1b181c3dfae3368adb391fa5dd3a540d0aeb9743c79004127e2dd03cffa4"
+      },
+      "preview": {
+        "path": "collection/nagato/preview.png",
+        "bytes": 412429,
+        "sha256": "aada71fbdae4c8759e8aaff51426941ab5701711b7394deb5e9ff4ba91f8e22c"
+      }
+    },
+    {
       "id": "six-paths",
       "revision": 2,
       "api": 1,
