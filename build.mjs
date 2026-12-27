@@ -38,7 +38,7 @@ const result = usesTemplates ? await build({
 }) : null
 const templates = result && await import('data:text/javascript;base64,' + Buffer.from(result.outputFiles[0].contents).toString('base64'))
 
-function covers(id, fullWidth = id === 'monv') {
+function covers(id, { fullWidth = id === 'monv', rotateAll = id === 'bijuu', fitTitles }) {
   if (!templates.hasCovers(id)) return
   const slots = templates.availableSlots(id).map(slot => {
     const rule = templates.coverRules({ order: [slot], pins: {} }, [{ key: 'a' }], id)
@@ -51,9 +51,9 @@ function covers(id, fullWidth = id === 'monv') {
   const names = id === 'gear-fourth' ? ['四档', '大猿王枪', '坦克人', '蛇人', '王蛇'] :
     id === 'shanks' ? [lettering, '神避'] : lettering ? [lettering] : []
   const limit = Array.from({ length: 12 }, (_, i) => i).find(i => title('a'.repeat(i)))
-  const fit = ['gear-fourth', 'double-pupils', 'bijuu', 'yun-xi'].includes(id)
+  const fit = fitTitles ?? ['gear-fourth', 'double-pupils', 'bijuu', 'yun-xi'].includes(id)
   return {
-    slots, lettering, all: id === 'bijuu', fullWidth,
+    slots, lettering, all: rotateAll, fullWidth,
     matches: names.map(name => ({ name, rule: title(name) })),
     fit, limit: fit ? undefined : limit, long: fit ? '' : title('a'.repeat(12)),
     vertical: id === 'seven-gods' ? title('山河日月') : '',
@@ -92,7 +92,7 @@ async function publish(id) {
   for (const key of source.media) media(key)
   const tracks = new Set([...source.audio, 'paper', 'chime', 'pines', 'spring', 'orbit', 'flight', 'midnight', 'theatre', 'rift', 'reunion'])
   for (const key of tracks) media('themeAudio/sounds/' + key + '.ogg')
-  const cover = covers(id, source.fullWidth)
+  const cover = covers(id, source)
   for (const key of source.styles) style(read('src/assets/themes/' + key + '.css'))
   if (cover) {
     style(read('src/assets/themes/covers.css'))
@@ -126,7 +126,7 @@ async function publish(id) {
   const samples = { en: read(home + '/en.md'), zh: read(home + '/zh.md') }
   const options = { gallery, sidebar, illustratedSample: id === 'sand-bone', writing, cover, labels, samples, scene, reset: id === 'kimimaro' ? 'am-bone-' : undefined,
     link: id.startsWith('valley-') ? 'valley' : undefined,
-    cues: id === 'seven-gods' ? { wheel: 'skyfall', circle: 'altar', middle: 'shatter' } : undefined }
+    cues: id === 'seven-gods' ? { wheel: 'skyfall', circle: 'altar', middle: 'shatter' } : source.cues }
   const manifest = output(directory + '/manifest.json', { id, api: 1, revision, options, styles, files: Object.fromEntries(Object.entries(files).sort(([a],[b]) => a < b ? -1 : 1)) })
   assert(manifest.bytes <= 1024 ** 2 && Object.keys(files).length <= 512)
   assert(Object.values(files).reduce((size, item) => size + item.bytes, manifest.bytes) <= 32 * 1024 ** 2)

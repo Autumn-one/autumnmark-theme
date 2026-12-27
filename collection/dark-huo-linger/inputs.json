@@ -1,0 +1,16 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/dark-huo-linger.theme.css",
+  "src/assets/themes/folio.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/dark-huo-linger/effects.ts",
+  "src/themeInteraction/dark-huo-linger/gallery.ts",
+  "src/themeInteraction/dark-huo-linger/gestures.ts",
+  "src/themeInteraction/dark-huo-linger/main.ts",
+  "src/themeInteraction/dark-huo-linger/ornaments.ts",
+  "src/themeInteraction/dark-huo-linger/rites.ts",
+  "src/themeInteraction/dark-huo-linger/scenery.ts",
+  "src/themeInteraction/dark-huo-linger/stage.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

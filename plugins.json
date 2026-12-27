@@ -602,6 +602,27 @@
       }
     },
     {
+      "id": "dark-huo-linger",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "黑化火灵儿 · 双生劫",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#100f16",
+      "keywords": "完美世界 火之灰烬 灰烬 黑暗火灵儿 黑化火靈兒 黑暗火靈兒 黑暗火凰 朱雀 离火城 双生咒 火桑花 Perfect World Dark Huo Ling’er Hui Jin Huo Linger Huolinger Ashes of Fire",
+      "manifest": {
+        "path": "plugins/dark-huo-linger/1/manifest.json",
+        "bytes": 41295,
+        "sha256": "cb8173c8a39c2e278f6c8b568499bb8f95a71f8191d937ad78e8698b8c72c123"
+      },
+      "preview": {
+        "path": "collection/dark-huo-linger/preview.png",
+        "bytes": 145742,
+        "sha256": "0818ce8bd34cb9a8b2ac5c0c8caa90ab0ebae33438ea6b96d96ef3f783fff1cf"
+      }
+    },
+    {
       "id": "yun-xi",
       "revision": 1,
       "api": 1,

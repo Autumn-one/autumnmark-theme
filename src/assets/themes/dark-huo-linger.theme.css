@@ -1,0 +1,163 @@
+@font-face {
+  font-family: 'Twin Embers Serif';
+  src: url('./anime/serif.woff2?inline') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --editorBgColor: #100f16;
+  --editorColor: #e7dcd4;
+  --sideBarBgColor: #0c0d14;
+  --themeColor: #ffb370;
+  --folio-ink: #ffe1a9;
+  --folio-soft: #c2b3bd;
+  --folio-rule: #533639;
+  --folio-print: #ed6544;
+  --folio-second: #ff967b;
+  --folio-tint: #28202a;
+  --folio-quote: #211b25;
+  --folio-inline: #91ddd4;
+  --folio-literal: #ffcc95;
+  --folio-mark: #f8c47d;
+  --folio-mark-ink: #301324;
+  --selectionColor: #c454335c;
+  --h1Color: #ffe6b6;
+  --story-font: 'Twin Embers Serif', 'Songti SC', 'Noto Serif CJK SC', SimSun, Georgia, serif;
+  --cover-font: 'STKaiti', KaiTi, 'Kaiti SC', var(--story-font);
+  --cover-art: url('./dark-huo-linger.webp?inline');
+  --cover-sky: #110e16;
+  --cover-veil: #190e2199;
+  --cover-height: max(96px, 22.2cqi);
+  --cover-size: 6.7cqi;
+  --cover-shadow: 0 2px 7px #0a0609, 0 0 20px #ff691f3d;
+  --cover-caption: 'I   ·   ASHES';
+  --cover-caption-2: 'II   ·   VERMILION';
+  --cover-caption-3: 'III   ·   TWIN GATES';
+  --cover-caption-4: 'IV   ·   EMBERS';
+  --cover-caption-5: 'V   ·   OBSIDIAN';
+  --cover-caption-6: 'VI   ·   MULBERRY';
+  --chapter-icon: url('./dark-huo-linger/crest.svg?inline');
+  --chapter-end: url('./dark-huo-linger/quill.svg?inline');
+  --chapter-rule: linear-gradient(90deg, #e99e4e80, #af473448 64%, transparent);
+  --divider-icon: var(--chapter-icon);
+  --quote-symbol: var(--chapter-end);
+  --quote-icon: var(--chapter-icon);
+  --subheading-mark: var(--chapter-end) center / contain no-repeat;
+  --caption-color: #efb469;
+}
+.theme-sidebar::before {
+  background: var(--am-art-4) 73% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 34%, #000c);
+  opacity: 0.53;
+}
+.covers-menu .covers-list .thumbnail {
+  background-position: 73% center;
+}
+@media screen {
+  .editor-wrapper::before {
+    content: '';
+    pointer-events: none;
+    position: absolute;
+    inset: auto 0 0 auto;
+    width: min(100%, 1050px);
+    height: min(34%, 280px);
+    background: var(--am-art-6) right bottom / cover no-repeat;
+    mask-image: linear-gradient(transparent, black 85%), linear-gradient(90deg, transparent, #0004 53%, black);
+    mask-composite: intersect;
+    opacity: 0.22;
+  }
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-width: 100%;
+    --am-align: 0;
+    --am-feather: none;
+    --am-extension: none;
+    display: grid;
+    align-content: center;
+    justify-items: start;
+    padding: 2.4cqi 51% 2.4cqi 6.3%;
+    font: 700 min(var(--am-title-size, clamp(20px, 6.7cqi, 74px)), clamp(20px, 6.7cqi, 74px)) / 1.22
+      var(--cover-font);
+    letter-spacing: 0.06em;
+    border-radius: 7px;
+    box-shadow: 0 6px 24px #0003;
+    color: var(--h1Color);
+    text-shadow: var(--cover-shadow);
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    width: 100%;
+    top: 0;
+    height: 100%;
+    background:
+      linear-gradient(90deg, #070913dd, #0e0a14ad 31%, transparent 60%),
+      var(--am-picture, var(--cover-art)) 73% center / cover no-repeat;
+    box-shadow:
+      inset 0 0 0 1px #ffcc763d,
+      inset 0 -6px 20px #0004;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    max-width: 100%;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  :scope.mu-container
+    > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    content: var(--am-caption, var(--cover-caption));
+    font:
+      500 clamp(10px, 1.36cqi, 17px) / 1.4 Georgia,
+      serif;
+    letter-spacing: 0.23em;
+    margin-top: 1.4cqi;
+    padding-left: 5cqi;
+    background: linear-gradient(90deg, #e96224, #ffe1a9) left center / 3.5cqi 1px no-repeat;
+    color: var(--caption-color);
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    background-size: calc(100% - 5em) 1px;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    width: 1.65em;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {
+    width: 1.75em;
+  }
+  :scope .mu-paragraph {
+    line-height: max(1.95, var(--mu-line-height, 1.95));
+    letter-spacing: 0.035em;
+  }
+  :scope
+    .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(
+      :has(.mu-inline-image, .mu-embedded-image, video)
+    ) {
+    padding: 0.78em 14% 0.78em 3em;
+    background:
+      var(--chapter-end) left 0.78em center / 1.7em auto no-repeat,
+      linear-gradient(90deg, #351e25, #211a23fa 52%, #12131c94 91%, #11131b77),
+      var(--am-art-5) right center / auto max(100%, 9em) no-repeat;
+    border-radius: 0 5px 5px 0;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    background: linear-gradient(#ffda8a, #ed5529 65%, #78263a);
+  }
+  @container (width < 460px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-left: 5%;
+      padding-right: 49%;
+      letter-spacing: 0.02em;
+    }
+    :scope.mu-container
+      > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      letter-spacing: 0.1em;
+    }
+  }
+  @container (width < 350px) {
+    :scope.mu-container
+      > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      display: none;
+    }
+  }
+}

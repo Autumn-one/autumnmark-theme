@@ -1,0 +1,49 @@
+{
+  "id": "dark-huo-linger",
+  "name": "黑化火灵儿 · 双生劫",
+  "dark": true,
+  "background": "#100f16",
+  "keywords": "完美世界 火之灰烬 灰烬 黑暗火灵儿 黑化火靈兒 黑暗火靈兒 黑暗火凰 朱雀 离火城 双生咒 火桑花 Perfect World Dark Huo Ling’er Hui Jin Huo Linger Huolinger Ashes of Fire",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "twinEmbers",
+    "music": "rift",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#ff854c",
+    "secondary": "#ffdc91"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "dark-huo-linger.theme"
+  ],
+  "media": [
+    "themeCovers/art/dark-huo-linger-2.webp",
+    "themeCovers/art/dark-huo-linger-3.webp",
+    "themeCovers/art/dark-huo-linger-4.webp",
+    "themeCovers/art/dark-huo-linger-5.webp",
+    "themeCovers/art/dark-huo-linger-6.webp"
+  ],
+  "audio": [
+    "space",
+    "spark",
+    "wing",
+    "altar",
+    "shatter"
+  ],
+  "cues": {
+    "wheel": "wing",
+    "circle": "altar",
+    "middle": "shatter"
+  },
+  "sidebar": 76,
+  "writing": true,
+  "hint": "twinEmbersHint",
+  "gallery": "replay"
+}

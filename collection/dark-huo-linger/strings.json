@@ -1,0 +1,56 @@
+{
+  "zh-CN": {
+    "scores": {
+      "rift": "灰烬之下"
+    },
+    "experience": {
+      "twinEmbersHint": "轻点燃开火桑，右键结双生咒。按住左键聚火，松开震裂封印。中键降下凰羽，顺时针画圈唤出朱雀，逆时针画圈锁住界门。移入和离开文档可见展翼与落灰。"
+    },
+    "covers": {
+      "dark-huo-linger": {
+        "1": "灰烬",
+        "2": "朱雀破夜",
+        "3": "双生界门",
+        "4": "烬中回眸",
+        "5": "黑凰之羽",
+        "6": "火桑余温"
+      }
+    }
+  },
+  "zh-TW": {
+    "scores": {
+      "rift": "灰燼之下"
+    },
+    "experience": {
+      "twinEmbersHint": "輕點燃開火桑，右鍵結雙生咒。按住左鍵聚火，鬆開震裂封印。中鍵降下凰羽，順時針畫圈喚出朱雀，逆時針畫圈鎖住界門。移入和離開文件可見展翼與落灰。"
+    },
+    "covers": {
+      "dark-huo-linger": {
+        "1": "灰燼",
+        "2": "朱雀破夜",
+        "3": "雙生界門",
+        "4": "燼中回眸",
+        "5": "黑凰之羽",
+        "6": "火桑餘溫"
+      }
+    }
+  },
+  "en": {
+    "scores": {
+      "rift": "Beneath the Ash"
+    },
+    "experience": {
+      "twinEmbersHint": "Click to kindle a fire mulberry blossom. Right-click to bind twin flames. Hold and release to break the seal. Middle-click for a shower of quills. Circle clockwise to summon the Vermilion Bird or counterclockwise to seal the gate. Enter and leave the page to spread wings and scatter ash."
+    },
+    "covers": {
+      "dark-huo-linger": {
+        "1": "Ash",
+        "2": "Vermilion Bird",
+        "3": "Twin Gates",
+        "4": "A Last Glance",
+        "5": "Obsidian Plume",
+        "6": "Mulberry Grove"
+      }
+    }
+  }
+}

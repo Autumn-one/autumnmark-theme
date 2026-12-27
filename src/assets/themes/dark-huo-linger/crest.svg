@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff2ba"/><stop offset=".53" stop-color="#ffa142"/><stop offset="1" stop-color="#bc3622"/>
+    </linearGradient>
+    <path id="plume" d="M39 51C29 21 19 32 1 4C6 25 14 24 18 32L9 28Q17 38 26 37L19 39Q31 41 39 51ZM32 32L20 17Q30 19 32 32Z"/>
+  </defs>
+  <g fill="url(#gold)">
+    <use href="#plume"/><use href="#plume" transform="translate(80) scale(-1 1)"/>
+    <path d="M40 2L46 24L40 40L34 24Z M40 44L44 52L40 63L36 52Z"/>
+  </g>
+  <path d="M40 12L43 23L40 30L37 23Z" fill="#b5201c"/>
+  <path d="M6 14Q11 26 30 36M74 14Q69 26 50 36" fill="none" stroke="#722420" stroke-width="1.4"/>
+</svg>
