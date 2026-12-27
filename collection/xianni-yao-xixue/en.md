@@ -1,6 +1,6 @@
 # Yao Xixue · Blood Butterfly
 
-A butterfly folds its wings against her fingertip. Yao Xixue waits. Those who come for a **Blood Soul Pill** always name their price first.
+A butterfly skims the golden dish. Yao Xixue reclines on her crystal throne, smiling as she waits. Those who come for a **Blood Soul Pill** always name their price first.
 
 > A jade seal can close a gate. It cannot bind the thoughts of those outside.
 
@@ -10,7 +10,7 @@ She sets two identical pills on the desk. A candle flickers. A vein of scarlet s
 
 # Moonlit Compass
 
-With every turn of the needle the clouds part a little farther below the mountain. She draws the silk tight at her wrist.
+She braces one palm against the compass and grips the red silk with her other hand. The needle swings and a path opens in the clouds below.
 
 ## Follow the needle
 
@@ -37,6 +37,6 @@ Two pills, one reflection. The lake ripples before she can lean in.
 
 # Rebirth
 
-The first light of dawn filters through the wings. She opens her palm and finds a speck of gold.
+Dawn breaks through the fractured crystal. She spins after the butterfly, scattering gold dust from her sleeves.
 
 The butterfly comes to rest exactly where it began.

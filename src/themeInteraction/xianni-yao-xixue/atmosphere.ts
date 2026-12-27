@@ -1,15 +1,15 @@
 import { butterfly, flare, glow, gold, ice, noise, red, tau, type Pen } from './art'
 import type { Heading, Plugin } from './main'
 
-// Focal points follow the elixir, compass, leading tablet, reflection and wings in the five static covers.
+// Coordinates are fractions of each illustration, excluding its caption and margins.
 const lights = [
-  [0.364, 0.39],
-  [0.787, 0.18],
+  [0.334, 0.414],
+  [0.844, 0.72],
   [0.51, 0.36],
   [0.35, 0.75],
-  [0.75, 0.26]
+  [0.81, 0.265]
 ]
-const portraits = [0.68, 0.29, 0.26, 0.7, 0.5]
+const portraits = [0.718, 0.394, 0.26, 0.7, 0.394]
 
 export function focalPoint({ art: [x, y, w, h], slot }: Heading) {
   const [u, v] = lights[slot - 1] ?? lights[0]
