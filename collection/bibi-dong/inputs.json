@@ -1,0 +1,18 @@
+[
+  "src/assets/themes/bibi-dong.theme.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/themeInteraction/bibi-dong/api.ts",
+  "src/themeInteraction/bibi-dong/domains.ts",
+  "src/themeInteraction/bibi-dong/effects.ts",
+  "src/themeInteraction/bibi-dong/gallery.ts",
+  "src/themeInteraction/bibi-dong/gestures.ts",
+  "src/themeInteraction/bibi-dong/ink.ts",
+  "src/themeInteraction/bibi-dong/input.ts",
+  "src/themeInteraction/bibi-dong/light.ts",
+  "src/themeInteraction/bibi-dong/main.ts",
+  "src/themeInteraction/bibi-dong/relics.ts",
+  "src/themeInteraction/bibi-dong/stage.ts",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

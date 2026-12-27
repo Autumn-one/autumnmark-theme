@@ -1,4 +1,5 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
+import { checkBibiDong, checkBibiDongGallery } from './bibi-dong.mjs'
 import { checkEmpress, checkEmpressGallery } from './zhetian-empress.mjs'
 import { createRequire } from 'node:module'
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
@@ -39,6 +40,7 @@ const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
   '\n\nA paragraph with **leaves**.'.repeat(sixChapters ? 12 : manifests.has('phantom') ? 11 : 20)
 const circles = new Map([
   ['katakuri', ['circle', 'reverseCircle']],
+  ['bibi-dong', ['circle', 'reverseCircle']],
   ['chrollo', ['clockwise', 'counterclockwise']]
 ])
 const markdown = releases.length === 1 && circles.has(releases[0].id)
@@ -388,6 +390,7 @@ try{
         await expect(frame.locator('[data-response="charge"]')).toHaveCount(0)
       }
       if (name === 'boa-hancock') await checkHancock(frame, manifest)
+      if (name === 'bibi-dong') await checkBibiDong(page, frame, expect, releases.length === 1)
       if (name === 'zhetian-empress') await checkEmpress(page, frame, expect)
       if(manifest.options.cover){
         await expect(page.locator('.mu-container > h1').nth(1)).toHaveCSS('--am-slot','2',{timeout:1400})
@@ -412,6 +415,7 @@ try{
           await expect(gallery.locator('[data-effect="scene"]')).toHaveCount(5)
         }
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
+        if (name === 'bibi-dong') await checkBibiDongGallery(gallery, expect)
         if (name === 'zhetian-empress') await checkEmpressGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))

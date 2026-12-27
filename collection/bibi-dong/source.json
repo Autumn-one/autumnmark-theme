@@ -1,0 +1,35 @@
+{
+  "id": "bibi-dong",
+  "name": "比比东 · 双生蛛皇",
+  "dark": true,
+  "background": "#14111f",
+  "keywords": "斗罗大陆 鬥羅大陸 比比东 比比東 武魂殿 教皇 武魂帝国 双生武魂 死亡蛛皇 噬魂蛛皇 死亡领域 永恒之创 罗刹神 罗刹魔镰 Soul Land Douluo Dalu Bibi Dong Bibidong Twin Spider Empress",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "bibi-dong",
+    "music": "theatre",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#d5b6ff",
+    "secondary": "#ffcf88"
+  },
+  "styles": ["folio", "bibi-dong.theme"],
+  "media": [
+    "assets/themes/bibi-dong/hall.webp",
+    "themeCovers/art/bibi-dong-2.webp",
+    "themeCovers/art/bibi-dong-3.webp",
+    "themeCovers/art/bibi-dong-4.webp",
+    "themeCovers/art/bibi-dong-5.webp"
+  ],
+  "audio": ["space", "spark", "rustle", "shatter", "altar"],
+  "cues": { "wheel": "rustle", "circle": "altar", "middle": "shatter" },
+  "sidebar": 74,
+  "writing": true,
+  "hint": "bibiDongHint",
+  "gallery": "replay"
+}

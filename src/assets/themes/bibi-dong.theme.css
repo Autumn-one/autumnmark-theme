@@ -1,0 +1,162 @@
+@font-face {
+  font-family: 'Pontiff Brush';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --editorBgColor: #14111f;
+  --editorColor: #e7deef;
+  --sideBarBgColor: #0f0d19;
+  --themeColor: #d5b6ff;
+  --folio-ink: #ffdfa6;
+  --folio-soft: #c4b6d6;
+  --folio-rule: #463555;
+  --folio-print: #c99469;
+  --folio-second: #ffa6c7;
+  --folio-tint: #312441;
+  --folio-quote: #211a32;
+  --folio-inline: #c6b7ff;
+  --folio-literal: #8deacb;
+  --folio-mark: #693057;
+  --folio-mark-ink: #fff0de;
+  --folio-prose-spacing: 0.025em;
+  --folio-heading-spacing: 0.045em;
+  --folio-code-radius: 5px;
+  --selectionColor: #593c7b;
+  --codeBgColor: #302444;
+  --h1Color: #fff3db;
+  --h2Color: #ffda9e;
+  --h3Color: #d5b6ff;
+  --h4Color: #9ae7cc;
+  --h5Color: #fabbcf;
+  --h6Color: #cbb9e0;
+  --proseHeadingFont: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #120d1d;
+  --cover-veil: transparent;
+  --cover-art: url('./bibi-dong/hall.webp?inline');
+  --cover-caption: 'I   ·   SPIRIT HALL';
+  --cover-caption-2: 'II   ·   DEATH SPIDER';
+  --cover-caption-3: 'III   ·   SOUL EATER';
+  --cover-caption-4: 'IV   ·   RAKSHASA';
+  --cover-caption-5: 'V   ·   AFTER DAWN';
+  --papal-crest: url('./bibi-dong/crest.svg?inline');
+  --spider-emblem: url('./bibi-dong/spider.svg?inline');
+}
+
+.theme-sidebar::before {
+  aspect-ratio: 2 / 3;
+  max-height: 55%;
+  background: var(--am-art-5) 77% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 46%, #0009);
+  opacity: 0.44;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-width: 100%;
+    --am-align: 0;
+    --am-extension: none;
+    --am-feather: none;
+    --am-color-1: #ffda91;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    margin-block: 1.45rem 1.15rem;
+    padding: 6.5cqi 52% 6cqi 6.2%;
+    background: var(--cover-sky);
+    font: 400 var(--am-title-size, clamp(22px, 9.2cqi, 94px)) / 1.14 'Pontiff Brush', KaiTi, 'Kaiti SC', var(--proseHeadingFont);
+    letter-spacing: 0.055em;
+    text-shadow: 0 2px 5px #100719d6, 0 0 18px #19071ce8;
+    box-shadow: 0 8px 24px #07040e4d;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #0d0713ac, #10091e61 30%, transparent 52%),
+      var(--am-picture, var(--cover-art)) center / cover no-repeat;
+    box-shadow: inset 0 1px #ffe7ba52, inset 0 -1px #ffdba74d;
+    animation: none;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: '';
+    inset: 1.6cqi auto 1.6cqi 1.6cqi;
+    width: 11cqi;
+    border: 1px solid color-mix(in srgb, var(--am-color) 65%, transparent);
+    border-right: none;
+    mask-image: linear-gradient(90deg, black, transparent);
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    position: relative;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    content: var(--am-caption, var(--cover-caption));
+    bottom: calc(100% + 1.55cqi);
+    left: 0.3cqi;
+    padding-left: 4.8cqi;
+    color: var(--am-color, var(--folio-ink));
+    font: 600 clamp(9px, 1.45cqi, 19px) / 3.7cqi Georgia, serif;
+    letter-spacing: 0.26em;
+    white-space: pre;
+    background: var(--papal-crest) left center / 3.6cqi auto no-repeat;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {
+    content: '';
+    left: 0.4cqi;
+    top: calc(100% + 2cqi);
+    width: 24cqi;
+    height: 1cqi;
+    background:
+      linear-gradient(90deg, var(--am-color), transparent) right center / 93% 1px no-repeat,
+      linear-gradient(var(--am-color) 0 0) left center / 1.15cqi 100% no-repeat;
+    clip-path: polygon(0 50%, 2.5% 0, 5% 50%, 100% 0, 100% 100%, 5% 50%, 2.5% 100%);
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    display: block;
+    padding-right: 42%;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.52em;
+    background: linear-gradient(90deg, #ffcd817a, transparent) right bottom / calc(100% - 1.52em) 1px no-repeat;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.1em auto auto 0;
+    width: 1.24em;
+    height: 1.24em;
+    background: var(--papal-crest) center / contain no-repeat;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    padding-right: 4.1em;
+    border-left: 2px solid var(--folio-print);
+    background:
+      var(--spider-emblem) right 1.3em center / 1.9em auto no-repeat,
+      linear-gradient(110deg, #322043, var(--folio-quote) 65%);
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {
+    background: none;
+  }
+
+  @container (width < 440px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 45%;
+      letter-spacing: 0.02em;
+    }
+
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+      font-size: clamp(6px, 2cqi, 9px);
+      letter-spacing: 0.1em;
+    }
+  }
+}

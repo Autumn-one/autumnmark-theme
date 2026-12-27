@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 68 68">
+  <defs>
+    <g id="claws" fill="none" stroke-linejoin="miter">
+      <path stroke="#ddaaff" stroke-width="2.5" d="M32 32L19 21L22 8L28 3M29 34L12 27L7 13M29 35L12 39L3 53M30 37L20 50L27 64"/>
+      <path stroke="#ffdda4" d="M31 31L7 12L11 39L27 63M20 21L12 27L20 50"/>
+    </g>
+  </defs>
+  <use href="#claws"/><use href="#claws" transform="translate(68 0)scale(-1 1)"/>
+  <path fill="#66329e" stroke="#ffdfa5" stroke-width="2" d="M34 4L43 20L38 32L43 38L34 56L25 38L30 32L25 20Z"/>
+  <path fill="#f6ddff" d="M34 12L38 23L34 31L30 23ZM34 34L38 39L34 48L30 39Z"/>
+</svg>

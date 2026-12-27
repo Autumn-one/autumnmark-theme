@@ -749,6 +749,27 @@
       }
     },
     {
+      "id": "bibi-dong",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "比比东 · 双生蛛皇",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#14111f",
+      "keywords": "斗罗大陆 鬥羅大陸 比比东 比比東 武魂殿 教皇 武魂帝国 双生武魂 死亡蛛皇 噬魂蛛皇 死亡领域 永恒之创 罗刹神 罗刹魔镰 Soul Land Douluo Dalu Bibi Dong Bibidong Twin Spider Empress",
+      "manifest": {
+        "path": "plugins/bibi-dong/1/manifest.json",
+        "bytes": 34487,
+        "sha256": "09baf2476c8404a4ebfd84ee69ee76365a6631516218a199a7ed039139e428f1"
+      },
+      "preview": {
+        "path": "collection/bibi-dong/preview.png",
+        "bytes": 748845,
+        "sha256": "c12a8a1c190fd71c4641e0483938040e48078cf8b47a017ef17b52bc79c46dfa"
+      }
+    },
+    {
       "id": "zhetian-empress",
       "revision": 1,
       "api": 1,

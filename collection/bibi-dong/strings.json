@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "experience": {
+      "bibiDongHint": "在正文画圈，无需按键。顺时针张开死亡领域，逆时针挥出永恒之创。左键唤出毒刺，右键收网，中键破地。按住左键聚拢九镰，松手挥斩。移动牵丝，停留凝露，快划出刃。双击、三连击、滚轮、选字和进出文档各有回应。点击五幅章首画，或在特效画廊逐招回看。"
+    },
+    "covers": {
+      "bibi-dong": { "1": "教皇临殿", "2": "死亡蛛皇", "3": "噬魂蛛皇", "4": "罗刹神降", "5": "冠冕之外" }
+    }
+  },
+  "en": {
+    "experience": {
+      "bibiDongHint": "Trace a circle with no button down. Clockwise opens the Death Domain. Counterclockwise casts Eternal Wound. Click for venom, right-click for a web, middle-click for ground spikes. Hold to gather nine scythes, then release. Move, linger, flick, double or triple click, scroll, select, enter or leave the page. Click each of the five chapter paintings or replay a technique in the gallery."
+    },
+    "covers": {
+      "bibi-dong": { "1": "The Pontiff", "2": "Death Spider", "3": "Soul Eater", "4": "Rakshasa", "5": "Beyond the Crown" }
+    }
+  }
+}

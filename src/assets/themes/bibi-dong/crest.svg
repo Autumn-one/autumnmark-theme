@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56">
+  <defs>
+    <linearGradient id="alloy" x2="0" y2="1">
+      <stop stop-color="#fff8cf"/><stop offset=".4" stop-color="#e2a469"/><stop offset=".67" stop-color="#fff0c7"/><stop offset="1" stop-color="#c78159"/>
+    </linearGradient>
+    <path id="wing" d="M29 37Q9 32 4 7Q17 22 24 23L18 4Q30 14 29 26L23 21L28 31L12 19Q16 28 29 32ZM29 42Q19 33 6 32L13 42Q18 36 29 45Z"/>
+  </defs>
+  <g fill="url(#alloy)">
+    <use href="#wing"/><use href="#wing" transform="translate(64 0)scale(-1 1)"/>
+    <path d="M32 0L37 12L32 22L27 12ZM32 17L42 33L32 55L22 33Z"/>
+  </g>
+  <path fill="#55246c" d="M32 21L39 33L32 50L25 33Z"/>
+  <path fill="#c08afa" d="M32 21L33 35L25 33ZM39 33L33 35L32 50Z"/>
+  <path fill="#fff6e0" d="M32 24L33 32L37 33L33 34L32 41L31 34L27 33L31 32Z"/>
+</svg>
