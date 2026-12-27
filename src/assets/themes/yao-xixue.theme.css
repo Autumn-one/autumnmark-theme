@@ -1,0 +1,114 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #170f19;
+  --editorColor: #eddfe0;
+  --sideBarBgColor: #120d16;
+  --themeColor: #ff8896;
+  --folio-ink: #ffdead;
+  --folio-soft: #d4b7bf;
+  --folio-rule: #513040;
+  --folio-print: #e65d73;
+  --folio-second: #e8b6c6;
+  --folio-tint: #2c1926;
+  --folio-quote: #281824;
+  --folio-inline: #a8dbee;
+  --folio-literal: #ffd0aa;
+  --folio-mark: #fac68f;
+  --folio-mark-ink: #38132a;
+  --h1Color: #ffe6bf;
+  --h2Color: #ffa5a9;
+  --h3Color: #efc997;
+  --h4Color: #ffd0bc;
+  --h5Color: #e3c2cf;
+  --h6Color: #d7abb8;
+  --cover-art: url('./yao-xixue/throne.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: transparent;
+  --cover-veil: transparent;
+  --yx-butterfly: url('./yao-xixue/butterfly.svg?inline');
+  --yx-jade: url('./yao-xixue/jade.svg?inline');
+  --yx-line: linear-gradient(90deg, transparent, #ffc287 43%, transparent 43.2% 56.8%, #ffc287 57%, transparent);
+  --yx-font: 'Noto Serif SC', 'Songti SC', 'STZhongsong', 'SimSun', Georgia, serif;
+}
+.theme-sidebar::before {
+  height: 46%;
+  background:
+    var(--yx-butterfly) 53% 72% / 20% auto no-repeat,
+    var(--yx-butterfly) 70% 47% / 9% auto no-repeat,
+    radial-gradient(ellipse at 50% 85%, #b92e546b, transparent 60%);
+  opacity: 0.62;
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope :is(.mu-atx-heading, .mu-setext-heading) {
+    font-family: var(--yx-font);
+    letter-spacing: 0.06em;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-feather: none;
+    --am-extension: none;
+    --am-align: 0;
+    margin-block: 1em 0.6em;
+    padding: calc(var(--cover-height) + 1.24em) 0 0;
+    font-size: clamp(1.55em, 4.5cqi, 2.45em);
+    line-height: 1.42;
+    letter-spacing: 0.1em;
+    text-align: center;
+    text-shadow: 0 2px 22px #f657525e;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):first-child {
+    margin-top: 0.24em;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    inset: 0 auto auto 0;
+    border-radius: 5px;
+    box-shadow: inset 0 0 0 1px #ffd39d63, 0 10px 36px -14px #ab214a66;
+    animation: none;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: '';
+    inset: calc(var(--cover-height) + 0.24em) 0 auto;
+    height: 0.88em;
+    background: var(--yx-butterfly) center / auto 95% no-repeat, var(--yx-line) center / 100% 1px no-repeat;
+    filter: drop-shadow(0 0 7px #d42b5066);
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-inline-start: 1.1em;
+    font-size: 1.48em;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0 auto auto 0;
+    width: 0.76em;
+    height: 1.42em;
+    background: var(--yx-jade) center / 92% auto no-repeat;
+  }
+  :scope .mu-paragraph {
+    line-height: max(1.88, var(--mu-line-height, 1.88));
+    letter-spacing: 0.025em;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+    position: relative;
+    border-radius: 3px;
+    padding: 0.75em 1.55em;
+    background: linear-gradient(102deg, #521d31a8, #2a17271f);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    background: linear-gradient(#9c243d, #ffc380, #e74160);
+    width: 2px;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: #f4d1c7;
+    font-family: var(--yx-font);
+    letter-spacing: 0.055em;
+  }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 1.55em;
+    background: var(--yx-butterfly) center / auto 100% no-repeat, var(--yx-line) center / 100% 1px no-repeat !important;
+  }
+  :scope .mu-task-list-checkbox {
+    accent-color: var(--themeColor);
+  }
+}
+@media print {
+  .theme-sidebar::before { display: none; }
+}

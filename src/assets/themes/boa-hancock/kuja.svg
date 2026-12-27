@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fecc7a"/>
+      <stop offset=".38" stop-color="#fff6cf"/>
+      <stop offset=".77" stop-color="#f0a54e"/>
+      <stop offset="1" stop-color="#f9df92"/>
+    </linearGradient>
+    <g id="serpent">
+      <path fill="url(#gold)" d="M61 85C43 84 5 63 5 36 5 9 40 7 40 29c0 8-7 12-14 10C11 35 26 17 30 31c-2-8-12-4-12 4 0 21 35 32 43 50Z"/>
+      <path fill="none" stroke="#4b1a2c" stroke-width="2" d="M10 30q5 31 38 44m-38-37 10 3m-7 7 10 1m-5 8 10-1m-2 10 8-3"/>
+      <path fill="url(#gold)" d="M60 79C43 66 24 55 29 46c12-3 18-13 14-24C36 4 20 9 11 17 24-2 54 6 57 25l-6 10-10-2c-1 12-4 12-5 17Z"/>
+      <path fill="#3a0f22" d="m44 18 9 6-6 1Z"/>
+    </g>
+  </defs>
+  <use href="#serpent"/>
+  <use href="#serpent" transform="translate(120) scale(-1 1)"/>
+  <path fill="#ee2b60" stroke="#ffe5ac" stroke-width="3" d="M60 46c11-16 28-2 14 11L60 69 46 57C32 44 49 30 60 46Z"/>
+  <path fill="#fff1bc" d="m60 3 4 10-4 10-4-10zm0 70 6 9-6 12-6-12z"/>
+</svg>

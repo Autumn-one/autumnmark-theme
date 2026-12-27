@@ -1,0 +1,13 @@
+[
+  "src/assets/themes/boa-hancock.theme.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/themeInteraction/boa-hancock/effects.ts",
+  "src/themeInteraction/boa-hancock/gallery.ts",
+  "src/themeInteraction/boa-hancock/jewels.ts",
+  "src/themeInteraction/boa-hancock/layers.ts",
+  "src/themeInteraction/boa-hancock/main.ts",
+  "src/themeInteraction/boa-hancock/stage.ts",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

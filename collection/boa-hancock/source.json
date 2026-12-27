@@ -1,0 +1,48 @@
+{
+  "id": "boa-hancock",
+  "name": "海贼女帝 · 波雅汉库克",
+  "dark": true,
+  "background": "#170f19",
+  "keywords": "海贼王 航海王 海賊王 波雅·汉库克 波雅·漢考克 女帝 蛇姬 蛇姫 汉库珂 王下七武海 亚马逊百合 九蛇海贼团 甜甜果实 甜甜甘风 芳香脚 俘虏之箭 俘虜之箭 萨罗梅 ボア・ハンコック ONE PIECE Boa Hancock Kuja Amazon Lily Love-Love Mero Mero Pirate Empress",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "boaHancock",
+    "music": "theatre",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#ff608e",
+    "secondary": "#ffce81"
+  },
+  "cues": {
+    "circle": "altar",
+    "middle": "shatter",
+    "wheel": "wing"
+  },
+  "styles": [
+    "folio",
+    "boa-hancock.theme"
+  ],
+  "media": [
+    "assets/themes/boa-hancock/empress.webp",
+    "themeCovers/art/boa-hancock-2.webp",
+    "themeCovers/art/boa-hancock-3.webp",
+    "themeCovers/art/boa-hancock-4.webp",
+    "themeCovers/art/boa-hancock-5.webp",
+    "assets/themes/boa-hancock/kuja.svg"
+  ],
+  "audio": [
+    "theatre",
+    "waves",
+    "spark",
+    "altar",
+    "shatter",
+    "wing"
+  ],
+  "sidebar": 74,
+  "writing": true,
+  "gallery": "replay",
+  "hint": "hancockHint",
+  "standalone": true,
+  "fitTitles": true
+}

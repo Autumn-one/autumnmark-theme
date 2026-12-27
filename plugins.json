@@ -350,6 +350,27 @@
       }
     },
     {
+      "id": "xianni-yao-xixue",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "姚惜雪 · 血蝶凝魂",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#170f19",
+      "keywords": "仙逆 動畫 动漫 仙逆动画 姚惜雪 血蝶 血祖之女 血魂丹 血色玉符 血色罗盘 仙府 禁制 弑仙之战 Xian Ni Xianni Renegade Immortal Yao Xixue Yao Xi Xue Blood Butterfly",
+      "manifest": {
+        "path": "plugins/xianni-yao-xixue/1/manifest.json",
+        "bytes": 31100,
+        "sha256": "16ad07cd693d0607bafc5defdc044811882b783d4eecd4ae697898487fb76841"
+      },
+      "preview": {
+        "path": "collection/xianni-yao-xixue/preview.png",
+        "bytes": 801670,
+        "sha256": "7a30d9ed14d7c2599e59e18e43f3cbd35dd806d8a5e789fecc2ace1260d27480"
+      }
+    },
+    {
       "id": "xianni-teng",
       "revision": 2,
       "api": 1,
@@ -578,6 +599,27 @@
         "path": "collection/marineford-embers/preview.png",
         "bytes": 5358,
         "sha256": "4fc135fedf7462a062aee8968120331277ebd0c8a62b704781e3f17e2b49bc27"
+      }
+    },
+    {
+      "id": "boa-hancock",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "海贼女帝 · 波雅汉库克",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#170f19",
+      "keywords": "海贼王 航海王 海賊王 波雅·汉库克 波雅·漢考克 女帝 蛇姬 蛇姫 汉库珂 王下七武海 亚马逊百合 九蛇海贼团 甜甜果实 甜甜甘风 芳香脚 俘虏之箭 俘虜之箭 萨罗梅 ボア・ハンコック ONE PIECE Boa Hancock Kuja Amazon Lily Love-Love Mero Mero Pirate Empress",
+      "manifest": {
+        "path": "plugins/boa-hancock/1/manifest.json",
+        "bytes": 34746,
+        "sha256": "5d1190d26002993f6e4f6921ba6e435e501bf52308fe2cebc558f6d54e7637f7"
+      },
+      "preview": {
+        "path": "collection/boa-hancock/preview.png",
+        "bytes": 495892,
+        "sha256": "fdc6a77fee3d59e5ef2f523433a74a0e7641e54431e450259602ac625b5d3fc2"
       }
     },
     {

@@ -25,6 +25,7 @@ const accents = {
   inuyasha: [[65, 16, '#fffdb7'], [71, 51, '#ff9aef'], [66, 29, '#ffe780'], [82, 61, '#ffd098']],
   'attack-on-titan': [[77, 19, '#ffd080'], [70, 57, '#ff6d24'], [70, 66, '#ffd68a'], [70, 29, '#fff8b5']],
   zoro: [[57, 41, '#addefa'], [65, 63, '#ff7156'], [61, 59, '#c4a2ff'], [55, 52, '#ffd681']],
+  'boa-hancock': [[75, 65, '#ff75b2'], [50, 44, '#ff4c98'], [29, 19, '#ffce71'], [31, 13, '#91e4ff']],
   shanks: [[35, 76, '#ff8648']],
   katakuri: [[75, 42, '#b6d8ff'], [68, 42, '#ff6c48'], [74, 56, '#ffc57e'], [72, 45, '#ffbbca']],
   bijuu: [
@@ -66,6 +67,7 @@ const accents = {
   'august-story': [[77, 49, '#fffac4'], [76, 53, '#bcffae'], [81, 45, '#9cffff'], [65, 73, '#ffaf53']],
   'merry-voyage': [[46, 66, '#ffdd84'], [56, 49, '#ffcc64'], [87, 33, '#a4ffff'], [90, 51, '#ffb35f']],
   'xianni-hongdie': [[72, 37, '#ff9980'], [84, 44, '#a1eaff'], [49, 48, '#ffc993'], [73, 48, '#ff897c']],
+  'xianni-yao-xixue': [[79, 18, '#ff6c77'], [51, 36, '#ffcb7e'], [35, 75, '#aadfff'], [75, 26, '#ffd086']],
   'xianni-danxin': [[90, 44, '#8ce9d3'], [74, 84, '#ffd883'], [73, 51, '#ff634b'], [57, 43, '#ff6952']],
   'xianni-liumei': [[56, 72, '#ffabb8'], [84, 32, '#7dfbed'], [57, 35, '#ffdd8e'], [54, 64, '#ff3659']],
   'xianni-teng': [[69, 30, '#fc4a4a'], [80, 40, '#90ef74'], [85, 37, '#d4c1ff'], [76, 50, '#ff9f47']],

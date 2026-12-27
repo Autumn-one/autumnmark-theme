@@ -1,0 +1,58 @@
+{
+  "en": {
+    "experience": {
+      "hancockHint": "Click for Pistol Kiss. Hold and release for Mero Mero Mellow. Right-click for Perfume Femur or middle-click for Conqueror’s Haki. Without pressing a button, circle clockwise for Slave Arrow or counterclockwise to shatter a stone heart."
+    },
+    "covers": {
+      "boa-hancock": {
+        "1": "Homecoming",
+        "2": "Mero Mero Mellow",
+        "3": "Slave Arrow",
+        "4": "Perfume Femur",
+        "5": "Moonlit Peony"
+      }
+    }
+  },
+  "zh": {
+    "experience": {
+      "hancockHint": "单击发射吻枪，按住左键后松开释放甜甜甘风。右键使出芳香脚，中键引爆霸王色。不按键顺时针画圈放出俘虏之箭，逆时针画圈让石心碎裂。"
+    },
+    "covers": {
+      "boa-hancock": {
+        "1": "女帝归航",
+        "2": "甜甜甘风",
+        "3": "俘虏之箭",
+        "4": "芳香脚",
+        "5": "月下心事"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "hancockHint": "按一下發射吻槍，按住左鍵後放開釋放甜甜甘風。右鍵使出芳香腳，中鍵引爆霸王色。不按鍵順時針畫圈放出俘虜之箭，逆時針畫圈讓石心碎裂。"
+    },
+    "covers": {
+      "boa-hancock": {
+        "1": "女帝歸航",
+        "2": "甜甜甘風",
+        "3": "俘虜之箭",
+        "4": "芳香腳",
+        "5": "月下心事"
+      }
+    }
+  },
+  "ja": {
+    "experience": {
+      "hancockHint": "クリックで銃キス、長押しして離すとメロメロ甘風。右クリックで芳香脚、中クリックで覇王色。ボタンを押さず時計回りに円を描くと虜の矢、反時計回りで石の心が砕けます。"
+    },
+    "covers": {
+      "boa-hancock": {
+        "1": "女帝の帰還",
+        "2": "メロメロ甘風",
+        "3": "虜の矢",
+        "4": "芳香脚",
+        "5": "月下の想い"
+      }
+    }
+  }
+}

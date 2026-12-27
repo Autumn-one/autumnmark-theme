@@ -146,6 +146,43 @@ async function checkHongdie(frame, motion, background) {
   await expect(response('context')).toBeAttached()
 }
 
+async function checkHancock(frame, manifest) {
+  const art = Object.values(manifest.files).filter(file => /(?:empress|boa-hancock-\d)\.webp$/.test(file.path))
+  assert.equal(new Set(art.map(file => file.sha256)).size, 5)
+  assert.equal(manifest.options.cover.slots.length, 5)
+  const host = page.locator('.editor-wrapper')
+  const move = name => frame.locator('canvas[data-move="' + name + '"]')
+  const press = down => host.evaluate((el, down) => {
+    const box = el.getBoundingClientRect()
+    const position = { clientX: box.left + box.width / 2, clientY: box.top + box.height / 2 }
+    el.dispatchEvent(new PointerEvent(down ? 'pointerdown' : 'pointerup', {
+      ...position, pointerType: 'mouse', buttons: down ? 1 : 0, button: 0, isPrimary: true
+    }))
+    if (!down) el.dispatchEvent(new MouseEvent('click', position))
+  }, down)
+  await press(true)
+  await expect(move('charge')).toBeAttached()
+  await press(false)
+  await expect(move('mellow')).toBeAttached()
+  await expect(move('charge')).toHaveCount(0)
+  await expect(move('kiss')).toHaveCount(0)
+
+  for (const [spin, name] of [[1, 'volley'], [-1, 'fracture']]) {
+    await host.evaluate((el, spin) => {
+      const box = el.getBoundingClientRect()
+      for (let i = 0; i <= 40; i++) {
+        const angle = spin * Math.PI * i / 20
+        el.dispatchEvent(new PointerEvent('pointermove', {
+          pointerType: 'mouse', isPrimary: true,
+          clientX: box.left + box.width / 2 + 85 * Math.cos(angle),
+          clientY: box.top + box.height / 2 + 85 * Math.sin(angle)
+        }))
+      }
+    }, spin)
+    await expect(move(name)).toBeAttached()
+  }
+}
+
 async function checkCrossing(frame, id) {
   const host = page.locator('.editor-wrapper')
   const arrival = frame.locator('canvas[data-response="arrival"]')
@@ -330,6 +367,7 @@ try{
         await expect(frame.locator('[data-response="release"]')).toBeAttached()
         await expect(frame.locator('[data-response="charge"]')).toHaveCount(0)
       }
+      if (name === 'boa-hancock') await checkHancock(frame, manifest)
       if(manifest.options.cover){
         await expect(page.locator('.mu-container > h1').nth(1)).toHaveCSS('--am-slot','2',{timeout:1400})
         const preview=await page.locator('.mu-container > h1').nth(1).evaluate(el=>getComputedStyle(el).getPropertyValue('--am-picture'))
@@ -348,6 +386,10 @@ try{
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))
+      }
+      if (name === 'xianni-yao-xixue') {
+        const { checkXixue } = await import('./yao-xixue.mjs')
+        await checkXixue(page, frame, manifest, expect)
       }
       console.log(name,'ok')
     }catch(error){

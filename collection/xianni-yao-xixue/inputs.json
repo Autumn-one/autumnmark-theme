@@ -1,0 +1,14 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/yao-xixue.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/xianni-yao-xixue/art.ts",
+  "src/themeInteraction/xianni-yao-xixue/atmosphere.ts",
+  "src/themeInteraction/xianni-yao-xixue/effects.ts",
+  "src/themeInteraction/xianni-yao-xixue/gallery.ts",
+  "src/themeInteraction/xianni-yao-xixue/interact.ts",
+  "src/themeInteraction/xianni-yao-xixue/main.ts",
+  "src/themeInteraction/xianni-yao-xixue/rituals.ts"
+]
