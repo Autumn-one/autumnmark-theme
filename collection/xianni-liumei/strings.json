@@ -1,0 +1,56 @@
+{
+  "zh-CN": {
+    "experience": {
+      "liumeiHint": "移过正文牵出红丝，单击落花，双击分影，右键祭出护身雀翎。按住左键聚起千幻，松手破境。中键唤出孔雀。松开按键画圈，顺时针开千眼翎屏，逆时针引万幻天魔碎镜。打开「封面」里的特效画廊可逐一回看。"
+    },
+    "covers": {
+      "xianni-liumei": {
+        "1": "朱雀初见",
+        "2": "镜湖照影",
+        "3": "孔雀真灵",
+        "4": "幻家金冠",
+        "5": "万幻天魔"
+      }
+    },
+    "scores": {
+      "rift": "隔岸",
+      "reunion": "重逢"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "liumeiHint": "移過正文牽出紅絲，按一下落花，按兩下分影，右鍵祭出護身雀翎。按住左鍵聚起千幻，放開破境。中鍵喚出孔雀。放開按鍵畫圈，順時針開千眼翎屏，逆時針引萬幻天魔碎鏡。從「封面」的特效畫廊逐一回看。"
+    },
+    "covers": {
+      "xianni-liumei": {
+        "1": "朱雀初見",
+        "2": "鏡湖照影",
+        "3": "孔雀真靈",
+        "4": "幻家金冠",
+        "5": "萬幻天魔"
+      }
+    },
+    "scores": {
+      "rift": "隔岸",
+      "reunion": "重逢"
+    }
+  },
+  "en": {
+    "experience": {
+      "liumeiHint": "Move for a crimson silk trail. Click to scatter blossoms, double-click for mirror echoes, or right-click for a feather shield. Hold the left button to charge and release to break the illusion. Middle-click summons the peacock. With no buttons held, circle clockwise for a fan of jewel eyes or counterclockwise to shatter the mirror. Replay each gesture in the cover gallery."
+    },
+    "covers": {
+      "xianni-liumei": {
+        "1": "Zhuque Moon",
+        "2": "Mirror Lake",
+        "3": "Peacock Spirit",
+        "4": "The Jade Crown",
+        "5": "Demon Mirror"
+      }
+    },
+    "scores": {
+      "rift": "Distant Shores",
+      "reunion": "Reunion"
+    }
+  }
+}

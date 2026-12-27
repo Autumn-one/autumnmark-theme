@@ -1,0 +1,49 @@
+{
+  "id": "xianni-liumei",
+  "name": "柳眉 · 千幻无情",
+  "dark": true,
+  "background": "#0c1722",
+  "keywords": "仙逆 仙逆动画 柳眉 幻眉 千幻无情道 万幻天魔道 朱雀星 朱雀墓 孔雀 翎羽 千幻 無情 萬幻天魔道 Xian Ni Renegade Immortal Liu Mei Huan Mei Peacock",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "liumei",
+    "music": "rift",
+    "ambient": "brook",
+    "effects": "bell",
+    "primary": "#74e5d1",
+    "secondary": "#f5cd8d"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni",
+    "xianni-liumei.theme"
+  ],
+  "media": [
+    "assets/themes/xianni-liumei.webp",
+    "themeCovers/art/xianni-liumei-2.webp",
+    "themeCovers/art/xianni-liumei-3.webp",
+    "themeCovers/art/xianni-liumei-4.webp",
+    "themeCovers/art/xianni-liumei-5.webp"
+  ],
+  "audio": [
+    "bell",
+    "brook",
+    "rift",
+    "wing",
+    "altar",
+    "spark"
+  ],
+  "cues": {
+    "wheel": "wing",
+    "circle": "altar",
+    "middle": "spark"
+  },
+  "sidebar": 71,
+  "writing": true,
+  "hint": "liumeiHint",
+  "gallery": "replay"
+}

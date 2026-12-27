@@ -1,0 +1,122 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0c1722;
+  --editorColor: #e1e8e9;
+  --themeColor: #74e5d1;
+  --sideBarBgColor: #0a131d;
+  --folio-ink: #f5d6a1;
+  --folio-soft: #a9c3cb;
+  --folio-rule: #355362;
+  --folio-print: #edb970;
+  --folio-second: #f4a5b4;
+  --folio-tint: #163340;
+  --folio-quote: #112936;
+  --folio-inline: #aed9ed;
+  --folio-literal: #80eed4;
+  --folio-mark: #603047;
+  --folio-mark-ink: #ffe3c5;
+  --h1Color: #fff2d7;
+  --cover-sky: #0c1523;
+  --cover-art: url('./xianni-liumei.webp?inline');
+  --cover-caption: '柳眉';
+  --cover-caption-1: '柳眉';
+  --cover-caption-2: '镜湖';
+  --cover-caption-3: '孔雀';
+  --cover-caption-4: '幻眉';
+  --cover-caption-5: '天魔';
+  --caption-color: #ffda9d;
+  --cover-height: calc(100cqi / 3);
+  --cover-size: 7.6cqi;
+  --cover-shadow: 0 2px 6px #020914, 0 0 20px #071320;
+  --chapter-icon: url('./xianni-liumei-eye.svg?inline');
+  --chapter-end: url('./xianni-liumei-chain.svg?inline');
+  --subheading-mark: var(--chapter-icon) center / contain no-repeat;
+  --chapter-rule: linear-gradient(90deg, #ce9d60ab, #609d9d42 68%, #ce9d60ab);
+  --xianni-landscape: var(--am-art-3);
+  --strongColor: #f9dba2;
+}
+.editor-wrapper,
+#preview-tab,
+.split-preview-pane {
+  background:
+    radial-gradient(ellipse at 102% 68%, #1656633b, transparent 36%),
+    radial-gradient(ellipse at 0% 10%, #65344929, transparent 34%), var(--editorBgColor);
+}
+body .theme-sidebar::before {
+  background-image: var(--am-art-4);
+  background-position: 80% center;
+  mask-image: linear-gradient(transparent, black 47%, black 80%, #0006);
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-extension: linear-gradient(90deg, #0c1722, #162331);
+    --am-feather: none;
+    padding: 0.45em 52% 0.45em 5.4%;
+    font-size: var(--am-title-size, clamp(22px, var(--cover-size), 82px));
+    border-radius: 5px;
+    line-height: 1.28;
+    letter-spacing: 0.035em;
+    box-shadow: 0 8px 24px #0309114f;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    box-shadow: inset 0 0 0 1px #f4d6963b;
+    background-image:
+      linear-gradient(90deg, #07111da6, #07111d55 37%, transparent 57%),
+      var(--am-picture, var(--cover-art));
+    background-size:
+      100% 100%,
+      cover;
+    background-position: center;
+  }
+  :scope
+    h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(
+      > .mu-content:not(:empty)
+    )::after {
+    content: '仙逆　' var(--am-caption, var(--cover-caption));
+    letter-spacing: 0.15em;
+    font-size: clamp(11px, 1.7cqi, 18px);
+    padding-left: 0.38em;
+    background:
+      linear-gradient(90deg, #fff2dc 3em, var(--caption-color) 3em) text,
+      linear-gradient(#a93041, #872331) left / 3em 100% no-repeat,
+      linear-gradient(90deg, var(--caption-color), transparent) right center / 3.4em 1px no-repeat;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.8em;
+    font-weight: 600;
+  }
+  :scope .mu-paragraph {
+    --strong-color: var(--folio-ink);
+  }
+  :scope
+    .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(
+      :has(.mu-inline-image, .mu-embedded-image, video)
+    ) {
+    border-left: 2px solid var(--themeColor);
+    background:
+      linear-gradient(90deg, #142f3c, #122935 52%, #12293570),
+      var(--xianni-landscape) right 42% / 48% auto no-repeat var(--folio-quote);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child {
+    color: #f6e5c6;
+  }
+  @container (width < 400px) {
+    :scope
+      h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(
+        > .mu-content:not(:empty)
+      )::after {
+      display: none;
+    }
+  }
+  @container (width < 305px) {
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 6%;
+      text-shadow:
+        0 1px 5px #000,
+        0 1px 10px #000;
+    }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      opacity: 0.48;
+    }
+  }
+}

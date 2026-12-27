@@ -1,0 +1,19 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/xianni-liumei.theme.css",
+  "src/assets/themes/xianni.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/xianni-liumei/api.ts",
+  "src/themeInteraction/xianni-liumei/art.ts",
+  "src/themeInteraction/xianni-liumei/effects.ts",
+  "src/themeInteraction/xianni-liumei/gallery.ts",
+  "src/themeInteraction/xianni-liumei/interaction.ts",
+  "src/themeInteraction/xianni-liumei/main.ts",
+  "src/themeInteraction/xianni-liumei/mirror.ts",
+  "src/themeInteraction/xianni-liumei/motion.ts",
+  "src/themeInteraction/xianni-liumei/peacock.ts",
+  "src/themeInteraction/xianni-liumei/player.ts"
+]

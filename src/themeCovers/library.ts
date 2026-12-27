@@ -61,6 +61,7 @@ const accents = {
   'august-story': [[77, 49, '#fffac4'], [76, 53, '#bcffae'], [81, 45, '#9cffff'], [65, 73, '#ffaf53']],
   'merry-voyage': [[46, 66, '#ffdd84'], [56, 49, '#ffcc64'], [87, 33, '#a4ffff'], [90, 51, '#ffb35f']],
   'xianni-danxin': [[90, 44, '#8ce9d3'], [74, 84, '#ffd883'], [73, 51, '#ff634b'], [57, 43, '#ff6952']],
+  'xianni-liumei': [[56, 72, '#ffabb8'], [84, 32, '#7dfbed'], [57, 35, '#ffdd8e'], [54, 64, '#ff3659']],
   'xianni-teng': [[69, 30, '#fc4a4a'], [80, 40, '#90ef74'], [85, 37, '#d4c1ff'], [76, 50, '#ff9f47']],
   'xianni-heaven': [[67, 31, '#fff1b9'], [72, 43, '#fff6b8'], [67, 56, '#ffbf53'], [78, 62, '#ffda59']],
   'xianni-sun-tai': [[71, 44, '#ff665a'], [67, 40, '#50ffdb'], [56, 47, '#b294ff'], [58, 39, '#ffc375']],
