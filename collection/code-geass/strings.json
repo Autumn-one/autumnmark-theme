@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "geassHint": "Gedrückt halten und loslassen, um einen Befehl zu erteilen. Ein Mittelklick setzt den König, ein Kreis öffnet das Vertragssiegel.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Karmesinrotes Auge",
+        "2": "Zeros Maske",
+        "3": "Schwarzer Ritter",
+        "4": "Einsamer Thron",
+        "5": "Zero Requiem"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "geassHint": "Hold and release to issue a command. Middle-click to place the king, or trace a circle to reveal the contract seal.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Crimson Eye",
+        "2": "The Mask of Zero",
+        "3": "Black Knight",
+        "4": "A Lonely Throne",
+        "5": "Zero Requiem"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "geassHint": "Mantén pulsado y suelta para dar una orden. Usa el botón central para colocar al rey o traza un círculo para revelar el sello del pacto.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Ojo carmesí",
+        "2": "La máscara de Zero",
+        "3": "Caballero negro",
+        "4": "Trono solitario",
+        "5": "Réquiem de Zero"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "geassHint": "Maintenez puis relâchez pour donner un ordre. Un clic central pose le roi. Tracez un cercle pour révéler le sceau du pacte.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Œil écarlate",
+        "2": "Le masque de Zero",
+        "3": "Chevalier noir",
+        "4": "Trône solitaire",
+        "5": "Requiem de Zero"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "geassHint": "Tieni premuto e rilascia per dare un ordine. Premi il tasto centrale per posare il re o traccia un cerchio per svelare il sigillo del patto.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Occhio cremisi",
+        "2": "La maschera di Zero",
+        "3": "Cavaliere nero",
+        "4": "Trono solitario",
+        "5": "Requiem di Zero"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "geassHint": "左ボタンを長押しして離すと絶対遵守の力が発動します。中クリックでキングを置き、円を描くと契約の紋章が現れます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "紅の瞳",
+        "2": "ゼロの仮面",
+        "3": "黒の騎士",
+        "4": "孤独の玉座",
+        "5": "ゼロ・レクイエム"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "geassHint": "길게 눌렀다 놓으면 명령을 내립니다. 가운데 버튼을 누르면 킹을 놓고, 원을 그리면 계약의 문장이 나타납니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "진홍의 눈",
+        "2": "제로의 가면",
+        "3": "검은 기사",
+        "4": "고독한 왕좌",
+        "5": "제로 레퀴엠"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "geassHint": "Houd ingedrukt en laat los om een bevel te geven. Klik met de middelste knop om de koning te plaatsen of teken een cirkel voor het zegel.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Karmozijnrood oog",
+        "2": "Het masker van Zero",
+        "3": "Zwarte ridder",
+        "4": "Eenzame troon",
+        "5": "Zero Requiem"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "geassHint": "Pressione e solte para dar uma ordem. Clique com o botão do meio para posicionar o rei ou desenhe um círculo para revelar o selo do pacto.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Olho carmesim",
+        "2": "A máscara de Zero",
+        "3": "Cavaleiro negro",
+        "4": "Trono solitário",
+        "5": "Réquiem de Zero"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "geassHint": "Удерживайте кнопку и отпустите, чтобы отдать приказ. Средняя кнопка ставит короля. Нарисуйте круг, чтобы увидеть печать договора.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Багровый глаз",
+        "2": "Маска Зеро",
+        "3": "Чёрный рыцарь",
+        "4": "Одинокий трон",
+        "5": "Реквием Зеро"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "geassHint": "Emir vermek için basılı tutup bırakın. Şahı koymak için orta tuşa tıklayın. Anlaşma mührü için bir daire çizin.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "Kızıl Göz",
+        "2": "Zero’nun Maskesi",
+        "3": "Kara Şövalye",
+        "4": "Yalnız Taht",
+        "5": "Zero Ağıdı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "geassHint": "长按左键蓄力，松开发动绝对命令。按下中键落子，移动鼠标画圈展开契约之环。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "绯红之瞳",
+        "2": "零之面具",
+        "3": "黑色骑士",
+        "4": "孤独的王座",
+        "5": "零之镇魂曲"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "geassHint": "長按左鍵蓄力，放開發動絕對命令。按下中鍵落子，移動滑鼠畫圈展開契約之環。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "code-geass": {
+        "1": "緋紅之瞳",
+        "2": "零之面具",
+        "3": "黑色騎士",
+        "4": "孤獨的王座",
+        "5": "零之鎮魂曲"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

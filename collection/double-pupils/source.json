@@ -1,0 +1,54 @@
+{
+  "id": "double-pupils",
+  "name": "重瞳者",
+  "dark": true,
+  "background": "#09131e",
+  "keywords": "石毅 完美世界 虚神界 虛神界 麒麟步 上苍劫光 上蒼劫光 补天术 補天術 至尊骨 Perfect World Shi Yi Shiyi Double Pupils",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "doublePupils",
+    "music": "rift",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#7ce3df",
+    "secondary": "#ebc58a"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "double-pupils.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/double-pupils-dial.svg",
+    "assets/themes/anime/double-pupils-diamond.svg",
+    "assets/themes/anime/double-pupils-eye.svg",
+    "assets/themes/anime/double-pupils-iris.webp",
+    "assets/themes/anime/double-pupils-qilin.webp",
+    "assets/themes/anime/double-pupils-side.webp",
+    "assets/themes/anime/double-pupils.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/double-pupils-1-wide.webp",
+    "themeCovers/art/double-pupils-2-wide.webp",
+    "themeCovers/art/double-pupils-2.webp",
+    "themeCovers/art/double-pupils-3-wide.webp",
+    "themeCovers/art/double-pupils-3.webp",
+    "themeCovers/art/double-pupils-4-wide.webp",
+    "themeCovers/art/double-pupils-4.webp",
+    "themeCovers/art/double-pupils-5-wide.webp",
+    "themeCovers/art/double-pupils-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rift",
+    "space",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "doublePupilsHint",
+  "gallery": "replay"
+}

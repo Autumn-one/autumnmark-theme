@@ -1,0 +1,46 @@
+{
+  "id": "august-story",
+  "name": "八月物语",
+  "dark": false,
+  "background": "#f8fcff",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "pixelWings",
+    "music": "spring",
+    "ambient": "leaves",
+    "effects": "spark",
+    "primary": "#218eee",
+    "secondary": "#f7bc30"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "august-story.theme"
+  ],
+  "media": [
+    "assets/themes/august-detail.svg",
+    "assets/themes/august-divider.svg",
+    "assets/themes/august-end.svg",
+    "assets/themes/august-mark.svg",
+    "assets/themes/august-story.webp",
+    "themeCovers/art/august-story-1-wide.webp",
+    "themeCovers/art/august-story-2-wide.webp",
+    "themeCovers/art/august-story-2.webp",
+    "themeCovers/art/august-story-3-wide.webp",
+    "themeCovers/art/august-story-3.webp",
+    "themeCovers/art/august-story-4-wide.webp",
+    "themeCovers/art/august-story-4.webp",
+    "themeCovers/art/august-story-5-wide.webp",
+    "themeCovers/art/august-story-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "spark",
+    "spring"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

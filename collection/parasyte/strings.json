@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "parasyteHint": "Klicke rechts auf das Titelbild für eine Szene oder auf eine H2 für einen Nervenimpuls. Halte die Maustaste gedrückt und lasse sie los, um zwei Klingen auszufahren.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Symbiose",
+        "2": "Invasion",
+        "3": "Neugier",
+        "4": "Klingen",
+        "5": "Morgengrauen"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "parasyteHint": "Click the right side of a cover for its scene or an H2 for a nerve pulse. Hold and release to unfold two blades.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Symbiosis",
+        "2": "Invasion",
+        "3": "Curiosity",
+        "4": "Blades",
+        "5": "Daybreak"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "parasyteHint": "Haz clic a la derecha de la portada para ver la escena o en un título H2 para activar un impulso nervioso. Mantén pulsado y suelta para desplegar dos cuchillas.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Simbiosis",
+        "2": "Invasión",
+        "3": "Curiosidad",
+        "4": "Cuchillas",
+        "5": "Amanecer"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "parasyteHint": "Cliquez à droite de la couverture pour jouer la scène ou sur un titre H2 pour déclencher un influx nerveux. Maintenez puis relâchez pour déployer deux lames.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Symbiose",
+        "2": "Invasion",
+        "3": "Curiosité",
+        "4": "Lames",
+        "5": "Aube"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "parasyteHint": "Fai clic a destra sulla copertina per la scena o su un titolo H2 per un impulso nervoso. Tieni premuto e rilascia per aprire due lame.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Simbiosi",
+        "2": "Invasione",
+        "3": "Curiosità",
+        "4": "Lame",
+        "5": "Alba"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "parasyteHint": "表紙の右側をクリックすると演出が始まり、見出し2をクリックすると信号が走ります。長押しして離すと双刃が開きます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "共生",
+        "2": "侵入",
+        "3": "探究",
+        "4": "刃化",
+        "5": "夜明け"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "parasyteHint": "표지 오른쪽을 클릭하면 장면 효과가, 2단계 제목을 클릭하면 신경 신호가 나타납니다. 길게 눌렀다가 놓으면 두 칼날이 펼쳐집니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "공생",
+        "2": "침입",
+        "3": "탐구",
+        "4": "칼날",
+        "5": "새벽"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "parasyteHint": "Klik rechts op de omslag voor de scène of op een H2 voor een zenuwimpuls. Houd ingedrukt en laat los om twee messen uit te klappen.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Symbiose",
+        "2": "Invasie",
+        "3": "Nieuwsgierigheid",
+        "4": "Messen",
+        "5": "Dageraad"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "parasyteHint": "Clique à direita da capa para ver a cena ou num título H2 para gerar um impulso nervoso. Mantenha pressionado e solte para abrir duas lâminas.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Simbiose",
+        "2": "Invasão",
+        "3": "Curiosidade",
+        "4": "Lâminas",
+        "5": "Amanhecer"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "parasyteHint": "Нажмите на правую часть обложки, чтобы увидеть сцену, или на заголовок H2, чтобы пустить нервный импульс. Зажмите и отпустите кнопку мыши, чтобы раскрыть два клинка.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Симбиоз",
+        "2": "Вторжение",
+        "3": "Любопытство",
+        "4": "Клинки",
+        "5": "Рассвет"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "parasyteHint": "Sahne için kapağın sağına, sinir sinyali için bir H2 başlığına tıklayın. İki bıçağı açmak için basılı tutup bırakın.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "Ortak yaşam",
+        "2": "İstila",
+        "3": "Merak",
+        "4": "Bıçaklar",
+        "5": "Şafak"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "parasyteHint": "点击封面右侧触发场景，点击二级标题传递脉冲。长按后松开可展开双刃。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "共生",
+        "2": "入侵",
+        "3": "求知",
+        "4": "刃化",
+        "5": "晨光"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "parasyteHint": "按一下封面右側觸發場景，按一下二級標題傳遞脈衝。長按後放開可展開雙刃。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "parasyte": {
+        "1": "共生",
+        "2": "入侵",
+        "3": "求知",
+        "4": "刃化",
+        "5": "晨光"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

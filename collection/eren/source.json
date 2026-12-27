@@ -1,0 +1,55 @@
+{
+  "id": "eren",
+  "name": "艾伦 · 向前",
+  "dark": true,
+  "background": "#11191c",
+  "keywords": "艾伦·耶格尔 艾伦耶格尔 艾連·葉卡 艾倫·耶格爾 エレン・イェーガー 进击的巨人 進撃の巨人 進擊的巨人 始祖 道路 Eren Yeager Eren Jaeger Attack on Titan AOT",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "paths",
+    "music": "flight",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#e9bc84",
+    "secondary": "#96dadf"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "eren.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/eren-birds.svg",
+    "assets/themes/anime/eren-bolt.svg",
+    "assets/themes/anime/eren-feather.svg",
+    "assets/themes/anime/eren-hill.webp",
+    "assets/themes/anime/eren-key.svg",
+    "assets/themes/anime/eren-side.webp",
+    "assets/themes/anime/eren-tree.svg",
+    "assets/themes/anime/eren-wave.svg",
+    "assets/themes/anime/eren.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/eren-1-wide.webp",
+    "themeCovers/art/eren-2-wide.webp",
+    "themeCovers/art/eren-2.webp",
+    "themeCovers/art/eren-3-wide.webp",
+    "themeCovers/art/eren-3.webp",
+    "themeCovers/art/eren-4-wide.webp",
+    "themeCovers/art/eren-4.webp",
+    "themeCovers/art/eren-5-wide.webp",
+    "themeCovers/art/eren-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "flight",
+    "paper",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "erenHint"
+}

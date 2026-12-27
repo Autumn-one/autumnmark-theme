@@ -1,0 +1,48 @@
+{
+  "id": "huo-linger",
+  "name": "火桑花开",
+  "dark": true,
+  "background": "#19131b",
+  "keywords": "完美世界 火桑花開 火灵儿 火靈兒 火桑林 火国公主 朱雀 Perfect World Huo Ling’er Huo Linger Huolinger Fire Mulberry",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "fireMulberry",
+    "music": "reunion",
+    "ambient": "leaves",
+    "effects": "spark",
+    "primary": "#ff985f",
+    "secondary": "#ffda9e"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "huo-linger.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/huo-linger-bird.webp",
+    "assets/themes/anime/huo-linger-petals.webp",
+    "assets/themes/anime/huo-linger-side.webp",
+    "assets/themes/anime/huo-linger.webp",
+    "assets/themes/anime/huo-linger.woff2",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/huo-linger-1-wide.webp",
+    "themeCovers/art/huo-linger-2-wide.webp",
+    "themeCovers/art/huo-linger-2.webp",
+    "themeCovers/art/huo-linger-3-wide.webp",
+    "themeCovers/art/huo-linger-3.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "reunion",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "huoLingerHint",
+  "gallery": "replay"
+}

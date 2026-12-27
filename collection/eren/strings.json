@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "erenHint": "Gedrückt halten und loslassen für Blitze. Ein Kreis ohne Tastendruck zeigt den Baum der Pfade, ein Mittelklick die Haken und ein Rechtsklick den Schlüssel.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "eren": {
+        "1": "Vorwärts",
+        "2": "Jenseits des Meeres",
+        "3": "Angriffstitan",
+        "4": "Pfade",
+        "5": "Baum auf dem Hügel"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "erenHint": "Hold and release to call down lightning. Circle without pressing for the Paths tree, middle-click for twin hooks or right-click for the key.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "eren": {
+        "1": "Forward",
+        "2": "Beyond the sea",
+        "3": "Attack Titan",
+        "4": "Paths",
+        "5": "The tree on the hill"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "erenHint": "Mantén pulsado y suelta para invocar rayos. Traza un círculo sin pulsar para ver el árbol de los Caminos. El botón central lanza los ganchos y el derecho gira la llave.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "eren": {
+        "1": "Adelante",
+        "2": "Más allá del mar",
+        "3": "Titán de ataque",
+        "4": "Caminos",
+        "5": "El árbol de la colina"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "erenHint": "Maintenez puis relâchez pour déclencher la foudre. Tracez un cercle sans cliquer pour voir l’arbre des Chemins. Le clic du milieu lance les grappins, le clic droit tourne la clé.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "eren": {
+        "1": "En avant",
+        "2": "Au-delà de la mer",
+        "3": "Titan assaillant",
+        "4": "Chemins",
+        "5": "L’arbre sur la colline"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "erenHint": "Tieni premuto e rilascia per i fulmini. Traccia un cerchio senza premere per vedere l’albero dei Sentieri. Il clic centrale lancia i rampini e il destro gira la chiave.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "eren": {
+        "1": "Avanti",
+        "2": "Oltre il mare",
+        "3": "Gigante d’attacco",
+        "4": "Sentieri",
+        "5": "L’albero sulla collina"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "erenHint": "左ボタンを長押しして離すと落雷。ボタンを押さずに円を描くと道の光の木が現れます。中クリックで双鉤、右クリックで鍵が回ります。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "eren": {
+        "1": "前へ",
+        "2": "海の向こう",
+        "3": "進撃の巨人",
+        "4": "道",
+        "5": "丘の木"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "erenHint": "길게 눌렀다 놓으면 번개가 칩니다. 버튼을 누르지 않고 원을 그리면 길의 나무가 나타납니다. 가운데 클릭으로 갈고리를 쏘고 우클릭으로 열쇠를 돌립니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "eren": {
+        "1": "앞으로",
+        "2": "바다 너머",
+        "3": "진격의 거인",
+        "4": "길",
+        "5": "언덕 위의 나무"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "erenHint": "Houd ingedrukt en laat los voor bliksem. Teken zonder te klikken een cirkel voor de boom van de Paden. De middelste knop lanceert twee haken en de rechter draait de sleutel.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "eren": {
+        "1": "Vooruit",
+        "2": "Voorbij de zee",
+        "3": "Aanvalstitan",
+        "4": "Paden",
+        "5": "De boom op de heuvel"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "erenHint": "Mantenha pressionado e solte para criar raios. Desenhe um círculo sem pressionar para ver a árvore dos Caminhos. O botão central lança os ganchos e o direito gira a chave.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "eren": {
+        "1": "Em frente",
+        "2": "Além do mar",
+        "3": "Titã de Ataque",
+        "4": "Caminhos",
+        "5": "A árvore na colina"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "erenHint": "Зажмите и отпустите левую кнопку для удара молнии. Опишите круг без нажатия для дерева Путей. Средняя кнопка выпускает крюки, правая поворачивает ключ.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "eren": {
+        "1": "Вперёд",
+        "2": "За морем",
+        "3": "Атакующий титан",
+        "4": "Пути",
+        "5": "Дерево на холме"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "erenHint": "Yıldırım için basılı tutup bırakın. Yollar ağacı için basmadan daire çizin. Orta tık kancaları fırlatır, sağ tık anahtarı çevirir.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "eren": {
+        "1": "İleri",
+        "2": "Denizin ötesi",
+        "3": "Saldırı Titanı",
+        "4": "Yollar",
+        "5": "Tepedeki ağaç"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "erenHint": "按住左键聚雷，松开触发巨人化。不按键画圈可唤出道路光树，中键发射双锚，右键转动钥匙。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "eren": {
+        "1": "向前",
+        "2": "海的那一边",
+        "3": "进击的巨人",
+        "4": "道路",
+        "5": "山丘上的树"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "erenHint": "按住左鍵蓄雷，放開觸發巨人化。不按鍵畫圈可喚出道路光樹，中鍵發射雙錨，右鍵轉動鑰匙。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "eren": {
+        "1": "向前",
+        "2": "海的另一邊",
+        "3": "進擊的巨人",
+        "4": "道路",
+        "5": "山丘上的樹"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

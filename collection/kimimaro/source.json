@@ -1,0 +1,62 @@
+{
+  "id": "kimimaro",
+  "name": "骨上生花",
+  "dark": false,
+  "background": "#fcfaf4",
+  "keywords": "火影忍者 君麻吕 君麻呂 辉夜一族 尸骨脉 屍骨脈 Naruto Kimimaro Kaguya Shikotsumyaku",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "ivoryDance",
+    "music": "pines",
+    "ambient": "rain",
+    "effects": "drop",
+    "primary": "#428373",
+    "secondary": "#ae382e"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "kimimaro.theme"
+  ],
+  "media": [
+    "assets/themes/kimimaro/brush.ttf",
+    "assets/themes/kimimaro/bullet.svg",
+    "assets/themes/kimimaro/camellia.svg",
+    "assets/themes/kimimaro/divide.svg",
+    "assets/themes/kimimaro/drill.svg",
+    "assets/themes/kimimaro/fern.svg",
+    "assets/themes/kimimaro/lake.webp",
+    "assets/themes/kimimaro/larch.svg",
+    "assets/themes/kimimaro/rattle.svg",
+    "assets/themes/kimimaro/rib.svg",
+    "assets/themes/kimimaro/vine.svg",
+    "assets/themes/kimimaro/willow.svg",
+    "assets/themes/kimimaro/willow.webp",
+    "themeCovers/art/kimimaro-1-wide.webp",
+    "themeCovers/art/kimimaro-2-wide.webp",
+    "themeCovers/art/kimimaro-2.webp",
+    "themeCovers/art/kimimaro-3-wide.webp",
+    "themeCovers/art/kimimaro-3.webp",
+    "themeCovers/art/kimimaro-4-wide.webp",
+    "themeCovers/art/kimimaro-4.webp",
+    "themeCovers/art/kimimaro-5-wide.webp",
+    "themeCovers/art/kimimaro-5.webp",
+    "themeMotion/kimimaro/divide.webp",
+    "themeMotion/kimimaro/drill.webp",
+    "themeMotion/kimimaro/fern.webp",
+    "themeMotion/kimimaro/larch.webp",
+    "themeMotion/kimimaro/rib.webp",
+    "themeMotion/kimimaro/vine.webp",
+    "themeMotion/kimimaro/willow.webp"
+  ],
+  "audio": [
+    "chime",
+    "drop",
+    "paper",
+    "pines",
+    "rain"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

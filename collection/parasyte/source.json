@@ -1,0 +1,52 @@
+{
+  "id": "parasyte",
+  "name": "寄生兽 · 共生",
+  "dark": false,
+  "background": "#faf8f2",
+  "keywords": "寄生獣 寄生獸 生命的准则 セイの格率 岩明均 泉新一 小右 右手 ミギー Parasyte The Maxim Shinichi Izumi Migi Symbiosis",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "symbiosis",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "paper",
+    "primary": "#ab422e",
+    "secondary": "#146368"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "parasyte.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/parasyte-chapter-1.webp",
+    "assets/themes/anime/parasyte-chapter-2.webp",
+    "assets/themes/anime/parasyte-chapter-3.webp",
+    "assets/themes/anime/parasyte-chapter-4.webp",
+    "assets/themes/anime/parasyte-seed.svg",
+    "assets/themes/anime/parasyte-side.webp",
+    "assets/themes/anime/parasyte.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/parasyte-1-wide.webp",
+    "themeCovers/art/parasyte-2-wide.webp",
+    "themeCovers/art/parasyte-2.webp",
+    "themeCovers/art/parasyte-3-wide.webp",
+    "themeCovers/art/parasyte-3.webp",
+    "themeCovers/art/parasyte-4-wide.webp",
+    "themeCovers/art/parasyte-4.webp",
+    "themeCovers/art/parasyte-5-wide.webp",
+    "themeCovers/art/parasyte-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "midnight",
+    "paper",
+    "rain"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "parasyteHint"
+}

@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Bahnübergang am Meer",
+        "2": "Spielfeld am Strand",
+        "3": "Nach dem Training",
+        "4": "Die Heimfahrt",
+        "5": "Hortensien"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Coastal Crossing",
+        "2": "Seaside Court",
+        "3": "After Practice",
+        "4": "The Ride Home",
+        "5": "Hydrangeas"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Paso a nivel junto al mar",
+        "2": "Cancha junto al mar",
+        "3": "Tras el entrenamiento",
+        "4": "De vuelta a casa",
+        "5": "Hortensias"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Passage à niveau côtier",
+        "2": "Terrain en bord de mer",
+        "3": "Après l’entraînement",
+        "4": "Sur le chemin du retour",
+        "5": "Hortensias"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Passaggio a livello sul mare",
+        "2": "Campo sul mare",
+        "3": "Dopo l’allenamento",
+        "4": "Ritorno a casa",
+        "5": "Ortensie"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "海辺の踏切",
+        "2": "海沿いのコート",
+        "3": "練習の後",
+        "4": "帰り道",
+        "5": "紫陽花"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "해안 건널목",
+        "2": "바닷가 농구장",
+        "3": "연습이 끝난 뒤",
+        "4": "집으로 가는 길",
+        "5": "수국"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Overweg aan zee",
+        "2": "Veld aan zee",
+        "3": "Na de training",
+        "4": "De rit naar huis",
+        "5": "Hortensia’s"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Travessia à beira-mar",
+        "2": "Quadra à beira-mar",
+        "3": "Depois do treino",
+        "4": "O caminho de volta",
+        "5": "Hortênsias"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Переезд у моря",
+        "2": "Площадка у моря",
+        "3": "После тренировки",
+        "4": "Дорога домой",
+        "5": "Гортензии"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "Sahildeki geçit",
+        "2": "Sahil sahası",
+        "3": "Antrenman sonrası",
+        "4": "Eve dönüş",
+        "5": "Ortancalar"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "海边电车",
+        "2": "海风球场",
+        "3": "放学以后",
+        "4": "沿海骑行",
+        "5": "绣球花开"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "shonan-summer": {
+        "1": "海邊電車",
+        "2": "海風球場",
+        "3": "放學以後",
+        "4": "沿海騎行",
+        "5": "繡球花開"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

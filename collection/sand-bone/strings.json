@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "sandBoneHint": "Klicke für Sand oder rechts für den Schild. Halten und Loslassen löst das Sandbegräbnis aus. Ein Mittelklick ruft den Knochenwald hervor, ein Kreis das Sandgefängnis.",
+      "sandBoneEffects": {
+        "click": "Sandsarg",
+        "context": "Shukakus Schild",
+        "charge": "Sand sammeln",
+        "release": "Sandbegräbnis",
+        "middle": "Knochenwald",
+        "circle": "Sandgefängnis",
+        "hover": "Sandspur",
+        "arrival": "Sandmeer",
+        "departure": "Staub",
+        "flick": "Knochengeschosse",
+        "stroke": "Waldrebe · Ranke",
+        "combo": "Waldrebe · Blüte",
+        "wheel": "Sandregen",
+        "dwell": "Drittes Auge",
+        "selection": "Knochenrüstung",
+        "writing": "Sandsiegel"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Sand und Knochen",
+        "2": "Sandbegräbnis",
+        "3": "Shukakus Schild",
+        "4": "Tanz des jungen Farns",
+        "5": "Dünen im Abendrot"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "sandBoneHint": "Click to gather sand or right-click to raise the shield. Hold and release for a sand burial, middle-click for a bone forest, or trace a circle for a sand prison.",
+      "sandBoneEffects": {
+        "click": "Click · Sand Coffin",
+        "context": "Right click · Shield",
+        "charge": "Hold · Gather Sand",
+        "release": "Release · Sand Burial",
+        "middle": "Middle click · Bone Forest",
+        "circle": "Circle · Sand Prison",
+        "hover": "Move · Sand Trail",
+        "arrival": "Enter · Dunes",
+        "departure": "Leave · Dust",
+        "flick": "Flick · Bone Bullets",
+        "stroke": "Drag · Vine",
+        "combo": "Combo · Flower",
+        "wheel": "Scroll · Sand Shower",
+        "dwell": "Hover · Third Eye",
+        "selection": "Select · Bone Armor",
+        "writing": "Type · Sand Seal"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Sand and Bone",
+        "2": "Giant Sand Burial",
+        "3": "Shield of Shukaku",
+        "4": "Dance of the Seedling Fern",
+        "5": "Sunset Dunes"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "sandBoneHint": "Haz clic para reunir arena o clic derecho para alzar el escudo. Mantén pulsado y suelta para sepultar, pulsa el botón central para levantar el bosque de huesos o traza un círculo para crear una prisión de arena.",
+      "sandBoneEffects": {
+        "click": "Ataúd de arena",
+        "context": "Escudo de Shukaku",
+        "charge": "Reunir arena",
+        "release": "Entierro de arena",
+        "middle": "Bosque de huesos",
+        "circle": "Prisión de arena",
+        "hover": "Rastro de arena",
+        "arrival": "Mar de arena",
+        "departure": "Polvo",
+        "flick": "Balas de hueso",
+        "stroke": "Clemátide · Vid",
+        "combo": "Clemátide · Flor",
+        "wheel": "Lluvia de arena",
+        "dwell": "Tercer ojo",
+        "selection": "Armadura de hueso",
+        "writing": "Sello de arena"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Arena y hueso",
+        "2": "Entierro de arena",
+        "3": "Escudo de Shukaku",
+        "4": "Danza del helecho",
+        "5": "Dunas al ocaso"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "sandBoneHint": "Cliquez pour rassembler le sable ou faites un clic droit pour lever le bouclier. Maintenez puis relâchez pour ensevelir. Un clic central fait surgir la forêt d’os, un cercle crée une prison de sable.",
+      "sandBoneEffects": {
+        "click": "Cercueil de sable",
+        "context": "Bouclier de Shukaku",
+        "charge": "Sable concentré",
+        "release": "Tombeau de sable",
+        "middle": "Forêt d’os",
+        "circle": "Prison de sable",
+        "hover": "Sillage de sable",
+        "arrival": "Mer de sable",
+        "departure": "Poussière",
+        "flick": "Projectiles d’os",
+        "stroke": "Clématite · Liane",
+        "combo": "Clématite · Fleur",
+        "wheel": "Pluie de sable",
+        "dwell": "Troisième œil",
+        "selection": "Armure d’os",
+        "writing": "Sceau de sable"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Sable et os",
+        "2": "Tombeau de sable",
+        "3": "Bouclier de Shukaku",
+        "4": "Danse des jeunes fougères",
+        "5": "Dunes au couchant"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "sandBoneHint": "Fai clic per raccogliere la sabbia o clic destro per alzare lo scudo. Tieni premuto e rilascia per la sepoltura, usa il tasto centrale per la foresta di ossa o traccia un cerchio per la prigione di sabbia.",
+      "sandBoneEffects": {
+        "click": "Bara di sabbia",
+        "context": "Scudo di Shukaku",
+        "charge": "Raccogli sabbia",
+        "release": "Sepoltura di sabbia",
+        "middle": "Foresta di ossa",
+        "circle": "Prigione di sabbia",
+        "hover": "Scia di sabbia",
+        "arrival": "Mare di sabbia",
+        "departure": "Polvere",
+        "flick": "Proiettili ossei",
+        "stroke": "Clematide · Vite",
+        "combo": "Clematide · Fiore",
+        "wheel": "Pioggia di sabbia",
+        "dwell": "Terzo occhio",
+        "selection": "Armatura di ossa",
+        "writing": "Sigillo di sabbia"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Sabbia e ossa",
+        "2": "Sepoltura di sabbia",
+        "3": "Scudo di Shukaku",
+        "4": "Danza delle felci",
+        "5": "Dune al tramonto"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "sandBoneHint": "クリックで砂を集め、右クリックで守鶴の盾を出します。長押しして離すと砂瀑大葬、ホイールクリックで早蕨の舞、マウスで円を描くと砂の牢が現れます。",
+      "sandBoneEffects": {
+        "click": "砂縛柩",
+        "context": "守鶴の盾",
+        "charge": "砂の集結",
+        "release": "砂瀑大葬",
+        "middle": "早蕨の舞",
+        "circle": "砂の牢",
+        "hover": "流砂",
+        "arrival": "砂の海",
+        "departure": "骨林の余塵",
+        "flick": "十指穿弾",
+        "stroke": "鉄線花の舞・蔓",
+        "combo": "鉄線花の舞・花",
+        "wheel": "砂時雨",
+        "dwell": "第三の眼",
+        "selection": "骨の鎧",
+        "writing": "砂の印"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "砂海骨林",
+        "2": "砂瀑大葬",
+        "3": "守鶴の盾",
+        "4": "早蕨の舞",
+        "5": "夕映えの砂海"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "sandBoneHint": "클릭하면 모래가 모이고 오른쪽 클릭으로 방패를 펼칩니다. 길게 눌렀다 놓으면 사폭대장, 휠을 누르면 뼈의 숲, 원을 그리면 모래 감옥이 나타납니다.",
+      "sandBoneEffects": {
+        "click": "사박구",
+        "context": "수학의 방패",
+        "charge": "모래 모으기",
+        "release": "사폭대장",
+        "middle": "고사리의 춤",
+        "circle": "모래 감옥",
+        "hover": "모래 궤적",
+        "arrival": "모래 바다",
+        "departure": "뼈의 가루",
+        "flick": "열 손가락 탄환",
+        "stroke": "철선화의 춤 · 덩굴",
+        "combo": "철선화의 춤 · 꽃",
+        "wheel": "모래 소나기",
+        "dwell": "제3의 눈",
+        "selection": "뼈 갑옷",
+        "writing": "모래 인장"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "모래와 뼈의 숲",
+        "2": "사폭대장",
+        "3": "수학의 방패",
+        "4": "고사리의 춤",
+        "5": "노을 진 모래 언덕"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "sandBoneHint": "Klik voor zand of rechtsklik voor het schild. Houd vast en laat los voor het zandgraf. Klik met de middelste knop voor het bottenbos of teken een cirkel voor de zandgevangenis.",
+      "sandBoneEffects": {
+        "click": "Zandkist",
+        "context": "Schild van Shukaku",
+        "charge": "Zand verzamelen",
+        "release": "Zandgraf",
+        "middle": "Bottenbos",
+        "circle": "Zandgevangenis",
+        "hover": "Zandspoor",
+        "arrival": "Zandzee",
+        "departure": "Stof",
+        "flick": "Botkogels",
+        "stroke": "Clematis · Rank",
+        "combo": "Clematis · Bloem",
+        "wheel": "Zandregen",
+        "dwell": "Derde oog",
+        "selection": "Bottenpantser",
+        "writing": "Zandzegel"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Zand en botten",
+        "2": "Zandgraf",
+        "3": "Schild van Shukaku",
+        "4": "Dans van de jonge varen",
+        "5": "Duinen bij zonsondergang"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "sandBoneHint": "Clique para juntar areia ou use o botão direito para erguer o escudo. Segure e solte para o sepultamento, clique com o botão central para a floresta de ossos ou trace um círculo para a prisão de areia.",
+      "sandBoneEffects": {
+        "click": "Caixão de areia",
+        "context": "Escudo de Shukaku",
+        "charge": "Juntar areia",
+        "release": "Sepultamento de areia",
+        "middle": "Floresta de ossos",
+        "circle": "Prisão de areia",
+        "hover": "Rastro de areia",
+        "arrival": "Mar de areia",
+        "departure": "Poeira",
+        "flick": "Projéteis de osso",
+        "stroke": "Clematite · Ramo",
+        "combo": "Clematite · Flor",
+        "wheel": "Chuva de areia",
+        "dwell": "Terceiro olho",
+        "selection": "Armadura de ossos",
+        "writing": "Selo de areia"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Areia e ossos",
+        "2": "Sepultamento de areia",
+        "3": "Escudo de Shukaku",
+        "4": "Dança da samambaia",
+        "5": "Dunas ao pôr do sol"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "sandBoneHint": "Левая кнопка собирает песок, правая поднимает щит. Зажмите и отпустите кнопку для погребения. Нажмите колёсико для костяного леса или очертите круг для песчаной темницы.",
+      "sandBoneEffects": {
+        "click": "Песчаный гроб",
+        "context": "Щит Шукаку",
+        "charge": "Сбор песка",
+        "release": "Песчаное погребение",
+        "middle": "Костяной лес",
+        "circle": "Песчаная темница",
+        "hover": "Песчаный след",
+        "arrival": "Песчаное море",
+        "departure": "Пыль",
+        "flick": "Костяные пули",
+        "stroke": "Клематис · Лоза",
+        "combo": "Клематис · Цветок",
+        "wheel": "Песчаный дождь",
+        "dwell": "Третий глаз",
+        "selection": "Костяная броня",
+        "writing": "Печать песка"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Песок и кости",
+        "2": "Песчаное погребение",
+        "3": "Щит Шукаку",
+        "4": "Танец молодого папоротника",
+        "5": "Дюны на закате"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "sandBoneHint": "Kum toplamak için tıklayın, kalkan için sağ tıklayın. Kum mezarı için basılı tutup bırakın, kemik ormanı için orta tuşa basın veya kum hapishanesi için daire çizin.",
+      "sandBoneEffects": {
+        "click": "Kum Tabutu",
+        "context": "Shukaku’nun Kalkanı",
+        "charge": "Kum Toplama",
+        "release": "Kum Mezarı",
+        "middle": "Kemik Ormanı",
+        "circle": "Kum Hapishanesi",
+        "hover": "Kum İzi",
+        "arrival": "Kum Denizi",
+        "departure": "Toz",
+        "flick": "Kemik Mermiler",
+        "stroke": "Akasma · Dal",
+        "combo": "Akasma · Çiçek",
+        "wheel": "Kum Yağmuru",
+        "dwell": "Üçüncü Göz",
+        "selection": "Kemik Zırh",
+        "writing": "Kum Mührü"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "Kum ve Kemik",
+        "2": "Kum Mezarı",
+        "3": "Shukaku’nun Kalkanı",
+        "4": "Eğrelti Otu Dansı",
+        "5": "Gün Batımında Kumullar"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "sandBoneHint": "左键聚砂，右键召出砂盾。按住再松开触发砂瀑大葬，中键唤起骨林，移动鼠标画圈结成砂牢。",
+      "sandBoneEffects": {
+        "click": "左键 · 砂缚柩",
+        "context": "右键 · 守鹤之盾",
+        "charge": "长按 · 聚砂",
+        "release": "松开 · 砂瀑大葬",
+        "middle": "中键 · 早蕨之舞",
+        "circle": "画圈 · 砂缚牢",
+        "hover": "移动 · 流砂",
+        "arrival": "进入 · 砂海初起",
+        "departure": "离开 · 骨林归尘",
+        "flick": "甩动 · 十指穿弹",
+        "stroke": "拖动 · 铁线花之舞·蔓",
+        "combo": "连击 · 铁线花之舞·花",
+        "wheel": "滚轮 · 砂时雨",
+        "dwell": "悬停 · 第三只眼",
+        "selection": "划选 · 骨甲",
+        "writing": "输入 · 砂印"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "砂海骨林",
+        "2": "砂瀑大葬",
+        "3": "守鹤之盾",
+        "4": "早蕨之舞",
+        "5": "落日砂海"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "sandBoneHint": "左鍵聚砂，右鍵召出砂盾。按住再放開觸發砂瀑大葬，中鍵喚起骨林，移動滑鼠畫圈結成砂牢。",
+      "sandBoneEffects": {
+        "click": "左鍵 · 砂縛柩",
+        "context": "右鍵 · 守鶴之盾",
+        "charge": "長按 · 聚砂",
+        "release": "放開 · 砂瀑大葬",
+        "middle": "中鍵 · 早蕨之舞",
+        "circle": "畫圈 · 砂縛牢",
+        "hover": "移動 · 流砂",
+        "arrival": "進入 · 砂海初起",
+        "departure": "離開 · 骨林歸塵",
+        "flick": "甩動 · 十指穿彈",
+        "stroke": "拖曳 · 鐵線花之舞·蔓",
+        "combo": "連擊 · 鐵線花之舞·花",
+        "wheel": "滾輪 · 砂時雨",
+        "dwell": "懸停 · 第三隻眼",
+        "selection": "選取 · 骨甲",
+        "writing": "輸入 · 砂印"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "sand-bone": {
+        "1": "砂海骨林",
+        "2": "砂瀑大葬",
+        "3": "守鶴之盾",
+        "4": "早蕨之舞",
+        "5": "落日砂海"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

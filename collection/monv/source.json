@@ -1,0 +1,43 @@
+{
+  "id": "monv",
+  "name": "魔女",
+  "dark": true,
+  "background": "#101320",
+  "keywords": "完美世界 截天教 截天术 截天術 天狐仙子 镇神珠 神魔战域 黑衣 真身 Perfect World Mo Nü Mo Nu Witch",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "jietian",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "chime",
+    "primary": "#ffba5c",
+    "secondary": "#ff5075"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "monv.theme"
+  ],
+  "media": [
+    "assets/themes/monv/black.webp",
+    "assets/themes/monv/butterfly.svg",
+    "assets/themes/monv/gem.svg",
+    "assets/themes/monv/lake.webp",
+    "themeCovers/art/monv-2.webp",
+    "themeCovers/art/monv-3.webp",
+    "themeCovers/art/monv-4.webp",
+    "themeCovers/art/monv-5.webp",
+    "themeCovers/art/monv-realm.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "midnight",
+    "paper"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "monvHint",
+  "gallery": "replay"
+}

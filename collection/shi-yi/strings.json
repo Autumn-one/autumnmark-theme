@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "shiYiHint": "Gedrückt halten und loslassen für das Himmelsgericht. Mittelklick ruft das Qilin. Ein Kreis öffnet den Himmel.",
+      "shiYiEffects": {
+        "click": "Durchdringender Blick",
+        "context": "Pupillengefängnis",
+        "charge": "Himmelsgericht",
+        "middle": "Neun Schritte des Qilin",
+        "circle": "Offener Himmel",
+        "hover": "Zwillingsspuren",
+        "combo": "Dreifachsiegel",
+        "stroke": "Runengravur",
+        "flick": "Trennstrahl",
+        "dwell": "Heiler Spiegel",
+        "wheel": "Aufsteigende Wolken",
+        "arrival": "Himmelstor",
+        "departure": "Rückkehr zur Stille",
+        "scene": "Lichthorizont",
+        "selection": "Goldnähte",
+        "writing": "Knochenrunen",
+        "save": "Pupillensiegel",
+        "reward": "Erfülltes Schicksal"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Doppelpupillen",
+        "2": "Neun Schritte des Qilin",
+        "3": "Himmelstor"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "shiYiHint": "Click to pierce the veil or right-click to bind the vortex. Hold and release for heavenly judgment, middle-click for the Qilin or trace a circle to open the heavens.",
+      "shiYiEffects": {
+        "click": "Click · Piercing gaze",
+        "context": "Right click · Pupil prison",
+        "charge": "Hold · Heavenly judgment",
+        "middle": "Middle click · Nine Qilin steps",
+        "circle": "Circle · Open the heavens",
+        "hover": "Move · Twin trails",
+        "combo": "Combo · Triple seal",
+        "stroke": "Drag · Rune carving",
+        "flick": "Flick · Sundering ray",
+        "dwell": "Hover · Mirror restored",
+        "wheel": "Scroll · Rising clouds",
+        "arrival": "Enter · Celestial gate",
+        "departure": "Leave · Return to silence",
+        "scene": "Cover interactions · Horizon of light",
+        "selection": "Select · Golden seams",
+        "writing": "Type · Bone script",
+        "save": "Save · Seal of the pupils",
+        "reward": "Check · Fate fulfilled"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "The Double Pupils",
+        "2": "Nine Qilin Steps",
+        "3": "Celestial Gate"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "shiYiHint": "Mantén pulsado y suelta para el juicio celestial. Pulsa la rueda para invocar al Qilin o dibuja un círculo para abrir el cielo.",
+      "shiYiEffects": {
+        "click": "Mirada penetrante",
+        "context": "Prisión de las pupilas",
+        "charge": "Juicio celestial",
+        "middle": "Nueve pasos del Qilin",
+        "circle": "Cielo abierto",
+        "hover": "Estelas gemelas",
+        "combo": "Triple sello",
+        "stroke": "Runas grabadas",
+        "flick": "Rayo cortante",
+        "dwell": "Espejo restaurado",
+        "wheel": "Nubes ascendentes",
+        "arrival": "Puerta celestial",
+        "departure": "Retorno al silencio",
+        "scene": "Horizonte de luz",
+        "selection": "Costuras de oro",
+        "writing": "Escritura ósea",
+        "save": "Sello de las pupilas",
+        "reward": "Destino cumplido"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Pupilas dobles",
+        "2": "Nueve pasos del Qilin",
+        "3": "Puerta celestial"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "shiYiHint": "Maintenez puis relâchez pour le jugement céleste. Cliquez avec la molette pour invoquer le Qilin ou tracez un cercle pour ouvrir le ciel.",
+      "shiYiEffects": {
+        "click": "Regard perçant",
+        "context": "Prison des pupilles",
+        "charge": "Jugement céleste",
+        "middle": "Neuf pas du Qilin",
+        "circle": "Ouverture du ciel",
+        "hover": "Traces jumelles",
+        "combo": "Triple sceau",
+        "stroke": "Gravure de runes",
+        "flick": "Rayon tranchant",
+        "dwell": "Miroir restauré",
+        "wheel": "Nuages ascendants",
+        "arrival": "Porte céleste",
+        "departure": "Retour au silence",
+        "scene": "Horizon lumineux",
+        "selection": "Jointures dorées",
+        "writing": "Runes osseuses",
+        "save": "Sceau des pupilles",
+        "reward": "Destin accompli"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Les doubles pupilles",
+        "2": "Les neuf pas du Qilin",
+        "3": "Porte céleste"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "shiYiHint": "Tieni premuto e rilascia per il giudizio celeste. Premi la rotella per evocare il Qilin o traccia un cerchio per aprire il cielo.",
+      "shiYiEffects": {
+        "click": "Sguardo penetrante",
+        "context": "Prigione delle pupille",
+        "charge": "Giudizio celeste",
+        "middle": "Nove passi del Qilin",
+        "circle": "Apertura del cielo",
+        "hover": "Scie gemelle",
+        "combo": "Triplo sigillo",
+        "stroke": "Incisione di rune",
+        "flick": "Raggio tagliente",
+        "dwell": "Specchio restaurato",
+        "wheel": "Nubi ascendenti",
+        "arrival": "Porta celeste",
+        "departure": "Ritorno al silenzio",
+        "scene": "Orizzonte di luce",
+        "selection": "Cuciture dorate",
+        "writing": "Rune ossee",
+        "save": "Sigillo delle pupille",
+        "reward": "Destino compiuto"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Doppie pupille",
+        "2": "Nove passi del Qilin",
+        "3": "Porta celeste"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "shiYiHint": "長押しして離すと天の裁き、中クリックで麒麟、円を描くと重瞳の陣が現れます。",
+      "shiYiEffects": {
+        "click": "破幻の眼",
+        "context": "重瞳の封縛",
+        "charge": "天の裁き",
+        "middle": "麒麟九踏",
+        "circle": "重瞳開天",
+        "hover": "双光の軌跡",
+        "combo": "三重の印",
+        "stroke": "骨文の刻印",
+        "flick": "断界の光",
+        "dwell": "天を補う鏡",
+        "wheel": "逆巻く雲海",
+        "arrival": "天門開放",
+        "departure": "静寂への帰還",
+        "scene": "天地の境",
+        "selection": "金継ぎ",
+        "writing": "骨文の筆跡",
+        "save": "重瞳の封印",
+        "reward": "天命成就"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "重瞳者",
+        "2": "麒麟九踏",
+        "3": "天門"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "shiYiHint": "길게 누른 뒤 놓으면 심판의 빛이 내립니다. 가운데 버튼을 누르면 기린이 나타나고 원을 그리면 하늘문이 열립니다.",
+      "shiYiEffects": {
+        "click": "꿰뚫는 눈빛",
+        "context": "눈동자의 감옥",
+        "charge": "하늘의 심판",
+        "middle": "기린의 아홉 걸음",
+        "circle": "하늘을 여는 눈",
+        "hover": "쌍광의 궤적",
+        "combo": "삼중 인장",
+        "stroke": "각인",
+        "flick": "차원의 균열",
+        "dwell": "복원된 거울",
+        "wheel": "구름의 역류",
+        "arrival": "하늘문",
+        "departure": "고요한 귀환",
+        "scene": "빛의 지평선",
+        "selection": "금빛 이음새",
+        "writing": "뼈의 문자",
+        "save": "겹눈동자의 인장",
+        "reward": "천명 완수"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "겹눈동자",
+        "2": "기린의 아홉 걸음",
+        "3": "하늘문"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "shiYiHint": "Houd ingedrukt en laat los voor het hemelse oordeel. Druk op het muiswiel voor de Qilin of teken een cirkel om de hemel te openen.",
+      "shiYiEffects": {
+        "click": "Doordringende blik",
+        "context": "Pupilgevangenis",
+        "charge": "Hemels oordeel",
+        "middle": "Negen stappen van de Qilin",
+        "circle": "Open hemel",
+        "hover": "Tweelingsporen",
+        "combo": "Drievoudig zegel",
+        "stroke": "Runengravure",
+        "flick": "Snijdende straal",
+        "dwell": "Herstelde spiegel",
+        "wheel": "Opstijgende wolken",
+        "arrival": "Hemelpoort",
+        "departure": "Terug naar stilte",
+        "scene": "Lichthorizon",
+        "selection": "Gouden naden",
+        "writing": "Botrunen",
+        "save": "Pupilzegel",
+        "reward": "Vervuld lot"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Dubbele pupillen",
+        "2": "Negen stappen van de Qilin",
+        "3": "Hemelpoort"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "shiYiHint": "Segure e solte para o julgamento celestial. Pressione a roda para invocar o Qilin ou desenhe um círculo para abrir o céu.",
+      "shiYiEffects": {
+        "click": "Olhar penetrante",
+        "context": "Prisão das pupilas",
+        "charge": "Julgamento celestial",
+        "middle": "Nove passos do Qilin",
+        "circle": "Céu aberto",
+        "hover": "Rastros gêmeos",
+        "combo": "Selo triplo",
+        "stroke": "Gravura rúnica",
+        "flick": "Raio cortante",
+        "dwell": "Espelho restaurado",
+        "wheel": "Nuvens ascendentes",
+        "arrival": "Portal celestial",
+        "departure": "Retorno ao silêncio",
+        "scene": "Horizonte de luz",
+        "selection": "Costuras de ouro",
+        "writing": "Runas ósseas",
+        "save": "Selo das pupilas",
+        "reward": "Destino cumprido"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Pupilas duplas",
+        "2": "Nove passos do Qilin",
+        "3": "Portal celestial"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "shiYiHint": "Удерживайте и отпустите кнопку для небесного суда. Нажмите колёсико, чтобы вызвать цилиня, или начертите круг, чтобы открыть небеса.",
+      "shiYiEffects": {
+        "click": "Пронзительный взгляд",
+        "context": "Оковы зрачков",
+        "charge": "Небесный суд",
+        "middle": "Девять шагов цилиня",
+        "circle": "Раскрытие небес",
+        "hover": "Двойной след",
+        "combo": "Тройная печать",
+        "stroke": "Резные руны",
+        "flick": "Рассекающий луч",
+        "dwell": "Целое зеркало",
+        "wheel": "Восходящие облака",
+        "arrival": "Небесные врата",
+        "departure": "Возвращение к тишине",
+        "scene": "Горизонт света",
+        "selection": "Золотые швы",
+        "writing": "Костяные руны",
+        "save": "Печать зрачков",
+        "reward": "Исполнение судьбы"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Двойные зрачки",
+        "2": "Девять шагов цилиня",
+        "3": "Небесные врата"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "shiYiHint": "Göksel yargı için basılı tutup bırakın. Qilin için orta tuşa basın veya gökyüzünü açmak için bir daire çizin.",
+      "shiYiEffects": {
+        "click": "Delici bakış",
+        "context": "Göz hapsi",
+        "charge": "Göksel yargı",
+        "middle": "Qilin’in dokuz adımı",
+        "circle": "Açılan gökyüzü",
+        "hover": "İkiz izler",
+        "combo": "Üçlü mühür",
+        "stroke": "Rün oyması",
+        "flick": "Keskin ışın",
+        "dwell": "Onarılmış ayna",
+        "wheel": "Yükselen bulutlar",
+        "arrival": "Gökyüzü kapısı",
+        "departure": "Sessizliğe dönüş",
+        "scene": "Işık ufku",
+        "selection": "Altın dikişler",
+        "writing": "Kemik yazısı",
+        "save": "Göz mührü",
+        "reward": "Tamamlanan kader"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "Çift göz bebeği",
+        "2": "Qilin’in dokuz adımı",
+        "3": "Gökyüzü kapısı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "shiYiHint": "左键破妄，右键禁锢。长按蓄力，松开降下上苍劫光。中键唤出麒麟，移动鼠标画圈开启重瞳阵。",
+      "shiYiEffects": {
+        "click": "左键 · 一眸破妄",
+        "context": "右键 · 重瞳禁锢",
+        "charge": "长按 · 上苍劫光",
+        "middle": "中键 · 麒麟九踏",
+        "circle": "画圈 · 重瞳开天",
+        "hover": "移动 · 双影流光",
+        "combo": "连击 · 三重瞳印",
+        "stroke": "拖动 · 骨文刻痕",
+        "flick": "甩动 · 断界一线",
+        "dwell": "悬停 · 补天复镜",
+        "wheel": "滚轮 · 云海逆流",
+        "arrival": "进入 · 天门初启",
+        "departure": "离开 · 万象归寂",
+        "scene": "封面交互 · 天地一线",
+        "selection": "划选 · 金缮书痕",
+        "writing": "输入 · 骨文落字",
+        "save": "保存 · 重瞳封印",
+        "reward": "勾选 · 天命既定"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "重瞳者",
+        "2": "麒麟九踏",
+        "3": "天门初启"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "shiYiHint": "左鍵破妄，右鍵禁錮。長按蓄力，放開降下上蒼劫光。中鍵喚出麒麟，移動滑鼠畫圈開啟重瞳陣。",
+      "shiYiEffects": {
+        "click": "左鍵 · 一眸破妄",
+        "context": "右鍵 · 重瞳禁錮",
+        "charge": "長按 · 上蒼劫光",
+        "middle": "中鍵 · 麒麟九踏",
+        "circle": "畫圈 · 重瞳開天",
+        "hover": "移動 · 雙影流光",
+        "combo": "連擊 · 三重瞳印",
+        "stroke": "拖曳 · 骨文刻痕",
+        "flick": "甩動 · 斷界一線",
+        "dwell": "懸停 · 補天復鏡",
+        "wheel": "滾輪 · 雲海逆流",
+        "arrival": "進入 · 天門初啟",
+        "departure": "離開 · 萬象歸寂",
+        "scene": "封面互動 · 天地一線",
+        "selection": "選取 · 金繕書痕",
+        "writing": "輸入 · 骨文落字",
+        "save": "儲存 · 重瞳封印",
+        "reward": "勾選 · 天命既定"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "shi-yi": {
+        "1": "重瞳者",
+        "2": "麒麟九踏",
+        "3": "天門初啟"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

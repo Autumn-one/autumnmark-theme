@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Dem Himmel trotzen",
+        "2": "Über den Wolken",
+        "3": "Muwans Seele",
+        "4": "Vereinte Körper",
+        "5": "Hand des Himmels"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Defying Heaven",
+        "2": "Above the Clouds",
+        "3": "Muwan’s Spirit",
+        "4": "Reunited Forms",
+        "5": "Hand of Heaven"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Desafío al cielo",
+        "2": "Sobre las nubes",
+        "3": "El espíritu de Muwan",
+        "4": "Cuerpos reunidos",
+        "5": "La mano del cielo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Défier le ciel",
+        "2": "Au-dessus des nuages",
+        "3": "L’esprit de Muwan",
+        "4": "Corps réunis",
+        "5": "La main du ciel"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Sfidare il cielo",
+        "2": "Sopra le nuvole",
+        "3": "Lo spirito di Muwan",
+        "4": "Corpi riuniti",
+        "5": "La mano del cielo"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "天に挑む",
+        "2": "雲の上",
+        "3": "李慕婉の魂",
+        "4": "本尊と分身の合一",
+        "5": "天の手"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "하늘에 맞서다",
+        "2": "구름 위에서",
+        "3": "이모완의 영혼",
+        "4": "본체와 분신의 합일",
+        "5": "하늘의 손"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "De hemel trotseren",
+        "2": "Boven de wolken",
+        "3": "De geest van Muwan",
+        "4": "Herenigde lichamen",
+        "5": "De hand van de hemel"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Desafiando o céu",
+        "2": "Acima das nuvens",
+        "3": "O espírito de Muwan",
+        "4": "Corpos reunidos",
+        "5": "A mão do céu"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Вызов небесам",
+        "2": "Над облаками",
+        "3": "Дух Мувань",
+        "4": "Слияние тел",
+        "5": "Рука небес"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "Göğe meydan okuma",
+        "2": "Bulutların üstünde",
+        "3": "Muwan’ın ruhu",
+        "4": "Birleşen bedenler",
+        "5": "Göğün eli"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "逆天护婉",
+        "2": "独立云巅",
+        "3": "婉儿元婴",
+        "4": "本尊合体",
+        "5": "天道之手"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "xianni-heaven": {
+        "1": "逆天護婉",
+        "2": "獨立雲巔",
+        "3": "婉兒元嬰",
+        "4": "本尊合體",
+        "5": "天道之手"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

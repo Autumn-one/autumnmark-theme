@@ -1,0 +1,418 @@
+{
+  "de": {
+    "experience": {
+      "moonHint": "Dreimal klicken ruft das Himmelsdao herbei. Die linke Taste halten und loslassen, um zuzuschlagen. Eine schnelle Mausbewegung ruft das Regenschwert, ein Kreis den Kreislauf von Leben und Tod. Ein Mittelklick birgt die Seele in der Perle.",
+      "moonEffects": {
+        "combo": "Das Himmelsdao erscheint",
+        "charge": "Vereinigung mit dem alten Gott",
+        "flick": "Regenschwert",
+        "circle": "Kreislauf des Lebens und des Todes",
+        "middle": "Seele in der Perle"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Wiedersehen",
+        "2": "Regenschwert",
+        "3": "Duell im All",
+        "4": "Muwans Abschied",
+        "5": "Seele in der Perle"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "moonHint": "Triple-click to summon Heaven. Hold the left button to gather power and release to strike. Flick the mouse to unleash the Rain Immortal Sword, draw a circle to turn the cycle of life and death, or middle-click to shelter a soul in the pearl.",
+      "moonEffects": {
+        "combo": "Heaven Descends",
+        "charge": "Ancient God Fusion",
+        "flick": "Rain Immortal Sword",
+        "circle": "Cycle of Life and Death",
+        "middle": "Soul in the Heaven-Defying Pearl"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Reunion",
+        "2": "Rain Sword",
+        "3": "Cosmic Duel",
+        "4": "Muwan’s Farewell",
+        "5": "Soul in the Bead"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "moonHint": "Haz triple clic para invocar al Dao celestial. Mantén pulsado el botón izquierdo y suéltalo para golpear. Mueve el ratón de golpe para invocar la espada, traza un círculo para activar el ciclo de vida y muerte o pulsa el botón central para guardar el alma en la perla.",
+      "moonEffects": {
+        "combo": "Descenso del Dao celestial",
+        "charge": "Fusión del dios antiguo",
+        "flick": "Espada inmortal de la lluvia",
+        "circle": "Ciclo de vida y muerte",
+        "middle": "Alma en la perla"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Reencuentro",
+        "2": "Espada de lluvia",
+        "3": "Duelo cósmico",
+        "4": "Despedida de Muwan",
+        "5": "Alma en la perla"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "moonHint": "Un triple clic invoque le Dao céleste. Maintenez le bouton gauche et relâchez pour frapper. Un mouvement vif fait surgir l’épée, un cercle lance le cycle de la vie et de la mort et un clic du milieu abrite l’âme dans la perle.",
+      "moonEffects": {
+        "combo": "Le Dao céleste apparaît",
+        "charge": "Fusion du dieu antique",
+        "flick": "Épée immortelle de la pluie",
+        "circle": "Cycle de la vie et de la mort",
+        "middle": "Âme dans la perle"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Retrouvailles",
+        "2": "Épée de pluie",
+        "3": "Duel cosmique",
+        "4": "Adieux de Muwan",
+        "5": "Âme dans la perle"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "moonHint": "Fai triplo clic per invocare il Dao celeste. Tieni premuto il pulsante sinistro e rilascialo per colpire. Muovi di scatto il mouse per evocare la spada, traccia un cerchio per avviare il ciclo di vita e morte o usa il pulsante centrale per custodire l’anima nella perla.",
+      "moonEffects": {
+        "combo": "Discesa del Dao celeste",
+        "charge": "Fusione del dio antico",
+        "flick": "Spada immortale della pioggia",
+        "circle": "Ciclo di vita e morte",
+        "middle": "Anima nella perla"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Incontro",
+        "2": "Spada della pioggia",
+        "3": "Duello cosmico",
+        "4": "Addio di Muwan",
+        "5": "Anima nella perla"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "moonHint": "トリプルクリックで天道を呼び、左ボタンを長押しして離すと古神の拳を放ちます。マウスを素早く振ると雨の仙剣、円を描くと生死輪廻、中クリックで天逆珠に魂を宿します。",
+      "moonEffects": {
+        "combo": "天道降臨",
+        "charge": "古神合体",
+        "flick": "雨の仙剣",
+        "circle": "生死輪廻",
+        "middle": "天逆珠の護魂"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "再会",
+        "2": "雨の剣",
+        "3": "星空の決戦",
+        "4": "李慕婉との別れ",
+        "5": "珠に宿る魂"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "moonHint": "세 번 클릭하면 천도가 나타납니다. 왼쪽 버튼을 길게 눌렀다 놓으면 고신의 주먹이 내리칩니다. 마우스를 빠르게 휘두르면 비의 선검이, 원을 그리면 생사윤회가 펼쳐집니다. 가운데 버튼으로 천역주에 혼을 담습니다.",
+      "moonEffects": {
+        "combo": "천도 강림",
+        "charge": "고신 합체",
+        "flick": "비의 선검",
+        "circle": "생사윤회",
+        "middle": "천역주의 혼"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "재회",
+        "2": "비의 검",
+        "3": "별빛 아래 대결",
+        "4": "이모완과의 작별",
+        "5": "구슬에 깃든 영혼"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "moonHint": "Klik driemaal om de hemelse Dao op te roepen. Houd de linkermuisknop ingedrukt en laat los om te slaan. Zwaai met de muis voor het regenzwaard, teken een cirkel voor de kringloop van leven en dood of klik met de middelste knop om de ziel in de parel te bergen.",
+      "moonEffects": {
+        "combo": "De hemelse Dao verschijnt",
+        "charge": "Samensmelting met de oude god",
+        "flick": "Onsterfelijk regenzwaard",
+        "circle": "Kringloop van leven en dood",
+        "middle": "Ziel in de parel"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Weerzien",
+        "2": "Regenzwaard",
+        "3": "Kosmisch duel",
+        "4": "Afscheid van Muwan",
+        "5": "Ziel in de parel"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "moonHint": "Clique três vezes para invocar o Dao celestial. Segure o botão esquerdo e solte para golpear. Mova o mouse rapidamente para invocar a espada, desenhe um círculo para iniciar o ciclo de vida e morte ou clique com o botão do meio para proteger a alma na pérola.",
+      "moonEffects": {
+        "combo": "Descida do Dao celestial",
+        "charge": "Fusão do deus antigo",
+        "flick": "Espada imortal da chuva",
+        "circle": "Ciclo de vida e morte",
+        "middle": "Alma na pérola"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Reencontro",
+        "2": "Espada da chuva",
+        "3": "Duelo cósmico",
+        "4": "Despedida de Muwan",
+        "5": "Alma na pérola"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "moonHint": "Тройной щелчок призывает Небесное Дао. Удерживайте левую кнопку и отпустите для удара. Резко взмахните мышью, чтобы вызвать меч, опишите круг для круговорота жизни и смерти или нажмите среднюю кнопку, чтобы укрыть душу в жемчужине.",
+      "moonEffects": {
+        "combo": "Явление Небесного Дао",
+        "charge": "Слияние с древним богом",
+        "flick": "Бессмертный меч дождя",
+        "circle": "Круговорот жизни и смерти",
+        "middle": "Душа в жемчужине"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Воссоединение",
+        "2": "Меч дождя",
+        "3": "Поединок среди звёзд",
+        "4": "Прощание с Мувань",
+        "5": "Душа в жемчужине"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "moonHint": "Göksel Dao’yu çağırmak için üç kez tıklayın. Vurmak için sol düğmeyi basılı tutup bırakın. Yağmur kılıcı için fareyi hızla savurun, yaşam ve ölüm döngüsü için bir daire çizin veya ruhu incide saklamak için orta düğmeye basın.",
+      "moonEffects": {
+        "combo": "Göksel Dao beliriyor",
+        "charge": "Kadim tanrıyla birleşme",
+        "flick": "Ölümsüz yağmur kılıcı",
+        "circle": "Yaşam ve ölüm döngüsü",
+        "middle": "İncideki ruh"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "Kavuşma",
+        "2": "Yağmur kılıcı",
+        "3": "Kozmik düello",
+        "4": "Muwan’ın vedası",
+        "5": "İncideki ruh"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "moonHint": "三连击唤出天道，长按左键蓄力、松开落拳。快速甩动鼠标祭出雨之仙剑，画圈展开生死轮回，按中键用天逆珠收魂。",
+      "moonEffects": {
+        "combo": "天道现身",
+        "charge": "古神合体",
+        "flick": "雨之仙剑",
+        "circle": "生死轮回",
+        "middle": "天逆藏魂"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "月星重逢",
+        "2": "雨之仙剑",
+        "3": "星空对峙",
+        "4": "婉儿辞别",
+        "5": "天逆藏魂"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "moonHint": "連點三下喚出天道，長按左鍵蓄力、放開出拳。快速甩動滑鼠祭出雨之仙劍，畫圈展開生死輪迴，按中鍵用天逆珠收魂。",
+      "moonEffects": {
+        "combo": "天道現身",
+        "charge": "古神合體",
+        "flick": "雨之仙劍",
+        "circle": "生死輪迴",
+        "middle": "天逆藏魂"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "xianni-moon": {
+        "1": "月星重逢",
+        "2": "雨之仙劍",
+        "3": "星空對峙",
+        "4": "婉兒辭別",
+        "5": "天逆藏魂"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

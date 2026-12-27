@@ -1,0 +1,50 @@
+{
+  "id": "haku",
+  "name": "白 · 雾中初雪",
+  "dark": false,
+  "background": "#fbfcfc",
+  "keywords": "火影忍者 波之国 波之國 雾隐 霧隱 再不斩 再不斬 冰遁 白 ハク Haku Naruto Zabuza Land of Waves",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "frost",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "chime",
+    "primary": "#47859d",
+    "secondary": "#95d9ee"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "haku.theme"
+  ],
+  "media": [
+    "assets/themes/haku/brush.woff2",
+    "assets/themes/haku/flake.svg",
+    "assets/themes/haku/mask.svg",
+    "assets/themes/haku/senbon.svg",
+    "assets/themes/haku/shore.webp",
+    "assets/themes/haku/snow.webp",
+    "assets/themes/haku/wave.svg",
+    "themeCovers/art/haku-1-wide.webp",
+    "themeCovers/art/haku-2-wide.webp",
+    "themeCovers/art/haku-2.webp",
+    "themeCovers/art/haku-3-wide.webp",
+    "themeCovers/art/haku-3.webp",
+    "themeCovers/art/haku-4-wide.webp",
+    "themeCovers/art/haku-4.webp",
+    "themeCovers/art/haku-5-wide.webp",
+    "themeCovers/art/haku-5.webp",
+    "themeCovers/art/haku-6-wide.webp",
+    "themeCovers/art/haku-6.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "midnight",
+    "paper"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

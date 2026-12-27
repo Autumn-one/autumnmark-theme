@@ -1,0 +1,54 @@
+{
+  "id": "jujutsu",
+  "name": "无量空处",
+  "dark": true,
+  "background": "#0b101c",
+  "keywords": "無量空處 咒术回战 咒術迴戰 呪術廻戦 五条悟 五條悟 虎杖悠仁 伏黑惠 伏黒恵 钉崎野蔷薇 釘崎野薔薇 两面宿傩 兩面宿儺 黑闪 領域展開 领域展开 Jujutsu Kaisen JJK Gojo Itadori Fushiguro Kugisaki Sukuna Unlimited Void",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "void",
+    "music": "rift",
+    "ambient": "rain",
+    "effects": "spark",
+    "primary": "#467fff",
+    "secondary": "#89d2ff"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "jujutsu.theme"
+  ],
+  "media": [
+    "assets/themes/jujutsu/brush.woff2",
+    "assets/themes/jujutsu/end.svg",
+    "assets/themes/jujutsu/eye.svg",
+    "assets/themes/jujutsu/flame.svg",
+    "assets/themes/jujutsu/mark.svg",
+    "assets/themes/jujutsu/quote-1.webp",
+    "assets/themes/jujutsu/quote-2.webp",
+    "assets/themes/jujutsu/quote-3.webp",
+    "assets/themes/jujutsu/quote-4.webp",
+    "assets/themes/jujutsu/quote-5.webp",
+    "assets/themes/jujutsu/shibuya.webp",
+    "assets/themes/jujutsu/void.webp",
+    "themeCovers/art/jujutsu-1-wide.webp",
+    "themeCovers/art/jujutsu-2-wide.webp",
+    "themeCovers/art/jujutsu-2.webp",
+    "themeCovers/art/jujutsu-3-wide.webp",
+    "themeCovers/art/jujutsu-3.webp",
+    "themeCovers/art/jujutsu-4-wide.webp",
+    "themeCovers/art/jujutsu-4.webp",
+    "themeCovers/art/jujutsu-5-wide.webp",
+    "themeCovers/art/jujutsu-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rain",
+    "rift",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

@@ -1,0 +1,47 @@
+{
+  "id": "shanks",
+  "name": "红发香克斯",
+  "dark": true,
+  "background": "#121011",
+  "keywords": "海贼王 航海王 海賊王 红发海贼团 紅髮傑克 紅髮香克斯 四皇 神避 霸王色霸气 格里芬 赤髪のシャンクス One Piece Red-Haired Shanks Kamusari Divine Departure Gryphon",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "shanks",
+    "music": "rift",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#ff4934",
+    "secondary": "#f5bd7c"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "shanks.theme"
+  ],
+  "media": [
+    "assets/themes/shanks/crew.svg",
+    "assets/themes/shanks/hat.webp",
+    "assets/themes/shanks/kamusari.webp",
+    "assets/themes/shanks/sabers.svg",
+    "assets/themes/shanks/scars.svg",
+    "assets/themes/shanks/sea.webp",
+    "assets/themes/shanks/sunset.webp",
+    "assets/themes/shanks/title.webp",
+    "assets/themes/shanks/wing.webp",
+    "themeCovers/art/shanks-1-wide.webp",
+    "themeCovers/art/shanks-2-wide.webp",
+    "themeCovers/art/shanks-2.webp",
+    "themeInteraction/shanks/wave.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rift",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "shanksHint"
+}

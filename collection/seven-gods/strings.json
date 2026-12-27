@@ -1,0 +1,418 @@
+{
+  "de": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Scrollen · Sieben Himmelsfeuer",
+        "circle": "Kreis · Altar von Xiling",
+        "middle": "Mittelklick · Knochenbruch"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Sieben Feuer",
+        "2": "Allein am Tor",
+        "3": "Kaiserdrache",
+        "4": "Über Nacht ergraut",
+        "5": "Unter der Weide",
+        "6": "Kaiser in Weiß",
+        "7": "Die Eisschlange",
+        "8": "Der Weidenzweig"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Scroll · Seven skyfires",
+        "circle": "Circle · Xiling altar",
+        "middle": "Middle click · Shattered bone"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Seven fires",
+        "2": "Alone at the gate",
+        "3": "Imperial dragon",
+        "4": "White overnight",
+        "5": "Under the willow",
+        "6": "Emperor in white",
+        "7": "The ice python",
+        "8": "The guiding branch"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Rueda · Siete fuegos celestes",
+        "circle": "Círculo · Altar de Xiling",
+        "middle": "Clic central · Hueso roto"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Siete fuegos",
+        "2": "A solas en la puerta",
+        "3": "Dragón imperial",
+        "4": "Cabello blanco",
+        "5": "Bajo el sauce",
+        "6": "Emperador de blanco",
+        "7": "Pitón de hielo",
+        "8": "La rama del sauce"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Molette · Sept feux célestes",
+        "circle": "Cercle · Autel de Xiling",
+        "middle": "Clic central · Os brisé"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Sept feux",
+        "2": "Seul à la porte",
+        "3": "Dragon impérial",
+        "4": "Cheveux blancs",
+        "5": "Sous le saule",
+        "6": "Empereur en blanc",
+        "7": "Python de glace",
+        "8": "Branche de saule"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Rotella · Sette fuochi celesti",
+        "circle": "Cerchio · Altare di Xiling",
+        "middle": "Clic centrale · Osso infranto"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Sette fuochi",
+        "2": "Solo alla porta",
+        "3": "Drago imperiale",
+        "4": "Capelli bianchi",
+        "5": "Sotto il salice",
+        "6": "Imperatore in bianco",
+        "7": "Pitone di ghiaccio",
+        "8": "Il ramo di salice"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "スクロール · 七つの天火",
+        "circle": "円を描く · 西陵の陣",
+        "middle": "中クリック · 砕骨の一撃"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "七つの神火",
+        "2": "一人で城を出る",
+        "3": "皇道の龍気",
+        "4": "一夜の白髪",
+        "5": "柳の下の帰路",
+        "6": "白衣の人皇",
+        "7": "氷の大蛇",
+        "8": "導きの柳"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "스크롤 · 일곱 천화",
+        "circle": "원 그리기 · 서릉의 결계",
+        "middle": "가운데 클릭 · 뼈를 부수는 일격"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "일곱 불꽃",
+        "2": "홀로 성을 나서다",
+        "3": "황도의 용기",
+        "4": "하룻밤의 백발",
+        "5": "버드나무 아래",
+        "6": "백의의 인황",
+        "7": "얼음 이무기",
+        "8": "길을 비추는 버들가지"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Scrollen · Zeven hemelvuren",
+        "circle": "Cirkel · Altaar van Xiling",
+        "middle": "Middelklik · Versplinterd bot"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Zeven vuren",
+        "2": "Alleen bij de poort",
+        "3": "Keizerlijke draak",
+        "4": "Wit in één nacht",
+        "5": "Onder de wilg",
+        "6": "Keizer in het wit",
+        "7": "De ijsslang",
+        "8": "De wilgentak"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Roda · Sete fogos celestes",
+        "circle": "Círculo · Altar de Xiling",
+        "middle": "Clique do meio · Osso partido"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Sete fogos",
+        "2": "Sozinho no portão",
+        "3": "Dragão imperial",
+        "4": "Cabelos brancos",
+        "5": "Sob o salgueiro",
+        "6": "Imperador de branco",
+        "7": "Píton de gelo",
+        "8": "Ramo de salgueiro"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Прокрутка · Семь небесных огней",
+        "circle": "Круг · Алтарь Силина",
+        "middle": "Средняя кнопка · Раскол кости"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Семь огней",
+        "2": "Один у ворот",
+        "3": "Императорский дракон",
+        "4": "Седина за ночь",
+        "5": "Под ивой",
+        "6": "Император в белом",
+        "7": "Ледяной питон",
+        "8": "Ветвь ивы"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "Kaydırma · Yedi gök ateşi",
+        "circle": "Daire · Xiling sunağı",
+        "middle": "Orta tık · Kemik kırılması"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "Yedi ateş",
+        "2": "Kapıda yalnız",
+        "3": "İmparatorluk ejderi",
+        "4": "Bir gecede ak saç",
+        "5": "Söğüt altında",
+        "6": "Beyazlı hükümdar",
+        "7": "Buz pitonu",
+        "8": "Söğüt dalı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "滚轮 · 七火临城",
+        "circle": "画圈 · 西陵绝阵",
+        "middle": "中键 · 碎骨一击"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "七火临城",
+        "2": "一人出城",
+        "3": "皇道龙气",
+        "4": "一夜白头",
+        "5": "柳下归途",
+        "6": "白衣人皇",
+        "7": "破空截蟒",
+        "8": "柳枝引归"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "sevenGodsEffects": {
+        "wheel": "滾輪 · 七火臨城",
+        "circle": "畫圈 · 西陵絕陣",
+        "middle": "中鍵 · 碎骨一擊"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "seven-gods": {
+        "1": "七火臨城",
+        "2": "一人出城",
+        "3": "皇道龍氣",
+        "4": "一夜白頭",
+        "5": "柳下歸途",
+        "6": "白衣人皇",
+        "7": "破空截蟒",
+        "8": "柳枝引歸"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

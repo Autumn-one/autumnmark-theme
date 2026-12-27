@@ -1,0 +1,46 @@
+{
+  "id": "shonan-summer",
+  "name": "湘南夏日",
+  "dark": false,
+  "background": "#fffdf8",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "coastLine",
+    "music": "flight",
+    "ambient": "waves",
+    "effects": "bell",
+    "primary": "#719836",
+    "secondary": "#e1b634"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "shonan-summer.theme"
+  ],
+  "media": [
+    "assets/themes/shonan-detail.svg",
+    "assets/themes/shonan-divider.svg",
+    "assets/themes/shonan-mark.svg",
+    "assets/themes/shonan-summer.webp",
+    "assets/themes/shonan-title.svg",
+    "themeCovers/art/shonan-summer-1-wide.webp",
+    "themeCovers/art/shonan-summer-2-wide.webp",
+    "themeCovers/art/shonan-summer-2.webp",
+    "themeCovers/art/shonan-summer-3-wide.webp",
+    "themeCovers/art/shonan-summer-3.webp",
+    "themeCovers/art/shonan-summer-4-wide.webp",
+    "themeCovers/art/shonan-summer-4.webp",
+    "themeCovers/art/shonan-summer-5-wide.webp",
+    "themeCovers/art/shonan-summer-5.webp"
+  ],
+  "audio": [
+    "bell",
+    "chime",
+    "flight",
+    "paper",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

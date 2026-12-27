@@ -1,0 +1,587 @@
+{
+  "de": {
+    "experience": {
+      "danxinHint": "Halte die linke Maustaste und lass sie los, um die drei Kerne zu vereinen. Ein Mittelklick bricht den Bann, ein Kreis ruft den Drachen und ein Rechtsklick erhellt die Jade.",
+      "danxinEffects": {
+        "click": "Geistblitz",
+        "context": "Drachenjade",
+        "charge": "Drei Kerne",
+        "middle": "Bannbruch",
+        "circle": "Drachenwacht",
+        "hover": "Glutspur",
+        "combo": "Blitzsalve",
+        "stroke": "Geistfäden",
+        "flick": "Flugschwert",
+        "dwell": "Elixierflamme",
+        "wheel": "Nebelflut",
+        "arrival": "Höhleneingang",
+        "departure": "Seelenblut",
+        "scene": "Resonanz",
+        "selection": "Jadeband",
+        "writing": "Zinnobertinte",
+        "save": "Drachensiegel",
+        "reward": "Goldkern"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Jade im Nebel",
+        "2": "Muwan hält Wache",
+        "3": "Der goldene Kern",
+        "4": "Der Drachenbann fällt",
+        "5": "Abschiedsgaben"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "danxinHint": "Hold the left button to gather three cold cores, then release to form a golden core. Middle-click to break the array, trace a circle to summon the dragon or right-click to light the jade slip.",
+      "danxinEffects": {
+        "click": "Click · Divine sense",
+        "context": "Right click · Azure Dragon jade",
+        "charge": "Hold · Three cores become one",
+        "middle": "Middle click · Shatter the array",
+        "circle": "Circle · Azure Dragon ward",
+        "hover": "Move · Ember trail",
+        "combo": "Combo · Lightning barrage",
+        "stroke": "Drag · Spirit threads",
+        "flick": "Flick · Flying sword",
+        "dwell": "Hover · Elixir flame",
+        "wheel": "Scroll · Mist tide",
+        "arrival": "Enter · The cave opens",
+        "departure": "Leave · Soul blood returns",
+        "scene": "Cover · Resonance",
+        "selection": "Select · Jade binding",
+        "writing": "Type · Cinnabar ink",
+        "save": "Save · Dragon seal",
+        "reward": "Check · Golden core"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Jade in the Mist",
+        "2": "Muwan Stands Guard",
+        "3": "Core Formation",
+        "4": "The Dragon Array Falls",
+        "5": "Parting Gifts"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "danxinHint": "Mantén pulsado el botón izquierdo y suéltalo para unir los tres núcleos. El botón central rompe la formación, un círculo invoca al dragón y el botón derecho ilumina el jade.",
+      "danxinEffects": {
+        "click": "Sentido divino",
+        "context": "Jade del dragón",
+        "charge": "Tres núcleos",
+        "middle": "Romper la formación",
+        "circle": "Dragón protector",
+        "hover": "Estela de brasas",
+        "combo": "Rayos en cadena",
+        "stroke": "Hilos de energía",
+        "flick": "Espada voladora",
+        "dwell": "Fuego alquímico",
+        "wheel": "Marea de niebla",
+        "arrival": "La gruta se abre",
+        "departure": "Sangre del alma",
+        "scene": "Resonancia",
+        "selection": "Vínculo de jade",
+        "writing": "Tinta de cinabrio",
+        "save": "Sello del dragón",
+        "reward": "Núcleo dorado"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Jade entre la bruma",
+        "2": "La guardia de Muwan",
+        "3": "El núcleo dorado",
+        "4": "Cae la formación",
+        "5": "Regalos de despedida"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "danxinHint": "Maintenez puis relâchez le bouton gauche pour unir les trois noyaux. Un clic central brise la formation, un cercle invoque le dragon et un clic droit illumine le jade.",
+      "danxinEffects": {
+        "click": "Sens divin",
+        "context": "Jade du dragon",
+        "charge": "Trois noyaux",
+        "middle": "Briser la formation",
+        "circle": "Dragon protecteur",
+        "hover": "Traînée de braises",
+        "combo": "Éclairs en chaîne",
+        "stroke": "Fils d’esprit",
+        "flick": "Épée volante",
+        "dwell": "Feu alchimique",
+        "wheel": "Marée de brume",
+        "arrival": "La grotte s’ouvre",
+        "departure": "Sang de l’âme",
+        "scene": "Résonance",
+        "selection": "Lien de jade",
+        "writing": "Encre de cinabre",
+        "save": "Sceau du dragon",
+        "reward": "Noyau doré"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Jade dans la brume",
+        "2": "La garde de Muwan",
+        "3": "Le noyau doré",
+        "4": "La formation se brise",
+        "5": "Présents d’adieu"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "danxinHint": "Tieni premuto e rilascia il tasto sinistro per unire i tre nuclei. Il tasto centrale spezza il sigillo, un cerchio evoca il drago e il tasto destro illumina la giada.",
+      "danxinEffects": {
+        "click": "Senso divino",
+        "context": "Giada del drago",
+        "charge": "Tre nuclei",
+        "middle": "Spezzare il sigillo",
+        "circle": "Drago guardiano",
+        "hover": "Scia di braci",
+        "combo": "Raffica di fulmini",
+        "stroke": "Fili spirituali",
+        "flick": "Spada volante",
+        "dwell": "Fuoco alchemico",
+        "wheel": "Marea di nebbia",
+        "arrival": "La grotta si apre",
+        "departure": "Sangue dell’anima",
+        "scene": "Risonanza",
+        "selection": "Legame di giada",
+        "writing": "Inchiostro vermiglio",
+        "save": "Sigillo del drago",
+        "reward": "Nucleo dorato"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Giada nella nebbia",
+        "2": "La veglia di Muwan",
+        "3": "Il nucleo dorato",
+        "4": "La formazione si spezza",
+        "5": "Doni d’addio"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "danxinHint": "左ボタンを長押しして離すと三つの寒丹が金丹に変わります。中クリックで陣を破り、円を描くと青龍が現れ、右クリックで玉簡が光ります。",
+      "danxinEffects": {
+        "click": "極境の神識",
+        "context": "青龍の玉簡",
+        "charge": "三丹合一",
+        "middle": "闘龍を破る剣",
+        "circle": "青龍の守護陣",
+        "hover": "丹火の軌跡",
+        "combo": "神識の連撃",
+        "stroke": "霊糸の陣",
+        "flick": "飛剣",
+        "dwell": "天離丹の炎",
+        "wheel": "霧海の潮",
+        "arrival": "開く洞府",
+        "departure": "魂血の返還",
+        "scene": "玉簡の共鳴",
+        "selection": "封印の糸",
+        "writing": "丹砂の墨",
+        "save": "青龍の印",
+        "reward": "金丹の誕生"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "霧海の贈り物",
+        "2": "慕婉の守り",
+        "3": "王林の結丹",
+        "4": "闘龍大陣を破る",
+        "5": "別れの証"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "danxinHint": "왼쪽 버튼을 길게 눌렀다 놓으면 세 한단이 합쳐집니다. 가운데 버튼으로 진법을 깨고 원을 그려 청룡을 부르세요. 오른쪽 버튼을 누르면 옥간이 빛납니다.",
+      "danxinEffects": {
+        "click": "극경의 신식",
+        "context": "청룡옥간",
+        "charge": "세 한단의 융합",
+        "middle": "진법 격파",
+        "circle": "청룡 수호진",
+        "hover": "단화의 흔적",
+        "combo": "신식 연격",
+        "stroke": "영력의 실",
+        "flick": "비검",
+        "dwell": "천리단의 불꽃",
+        "wheel": "안개 파도",
+        "arrival": "동부 개방",
+        "departure": "혼혈 반환",
+        "scene": "옥간의 공명",
+        "selection": "옥간 봉인",
+        "writing": "단사의 먹빛",
+        "save": "청룡 문양",
+        "reward": "금단 완성"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "안개 속 옥간",
+        "2": "진법을 지키는 모완",
+        "3": "왕림의 결단",
+        "4": "투룡대진 격파",
+        "5": "이별의 선물"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "danxinHint": "Houd de linkermuisknop ingedrukt en laat los om de drie kernen te verenigen. Klik met de middelste knop om de kring te breken, teken een cirkel voor de draak of rechtsklik voor de jade.",
+      "danxinEffects": {
+        "click": "Geestesblik",
+        "context": "Drakenjade",
+        "charge": "Drie kernen",
+        "middle": "Kringbreuk",
+        "circle": "Drakenwacht",
+        "hover": "Vuurspoor",
+        "combo": "Bliksemreeks",
+        "stroke": "Geestdraden",
+        "flick": "Vliegend zwaard",
+        "dwell": "Elixiervuur",
+        "wheel": "Mistgolf",
+        "arrival": "De grot opent",
+        "departure": "Zielenbloed",
+        "scene": "Weerklank",
+        "selection": "Jadeband",
+        "writing": "Vermiljoeninkt",
+        "save": "Drakenzegel",
+        "reward": "Gouden kern"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Jade in de mist",
+        "2": "Muwan houdt de wacht",
+        "3": "De gouden kern",
+        "4": "De drakenkring breekt",
+        "5": "Afscheidsgeschenken"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "danxinHint": "Segure e solte o botão esquerdo para unir os três núcleos. O botão do meio rompe a formação, um círculo invoca o dragão e o botão direito ilumina o jade.",
+      "danxinEffects": {
+        "click": "Sentido divino",
+        "context": "Jade do dragão",
+        "charge": "Três núcleos",
+        "middle": "Romper a formação",
+        "circle": "Dragão protetor",
+        "hover": "Rastro de brasas",
+        "combo": "Raios em cadeia",
+        "stroke": "Fios espirituais",
+        "flick": "Espada voadora",
+        "dwell": "Fogo alquímico",
+        "wheel": "Maré de névoa",
+        "arrival": "A gruta se abre",
+        "departure": "Sangue da alma",
+        "scene": "Ressonância",
+        "selection": "Laço de jade",
+        "writing": "Tinta de cinábrio",
+        "save": "Selo do dragão",
+        "reward": "Núcleo dourado"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Jade na névoa",
+        "2": "A vigília de Muwan",
+        "3": "O núcleo dourado",
+        "4": "A queda da formação",
+        "5": "Presentes de despedida"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "danxinHint": "Зажмите и отпустите левую кнопку, чтобы соединить три ядра. Средняя кнопка разрушает печать, круг призывает дракона, а правая кнопка зажигает нефрит.",
+      "danxinEffects": {
+        "click": "Духовный взор",
+        "context": "Нефрит дракона",
+        "charge": "Три ядра",
+        "middle": "Прорыв печати",
+        "circle": "Страж-дракон",
+        "hover": "Огненный след",
+        "combo": "Цепь молний",
+        "stroke": "Нити духа",
+        "flick": "Летящий меч",
+        "dwell": "Огонь алхимика",
+        "wheel": "Волна тумана",
+        "arrival": "Вход в пещеру",
+        "departure": "Кровь души",
+        "scene": "Резонанс",
+        "selection": "Нефритовые узы",
+        "writing": "Киноварь",
+        "save": "Печать дракона",
+        "reward": "Золотое ядро"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Нефрит в тумане",
+        "2": "Мувань на страже",
+        "3": "Золотое ядро",
+        "4": "Прорыв печати",
+        "5": "Прощальные дары"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "danxinHint": "Üç çekirdeği birleştirmek için sol tuşu basılı tutup bırakın. Orta tuş düzeni bozar, çember çizmek ejderi çağırır, sağ tuş yeşimi aydınlatır.",
+      "danxinEffects": {
+        "click": "İlahi sezgi",
+        "context": "Ejder yeşimi",
+        "charge": "Üç çekirdek",
+        "middle": "Düzeni boz",
+        "circle": "Ejder muhafız",
+        "hover": "Kor izi",
+        "combo": "Şimşek dizisi",
+        "stroke": "Ruh iplikleri",
+        "flick": "Uçan kılıç",
+        "dwell": "İksir ateşi",
+        "wheel": "Sis dalgası",
+        "arrival": "Mağara açılıyor",
+        "departure": "Ruh kanı",
+        "scene": "Yankı",
+        "selection": "Yeşim bağı",
+        "writing": "Kızıl mürekkep",
+        "save": "Ejder mührü",
+        "reward": "Altın çekirdek"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "Sisteki Yeşim",
+        "2": "Muwan nöbette",
+        "3": "Altın çekirdek",
+        "4": "Ejder düzeni yıkılıyor",
+        "5": "Veda armağanları"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "danxinHint": "按住左键汇聚三颗寒丹，松开结丹。中键出剑破阵，移动鼠标画圈唤出青龙，右键点亮玉简。",
+      "danxinEffects": {
+        "click": "左键 · 极境神识",
+        "context": "右键 · 青龙玉简",
+        "charge": "长按 · 三丹归一",
+        "middle": "中键 · 剑破斗龙",
+        "circle": "画圈 · 青龙护阵",
+        "hover": "移动 · 丹火随行",
+        "combo": "连击 · 神识连击",
+        "stroke": "拖动 · 灵丝引阵",
+        "flick": "甩动 · 飞剑疾行",
+        "dwell": "悬停 · 天离丹火",
+        "wheel": "滚轮 · 雾海回潮",
+        "arrival": "进入 · 雾开洞府",
+        "departure": "离开 · 赠简还血",
+        "scene": "封面 · 信物共鸣",
+        "selection": "划选 · 摄灵封简",
+        "writing": "输入 · 丹砂入墨",
+        "save": "保存 · 青龙留印",
+        "reward": "勾选 · 金丹初成"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "雾海赠简",
+        "2": "婉儿守阵",
+        "3": "王林结丹",
+        "4": "剑破斗龙",
+        "5": "临别信物"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "danxinHint": "按住左鍵匯聚三顆寒丹，放開結丹。中鍵出劍破陣，移動滑鼠畫圈喚出青龍，右鍵點亮玉簡。",
+      "danxinEffects": {
+        "click": "左鍵 · 極境神識",
+        "context": "右鍵 · 青龍玉簡",
+        "charge": "長按 · 三丹歸一",
+        "middle": "中鍵 · 劍破鬥龍",
+        "circle": "畫圈 · 青龍護陣",
+        "hover": "移動 · 丹火隨行",
+        "combo": "連擊 · 神識連擊",
+        "stroke": "拖曳 · 靈絲引陣",
+        "flick": "甩動 · 飛劍疾行",
+        "dwell": "懸停 · 天離丹火",
+        "wheel": "滾輪 · 霧海回潮",
+        "arrival": "進入 · 霧開洞府",
+        "departure": "離開 · 贈簡還血",
+        "scene": "封面 · 信物共鳴",
+        "selection": "選取 · 攝靈封簡",
+        "writing": "輸入 · 丹砂入墨",
+        "save": "儲存 · 青龍留印",
+        "reward": "勾選 · 金丹初成"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "xianni-danxin": {
+        "1": "霧海贈簡",
+        "2": "婉兒守陣",
+        "3": "王林結丹",
+        "4": "劍破鬥龍",
+        "5": "臨別信物"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

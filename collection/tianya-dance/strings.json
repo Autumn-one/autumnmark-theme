@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Wiedersehen im Mondlicht",
+        "2": "Laternen",
+        "3": "Tianyas Spur",
+        "4": "Schwerttanz",
+        "5": "Nach dem Tanz"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Moonlit reunion",
+        "2": "Street lanterns",
+        "3": "Tianya’s mark",
+        "4": "The sword dance",
+        "5": "After the dance"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Reencuentro lunar",
+        "2": "Faroles",
+        "3": "La marca de Tianya",
+        "4": "Danza de la espada",
+        "5": "Tras la danza"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Retrouvailles au clair de lune",
+        "2": "Lanternes",
+        "3": "Trace de Tianya",
+        "4": "Danse du sabre",
+        "5": "Après la danse"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Ritrovarsi al chiaro di luna",
+        "2": "Lanterne",
+        "3": "Il segno di Tianya",
+        "4": "Danza della spada",
+        "5": "Dopo la danza"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "月下の再会",
+        "2": "街の灯り",
+        "3": "天琊の剣痕",
+        "4": "月下の剣舞",
+        "5": "舞のあと"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "달빛 아래 재회",
+        "2": "거리의 등불",
+        "3": "천야의 검흔",
+        "4": "달밤의 검무",
+        "5": "춤이 끝나고"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Weerzien bij maanlicht",
+        "2": "Lantaarns",
+        "3": "Tianya’s spoor",
+        "4": "Zwaarddans",
+        "5": "Na de dans"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Reencontro ao luar",
+        "2": "Lanternas",
+        "3": "A marca de Tianya",
+        "4": "Dança da espada",
+        "5": "Depois da dança"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Встреча при луне",
+        "2": "Фонари",
+        "3": "След Тянья",
+        "4": "Танец с мечом",
+        "5": "После танца"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "Ay ışığında buluşma",
+        "2": "Fenerler",
+        "3": "Tianya’nın izi",
+        "4": "Kılıç dansı",
+        "5": "Danstan sonra"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "月下相认",
+        "2": "长街灯影",
+        "3": "天琊留痕",
+        "4": "一舞惊鸿",
+        "5": "曲终人远"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "tianya-dance": {
+        "1": "月下相認",
+        "2": "長街燈影",
+        "3": "天琊留痕",
+        "4": "一舞驚鴻",
+        "5": "曲終人遠"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

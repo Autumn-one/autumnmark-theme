@@ -1,0 +1,44 @@
+{
+  "id": "youji",
+  "name": "幽姬 · 朱雀印",
+  "dark": true,
+  "background": "#130f1d",
+  "keywords": "诛仙 誅仙 幽姨 鬼王宗 朱雀圣使 朱雀聖使 狐岐山 朱羽 You Ji Youji Zhu Xian Jade Dynasty Vermilion Bird",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "youji",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "wing",
+    "primary": "#ff9086",
+    "secondary": "#e5d4ff"
+  },
+  "styles": [
+    "folio",
+    "youji.theme"
+  ],
+  "media": [
+    "assets/themes/youji/feather.webp",
+    "assets/themes/youji/seal.webp",
+    "assets/themes/youji/valley.webp",
+    "assets/themes/youji/wing.webp",
+    "themeCovers/art/youji-2.webp",
+    "themeCovers/art/youji-3.webp",
+    "themeInteraction/youji/mirror.webp",
+    "themeInteraction/youji/plumes.webp",
+    "themeInteraction/youji/seals.webp",
+    "themeInteraction/youji/sunbird.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "midnight",
+    "paper",
+    "wing"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "youjiHint",
+  "gallery": "replay"
+}

@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "riftHint": "Dreimal auf den Fluss klicken, um einen Stein hinüberspringen zu lassen.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "Das geteilte Tal",
+        "2": "Im seichten Wasser",
+        "3": "Steinerne Wächter",
+        "4": "Die ersten Dächer",
+        "5": "Abschied im Herbst"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "riftHint": "Tap the river in the heading three times to skip a stone across.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "A Valley Divided",
+        "2": "The Shallows",
+        "3": "Stone Guardians",
+        "4": "First Rooftops",
+        "5": "Autumn Farewell"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "riftHint": "Pulsa el río tres veces para que la piedra cruce.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "Un valle dividido",
+        "2": "Aguas poco profundas",
+        "3": "Guardianes de piedra",
+        "4": "Los primeros tejados",
+        "5": "Despedida de otoño"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "riftHint": "Cliquez trois fois sur la rivière pour faire ricocher une pierre.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "La vallée divisée",
+        "2": "Le gué",
+        "3": "Gardiens de pierre",
+        "4": "Les premiers toits",
+        "5": "Adieux d’automne"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "riftHint": "Fai clic sul fiume tre volte per far rimbalzare il sasso.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "La valle divisa",
+        "2": "Il guado",
+        "3": "Guardiani di pietra",
+        "4": "I primi tetti",
+        "5": "Addio d’autunno"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "riftHint": "表紙の川を３回クリックして向こう岸に石を飛ばそう。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "二つに分かれた谷",
+        "2": "浅瀬の約束",
+        "3": "石の守り神",
+        "4": "里の始まり",
+        "5": "紅葉の別れ"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "riftHint": "제목의 강을 세 번 눌러 물수제비를 뜨세요.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "갈라진 계곡",
+        "2": "여울의 약속",
+        "3": "돌로 된 수호자",
+        "4": "첫 지붕",
+        "5": "가을의 작별"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "riftHint": "Klik driemaal op de rivier om een steen naar de overkant te laten stuiteren.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "Een verdeelde vallei",
+        "2": "Het ondiepe water",
+        "3": "Stenen wachters",
+        "4": "De eerste daken",
+        "5": "Afscheid in de herfst"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "riftHint": "Clique três vezes no rio para lançar uma pedra até a outra margem.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "Um vale dividido",
+        "2": "Águas rasas",
+        "3": "Guardiões de pedra",
+        "4": "Os primeiros telhados",
+        "5": "Despedida de outono"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "riftHint": "Нажмите на реку три раза, чтобы камень долетел до другого берега.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "Расколотая долина",
+        "2": "Мелководье",
+        "3": "Каменные стражи",
+        "4": "Первые крыши",
+        "5": "Осеннее прощание"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "riftHint": "Taşı karşıya sektirmek için nehre üç kez tıklayın.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "Bölünmüş vadi",
+        "2": "Sığ sular",
+        "3": "Taş muhafızlar",
+        "4": "İlk çatılar",
+        "5": "Sonbahar vedası"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "riftHint": "在标题河面轻点三次，让石子跳到对岸。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "山河两断",
+        "2": "浅滩之约",
+        "3": "千年石像",
+        "4": "木叶初建",
+        "5": "松枫别离"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "riftHint": "在標題河面輕點三次，讓石子跳到對岸。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "valley-rift": {
+        "1": "山河兩斷",
+        "2": "淺灘之約",
+        "3": "千年石像",
+        "4": "木葉初建",
+        "5": "松楓別離"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "dorothy",
+  "name": "桃乐丝 · 西风魔女",
+  "dark": true,
+  "background": "#101228",
+  "keywords": "魔兵传奇 魔兵傳奇 桃樂絲 多洛丝 多洛絲 西風魔女 西风魔帚 次元拉链 雨犬托托 ドロシー メルヘヴン Dorothy West Wind MÄR Heaven MAR Heaven ÄRM Toto",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "westWind",
+    "music": "flight",
+    "ambient": "rain",
+    "effects": "chime",
+    "primary": "#ff96bf",
+    "secondary": "#a9beff"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "dorothy.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/dorothy-bead.svg",
+    "assets/themes/anime/dorothy-broom.webp",
+    "assets/themes/anime/dorothy-gate.webp",
+    "assets/themes/anime/dorothy-ring.webp",
+    "assets/themes/anime/dorothy-side.webp",
+    "assets/themes/anime/dorothy-toto.webp",
+    "assets/themes/anime/dorothy-zip.webp",
+    "assets/themes/anime/dorothy.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/dorothy-1-wide.webp",
+    "themeCovers/art/dorothy-2-wide.webp",
+    "themeCovers/art/dorothy-2.webp",
+    "themeCovers/art/dorothy-3-wide.webp",
+    "themeCovers/art/dorothy-3.webp",
+    "themeCovers/art/dorothy-4-wide.webp",
+    "themeCovers/art/dorothy-4.webp",
+    "themeCovers/art/dorothy-5-wide.webp",
+    "themeCovers/art/dorothy-5.webp",
+    "themeInteraction/dorothy/cast.webp",
+    "themeInteraction/dorothy/guardian.webp",
+    "themeInteraction/dorothy/trails.webp"
+  ],
+  "audio": [
+    "chime",
+    "flight",
+    "paper",
+    "rain"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "dorothyHint",
+  "gallery": "replay"
+}

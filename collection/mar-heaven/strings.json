@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "marHint": "Gedrückt halten und loslassen für einen Lichtstrahl, mit der mittleren Maustaste Blasen erzeugen oder mit dem Mauszeiger einen Kreis ziehen, um acht Zaubersteine zu wecken.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta und Babbo",
+        "2": "Dimensionstor",
+        "3": "Schlafende Zaubersteine",
+        "4": "Der schwarze Springer",
+        "5": "Eiskrone"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "marHint": "Hold and release to fire a beam, middle-click to launch bubbles, or circle the pointer to awaken eight magic stones.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta and Babbo",
+        "2": "Dimensional Gate",
+        "3": "Sleeping Magic Stones",
+        "4": "The Black Knight",
+        "5": "Crown of Ice"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "marHint": "Mantén pulsado y suelta para lanzar un rayo, pulsa el botón central para lanzar burbujas o dibuja un círculo para despertar ocho piedras mágicas.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta y Babbo",
+        "2": "Portal dimensional",
+        "3": "Piedras mágicas dormidas",
+        "4": "El caballo negro",
+        "5": "Corona de hielo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "marHint": "Maintenez le clic puis relâchez pour tirer un rayon. Cliquez avec le bouton central pour lancer des bulles ou tracez un cercle pour éveiller huit pierres magiques.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta et Babbo",
+        "2": "Porte dimensionnelle",
+        "3": "Pierres magiques endormies",
+        "4": "Le cavalier noir",
+        "5": "Couronne de glace"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "marHint": "Tieni premuto e rilascia per sparare un raggio, fai clic con il pulsante centrale per lanciare bolle o traccia un cerchio per risvegliare otto pietre magiche.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta e Babbo",
+        "2": "Portale dimensionale",
+        "3": "Pietre magiche dormienti",
+        "4": "Il cavallo nero",
+        "5": "Corona di ghiaccio"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "marHint": "長押しして離すと光線を放ち、中クリックでシャボン玉を飛ばします。マウスで円を描くと八つの魔石が目覚めます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "ギンタとバッボ",
+        "2": "異世界への扉",
+        "3": "眠る魔石",
+        "4": "黒のナイト",
+        "5": "氷の王冠"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "marHint": "길게 눌렀다 놓으면 광선을, 가운데 버튼을 누르면 비눗방울을 발사합니다. 마우스로 원을 그리면 마석 여덟 개가 깨어납니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "긴타와 밥보",
+        "2": "차원의 문",
+        "3": "잠든 마석",
+        "4": "흑기사",
+        "5": "얼음 왕관"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "marHint": "Houd ingedrukt en laat los voor een lichtstraal, klik met de middelste muisknop voor bellen of teken een cirkel om acht toverstenen te wekken.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta en Babbo",
+        "2": "Dimensiepoort",
+        "3": "Slapende toverstenen",
+        "4": "Het zwarte paard",
+        "5": "IJskroon"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "marHint": "Pressione e solte para disparar um raio, clique com o botão do meio para lançar bolhas ou desenhe um círculo para despertar oito pedras mágicas.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta e Babbo",
+        "2": "Portal dimensional",
+        "3": "Pedras mágicas adormecidas",
+        "4": "O cavalo preto",
+        "5": "Coroa de gelo"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "marHint": "Зажмите и отпустите кнопку мыши, чтобы выпустить луч. Нажмите среднюю кнопку для запуска пузырей или опишите курсором круг, чтобы пробудить восемь магических камней.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Гинта и Баббо",
+        "2": "Врата измерений",
+        "3": "Спящие магические камни",
+        "4": "Чёрный конь",
+        "5": "Ледяная корона"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "marHint": "Işın için basılı tutup bırakın, baloncuklar için orta tuşa tıklayın veya sekiz sihirli taşı uyandırmak için fareyle bir çember çizin.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "Ginta ve Babbo",
+        "2": "Boyut kapısı",
+        "3": "Uyuyan sihirli taşlar",
+        "4": "Siyah at",
+        "5": "Buz tacı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "marHint": "长按后松开释放石翼光炮，中键发射泡泡，移动鼠标画圈可唤醒八颗魔石。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "银太与百宝",
+        "2": "次元之门",
+        "3": "沉睡的魔石",
+        "4": "黑骑落子",
+        "5": "冰雪王冠"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "marHint": "長按後放開釋放石翼光炮，按中鍵發射泡泡，移動滑鼠畫圈可喚醒八顆魔石。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "mar-heaven": {
+        "1": "銀太與百寶",
+        "2": "次元之門",
+        "3": "沉睡的魔石",
+        "4": "黑騎落子",
+        "5": "冰雪王冠"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

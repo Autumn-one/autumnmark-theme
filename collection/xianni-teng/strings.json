@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Blutmond",
+        "2": "Rückkehr nach Zhao",
+        "3": "Giftklinge",
+        "4": "Perle des Himmelstrotzes",
+        "5": "Der alte Baum"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Blood Moon",
+        "2": "Return to Zhao",
+        "3": "Venom Blade",
+        "4": "Heaven Defying Bead",
+        "5": "The Old Tree"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Luna de sangre",
+        "2": "Regreso a Zhao",
+        "3": "Hoja venenosa",
+        "4": "Perla que desafía al cielo",
+        "5": "El viejo árbol"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Lune de sang",
+        "2": "Retour à Zhao",
+        "3": "Lame empoisonnée",
+        "4": "Perle qui défie le ciel",
+        "5": "Le vieil arbre"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Luna di sangue",
+        "2": "Ritorno a Zhao",
+        "3": "Lama avvelenata",
+        "4": "Perla che sfida il cielo",
+        "5": "Il vecchio albero"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "血の月",
+        "2": "趙への帰還",
+        "3": "毒の刃",
+        "4": "天逆の珠",
+        "5": "故郷の古木"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "붉은 달",
+        "2": "조나라로 돌아오다",
+        "3": "독검",
+        "4": "천역주",
+        "5": "고향의 고목"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Bloedmaan",
+        "2": "Terug naar Zhao",
+        "3": "Gifzwaard",
+        "4": "Parel die de hemel tart",
+        "5": "De oude boom"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Lua de sangue",
+        "2": "Retorno a Zhao",
+        "3": "Lâmina envenenada",
+        "4": "Pérola que desafia o céu",
+        "5": "A velha árvore"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Кровавая луна",
+        "2": "Возвращение в Чжао",
+        "3": "Отравленный клинок",
+        "4": "Жемчужина против небес",
+        "5": "Старое дерево"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "Kanlı ay",
+        "2": "Zhao’ya dönüş",
+        "3": "Zehirli kılıç",
+        "4": "Göğe meydan okuyan inci",
+        "5": "Yaşlı ağaç"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "血月临城",
+        "2": "结婴归赵",
+        "3": "毒剑出鞘",
+        "4": "掌中天逆",
+        "5": "故园老树"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "xianni-teng": {
+        "1": "血月臨城",
+        "2": "結嬰歸趙",
+        "3": "毒劍出鞘",
+        "4": "掌中天逆",
+        "5": "故園老樹"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

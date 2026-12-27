@@ -1,0 +1,57 @@
+{
+  "id": "seven-gods",
+  "name": "独战七神",
+  "dark": true,
+  "background": "#101d20",
+  "keywords": "完美世界 七神下界 石昊 荒天帝 黄羽 Perfect World Shi Hao",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "dragonSeal",
+    "music": "theatre",
+    "ambient": "falls",
+    "effects": "bell",
+    "primary": "#ffd989",
+    "secondary": "#ef8244"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "arc-folio",
+    "seven-gods.theme"
+  ],
+  "media": [
+    "assets/themes/seven-gods-mark.svg",
+    "assets/themes/seven-gods-rule.svg",
+    "assets/themes/seven-gods.webp",
+    "themeCovers/art/seven-gods-1-wide.webp",
+    "themeCovers/art/seven-gods-2-wide.webp",
+    "themeCovers/art/seven-gods-2.webp",
+    "themeCovers/art/seven-gods-3-wide.webp",
+    "themeCovers/art/seven-gods-3.webp",
+    "themeCovers/art/seven-gods-4-wide.webp",
+    "themeCovers/art/seven-gods-4.webp",
+    "themeCovers/art/seven-gods-5-wide.webp",
+    "themeCovers/art/seven-gods-5.webp",
+    "themeCovers/art/seven-gods-6-wide.webp",
+    "themeCovers/art/seven-gods-6.webp",
+    "themeCovers/art/seven-gods-7-wide.webp",
+    "themeCovers/art/seven-gods-7.webp",
+    "themeCovers/art/seven-gods-8-wide.webp",
+    "themeCovers/art/seven-gods-8.webp",
+    "themeInteraction/sevenGods/battle.webp"
+  ],
+  "audio": [
+    "altar",
+    "bell",
+    "chime",
+    "falls",
+    "paper",
+    "shatter",
+    "skyfall",
+    "theatre"
+  ],
+  "sidebar": 76,
+  "writing": false,
+  "gallery": "replay"
+}

@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "twinShiHint": "Klicke für Kunpeng-Flügel, rechtsklicke für Doppelpupillen. Halte die Taste gedrückt und lass sie für den Himmelsblitz los. Ein Kreis öffnet zehn Grotten.",
+      "twinShiEffects": {
+        "click": "Kunpeng-Flügel",
+        "context": "Doppelpupillen",
+        "charge": "Himmelsblitz",
+        "middle": "Neun Qilin-Schritte",
+        "circle": "Zehn Grotten",
+        "hover": "Goldfedern",
+        "combo": "Vier Feuerschläge",
+        "stroke": "Hellebarde",
+        "flick": "Schwertsplitter",
+        "dwell": "Himmelsheilung",
+        "wheel": "Wolkenflut",
+        "arrival": "Arena öffnet sich",
+        "departure": "Arena zerbricht",
+        "scene": "Duell",
+        "selection": "Knochenschrift",
+        "writing": "Rune",
+        "save": "Knochen erneuert",
+        "reward": "Flügelschlag"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Aufprall",
+        "2": "Gegenüber",
+        "3": "Doppelpupillen"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "twinShiHint": "Click for Kunpeng wings or right-click for Double Pupils. Hold and release for heavenly judgment, middle-click for nine Qilin steps, or trace a circle to open ten grottoes.",
+      "twinShiEffects": {
+        "click": "Click · Kunpeng wings",
+        "context": "Right click · Double Pupils",
+        "charge": "Hold · Heavenly judgment",
+        "middle": "Middle click · Nine Qilin steps",
+        "circle": "Circle · Ten grottoes",
+        "hover": "Move · Golden feathers",
+        "combo": "Combo · Four Vermilion strikes",
+        "stroke": "Drag · Halberd",
+        "flick": "Flick · Broken blade",
+        "dwell": "Hover · Mend the heavens",
+        "wheel": "Scroll · Cloud tide",
+        "arrival": "Enter · Arena opens",
+        "departure": "Leave · Arena shatters",
+        "scene": "Cover interactions · Duel",
+        "selection": "Select · Bone script",
+        "writing": "Type · Rune",
+        "save": "Save · Supreme Bone reborn",
+        "reward": "Check · Fledgling wings"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Clash",
+        "2": "Face-off",
+        "3": "Double Pupils"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "twinShiHint": "Haz clic para desplegar las alas de Kunpeng o clic derecho para activar las pupilas dobles. Mantén pulsado y suelta para invocar el juicio celestial. Dibuja un círculo para abrir diez grutas.",
+      "twinShiEffects": {
+        "click": "Alas de Kunpeng",
+        "context": "Pupilas dobles",
+        "charge": "Juicio celestial",
+        "middle": "Nueve pasos de Qilin",
+        "circle": "Diez grutas",
+        "hover": "Plumas doradas",
+        "combo": "Cuatro golpes de fuego",
+        "stroke": "Alabarda",
+        "flick": "Espada rota",
+        "dwell": "Restaurar el cielo",
+        "wheel": "Mar de nubes",
+        "arrival": "Apertura de la arena",
+        "departure": "Colapso de la arena",
+        "scene": "Duelo",
+        "selection": "Escritura ósea",
+        "writing": "Runa",
+        "save": "Renace el hueso supremo",
+        "reward": "Aleteo"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Choque",
+        "2": "Cara a cara",
+        "3": "Pupilas dobles"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "twinShiHint": "Cliquez pour déployer les ailes du Kunpeng ou faites un clic droit pour les pupilles doubles. Maintenez puis relâchez pour le jugement céleste. Tracez un cercle pour ouvrir dix grottes.",
+      "twinShiEffects": {
+        "click": "Ailes du Kunpeng",
+        "context": "Pupilles doubles",
+        "charge": "Jugement céleste",
+        "middle": "Neuf pas du Qilin",
+        "circle": "Dix grottes",
+        "hover": "Plumes dorées",
+        "combo": "Quatre coups de feu",
+        "stroke": "Hallebarde",
+        "flick": "Lame brisée",
+        "dwell": "Réparer le ciel",
+        "wheel": "Mer de nuages",
+        "arrival": "Ouverture de l’arène",
+        "departure": "Arène brisée",
+        "scene": "Duel",
+        "selection": "Écriture sur os",
+        "writing": "Rune",
+        "save": "Renaissance de l’os suprême",
+        "reward": "Battement d’ailes"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Choc",
+        "2": "Face-à-face",
+        "3": "Pupilles doubles"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "twinShiHint": "Fai clic per le ali di Kunpeng o clic destro per le doppie pupille. Tieni premuto e rilascia per il giudizio celeste. Traccia un cerchio per aprire dieci grotte.",
+      "twinShiEffects": {
+        "click": "Ali di Kunpeng",
+        "context": "Doppie pupille",
+        "charge": "Giudizio celeste",
+        "middle": "Nove passi di Qilin",
+        "circle": "Dieci grotte",
+        "hover": "Piume dorate",
+        "combo": "Quattro colpi di fuoco",
+        "stroke": "Alabarda",
+        "flick": "Lama spezzata",
+        "dwell": "Riparare il cielo",
+        "wheel": "Mare di nubi",
+        "arrival": "Apertura dell’arena",
+        "departure": "Crollo dell’arena",
+        "scene": "Duello",
+        "selection": "Scrittura su osso",
+        "writing": "Runa",
+        "save": "Rinascita dell’osso supremo",
+        "reward": "Battito d’ali"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Scontro",
+        "2": "Faccia a faccia",
+        "3": "Doppie pupille"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "twinShiHint": "クリックで鯤鵬の翼、右クリックで重瞳が現れます。長押しして離すと上蒼劫光が降り、中クリックで麒麟九踏、円を描くと十洞天が発動します。",
+      "twinShiEffects": {
+        "click": "鯤鵬の翼",
+        "context": "重瞳の束縛",
+        "charge": "上蒼劫光",
+        "middle": "麒麟九踏",
+        "circle": "十洞天",
+        "hover": "金の羽",
+        "combo": "朱雀四撃",
+        "stroke": "戦戟の軌跡",
+        "flick": "砕けた剣",
+        "dwell": "補天術",
+        "wheel": "雲海の渦",
+        "arrival": "戦場の開放",
+        "departure": "闘技場の崩壊",
+        "scene": "宝術の激突",
+        "selection": "骨文の印",
+        "writing": "符文",
+        "save": "至尊骨の再生",
+        "reward": "羽ばたき"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "激突",
+        "2": "対峙",
+        "3": "重瞳"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "twinShiHint": "클릭하면 곤붕이 날개를 펼치고 우클릭하면 중동이 나타납니다. 길게 눌렀다 놓으면 상창겁광이, 휠 클릭으로 기린구답이 발동합니다. 원을 그리면 십동천이 열립니다.",
+      "twinShiEffects": {
+        "click": "곤붕의 날개",
+        "context": "중동의 속박",
+        "charge": "상창겁광",
+        "middle": "기린구답",
+        "circle": "십동천",
+        "hover": "황금 깃털",
+        "combo": "주작사격",
+        "stroke": "전극의 궤적",
+        "flick": "부러진 검",
+        "dwell": "보천술",
+        "wheel": "운해의 소용돌이",
+        "arrival": "전장 개방",
+        "departure": "전장 붕괴",
+        "scene": "보술 대결",
+        "selection": "골문 각인",
+        "writing": "부문",
+        "save": "지존골 재생",
+        "reward": "날갯짓"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "격돌",
+        "2": "대치",
+        "3": "중동"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "twinShiHint": "Klik voor de vleugels van Kunpeng of rechtsklik voor dubbele pupillen. Houd ingedrukt en laat los voor het hemelse oordeel. Teken een cirkel om tien grotten te openen.",
+      "twinShiEffects": {
+        "click": "Kunpeng-vleugels",
+        "context": "Dubbele pupillen",
+        "charge": "Hemels oordeel",
+        "middle": "Negen Qilin-stappen",
+        "circle": "Tien grotten",
+        "hover": "Gouden veren",
+        "combo": "Vier vuurslagen",
+        "stroke": "Hellebaard",
+        "flick": "Gebroken zwaard",
+        "dwell": "De hemel herstellen",
+        "wheel": "Wolkenzee",
+        "arrival": "Arena opent",
+        "departure": "Arena stort in",
+        "scene": "Duel",
+        "selection": "Botschrift",
+        "writing": "Rune",
+        "save": "Wedergeboorte",
+        "reward": "Vleugelslag"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Botsing",
+        "2": "Oog in oog",
+        "3": "Dubbele pupillen"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "twinShiHint": "Clique para abrir as asas de Kunpeng ou use o botão direito para as pupilas duplas. Segure e solte para invocar o julgamento celeste. Desenhe um círculo para abrir dez grutas.",
+      "twinShiEffects": {
+        "click": "Asas de Kunpeng",
+        "context": "Pupilas duplas",
+        "charge": "Julgamento celeste",
+        "middle": "Nove passos de Qilin",
+        "circle": "Dez grutas",
+        "hover": "Penas douradas",
+        "combo": "Quatro golpes de fogo",
+        "stroke": "Alabarda",
+        "flick": "Espada quebrada",
+        "dwell": "Reparar o céu",
+        "wheel": "Mar de nuvens",
+        "arrival": "Abertura da arena",
+        "departure": "Queda da arena",
+        "scene": "Duelo",
+        "selection": "Escrita em osso",
+        "writing": "Runa",
+        "save": "Renascimento do osso supremo",
+        "reward": "Bater de asas"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Choque",
+        "2": "Frente a frente",
+        "3": "Pupilas duplas"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "twinShiHint": "Левая кнопка раскрывает крылья Куньпэна, правая вызывает двойные зрачки. Удерживайте и отпустите для небесного суда. Очертите круг, чтобы открыть десять гротов.",
+      "twinShiEffects": {
+        "click": "Крылья Куньпэна",
+        "context": "Двойные зрачки",
+        "charge": "Небесный суд",
+        "middle": "Девять шагов Цилиня",
+        "circle": "Десять гротов",
+        "hover": "Золотые перья",
+        "combo": "Четыре огненных удара",
+        "stroke": "Алебарда",
+        "flick": "Сломанный меч",
+        "dwell": "Исцеление небес",
+        "wheel": "Море облаков",
+        "arrival": "Открытие арены",
+        "departure": "Обрушение арены",
+        "scene": "Поединок",
+        "selection": "Письмена на кости",
+        "writing": "Руна",
+        "save": "Возрождение кости",
+        "reward": "Взмах крыльев"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Столкновение",
+        "2": "Противостояние",
+        "3": "Двойные зрачки"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "twinShiHint": "Kunpeng kanatları için tıklayın, çift göz bebeği için sağ tıklayın. Göksel yargı için basılı tutup bırakın. On mağarayı açmak için bir daire çizin.",
+      "twinShiEffects": {
+        "click": "Kunpeng kanatları",
+        "context": "Çift göz bebeği",
+        "charge": "Göksel yargı",
+        "middle": "Dokuz Qilin adımı",
+        "circle": "On mağara",
+        "hover": "Altın tüyler",
+        "combo": "Dört ateş darbesi",
+        "stroke": "Teber",
+        "flick": "Kırık kılıç",
+        "dwell": "Göğü onar",
+        "wheel": "Bulut denizi",
+        "arrival": "Arena açılır",
+        "departure": "Arena çöker",
+        "scene": "Düello",
+        "selection": "Kemik yazısı",
+        "writing": "Rün",
+        "save": "Yüce kemiğin dirilişi",
+        "reward": "Kanat çırpışı"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "Çarpışma",
+        "2": "Karşılaşma",
+        "3": "Çift göz bebeği"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "twinShiHint": "左键展开鲲鹏双翼，右键开启重瞳。长按后松开降下上苍劫光，中键触发麒麟九踏，画圈开启十洞天。",
+      "twinShiEffects": {
+        "click": "左键 · 鲲鹏展翼",
+        "context": "右键 · 重瞳禁锢",
+        "charge": "长按 · 上苍劫光",
+        "middle": "中键 · 麒麟九踏",
+        "circle": "画圈 · 十洞天",
+        "hover": "移动 · 金羽流光",
+        "combo": "连击 · 朱雀四击",
+        "stroke": "拖动 · 战戟划空",
+        "flick": "甩动 · 断剑碎锋",
+        "dwell": "悬停 · 补天术",
+        "wheel": "滚轮 · 云海回流",
+        "arrival": "进入 · 战场开启",
+        "departure": "离开 · 战台崩解",
+        "scene": "封面交互 · 双术对决",
+        "selection": "划选 · 骨文缀印",
+        "writing": "输入 · 符文初现",
+        "save": "保存 · 至尊骨重生",
+        "reward": "勾选 · 鹏羽破空"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "交锋",
+        "2": "对峙",
+        "3": "重瞳"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "twinShiHint": "左鍵展開鯤鵬雙翼，右鍵開啟重瞳。長按後放開降下上蒼劫光，中鍵觸發麒麟九踏，畫圈開啟十洞天。",
+      "twinShiEffects": {
+        "click": "左鍵 · 鯤鵬展翼",
+        "context": "右鍵 · 重瞳禁錮",
+        "charge": "長按 · 上蒼劫光",
+        "middle": "中鍵 · 麒麟九踏",
+        "circle": "畫圈 · 十洞天",
+        "hover": "移動 · 金羽流光",
+        "combo": "連擊 · 朱雀四擊",
+        "stroke": "拖曳 · 戰戟劃空",
+        "flick": "甩動 · 斷劍碎鋒",
+        "dwell": "懸停 · 補天術",
+        "wheel": "滾輪 · 雲海回流",
+        "arrival": "進入 · 戰場開啟",
+        "departure": "離開 · 戰臺崩解",
+        "scene": "封面互動 · 雙術對決",
+        "selection": "選取 · 骨文綴印",
+        "writing": "輸入 · 符文初現",
+        "save": "儲存 · 至尊骨重生",
+        "reward": "勾選 · 鵬羽破空"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "twin-shi": {
+        "1": "交鋒",
+        "2": "對峙",
+        "3": "重瞳"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "mar-heaven",
+  "name": "魔兵传奇 · 童话之门",
+  "dark": false,
+  "background": "#fffcf3",
+  "keywords": "魔兵傳奇 魔法世界 魔兵天界 童話之門 虎水银太 銀太 百宝 百寶 巴波 多洛丝 魔石 棋兵 メルヘヴン MÄR Heaven MAR Heaven Märchen Awakens Romance Ginta Babbo ÄRM",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "magicStones",
+    "music": "flight",
+    "ambient": "leaves",
+    "effects": "chime",
+    "primary": "#28508a",
+    "secondary": "#edb143"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "mar-heaven.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/mar-heaven-chapter-1.webp",
+    "assets/themes/anime/mar-heaven-chapter-2.webp",
+    "assets/themes/anime/mar-heaven-chapter-3.webp",
+    "assets/themes/anime/mar-heaven-chapter-4.webp",
+    "assets/themes/anime/mar-heaven-crest.svg",
+    "assets/themes/anime/mar-heaven-shield.svg",
+    "assets/themes/anime/mar-heaven-side.webp",
+    "assets/themes/anime/mar-heaven.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/mar-heaven-1-wide.webp",
+    "themeCovers/art/mar-heaven-2-wide.webp",
+    "themeCovers/art/mar-heaven-2.webp",
+    "themeCovers/art/mar-heaven-3-wide.webp",
+    "themeCovers/art/mar-heaven-3.webp",
+    "themeCovers/art/mar-heaven-4-wide.webp",
+    "themeCovers/art/mar-heaven-4.webp",
+    "themeCovers/art/mar-heaven-5-wide.webp",
+    "themeCovers/art/mar-heaven-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "flight",
+    "leaves",
+    "paper"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "marHint"
+}

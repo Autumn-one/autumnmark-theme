@@ -1,0 +1,509 @@
+{
+  "de": {
+    "experience": {
+      "sixPathsHint": "Klick stößt ab, Rechtsklick zieht an. Gedrückt halten und loslassen, um einen Satelliten zu formen. Mittelklick startet die Rakete. Ein Kreis beschwört, das Mausrad absorbiert Chakra.",
+      "sixPathsEffects": {
+        "click": "Klick · Abstoßung",
+        "context": "Rechtsklick · Anziehung",
+        "charge": "Halten · Chibaku Tensei",
+        "middle": "Mittelklick · Raketenfaust",
+        "circle": "Kreis · Beschwörung",
+        "wheel": "Mausrad · Chakraentzug",
+        "arrival": "Eintritt · Wiederherstellung",
+        "departure": "Austritt · Seelenentzug",
+        "hover": "Bewegen · Regentiger",
+        "dwell": "Verweilen · Geteilte Sicht",
+        "selection": "Auswahl · Gedanken lesen",
+        "flick": "Schnippen · Klingen",
+        "stroke": "Ziehen · Schwarze Stäbe",
+        "type": "Tippen · Tintenwellen",
+        "combo": "Dreifachklick · Große Abstoßung"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Nacht im Regendorf",
+        "2": "Die sechs Pfade von Pain"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "sixPathsHint": "Click to repel and right-click to pull. Hold and release to form a satellite. Middle-click to launch a rocket, draw a circle to summon, or scroll to absorb chakra.",
+      "sixPathsEffects": {
+        "click": "Click · Almighty Push",
+        "context": "Right click · Universal Pull",
+        "charge": "Hold · Planetary Devastation",
+        "middle": "Middle click · Rocket Fist",
+        "circle": "Circle · Summoning",
+        "wheel": "Wheel · Chakra absorption",
+        "arrival": "Enter · Restoration",
+        "departure": "Leave · Soul extraction",
+        "hover": "Move · Rain Tiger",
+        "dwell": "Hover · Shared vision",
+        "selection": "Select · Read memories",
+        "flick": "Flick · Hidden blades",
+        "stroke": "Drag · Black receivers",
+        "type": "Type · Ink ripples",
+        "combo": "Triple click · Great Almighty Push"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Rain Village at night",
+        "2": "Six Paths of Pain"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "sixPathsHint": "Haz clic para repeler y clic derecho para atraer. Mantén pulsado y suelta para formar un satélite. El botón central lanza un cohete, un círculo invoca y la rueda absorbe chakra.",
+      "sixPathsEffects": {
+        "click": "Clic · Repulsión",
+        "context": "Clic derecho · Atracción",
+        "charge": "Mantener · Chibaku Tensei",
+        "middle": "Botón central · Puño cohete",
+        "circle": "Círculo · Invocación",
+        "wheel": "Rueda · Absorber chakra",
+        "arrival": "Entrada · Restauración",
+        "departure": "Salida · Extracción del alma",
+        "hover": "Mover · Tigre de lluvia",
+        "dwell": "Reposo · Visión compartida",
+        "selection": "Selección · Leer recuerdos",
+        "flick": "Gesto rápido · Cuchillas",
+        "stroke": "Arrastrar · Barras negras",
+        "type": "Escribir · Ondas de tinta",
+        "combo": "Triple clic · Gran repulsión"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Noche en la Aldea de la Lluvia",
+        "2": "Los seis caminos de Pain"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "sixPathsHint": "Cliquez pour repousser, faites un clic droit pour attirer. Maintenez puis relâchez pour former un satellite. Le clic central lance une fusée, un cercle invoque et la molette absorbe le chakra.",
+      "sixPathsEffects": {
+        "click": "Clic · Répulsion",
+        "context": "Clic droit · Attraction",
+        "charge": "Maintien · Chibaku Tensei",
+        "middle": "Clic central · Poing fusée",
+        "circle": "Cercle · Invocation",
+        "wheel": "Molette · Absorption",
+        "arrival": "Entrée · Restauration",
+        "departure": "Sortie · Extraction de l’âme",
+        "hover": "Déplacement · Tigre de pluie",
+        "dwell": "Survol · Vision partagée",
+        "selection": "Sélection · Souvenirs",
+        "flick": "Geste vif · Lames",
+        "stroke": "Glisser · Tiges noires",
+        "type": "Saisie · Ondes d’encre",
+        "combo": "Triple clic · Grande répulsion"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Nuit au village de la Pluie",
+        "2": "Les six corps de Pain"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "sixPathsHint": "Fai clic per respingere e clic destro per attirare. Tieni premuto e rilascia per formare un satellite. Il pulsante centrale lancia un razzo, un cerchio evoca e la rotella assorbe il chakra.",
+      "sixPathsEffects": {
+        "click": "Clic · Repulsione",
+        "context": "Clic destro · Attrazione",
+        "charge": "Pressione · Chibaku Tensei",
+        "middle": "Tasto centrale · Pugno razzo",
+        "circle": "Cerchio · Evocazione",
+        "wheel": "Rotella · Assorbimento",
+        "arrival": "Ingresso · Ripristino",
+        "departure": "Uscita · Estrazione dell’anima",
+        "hover": "Movimento · Tigre di pioggia",
+        "dwell": "Sosta · Vista condivisa",
+        "selection": "Selezione · Ricordi",
+        "flick": "Scatto · Lame",
+        "stroke": "Trascina · Aste nere",
+        "type": "Scrittura · Onde d’inchiostro",
+        "combo": "Triplo clic · Grande repulsione"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Notte al Villaggio della Pioggia",
+        "2": "Le sei vie di Pain"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "sixPathsHint": "左クリックで神羅天征、右クリックで万象天引。長押しして離すと地爆天星。中クリックで怪腕ノ火矢、円を描くと口寄せ、スクロールでチャクラを吸収します。",
+      "sixPathsEffects": {
+        "click": "左クリック · 神羅天征",
+        "context": "右クリック · 万象天引",
+        "charge": "長押し · 地爆天星",
+        "middle": "中クリック · 怪腕ノ火矢",
+        "circle": "円 · 口寄せの術",
+        "wheel": "ホイール · 封術吸印",
+        "arrival": "入場 · 閻王の修復",
+        "departure": "退場 · 心層潜",
+        "hover": "移動 · 雨虎自在の術",
+        "dwell": "静止 · 視野共有",
+        "selection": "選択 · 記憶を読む",
+        "flick": "フリック · 仕込み刃",
+        "stroke": "ドラッグ · 黒い棒",
+        "type": "入力 · 墨の波紋",
+        "combo": "3回クリック · 超神羅天征"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "雨隠れの夜",
+        "2": "ペイン六道"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "sixPathsHint": "클릭하면 밀어내고 우클릭하면 끌어당깁니다. 길게 눌렀다 놓으면 지폭천성이 발동합니다. 가운데 클릭으로 로켓을 발사하고 원을 그려 소환하거나 휠로 차크라를 흡수하세요.",
+      "sixPathsEffects": {
+        "click": "클릭 · 신라천정",
+        "context": "우클릭 · 만상천인",
+        "charge": "길게 누르기 · 지폭천성",
+        "middle": "가운데 클릭 · 로켓 주먹",
+        "circle": "원 그리기 · 소환술",
+        "wheel": "휠 · 봉술흡인",
+        "arrival": "입장 · 염라대왕의 복구",
+        "departure": "퇴장 · 영혼 추출",
+        "hover": "이동 · 우호자재술",
+        "dwell": "정지 · 시야 공유",
+        "selection": "선택 · 기억 읽기",
+        "flick": "휘두르기 · 칼날",
+        "stroke": "드래그 · 검은 막대",
+        "type": "입력 · 먹물 파문",
+        "combo": "세 번 클릭 · 초신라천정"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "비 마을의 밤",
+        "2": "페인 육도"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "sixPathsHint": "Klik om af te stoten en rechtsklik om aan te trekken. Houd vast en laat los om een satelliet te vormen. De middelste knop vuurt een raket af. Teken een cirkel om op te roepen of scrol om chakra te absorberen.",
+      "sixPathsEffects": {
+        "click": "Klik · Afstoting",
+        "context": "Rechtsklik · Aantrekking",
+        "charge": "Vasthouden · Chibaku Tensei",
+        "middle": "Middenklik · Raketvuist",
+        "circle": "Cirkel · Oproeping",
+        "wheel": "Wiel · Chakra opnemen",
+        "arrival": "Binnenkomst · Herstel",
+        "departure": "Vertrek · Ziel onttrekken",
+        "hover": "Bewegen · Regentijger",
+        "dwell": "Stilhouden · Gedeeld zicht",
+        "selection": "Selectie · Herinneringen",
+        "flick": "Veeg · Messen",
+        "stroke": "Slepen · Zwarte staven",
+        "type": "Typen · Inktgolven",
+        "combo": "Driemaal klikken · Grote afstoting"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Nacht in het Regendorp",
+        "2": "De zes paden van Pain"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "sixPathsHint": "Clique para repelir e use o botão direito para atrair. Segure e solte para formar um satélite. O botão do meio lança um foguete, um círculo invoca e a roda absorve chakra.",
+      "sixPathsEffects": {
+        "click": "Clique · Repulsão",
+        "context": "Botão direito · Atração",
+        "charge": "Segurar · Chibaku Tensei",
+        "middle": "Botão do meio · Punho foguete",
+        "circle": "Círculo · Invocação",
+        "wheel": "Roda · Absorver chakra",
+        "arrival": "Entrada · Restauração",
+        "departure": "Saída · Extração da alma",
+        "hover": "Mover · Tigre da chuva",
+        "dwell": "Repouso · Visão compartilhada",
+        "selection": "Seleção · Ler memórias",
+        "flick": "Gesto rápido · Lâminas",
+        "stroke": "Arrastar · Hastes negras",
+        "type": "Digitar · Ondas de tinta",
+        "combo": "Clique triplo · Grande repulsão"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Noite na Vila da Chuva",
+        "2": "Seis Caminhos de Pain"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "sixPathsHint": "Щелчок отталкивает, а правый щелчок притягивает. Удерживайте и отпустите кнопку, чтобы создать спутник. Средняя кнопка запускает ракету, круг вызывает зверя, колесо поглощает чакру.",
+      "sixPathsEffects": {
+        "click": "Щелчок · Отталкивание",
+        "context": "Правая кнопка · Притяжение",
+        "charge": "Удержание · Тибаку Тэнсэй",
+        "middle": "Средняя кнопка · Ракета",
+        "circle": "Круг · Призыв",
+        "wheel": "Колесо · Поглощение чакры",
+        "arrival": "Вход · Восстановление",
+        "departure": "Выход · Извлечение души",
+        "hover": "Движение · Тигр дождя",
+        "dwell": "Пауза · Общее зрение",
+        "selection": "Выделение · Чтение памяти",
+        "flick": "Рывок · Клинки",
+        "stroke": "Перетаскивание · Стержни",
+        "type": "Ввод · Чернильные круги",
+        "combo": "Тройной щелчок · Ударная волна"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Ночь в Деревне Дождя",
+        "2": "Шесть путей Пейна"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "sixPathsHint": "İtmek için tıklayın, çekmek için sağ tıklayın. Uydu oluşturmak için basılı tutup bırakın. Orta tuş roket fırlatır, daire çağrı yapar ve tekerlek çakrayı emer.",
+      "sixPathsEffects": {
+        "click": "Tık · İtme",
+        "context": "Sağ tık · Çekme",
+        "charge": "Basılı tut · Chibaku Tensei",
+        "middle": "Orta tık · Roket yumruk",
+        "circle": "Daire · Çağırma",
+        "wheel": "Tekerlek · Çakra emme",
+        "arrival": "Giriş · Onarım",
+        "departure": "Çıkış · Ruh çekme",
+        "hover": "Hareket · Yağmur kaplanı",
+        "dwell": "Bekleme · Ortak görüş",
+        "selection": "Seçim · Anıları okuma",
+        "flick": "Savurma · Bıçaklar",
+        "stroke": "Sürükleme · Siyah çubuklar",
+        "type": "Yazma · Mürekkep dalgaları",
+        "combo": "Üç tık · Büyük itme"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "Yağmur Köyü’nde gece",
+        "2": "Pain’in Altı Yolu"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "sixPathsHint": "左键释放神罗天征，右键发动万象天引。按住左键蓄力，松开凝聚地爆天星。中键发射怪腕火箭，画圈通灵，滚轮吸收查克拉。切换文档时，灵魂抽离，阎王修复。",
+      "sixPathsEffects": {
+        "click": "左键 · 神罗天征",
+        "context": "右键 · 万象天引",
+        "charge": "蓄力 · 地爆天星",
+        "middle": "中键 · 怪腕火箭",
+        "circle": "画圈 · 通灵之术",
+        "wheel": "滚轮 · 封术吸印",
+        "arrival": "进入 · 阎王修复",
+        "departure": "离开 · 心层潜",
+        "hover": "移动 · 雨虎自在术",
+        "dwell": "悬停 · 视野共享",
+        "selection": "选字 · 记忆读取",
+        "flick": "甩动 · 机关刀刃",
+        "stroke": "拖划 · 黑棒贯穿",
+        "type": "输入 · 雨墨涟漪",
+        "combo": "三击 · 超·神罗天征"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "雨隐之夜",
+        "2": "佩恩六道"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "sixPathsHint": "左鍵釋放神羅天征，右鍵發動萬象天引。按住左鍵蓄力，放開凝聚地爆天星。中鍵發射怪腕火箭，畫圓通靈，滾輪吸收查克拉。切換文件時，靈魂抽離，閻王修復。",
+      "sixPathsEffects": {
+        "click": "左鍵 · 神羅天征",
+        "context": "右鍵 · 萬象天引",
+        "charge": "蓄力 · 地爆天星",
+        "middle": "中鍵 · 怪腕火箭",
+        "circle": "畫圓 · 通靈之術",
+        "wheel": "滾輪 · 封術吸印",
+        "arrival": "進入 · 閻王修復",
+        "departure": "離開 · 心層潛",
+        "hover": "移動 · 雨虎自在術",
+        "dwell": "停留 · 視野共享",
+        "selection": "選字 · 記憶讀取",
+        "flick": "揮動 · 機關刀刃",
+        "stroke": "拖曳 · 黑棒貫穿",
+        "type": "輸入 · 雨墨漣漪",
+        "combo": "三擊 · 超·神羅天征"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "six-paths": {
+        "1": "雨隱之夜",
+        "2": "培因六道"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

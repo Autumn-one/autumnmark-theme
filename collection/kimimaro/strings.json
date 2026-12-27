@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Tanz der Weide",
+        "2": "Tanz der Kamelie",
+        "3": "Tanz der Lärche",
+        "4": "Tanz der Waldrebe",
+        "5": "Tanz des jungen Farns"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Dance of the Willow",
+        "2": "Dance of the Camellia",
+        "3": "Dance of the Larch",
+        "4": "Dance of the Clematis",
+        "5": "Dance of the Seedling Fern"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Danza del sauce",
+        "2": "Danza de la camelia",
+        "3": "Danza del alerce",
+        "4": "Danza de la clemátide",
+        "5": "Danza del helecho joven"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Danse du saule",
+        "2": "Danse du camélia",
+        "3": "Danse du mélèze",
+        "4": "Danse de la clématite",
+        "5": "Danse de la jeune fougère"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Danza del salice",
+        "2": "Danza della camelia",
+        "3": "Danza del larice",
+        "4": "Danza della clematide",
+        "5": "Danza della giovane felce"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "柳の舞",
+        "2": "椿の舞",
+        "3": "唐松の舞",
+        "4": "鉄線花の舞",
+        "5": "早蕨の舞"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "버드나무의 춤",
+        "2": "동백의 춤",
+        "3": "낙엽송의 춤",
+        "4": "으아리의 춤",
+        "5": "고사리의 춤"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Dans van de wilg",
+        "2": "Dans van de camelia",
+        "3": "Dans van de lariks",
+        "4": "Dans van de clematis",
+        "5": "Dans van de jonge varen"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Dança do salgueiro",
+        "2": "Dança da camélia",
+        "3": "Dança do larício",
+        "4": "Dança da clematite",
+        "5": "Dança da jovem samambaia"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Танец ивы",
+        "2": "Танец камелии",
+        "3": "Танец лиственницы",
+        "4": "Танец клематиса",
+        "5": "Танец молодого папоротника"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "Söğüt dansı",
+        "2": "Kamelya dansı",
+        "3": "Melez ağacı dansı",
+        "4": "Akasma dansı",
+        "5": "Genç eğrelti otu dansı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "柳之舞",
+        "2": "椿之舞",
+        "3": "唐松之舞",
+        "4": "铁线花之舞",
+        "5": "早蕨之舞"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "kimimaro": {
+        "1": "柳之舞",
+        "2": "椿之舞",
+        "3": "唐松之舞",
+        "4": "鐵線花之舞",
+        "5": "早蕨之舞"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

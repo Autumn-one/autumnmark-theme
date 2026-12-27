@@ -1,0 +1,33 @@
+{
+  "id": "akatsuki-night",
+  "name": "晓夜鸦影",
+  "dark": true,
+  "background": "#15151e",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "ravenFlight",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "wing",
+    "primary": "#c54e59",
+    "secondary": "#675476"
+  },
+  "styles": [
+    "folio",
+    "shinobi",
+    "akatsuki-night.theme"
+  ],
+  "media": [
+    "assets/themes/akatsuki-night.svg"
+  ],
+  "audio": [
+    "chime",
+    "midnight",
+    "paper",
+    "rain",
+    "wing"
+  ],
+  "sidebar": 45,
+  "writing": false
+}

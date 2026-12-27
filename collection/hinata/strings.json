@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "hinataHint": "Klicke rechts in einer H1-Überschrift auf das Bild, um die beiden Löwen zu rufen.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Ein Blick zurück",
+        "2": "Byakugan",
+        "3": "An seiner Seite",
+        "4": "Zwillingslöwenfäuste",
+        "5": "Nicht loslassen"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "hinataHint": "Click the illustration on the right of any H1 to summon the twin lions.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "hinata": {
+        "1": "A Glance Back",
+        "2": "Byakugan",
+        "3": "In His Defense",
+        "4": "Twin Lion Fists",
+        "5": "Holding On"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "hinataHint": "Haz clic en la ilustración a la derecha de cualquier título de nivel 1 para invocar a los dos leones.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Una mirada atrás",
+        "2": "Byakugan",
+        "3": "En su defensa",
+        "4": "Puños de leones gemelos",
+        "5": "Sin soltarlo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "hinataHint": "Cliquez sur l’illustration à droite d’un titre de niveau 1 pour invoquer les deux lions.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Un regard en arrière",
+        "2": "Byakugan",
+        "3": "Pour le protéger",
+        "4": "Poings des lions jumeaux",
+        "5": "Ne pas lâcher"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "hinataHint": "Fai clic sull’illustrazione a destra di un titolo di livello 1 per evocare i due leoni.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Uno sguardo indietro",
+        "2": "Byakugan",
+        "3": "In sua difesa",
+        "4": "Pugni dei leoni gemelli",
+        "5": "Senza mollare"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "hinataHint": "レベル1の見出しの右側にあるイラストをクリックすると、双獅が現れます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "hinata": {
+        "1": "振り向いて告白",
+        "2": "白眼のまなざし",
+        "3": "身を挺して",
+        "4": "柔歩双獅拳",
+        "5": "離さない手"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "hinataHint": "1단계 제목 오른쪽의 삽화를 클릭하면 두 사자가 나타납니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "hinata": {
+        "1": "돌아보며 고백",
+        "2": "백안의 눈빛",
+        "3": "몸을 던져 지키다",
+        "4": "유보쌍사권",
+        "5": "놓지 않는 손"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "hinataHint": "Klik op de illustratie rechts van een H1-kop om de twee leeuwen op te roepen.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Een blik terug",
+        "2": "Byakugan",
+        "3": "Om hem te beschermen",
+        "4": "Tweelingleeuwenvuisten",
+        "5": "Niet loslaten"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "hinataHint": "Clique na ilustração à direita de um título de nível 1 para invocar os dois leões.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Um olhar para trás",
+        "2": "Byakugan",
+        "3": "Em sua defesa",
+        "4": "Punhos dos leões gêmeos",
+        "5": "Sem soltar"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "hinataHint": "Нажмите на иллюстрацию справа в заголовке первого уровня, чтобы призвать двух львов.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Взгляд назад",
+        "2": "Бьякуган",
+        "3": "На его защите",
+        "4": "Кулаки львов-близнецов",
+        "5": "Не отпуская"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "hinataHint": "İki aslanı çağırmak için herhangi bir H1 başlığının sağındaki resme tıklayın.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "hinata": {
+        "1": "Son bir bakış",
+        "2": "Byakugan",
+        "3": "Onu korumak için",
+        "4": "İkiz aslan yumrukları",
+        "5": "Bırakmadan"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "hinataHint": "点击任意一级标题右侧的插画，唤起「双狮守护」。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "hinata": {
+        "1": "回眸告白",
+        "2": "白眼凝望",
+        "3": "挺身相护",
+        "4": "双狮拳",
+        "5": "不肯松手"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "hinataHint": "點擊任一一級標題右側的插畫，喚出「雙獅守護」。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "hinata": {
+        "1": "回眸告白",
+        "2": "白眼凝望",
+        "3": "挺身相護",
+        "4": "雙獅拳",
+        "5": "不肯鬆手"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

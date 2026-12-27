@@ -1,0 +1,39 @@
+{
+  "id": "itachi",
+  "name": "月下鸦影",
+  "dark": true,
+  "background": "#0d0c10",
+  "keywords": "火影忍者 宇智波鼬 月下鴉影 写轮眼 寫輪眼 万花筒 月读 月讀 天照 十拳剑 鸦分身 Naruto Itachi Uchiha Sharingan Tsukuyomi Amaterasu",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "crowMoon",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "wing",
+    "primary": "#ff3944",
+    "secondary": "#f8c2b9"
+  },
+  "styles": [
+    "folio",
+    "itachi.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/itachi/fan.svg",
+    "assets/themes/itachi/iris.svg",
+    "assets/themes/itachi/letter.webp",
+    "assets/themes/itachi/night.webp",
+    "assets/themes/itachi/portrait.webp",
+    "assets/themes/itachi/quill.svg"
+  ],
+  "audio": [
+    "chime",
+    "midnight",
+    "paper",
+    "rain",
+    "wing"
+  ],
+  "sidebar": 76,
+  "writing": true
+}

@@ -1,0 +1,48 @@
+{
+  "id": "xianni-teng",
+  "name": "藤家人头堡",
+  "dark": true,
+  "background": "#171416",
+  "keywords": "仙逆 Xian Ni Renegade Immortal",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "bloodMoon",
+    "music": "rift",
+    "ambient": "rain",
+    "effects": "bell",
+    "primary": "#ff897b",
+    "secondary": "#ce9c70"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni",
+    "xianni-teng.theme"
+  ],
+  "media": [
+    "assets/themes/xianni-mashanzheng.ttf",
+    "assets/themes/xianni-teng-end.svg",
+    "assets/themes/xianni-teng-mark.svg",
+    "assets/themes/xianni-teng-side.webp",
+    "assets/themes/xianni-teng.webp",
+    "themeCovers/art/xianni-teng-1-wide.webp",
+    "themeCovers/art/xianni-teng-2-wide.webp",
+    "themeCovers/art/xianni-teng-2.webp",
+    "themeCovers/art/xianni-teng-3-wide.webp",
+    "themeCovers/art/xianni-teng-3.webp",
+    "themeCovers/art/xianni-teng-4-wide.webp",
+    "themeCovers/art/xianni-teng-4.webp",
+    "themeCovers/art/xianni-teng-5-wide.webp",
+    "themeCovers/art/xianni-teng-5.webp"
+  ],
+  "audio": [
+    "bell",
+    "chime",
+    "paper",
+    "rain",
+    "rift"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

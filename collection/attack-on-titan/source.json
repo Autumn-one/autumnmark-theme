@@ -1,0 +1,51 @@
+{
+  "id": "attack-on-titan",
+  "name": "自由之翼",
+  "dark": false,
+  "background": "#f8f5e8",
+  "keywords": "进击的巨人 進撃の巨人 進擊的巨人 调查兵团 調查兵團 Attack on Titan Wings of Freedom AOT",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "attack-on-titan",
+    "music": "flight",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#28614e",
+    "secondary": "#c69a56"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "attack-on-titan.theme"
+  ],
+  "media": [
+    "assets/themes/anime/attack-on-titan-end.svg",
+    "assets/themes/anime/attack-on-titan-mark.svg",
+    "assets/themes/anime/attack-on-titan-quote.svg",
+    "assets/themes/anime/attack-on-titan-side.webp",
+    "assets/themes/anime/attack-on-titan.webp",
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/attack-on-titan-1-wide.webp",
+    "themeCovers/art/attack-on-titan-2-wide.webp",
+    "themeCovers/art/attack-on-titan-2.webp",
+    "themeCovers/art/attack-on-titan-3-wide.webp",
+    "themeCovers/art/attack-on-titan-3.webp",
+    "themeCovers/art/attack-on-titan-4-wide.webp",
+    "themeCovers/art/attack-on-titan-4.webp",
+    "themeCovers/art/attack-on-titan-5-wide.webp",
+    "themeCovers/art/attack-on-titan-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "flight",
+    "paper",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "animeHint"
+}

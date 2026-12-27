@@ -1,0 +1,54 @@
+{
+  "id": "code-geass",
+  "name": "零之镇魂曲",
+  "dark": true,
+  "background": "#15111e",
+  "keywords": "反叛的鲁路修 叛逆的鲁鲁修 魯路修 魯魯修 零之鎮魂曲 反逆のルルーシュ コードギアス 黑色骑士团 朱雀 C.C. Code Geass Lelouch of the Rebellion Zero Requiem",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "requiem",
+    "music": "theatre",
+    "ambient": "rain",
+    "effects": "bell",
+    "primary": "#f6536c",
+    "secondary": "#e5bf83"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "code-geass.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/code-geass-chapter-1.webp",
+    "assets/themes/anime/code-geass-chapter-2.webp",
+    "assets/themes/anime/code-geass-chapter-3.webp",
+    "assets/themes/anime/code-geass-chapter-4.webp",
+    "assets/themes/anime/code-geass-side.webp",
+    "assets/themes/anime/code-geass.webp",
+    "assets/themes/anime/geass-frame.svg",
+    "assets/themes/anime/geass-sigil.svg",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/code-geass-1-wide.webp",
+    "themeCovers/art/code-geass-2-wide.webp",
+    "themeCovers/art/code-geass-2.webp",
+    "themeCovers/art/code-geass-3-wide.webp",
+    "themeCovers/art/code-geass-3.webp",
+    "themeCovers/art/code-geass-4-wide.webp",
+    "themeCovers/art/code-geass-4.webp",
+    "themeCovers/art/code-geass-5-wide.webp",
+    "themeCovers/art/code-geass-5.webp"
+  ],
+  "audio": [
+    "bell",
+    "chime",
+    "paper",
+    "rain",
+    "theatre"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "geassHint"
+}

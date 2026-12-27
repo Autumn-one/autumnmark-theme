@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Unendliche Leere",
+        "2": "Schwarzer Blitz",
+        "3": "Chimären-Schattengarten",
+        "4": "Resonanz",
+        "5": "Schrein des Unheils"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Unlimited Void",
+        "2": "Black Flash",
+        "3": "Chimera Shadow Garden",
+        "4": "Resonance",
+        "5": "Malevolent Shrine"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Vacío infinito",
+        "2": "Destello negro",
+        "3": "Jardín de sombras quiméricas",
+        "4": "Resonancia",
+        "5": "Santuario malévolo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Vide infini",
+        "2": "Éclair noir",
+        "3": "Jardin des ombres chimériques",
+        "4": "Résonance",
+        "5": "Sanctuaire maléfique"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Vuoto infinito",
+        "2": "Lampo nero",
+        "3": "Giardino delle ombre chimeriche",
+        "4": "Risonanza",
+        "5": "Santuario malevolo"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "無量空処",
+        "2": "黒閃",
+        "3": "嵌合暗翳庭",
+        "4": "共鳴り",
+        "5": "伏魔御廚子"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "무량공처",
+        "2": "흑섬",
+        "3": "감합암예정",
+        "4": "공명",
+        "5": "복마어주자"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Oneindige leegte",
+        "2": "Zwarte flits",
+        "3": "Schaduwtuin van chimera’s",
+        "4": "Resonantie",
+        "5": "Kwaadaardig heiligdom"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Vazio infinito",
+        "2": "Lampejo negro",
+        "3": "Jardim das sombras quiméricas",
+        "4": "Ressonância",
+        "5": "Santuário malévolo"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Бесконечная пустота",
+        "2": "Чёрная молния",
+        "3": "Сад теней химер",
+        "4": "Резонанс",
+        "5": "Зловещее святилище"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "Sonsuz boşluk",
+        "2": "Kara şimşek",
+        "3": "Kimera gölge bahçesi",
+        "4": "Rezonans",
+        "5": "Kötücül tapınak"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "无量空处",
+        "2": "黑闪",
+        "3": "嵌合暗翳庭",
+        "4": "共鸣",
+        "5": "伏魔御厨子"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "jujutsu": {
+        "1": "無量空處",
+        "2": "黑閃",
+        "3": "嵌合暗翳庭",
+        "4": "共鳴",
+        "5": "伏魔御廚子"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

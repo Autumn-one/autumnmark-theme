@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "reunionHint": "Beide Ufer anklicken, um die Lichter zu vereinen.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Am anderen Ufer",
+        "2": "Statuen im Mondlicht",
+        "3": "Abend in Konoha",
+        "4": "Das Stirnband",
+        "5": "Kurama und Susanoo"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "reunionHint": "Click both banks in the heading to bring the lights together.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Across the River",
+        "2": "Moonlit Statues",
+        "3": "Konoha at Dusk",
+        "4": "The Headband",
+        "5": "Kurama and Susanoo"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "reunionHint": "Pulsa ambas orillas para juntar las luces.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Al otro lado del río",
+        "2": "Estatuas bajo la luna",
+        "3": "Konoha al anochecer",
+        "4": "La cinta frontal",
+        "5": "Kurama y Susanoo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "reunionHint": "Cliquez sur les deux rives pour réunir les lumières.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Sur l’autre rive",
+        "2": "Statues au clair de lune",
+        "3": "Crépuscule à Konoha",
+        "4": "Le bandeau",
+        "5": "Kurama et Susanoo"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "reunionHint": "Fai clic sulle due rive per unire le luci.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Sull’altra riva",
+        "2": "Statue al chiaro di luna",
+        "3": "Konoha al tramonto",
+        "4": "Il coprifronte",
+        "5": "Kurama e Susanoo"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "reunionHint": "表紙の両岸を順にクリックして光を重ねよう。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "川を隔てて",
+        "2": "月下の石像",
+        "3": "夕暮れの木ノ葉",
+        "4": "額当て",
+        "5": "九喇嘛と須佐能乎"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "reunionHint": "양쪽 강둑을 눌러 빛을 모으세요.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "강 건너편",
+        "2": "달빛 아래 석상",
+        "3": "나뭇잎 마을의 황혼",
+        "4": "이마 보호대",
+        "5": "쿠라마와 스사노오"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "reunionHint": "Klik op beide oevers om het licht samen te brengen.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Aan de overkant",
+        "2": "Beelden in het maanlicht",
+        "3": "Schemering in Konoha",
+        "4": "De hoofdband",
+        "5": "Kurama en Susanoo"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "reunionHint": "Clique nas duas margens para juntar as luzes.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Do outro lado do rio",
+        "2": "Estátuas ao luar",
+        "3": "Anoitecer em Konoha",
+        "4": "A bandana",
+        "5": "Kurama e Susanoo"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "reunionHint": "Нажмите на оба берега, чтобы соединить огни.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "На другом берегу",
+        "2": "Статуи в лунном свете",
+        "3": "Сумерки в Конохе",
+        "4": "Налобная повязка",
+        "5": "Курама и Сусаноо"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "reunionHint": "Işıkları birleştirmek için iki kıyıya da tıklayın.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "Nehrin öte yakası",
+        "2": "Ay ışığında heykeller",
+        "3": "Konoha’da alacakaranlık",
+        "4": "Alın bandı",
+        "5": "Kurama ve Susanoo"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "reunionHint": "依次点击标题中的两岸，让光在河心相遇。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "双岸对峙",
+        "2": "月照石像",
+        "3": "木叶晚霞",
+        "4": "护额归还",
+        "5": "九尾与须佐"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "reunionHint": "依次點擊標題中的兩岸，讓光在河心相遇。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "valley-reunion": {
+        "1": "兩岸對峙",
+        "2": "月照石像",
+        "3": "木葉晚霞",
+        "4": "護額歸還",
+        "5": "九尾與須佐"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

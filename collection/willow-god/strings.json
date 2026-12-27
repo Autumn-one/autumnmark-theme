@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "willowHint": "Halten und loslassen für den Blätterstoß. Ein Kreis ruft die Weide, die mittlere Maustaste zeigt drei Welten.",
+      "willowEffects": {
+        "click": "Wasserringe",
+        "context": "Weidenvorhang",
+        "charge": "Blätterstoß",
+        "middle": "Drei Welten",
+        "circle": "Weltenbaum",
+        "hover": "Seidenspur",
+        "combo": "Blattklingen",
+        "stroke": "Weidenpinsel",
+        "flick": "Fliegendes Blatt",
+        "dwell": "Mond im Tau",
+        "wheel": "Wirbelwind",
+        "arrival": "Erwachen",
+        "departure": "Letztes Blatt",
+        "scene": "Welt in der Hand",
+        "selection": "Goldadern",
+        "writing": "Neue Knospe",
+        "save": "Jadesiegel",
+        "reward": "Lebendes Buch"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Welten in einem Blatt",
+        "2": "Die Weide erwacht",
+        "3": "Das letzte Blatt"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "willowHint": "Hold and release to unleash the leaves. Trace a circle to summon the willow, middle-click for three worlds or hover over a cover to reveal a hidden realm.",
+      "willowEffects": {
+        "click": "Click · Still water",
+        "context": "Right click · Willow veil",
+        "charge": "Hold · Leaf burst",
+        "middle": "Middle click · Three worlds",
+        "circle": "Circle · World tree",
+        "hover": "Move · Silk trail",
+        "combo": "Combo · Leaf blades",
+        "stroke": "Drag · Willow brush",
+        "flick": "Flick · Flying leaf",
+        "dwell": "Hover · Moon in dew",
+        "wheel": "Scroll · Whirlwind",
+        "arrival": "Enter · Renewal",
+        "departure": "Leave · Last leaf",
+        "scene": "Cover · A world in hand",
+        "selection": "Select · Gold veins",
+        "writing": "Type · New bud",
+        "save": "Save · Jade seal",
+        "reward": "Check · Living book"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Worlds in a Leaf",
+        "2": "The Willow Awakens",
+        "3": "One Last Leaf"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "willowHint": "Mantén pulsado y suelta para lanzar hojas. Dibuja un círculo para invocar al sauce o pulsa el botón central para ver tres mundos.",
+      "willowEffects": {
+        "click": "Ondas de agua",
+        "context": "Velo de sauce",
+        "charge": "Ráfaga de hojas",
+        "middle": "Tres mundos",
+        "circle": "Árbol del mundo",
+        "hover": "Hilo de seda",
+        "combo": "Hojas afiladas",
+        "stroke": "Pincel de sauce",
+        "flick": "Hoja al vuelo",
+        "dwell": "Luna en el rocío",
+        "wheel": "Remolino",
+        "arrival": "Renacer",
+        "departure": "Última hoja",
+        "scene": "Mundo en la palma",
+        "selection": "Vetas de oro",
+        "writing": "Brote nuevo",
+        "save": "Sello de jade",
+        "reward": "Libro vivo"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Mundos en una hoja",
+        "2": "El sauce despierta",
+        "3": "La última hoja"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "willowHint": "Maintenez puis relâchez pour projeter les feuilles. Tracez un cercle pour invoquer le saule ou cliquez avec le bouton du milieu pour voir trois mondes.",
+      "willowEffects": {
+        "click": "Rides sur l’eau",
+        "context": "Voile de saule",
+        "charge": "Rafale de feuilles",
+        "middle": "Trois mondes",
+        "circle": "Arbre du monde",
+        "hover": "Fil de soie",
+        "combo": "Lames de feuilles",
+        "stroke": "Pinceau de saule",
+        "flick": "Feuille au vent",
+        "dwell": "Lune dans la rosée",
+        "wheel": "Tourbillon",
+        "arrival": "Renaissance",
+        "departure": "Dernière feuille",
+        "scene": "Monde en main",
+        "selection": "Veines d’or",
+        "writing": "Bourgeon",
+        "save": "Sceau de jade",
+        "reward": "Livre vivant"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Mondes dans une feuille",
+        "2": "Le réveil du saule",
+        "3": "La dernière feuille"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "willowHint": "Tieni premuto e rilascia per scatenare le foglie. Traccia un cerchio per evocare il salice o usa il pulsante centrale per vedere tre mondi.",
+      "willowEffects": {
+        "click": "Cerchi sull’acqua",
+        "context": "Velo di salice",
+        "charge": "Raffica di foglie",
+        "middle": "Tre mondi",
+        "circle": "Albero del mondo",
+        "hover": "Filo di seta",
+        "combo": "Lame di foglie",
+        "stroke": "Pennello di salice",
+        "flick": "Foglia al vento",
+        "dwell": "Luna nella rugiada",
+        "wheel": "Turbine",
+        "arrival": "Rinascita",
+        "departure": "Ultima foglia",
+        "scene": "Mondo in mano",
+        "selection": "Venature d’oro",
+        "writing": "Germoglio",
+        "save": "Sigillo di giada",
+        "reward": "Libro vivente"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Mondi in una foglia",
+        "2": "Il salice si risveglia",
+        "3": "L’ultima foglia"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "willowHint": "長押しして離すと柳の葉が飛び散ります。円を描くと神柳が現れ、中クリックで三界が輝きます。",
+      "willowEffects": {
+        "click": "一葉の波紋",
+        "context": "柳の帳",
+        "charge": "万柳の一閃",
+        "middle": "露の三界",
+        "circle": "三千世界",
+        "hover": "金糸の軌跡",
+        "combo": "柳刃の連撃",
+        "stroke": "柳の筆",
+        "flick": "飛葉",
+        "dwell": "露に映る月",
+        "wheel": "柳の旋風",
+        "arrival": "枯木の芽吹き",
+        "departure": "最後の一葉",
+        "scene": "掌中の世界",
+        "selection": "金の葉脈",
+        "writing": "新芽",
+        "save": "翡翠の印",
+        "reward": "本の中の世界"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "一葉に三千世界",
+        "2": "柳の目覚め",
+        "3": "最後の一葉"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "willowHint": "길게 누른 뒤 놓으면 버들잎이 퍼집니다. 원을 그리면 신목이 나타나고 가운데 버튼을 누르면 세 세계가 빛납니다.",
+      "willowEffects": {
+        "click": "물결",
+        "context": "버들 장막",
+        "charge": "버들잎 폭발",
+        "middle": "세 세계",
+        "circle": "세계수",
+        "hover": "비단 자취",
+        "combo": "버들잎 연격",
+        "stroke": "버들 붓",
+        "flick": "날아가는 잎",
+        "dwell": "이슬 속 달",
+        "wheel": "회오리바람",
+        "arrival": "새봄",
+        "departure": "마지막 잎",
+        "scene": "손안의 세계",
+        "selection": "금빛 잎맥",
+        "writing": "새싹",
+        "save": "옥 인장",
+        "reward": "책 속 세계"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "잎 속의 삼천 세계",
+        "2": "버드나무의 봄",
+        "3": "마지막 잎"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "willowHint": "Houd ingedrukt en laat los voor een bladexplosie. Teken een cirkel voor de wilg of klik met de middelste muisknop voor drie werelden.",
+      "willowEffects": {
+        "click": "Waterkringen",
+        "context": "Wilgengordijn",
+        "charge": "Bladexplosie",
+        "middle": "Drie werelden",
+        "circle": "Wereldboom",
+        "hover": "Zijden spoor",
+        "combo": "Bladmessen",
+        "stroke": "Wilgenpenseel",
+        "flick": "Vliegend blad",
+        "dwell": "Maan in de dauw",
+        "wheel": "Wervelwind",
+        "arrival": "Herleving",
+        "departure": "Laatste blad",
+        "scene": "Wereld in de hand",
+        "selection": "Gouden nerven",
+        "writing": "Nieuwe knop",
+        "save": "Jadezegel",
+        "reward": "Levend boek"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Werelden in een blad",
+        "2": "De wilg ontwaakt",
+        "3": "Het laatste blad"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "willowHint": "Mantenha pressionado e solte para lançar as folhas. Desenhe um círculo para invocar o salgueiro ou clique com o botão do meio para ver três mundos.",
+      "willowEffects": {
+        "click": "Ondas na água",
+        "context": "Véu de salgueiro",
+        "charge": "Rajada de folhas",
+        "middle": "Três mundos",
+        "circle": "Árvore do mundo",
+        "hover": "Fio de seda",
+        "combo": "Lâminas de folhas",
+        "stroke": "Pincel de salgueiro",
+        "flick": "Folha ao vento",
+        "dwell": "Lua no orvalho",
+        "wheel": "Redemoinho",
+        "arrival": "Renascimento",
+        "departure": "Última folha",
+        "scene": "Mundo na mão",
+        "selection": "Veios de ouro",
+        "writing": "Broto novo",
+        "save": "Selo de jade",
+        "reward": "Livro vivo"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Mundos em uma folha",
+        "2": "O despertar do salgueiro",
+        "3": "A última folha"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "willowHint": "Удерживайте кнопку и отпустите, чтобы выпустить листья. Начертите круг, чтобы призвать иву, или нажмите среднюю кнопку мыши, чтобы увидеть три мира.",
+      "willowEffects": {
+        "click": "Круги на воде",
+        "context": "Ивовый полог",
+        "charge": "Всплеск листьев",
+        "middle": "Три мира",
+        "circle": "Древо миров",
+        "hover": "Шёлковый след",
+        "combo": "Клинки из листьев",
+        "stroke": "Ивовая кисть",
+        "flick": "Летящий лист",
+        "dwell": "Луна в росе",
+        "wheel": "Вихрь",
+        "arrival": "Пробуждение",
+        "departure": "Последний лист",
+        "scene": "Мир на ладони",
+        "selection": "Золотые жилки",
+        "writing": "Росток",
+        "save": "Нефритовая печать",
+        "reward": "Живая книга"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Миры в листе",
+        "2": "Пробуждение ивы",
+        "3": "Последний лист"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "willowHint": "Yaprakları savurmak için basılı tutup bırakın. Söğüdü çağırmak için daire çizin veya üç dünya için orta tuşa tıklayın.",
+      "willowEffects": {
+        "click": "Su halkaları",
+        "context": "Söğüt perdesi",
+        "charge": "Yaprak patlaması",
+        "middle": "Üç dünya",
+        "circle": "Dünya ağacı",
+        "hover": "İpek izi",
+        "combo": "Yaprak bıçakları",
+        "stroke": "Söğüt fırçası",
+        "flick": "Uçan yaprak",
+        "dwell": "Çiydeki ay",
+        "wheel": "Kasırga",
+        "arrival": "Uyanış",
+        "departure": "Son yaprak",
+        "scene": "Avuçtaki dünya",
+        "selection": "Altın damarlar",
+        "writing": "Filiz",
+        "save": "Yeşim mühür",
+        "reward": "Canlı kitap"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "Bir yaprakta dünyalar",
+        "2": "Söğüt uyanıyor",
+        "3": "Son yaprak"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "willowHint": "按住左键凝聚祖种，松开让万柳破空。移动鼠标画圈唤出神柳，中键点亮三界，停在封面上可见掌上乾坤。",
+      "willowEffects": {
+        "click": "左键 · 一叶点水",
+        "context": "右键 · 垂柳护幕",
+        "charge": "长按 · 万柳破空",
+        "middle": "中键 · 露藏三界",
+        "circle": "画圈 · 三千世界",
+        "hover": "移动 · 游丝引叶",
+        "combo": "连击 · 柳刃连斩",
+        "stroke": "拖动 · 折柳为笔",
+        "flick": "甩动 · 飞叶穿云",
+        "dwell": "悬停 · 露中见月",
+        "wheel": "滚轮 · 柳絮回风",
+        "arrival": "进入 · 枯木逢春",
+        "departure": "离开 · 万界归叶",
+        "scene": "封面 · 掌上乾坤",
+        "selection": "划选 · 金脉缀行",
+        "writing": "输入 · 落字生芽",
+        "save": "保存 · 柳印落定",
+        "reward": "勾选 · 书中开界"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "一叶三千界",
+        "2": "枯木逢春",
+        "3": "万界归叶"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "willowHint": "按住左鍵凝聚祖種，放開讓萬柳破空。移動滑鼠畫圈喚出神柳，中鍵點亮三界，停在封面上可見掌上乾坤。",
+      "willowEffects": {
+        "click": "左鍵 · 一葉點水",
+        "context": "右鍵 · 垂柳護幕",
+        "charge": "長按 · 萬柳破空",
+        "middle": "中鍵 · 露藏三界",
+        "circle": "畫圈 · 三千世界",
+        "hover": "移動 · 遊絲引葉",
+        "combo": "連擊 · 柳刃連斬",
+        "stroke": "拖曳 · 折柳為筆",
+        "flick": "甩動 · 飛葉穿雲",
+        "dwell": "懸停 · 露中見月",
+        "wheel": "滾輪 · 柳絮迴風",
+        "arrival": "進入 · 枯木逢春",
+        "departure": "離開 · 萬界歸葉",
+        "scene": "封面 · 掌上乾坤",
+        "selection": "選取 · 金脈綴行",
+        "writing": "輸入 · 落字生芽",
+        "save": "儲存 · 柳印落定",
+        "reward": "勾選 · 書中開界"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "willow-god": {
+        "1": "一葉三千界",
+        "2": "枯木逢春",
+        "3": "萬界歸葉"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

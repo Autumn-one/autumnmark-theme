@@ -1,0 +1,587 @@
+{
+  "de": {
+    "experience": {
+      "dorothyHint": "Gedrückt halten und loslassen für einen Wirbelsturm, Mittelklick für den Besen und einen Kreis für Totos Gewitter.",
+      "dorothyEffects": {
+        "click": "Saphirblitz",
+        "context": "Dimensionsreißverschluss",
+        "charge": "Wirbelsturm",
+        "middle": "Flugbesen",
+        "circle": "Totos Gewitter",
+        "hover": "Lichtzöpfe",
+        "combo": "Ringfächer",
+        "stroke": "Goldkette",
+        "flick": "Silberklinge",
+        "dwell": "Mondmütze",
+        "wheel": "Luftströme",
+        "arrival": "Mondtor",
+        "departure": "Rückkehr zum Ring",
+        "scene": "Sternenwind",
+        "selection": "Perlenlinie",
+        "writing": "Rosa Feder",
+        "save": "Flügelsiegel",
+        "reward": "Unterschrift"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Hexe des Westwinds",
+        "2": "Über den Wolken",
+        "3": "Dimensionskammer",
+        "4": "Regenhund Toto",
+        "5": "Heimweg im Mondlicht"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "dorothyHint": "Hold and release to stir a cyclone. Middle-click to send the broom flying, draw a circle for Toto’s storm crest, or right-click to open the dimensional zipper.",
+      "dorothyEffects": {
+        "click": "Click · Sapphire flash",
+        "context": "Right-click · Dimension zipper",
+        "charge": "Hold · West wind cyclone",
+        "middle": "Middle-click · Flying broom",
+        "circle": "Circle · Toto’s storm",
+        "hover": "Move · Braided light",
+        "combo": "Combo · Ring fan",
+        "stroke": "Drag · Golden chain",
+        "flick": "Flick · Silver blade",
+        "dwell": "Rest · Crescent cap",
+        "wheel": "Scroll · Twin currents",
+        "arrival": "Enter · Moon gate",
+        "departure": "Leave · Ring recall",
+        "scene": "Cover · Starlit wind",
+        "selection": "Select · Beaded line",
+        "writing": "Type · Pink quill",
+        "save": "Save · Winged seal",
+        "reward": "Complete · Signature"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Witch of the West Wind",
+        "2": "Above the Clouds",
+        "3": "Dimensional Vault",
+        "4": "Toto the Rain Dog",
+        "5": "Moonlit Return"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "dorothyHint": "Mantén pulsado y suelta para crear un ciclón. Usa el botón central para la escoba o dibuja un círculo para la tormenta de Toto.",
+      "dorothyEffects": {
+        "click": "Destello de zafiro",
+        "context": "Cremallera dimensional",
+        "charge": "Ciclón",
+        "middle": "Escoba voladora",
+        "circle": "Tormenta de Toto",
+        "hover": "Trenzas de luz",
+        "combo": "Abanico de anillos",
+        "stroke": "Cadena de oro",
+        "flick": "Hoja de plata",
+        "dwell": "Gorro lunar",
+        "wheel": "Dos corrientes",
+        "arrival": "Puerta lunar",
+        "departure": "Regreso al anillo",
+        "scene": "Viento estelar",
+        "selection": "Línea de perlas",
+        "writing": "Pluma rosa",
+        "save": "Sello alado",
+        "reward": "Firma"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Bruja del viento del oeste",
+        "2": "Sobre las nubes",
+        "3": "Cámara dimensional",
+        "4": "Toto, perro de lluvia",
+        "5": "Regreso a la luz de la luna"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "dorothyHint": "Maintenez puis relâchez pour créer un cyclone. Cliquez avec la molette pour le balai ou tracez un cercle pour l’orage de Toto.",
+      "dorothyEffects": {
+        "click": "Éclat de saphir",
+        "context": "Fermeture dimensionnelle",
+        "charge": "Cyclone",
+        "middle": "Balai volant",
+        "circle": "Orage de Toto",
+        "hover": "Tresses de lumière",
+        "combo": "Éventail de bagues",
+        "stroke": "Chaîne en or",
+        "flick": "Lame d’argent",
+        "dwell": "Bonnet lunaire",
+        "wheel": "Courants jumeaux",
+        "arrival": "Porte lunaire",
+        "departure": "Retour à la bague",
+        "scene": "Vent stellaire",
+        "selection": "Ligne perlée",
+        "writing": "Plume rose",
+        "save": "Sceau ailé",
+        "reward": "Signature"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Sorcière du vent d’ouest",
+        "2": "Au-dessus des nuages",
+        "3": "Chambre dimensionnelle",
+        "4": "Toto, chien de pluie",
+        "5": "Retour au clair de lune"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "dorothyHint": "Tieni premuto e rilascia per un ciclone. Fai clic col tasto centrale per la scopa o disegna un cerchio per il temporale di Toto.",
+      "dorothyEffects": {
+        "click": "Lampo di zaffiro",
+        "context": "Cerniera dimensionale",
+        "charge": "Ciclone",
+        "middle": "Scopa volante",
+        "circle": "Temporale di Toto",
+        "hover": "Trecce di luce",
+        "combo": "Ventaglio di anelli",
+        "stroke": "Catena d’oro",
+        "flick": "Lama d’argento",
+        "dwell": "Cappello lunare",
+        "wheel": "Correnti gemelle",
+        "arrival": "Porta lunare",
+        "departure": "Ritorno all’anello",
+        "scene": "Vento stellare",
+        "selection": "Filo di perle",
+        "writing": "Piuma rosa",
+        "save": "Sigillo alato",
+        "reward": "Firma"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Strega del vento dell’ovest",
+        "2": "Sopra le nuvole",
+        "3": "Camera dimensionale",
+        "4": "Toto, cane della pioggia",
+        "5": "Ritorno al chiaro di luna"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "dorothyHint": "長押しして離すと竜巻、中央クリックで空飛ぶほうき、円を描くとトトの雷雨の紋章が現れます。",
+      "dorothyEffects": {
+        "click": "蒼玉の閃光",
+        "context": "異次元ファスナー",
+        "charge": "西風の竜巻",
+        "middle": "空飛ぶほうき",
+        "circle": "トトの雷雨",
+        "hover": "光の三つ編み",
+        "combo": "指輪の扇",
+        "stroke": "金の鎖",
+        "flick": "銀の刃",
+        "dwell": "三日月の帽子",
+        "wheel": "二筋の風",
+        "arrival": "月の門",
+        "departure": "指輪への帰還",
+        "scene": "星の風",
+        "selection": "宝玉の下線",
+        "writing": "桃色の羽根ペン",
+        "save": "翼の封印",
+        "reward": "署名"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "西風の魔女",
+        "2": "雲海を越えて",
+        "3": "異次元の宝庫",
+        "4": "レインドッグ・トト",
+        "5": "月夜の帰り道"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "dorothyHint": "길게 눌렀다 놓으면 회오리바람이 붑니다. 가운데 버튼을 누르면 빗자루가 날아가고 원을 그리면 토토의 폭풍 문장이 나타납니다.",
+      "dorothyEffects": {
+        "click": "사파이어 섬광",
+        "context": "차원 지퍼",
+        "charge": "서풍 회오리",
+        "middle": "날아가는 빗자루",
+        "circle": "토토의 폭풍",
+        "hover": "빛의 땋은 머리",
+        "combo": "반지 부채",
+        "stroke": "황금 사슬",
+        "flick": "은빛 칼날",
+        "dwell": "초승달 모자",
+        "wheel": "쌍둥이 바람",
+        "arrival": "달의 문",
+        "departure": "반지로 귀환",
+        "scene": "별바람",
+        "selection": "구슬 밑줄",
+        "writing": "분홍 깃펜",
+        "save": "날개 봉인",
+        "reward": "서명"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "서풍의 마녀",
+        "2": "구름 위로",
+        "3": "차원의 보물창고",
+        "4": "비의 개 토토",
+        "5": "달빛 귀갓길"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "dorothyHint": "Houd ingedrukt en laat los voor een wervelwind. Gebruik de middelste muisknop voor de bezem of teken een cirkel voor Toto’s storm.",
+      "dorothyEffects": {
+        "click": "Saffierflits",
+        "context": "Dimensierits",
+        "charge": "Wervelwind",
+        "middle": "Vliegende bezem",
+        "circle": "Toto’s storm",
+        "hover": "Lichtvlechten",
+        "combo": "Ringwaaier",
+        "stroke": "Gouden ketting",
+        "flick": "Zilveren lemmet",
+        "dwell": "Maanmuts",
+        "wheel": "Luchtstromen",
+        "arrival": "Maanpoort",
+        "departure": "Terug naar de ring",
+        "scene": "Sterrenwind",
+        "selection": "Kralenlijn",
+        "writing": "Roze veer",
+        "save": "Gevleugeld zegel",
+        "reward": "Handtekening"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Heks van de westenwind",
+        "2": "Boven de wolken",
+        "3": "Dimensiekamer",
+        "4": "Regenhond Toto",
+        "5": "Terug bij maanlicht"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "dorothyHint": "Mantenha pressionado e solte para criar um ciclone. Clique com o botão do meio para a vassoura ou desenhe um círculo para a tempestade de Toto.",
+      "dorothyEffects": {
+        "click": "Brilho de safira",
+        "context": "Zíper dimensional",
+        "charge": "Ciclone",
+        "middle": "Vassoura voadora",
+        "circle": "Tempestade de Toto",
+        "hover": "Tranças de luz",
+        "combo": "Leque de anéis",
+        "stroke": "Corrente de ouro",
+        "flick": "Lâmina de prata",
+        "dwell": "Gorro lunar",
+        "wheel": "Correntes gêmeas",
+        "arrival": "Porta da lua",
+        "departure": "Volta ao anel",
+        "scene": "Vento estelar",
+        "selection": "Linha de pérolas",
+        "writing": "Pena rosa",
+        "save": "Selo alado",
+        "reward": "Assinatura"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Bruxa do vento oeste",
+        "2": "Sobre as nuvens",
+        "3": "Cofre dimensional",
+        "4": "Toto, cão da chuva",
+        "5": "Regresso ao luar"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "dorothyHint": "Зажмите и отпустите кнопку для вихря. Средняя кнопка вызывает метлу, а круг — грозу Тото.",
+      "dorothyEffects": {
+        "click": "Вспышка сапфира",
+        "context": "Молния измерений",
+        "charge": "Вихрь",
+        "middle": "Летящая метла",
+        "circle": "Гроза Тото",
+        "hover": "Косы света",
+        "combo": "Веер колец",
+        "stroke": "Золотая цепь",
+        "flick": "Серебряный клинок",
+        "dwell": "Лунный колпак",
+        "wheel": "Потоки ветра",
+        "arrival": "Лунные врата",
+        "departure": "Возврат к кольцу",
+        "scene": "Звёздный ветер",
+        "selection": "Линия бусин",
+        "writing": "Розовое перо",
+        "save": "Крылатая печать",
+        "reward": "Подпись"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Ведьма западного ветра",
+        "2": "Над облаками",
+        "3": "Тайник измерений",
+        "4": "Пёс дождя Тото",
+        "5": "Домой при луне"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "dorothyHint": "Hortum için basılı tutup bırakın. Süpürge için orta tuşa tıklayın, Toto’nun fırtınası için daire çizin.",
+      "dorothyEffects": {
+        "click": "Safir parıltısı",
+        "context": "Boyut fermuarı",
+        "charge": "Hortum",
+        "middle": "Uçan süpürge",
+        "circle": "Toto’nun fırtınası",
+        "hover": "Işık örgüleri",
+        "combo": "Yüzük yelpazesi",
+        "stroke": "Altın zincir",
+        "flick": "Gümüş bıçak",
+        "dwell": "Hilal şapkası",
+        "wheel": "İkiz akımlar",
+        "arrival": "Ay kapısı",
+        "departure": "Yüzüğe dönüş",
+        "scene": "Yıldız rüzgârı",
+        "selection": "Boncuklu çizgi",
+        "writing": "Pembe tüy",
+        "save": "Kanatlı mühür",
+        "reward": "İmza"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "Batı rüzgârının cadısı",
+        "2": "Bulutların üstünde",
+        "3": "Boyut hazinesi",
+        "4": "Yağmur köpeği Toto",
+        "5": "Ay ışığında dönüş"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "dorothyHint": "长按松开卷起西风，中键让魔帚破空，画圈点亮托托的雷雨徽记。右键可拉开次元拉链。",
+      "dorothyEffects": {
+        "click": "单击 · 蓝珠初鸣",
+        "context": "右键 · 次元拉链",
+        "charge": "蓄力 · 西风暴走",
+        "middle": "中键 · 魔帚破空",
+        "circle": "画圈 · 雨犬托托",
+        "hover": "移动 · 双辫流光",
+        "combo": "连击 · 魔具齐放",
+        "stroke": "拖画 · 串珠金链",
+        "flick": "甩动 · 银戒飞刃",
+        "dwell": "悬停 · 月牙小憩",
+        "wheel": "滚轮 · 逆卷西风",
+        "arrival": "进入 · 月城开门",
+        "departure": "离开 · 归入指环",
+        "scene": "封面 · 戒指星风",
+        "selection": "选字 · 双珠划线",
+        "writing": "输入 · 羽笔落款",
+        "save": "保存 · 蓝翼封印",
+        "reward": "完成 · 羽笔签名"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "西风魔女",
+        "2": "越过云海",
+        "3": "次元藏室",
+        "4": "雨犬托托",
+        "5": "月下归途"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "dorothyHint": "長按放開捲起西風，中鍵讓魔帚破空，畫圈點亮托托的雷雨徽記。右鍵可拉開次元拉鍊。",
+      "dorothyEffects": {
+        "click": "點擊 · 藍珠初鳴",
+        "context": "右鍵 · 次元拉鍊",
+        "charge": "蓄力 · 西風暴走",
+        "middle": "中鍵 · 魔帚破空",
+        "circle": "畫圈 · 雨犬托托",
+        "hover": "移動 · 雙辮流光",
+        "combo": "連擊 · 魔具齊放",
+        "stroke": "拖曳 · 串珠金鍊",
+        "flick": "甩動 · 銀戒飛刃",
+        "dwell": "停留 · 月牙小憩",
+        "wheel": "滾輪 · 逆捲西風",
+        "arrival": "進入 · 月城開門",
+        "departure": "離開 · 歸入指環",
+        "scene": "封面 · 戒指星風",
+        "selection": "選字 · 雙珠劃線",
+        "writing": "輸入 · 羽筆落款",
+        "save": "儲存 · 藍翼封印",
+        "reward": "完成 · 羽筆簽名"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "dorothy": {
+        "1": "西風魔女",
+        "2": "越過雲海",
+        "3": "次元藏室",
+        "4": "雨犬托托",
+        "5": "月下歸途"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

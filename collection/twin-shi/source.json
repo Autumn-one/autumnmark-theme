@@ -1,0 +1,47 @@
+{
+  "id": "twin-shi",
+  "name": "双石大战",
+  "dark": true,
+  "background": "#111822",
+  "keywords": "完美世界 雙石大戰 石昊 石毅 虚神界 虛神界 天空战场 鲲鹏 鯤鵬 重瞳 至尊骨 Perfect World Shi Hao Shi Yi Twin Shi",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "twinShi",
+    "music": "rift",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#ffba45",
+    "secondary": "#69f6ff"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "twin-shi.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "assets/themes/anime/twin-shi-bone.svg",
+    "assets/themes/anime/twin-shi-eye.svg",
+    "assets/themes/anime/twin-shi-side.webp",
+    "assets/themes/anime/twin-shi.webp",
+    "themeCovers/art/twin-shi-1-wide.webp",
+    "themeCovers/art/twin-shi-2-wide.webp",
+    "themeCovers/art/twin-shi-2.webp",
+    "themeCovers/art/twin-shi-3-wide.webp",
+    "themeCovers/art/twin-shi-3.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rift",
+    "space",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "twinShiHint",
+  "gallery": "replay"
+}

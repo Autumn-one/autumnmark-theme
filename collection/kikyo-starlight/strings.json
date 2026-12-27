@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Abschied unter Sternen",
+        "2": "Licht im Wald",
+        "3": "Heiliger Pfeil",
+        "4": "Dem Licht nach",
+        "5": "Glockenblumen"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Starlit farewell",
+        "2": "Forest lights",
+        "3": "Sacred arrow",
+        "4": "Following the light",
+        "5": "Bellflowers"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Adiós bajo las estrellas",
+        "2": "Luces del bosque",
+        "3": "Flecha sagrada",
+        "4": "Tras la luz",
+        "5": "Campánulas"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Adieu sous les étoiles",
+        "2": "Lueurs du bois",
+        "3": "Flèche sacrée",
+        "4": "Suivre la lumière",
+        "5": "Campanules"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Addio sotto le stelle",
+        "2": "Luci nel bosco",
+        "3": "Freccia sacra",
+        "4": "Seguendo la luce",
+        "5": "Campanule"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "星空の別れ",
+        "2": "森の光",
+        "3": "破魔の矢",
+        "4": "光を追って",
+        "5": "桔梗の花"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "별빛 아래 이별",
+        "2": "숲속의 빛",
+        "3": "파마의 화살",
+        "4": "빛을 따라서",
+        "5": "도라지꽃"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Afscheid onder sterren",
+        "2": "Licht in het bos",
+        "3": "Heilige pijl",
+        "4": "Het licht achterna",
+        "5": "Klokjesbloemen"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Adeus sob as estrelas",
+        "2": "Luzes na mata",
+        "3": "Flecha sagrada",
+        "4": "Seguindo a luz",
+        "5": "Campânulas"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Прощание под звёздами",
+        "2": "Огни в лесу",
+        "3": "Священная стрела",
+        "4": "Вслед за светом",
+        "5": "Колокольчики"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "Yıldızlar altında veda",
+        "2": "Ormandaki ışık",
+        "3": "Kutsal ok",
+        "4": "Işığın peşinde",
+        "5": "Çan çiçekleri"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "星下告别",
+        "2": "林间微光",
+        "3": "破魔之矢",
+        "4": "循光而来",
+        "5": "花开如故"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "kikyo-starlight": {
+        "1": "星下告別",
+        "2": "林間微光",
+        "3": "破魔之矢",
+        "4": "循光而來",
+        "5": "花開如故"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

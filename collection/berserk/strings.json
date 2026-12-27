@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "berserkHint": "Ein Klick schwingt das Schwert, ein Rechtsklick löst den Stoß des Falken aus. Halte gedrückt und lass los, um die Armkanone abzufeuern. Zeichne einen Kreis für die Sonnenfinsternis.",
+      "berserkEffects": {
+        "click": "Drachentöter",
+        "context": "Stoß des weißen Falken",
+        "charge": "Armkanone",
+        "middle": "Judeaus Messer",
+        "circle": "Sonnenfinsternis",
+        "hover": "Glut",
+        "combo": "Cascas Konter",
+        "stroke": "Eisenkette",
+        "flick": "Repetierarmbrust",
+        "dwell": "Brennendes Mal",
+        "wheel": "Falkenfedern",
+        "arrival": "Durch die Nacht",
+        "departure": "Dunkelheit",
+        "scene": "Opfer",
+        "selection": "Dornen",
+        "writing": "Funkenflug",
+        "save": "Opfermal",
+        "reward": "Falkenbanner"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "berserk": {
+        "1": "Der schwarze Ritter",
+        "2": "Schlachtfeld der Finsternis",
+        "3": "Freudenfeuer der Träume"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "berserkHint": "Click to swing the Dragonslayer or right-click for the White Hawk’s thrust. Hold and release to fire the arm cannon. Middle-click to throw knives or trace a circle for the Eclipse.",
+      "berserkEffects": {
+        "click": "Click · Dragonslayer",
+        "context": "Right click · White Hawk thrust",
+        "charge": "Hold · Arm cannon",
+        "middle": "Middle click · Judeau’s knives",
+        "circle": "Circle · Eclipse",
+        "hover": "Move · Embers",
+        "combo": "Combo · Casca’s counter",
+        "stroke": "Drag · Iron chain",
+        "flick": "Flick · Repeating crossbow",
+        "dwell": "Hover · Burning brand",
+        "wheel": "Scroll · Hawk feathers",
+        "arrival": "Enter · Breaking night",
+        "departure": "Leave · Darkness falls",
+        "scene": "Cover interactions · Sacrifice",
+        "selection": "Select · Thorns",
+        "writing": "Type · Forge sparks",
+        "save": "Save · Brand of Sacrifice",
+        "reward": "Check · Hawk banner"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "berserk": {
+        "1": "Black Swordsman",
+        "2": "Battlefield of the Eclipse",
+        "3": "Bonfire of Dreams"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "berserkHint": "Haz clic para blandir la espada o usa el botón derecho para atacar con la estocada del halcón. Mantén pulsado y suelta para disparar el cañón. Traza un círculo para invocar el eclipse.",
+      "berserkEffects": {
+        "click": "Matadragones",
+        "context": "Estocada del halcón",
+        "charge": "Cañón del brazo",
+        "middle": "Cuchillos de Judeau",
+        "circle": "Eclipse",
+        "hover": "Brasas",
+        "combo": "Contraataque de Casca",
+        "stroke": "Cadena de hierro",
+        "flick": "Ballesta de repetición",
+        "dwell": "Marca ardiente",
+        "wheel": "Plumas de halcón",
+        "arrival": "Vuelo nocturno",
+        "departure": "Oscuridad",
+        "scene": "Sacrificio",
+        "selection": "Espinas",
+        "writing": "Chispas de la fragua",
+        "save": "Marca del sacrificio",
+        "reward": "Estandarte del halcón"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "berserk": {
+        "1": "El espadachín negro",
+        "2": "El campo del eclipse",
+        "3": "Hoguera de sueños"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "berserkHint": "Cliquez pour manier l’épée ou faites un clic droit pour l’estoc du Faucon. Maintenez puis relâchez pour tirer au canon. Tracez un cercle pour invoquer l’Éclipse.",
+      "berserkEffects": {
+        "click": "Pourfendeuse de dragons",
+        "context": "Estoc du Faucon",
+        "charge": "Canon du bras",
+        "middle": "Couteaux de Judeau",
+        "circle": "Éclipse",
+        "hover": "Braises",
+        "combo": "Riposte de Casca",
+        "stroke": "Chaîne de fer",
+        "flick": "Arbalète à répétition",
+        "dwell": "Marque brûlante",
+        "wheel": "Plumes de faucon",
+        "arrival": "Envol nocturne",
+        "departure": "Ténèbres",
+        "scene": "Sacrifice",
+        "selection": "Épines",
+        "writing": "Étincelles",
+        "save": "Marque du sacrifice",
+        "reward": "Bannière du Faucon"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "berserk": {
+        "1": "Le guerrier noir",
+        "2": "Le champ de l’Éclipse",
+        "3": "Le brasier des rêves"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "berserkHint": "Fai clic per brandire la spada o usa il tasto destro per l’affondo del Falco. Tieni premuto e rilascia per sparare con il cannone. Traccia un cerchio per evocare l’eclissi.",
+      "berserkEffects": {
+        "click": "Ammazzadraghi",
+        "context": "Affondo del Falco",
+        "charge": "Cannone del braccio",
+        "middle": "Coltelli di Judeau",
+        "circle": "Eclissi",
+        "hover": "Braci",
+        "combo": "Contrattacco di Casca",
+        "stroke": "Catena di ferro",
+        "flick": "Balestra a ripetizione",
+        "dwell": "Marchio ardente",
+        "wheel": "Piume di falco",
+        "arrival": "Volo notturno",
+        "departure": "Tenebre",
+        "scene": "Sacrificio",
+        "selection": "Spine",
+        "writing": "Scintille",
+        "save": "Marchio del sacrificio",
+        "reward": "Stendardo del Falco"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "berserk": {
+        "1": "Il guerriero nero",
+        "2": "Il campo dell’eclissi",
+        "3": "Il falò dei sogni"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "berserkHint": "クリックで大剣を振り、右クリックで白い鷹の突きを放ちます。長押しして離すと義手大砲、中クリックで投げナイフ、円を描くと蝕が発動します。",
+      "berserkEffects": {
+        "click": "ドラゴンころし",
+        "context": "白い鷹の突き",
+        "charge": "義手大砲",
+        "middle": "ジュドーの投げナイフ",
+        "circle": "蝕",
+        "hover": "残り火",
+        "combo": "キャスカの反撃",
+        "stroke": "鉄鎖",
+        "flick": "連射ボウガン",
+        "dwell": "疼く烙印",
+        "wheel": "鷹の羽",
+        "arrival": "夜を裂く羽",
+        "departure": "闇に呑まれる",
+        "scene": "生贄の刻",
+        "selection": "茨",
+        "writing": "鍛冶の火花",
+        "save": "生贄の烙印",
+        "reward": "鷹の旗"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "berserk": {
+        "1": "黒い剣士",
+        "2": "蝕の戦場",
+        "3": "夢のかがり火"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "berserkHint": "클릭하면 대검을 휘두르고 우클릭하면 하얀 매의 찌르기가 발동합니다. 길게 눌렀다 놓으면 의수 대포를 발사합니다. 원을 그리면 일식이 시작됩니다.",
+      "berserkEffects": {
+        "click": "드래곤 슬레이어",
+        "context": "하얀 매의 찌르기",
+        "charge": "의수 대포",
+        "middle": "쥬도의 투척 단검",
+        "circle": "일식",
+        "hover": "불씨",
+        "combo": "캐스커의 반격",
+        "stroke": "쇠사슬",
+        "flick": "연발 석궁",
+        "dwell": "타오르는 낙인",
+        "wheel": "매의 깃털",
+        "arrival": "밤을 가르는 날개",
+        "departure": "어둠의 장막",
+        "scene": "제물의 시간",
+        "selection": "가시",
+        "writing": "대장간 불꽃",
+        "save": "제물의 낙인",
+        "reward": "매의 깃발"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "berserk": {
+        "1": "검은 검사",
+        "2": "일식의 전장",
+        "3": "꿈의 모닥불"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "berserkHint": "Klik om het zwaard te zwaaien of rechtsklik voor de stoot van de Witte Valk. Houd ingedrukt en laat los om het armkanon af te vuren. Teken een cirkel voor de zonsverduistering.",
+      "berserkEffects": {
+        "click": "Drakendoder",
+        "context": "Stoot van de Witte Valk",
+        "charge": "Armkanon",
+        "middle": "Judeaus messen",
+        "circle": "Zonsverduistering",
+        "hover": "Gloeiende as",
+        "combo": "Casca’s tegenaanval",
+        "stroke": "IJzeren ketting",
+        "flick": "Repeteerkruisboog",
+        "dwell": "Brandend teken",
+        "wheel": "Valkenveren",
+        "arrival": "Vlucht door de nacht",
+        "departure": "Duisternis",
+        "scene": "Offer",
+        "selection": "Doornen",
+        "writing": "Vonken",
+        "save": "Offerteken",
+        "reward": "Valkenbanier"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "berserk": {
+        "1": "De zwarte zwaardvechter",
+        "2": "Slagveld van de eclips",
+        "3": "Vreugdevuur van dromen"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "berserkHint": "Clique para brandir a espada ou use o botão direito para a estocada do Falcão. Segure e solte para disparar o canhão. Desenhe um círculo para invocar o eclipse.",
+      "berserkEffects": {
+        "click": "Matadora de dragões",
+        "context": "Estocada do Falcão",
+        "charge": "Canhão de braço",
+        "middle": "Facas de Judeau",
+        "circle": "Eclipse",
+        "hover": "Brasas",
+        "combo": "Contra-ataque de Casca",
+        "stroke": "Corrente de ferro",
+        "flick": "Besta de repetição",
+        "dwell": "Marca ardente",
+        "wheel": "Penas de falcão",
+        "arrival": "Voo noturno",
+        "departure": "Escuridão",
+        "scene": "Sacrifício",
+        "selection": "Espinhos",
+        "writing": "Faíscas",
+        "save": "Marca do sacrifício",
+        "reward": "Estandarte do Falcão"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "berserk": {
+        "1": "O espadachim negro",
+        "2": "Campo do eclipse",
+        "3": "Fogueira dos sonhos"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "berserkHint": "Левая кнопка вызывает удар мечом, правая — выпад Белого Сокола. Удерживайте кнопку и отпустите для выстрела из пушки. Очертите круг для затмения.",
+      "berserkEffects": {
+        "click": "Убийца драконов",
+        "context": "Выпад Белого Сокола",
+        "charge": "Пушка на руке",
+        "middle": "Ножи Джудо",
+        "circle": "Затмение",
+        "hover": "Угли",
+        "combo": "Контрудар Каски",
+        "stroke": "Железная цепь",
+        "flick": "Скорострельный арбалет",
+        "dwell": "Жгучее клеймо",
+        "wheel": "Перья сокола",
+        "arrival": "Сквозь ночь",
+        "departure": "Наступление тьмы",
+        "scene": "Жертвоприношение",
+        "selection": "Шипы",
+        "writing": "Искры кузницы",
+        "save": "Клеймо жертвы",
+        "reward": "Знамя Сокола"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "berserk": {
+        "1": "Чёрный мечник",
+        "2": "Поле битвы при затмении",
+        "3": "Костёр мечты"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "berserkHint": "Kılıç için tıklayın, Beyaz Şahin hamlesi için sağ tıklayın. Kol topunu ateşlemek için basılı tutup bırakın. Tutulma için bir daire çizin.",
+      "berserkEffects": {
+        "click": "Ejderha Katili",
+        "context": "Beyaz Şahin hamlesi",
+        "charge": "Kol topu",
+        "middle": "Judeau’nun bıçakları",
+        "circle": "Güneş tutulması",
+        "hover": "Közler",
+        "combo": "Casca’nın karşı saldırısı",
+        "stroke": "Demir zincir",
+        "flick": "Seri arbalet",
+        "dwell": "Yanan damga",
+        "wheel": "Şahin tüyleri",
+        "arrival": "Gece uçuşu",
+        "departure": "Karanlık",
+        "scene": "Kurban",
+        "selection": "Dikenler",
+        "writing": "Demirci kıvılcımları",
+        "save": "Kurban damgası",
+        "reward": "Şahin sancağı"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "berserk": {
+        "1": "Kara Kılıç Ustası",
+        "2": "Tutulma meydanı",
+        "3": "Düşlerin ateşi"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "berserkHint": "左键挥动屠龙剑，右键使出白鹰突刺。按住左键蓄力，松开发射义手炮。中键掷出飞刀，画圈召来日蚀。",
+      "berserkEffects": {
+        "click": "左键 · 屠龙剑重斩",
+        "context": "右键 · 白鹰突刺",
+        "charge": "长按 · 义手炮",
+        "middle": "中键 · 捷度飞刀",
+        "circle": "画圈 · 日蚀降临",
+        "hover": "移动 · 炉火余烬",
+        "combo": "连击 · 卡思嘉反击",
+        "stroke": "拖动 · 铁链牵引",
+        "flick": "甩动 · 连发弩",
+        "dwell": "悬停 · 烙印灼痛",
+        "wheel": "滚轮 · 鹰羽坠落",
+        "arrival": "进入 · 鹰羽破夜",
+        "departure": "离开 · 黑暗吞没",
+        "scene": "封面交互 · 献祭之刻",
+        "selection": "划选 · 荆棘封线",
+        "writing": "输入 · 烙铁火星",
+        "save": "保存 · 烙印落定",
+        "reward": "勾选 · 鹰旗立起"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "berserk": {
+        "1": "黑色剑士",
+        "2": "蚀日战场",
+        "3": "篝火之梦"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "berserkHint": "左鍵揮動屠龍劍，右鍵使出白鷹突刺。按住左鍵蓄力，放開發射義手砲。中鍵擲出飛刀，畫圈召來日蝕。",
+      "berserkEffects": {
+        "click": "左鍵 · 屠龍劍重斬",
+        "context": "右鍵 · 白鷹突刺",
+        "charge": "長按 · 義手砲",
+        "middle": "中鍵 · 捷度飛刀",
+        "circle": "畫圈 · 日蝕降臨",
+        "hover": "移動 · 爐火餘燼",
+        "combo": "連擊 · 卡思嘉反擊",
+        "stroke": "拖曳 · 鐵鏈牽引",
+        "flick": "甩動 · 連發弩",
+        "dwell": "懸停 · 烙印灼痛",
+        "wheel": "滾輪 · 鷹羽墜落",
+        "arrival": "進入 · 鷹羽破夜",
+        "departure": "離開 · 黑暗吞沒",
+        "scene": "封面互動 · 獻祭之刻",
+        "selection": "選取 · 荊棘封線",
+        "writing": "輸入 · 烙鐵火星",
+        "save": "儲存 · 烙印落定",
+        "reward": "勾選 · 鷹旗立起"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "berserk": {
+        "1": "黑色劍士",
+        "2": "蝕日戰場",
+        "3": "篝火之夢"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

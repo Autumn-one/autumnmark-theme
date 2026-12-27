@@ -1,0 +1,52 @@
+{
+  "id": "valley-scar",
+  "name": "终谷之痕",
+  "dark": true,
+  "background": "#0c1921",
+  "keywords": "终结谷 火影忍者 鸣人 佐助 一尾 Naruto Sasuke Valley of the End",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "clash",
+    "music": "rift",
+    "ambient": "rain",
+    "effects": "spark",
+    "primary": "#ff945e",
+    "secondary": "#96dbed"
+  },
+  "styles": [
+    "folio",
+    "valley-scar.theme"
+  ],
+  "media": [
+    "assets/themes/valley-scar-bolt.svg",
+    "assets/themes/valley-scar-brush.woff2",
+    "assets/themes/valley-scar-end.webp",
+    "assets/themes/valley-scar-eye.svg",
+    "assets/themes/valley-scar-fox.svg",
+    "assets/themes/valley-scar-konoha.svg",
+    "assets/themes/valley-scar-kunai.svg",
+    "assets/themes/valley-scar-rain.svg",
+    "assets/themes/valley-scar-shuriken.svg",
+    "assets/themes/valley-scar-side.webp",
+    "assets/themes/valley-scar.webp",
+    "themeCovers/art/valley-scar-1-wide.webp",
+    "themeCovers/art/valley-scar-2-wide.webp",
+    "themeCovers/art/valley-scar-2.webp",
+    "themeCovers/art/valley-scar-3-wide.webp",
+    "themeCovers/art/valley-scar-3.webp",
+    "themeCovers/art/valley-scar-4-wide.webp",
+    "themeCovers/art/valley-scar-4.webp",
+    "themeCovers/art/valley-scar-5-wide.webp",
+    "themeCovers/art/valley-scar-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rain",
+    "rift",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

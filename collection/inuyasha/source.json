@@ -1,0 +1,50 @@
+{
+  "id": "inuyasha",
+  "name": "穿越时空的思念",
+  "dark": false,
+  "background": "#fffaf1",
+  "keywords": "犬夜叉 穿越時空的思念 桔梗 铁碎牙 鐵碎牙 四魂之玉 Inuyasha Affections Touching Across Time",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "inuyasha",
+    "music": "spring",
+    "ambient": "leaves",
+    "effects": "chime",
+    "primary": "#ac3923",
+    "secondary": "#cc84c8"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "inuyasha.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/inuyasha-end.svg",
+    "assets/themes/anime/inuyasha-mark.svg",
+    "assets/themes/anime/inuyasha-quote.svg",
+    "assets/themes/anime/inuyasha-side.webp",
+    "assets/themes/anime/inuyasha.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/inuyasha-1-wide.webp",
+    "themeCovers/art/inuyasha-2-wide.webp",
+    "themeCovers/art/inuyasha-2.webp",
+    "themeCovers/art/inuyasha-3-wide.webp",
+    "themeCovers/art/inuyasha-3.webp",
+    "themeCovers/art/inuyasha-4-wide.webp",
+    "themeCovers/art/inuyasha-4.webp",
+    "themeCovers/art/inuyasha-5-wide.webp",
+    "themeCovers/art/inuyasha-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "spring"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "animeHint"
+}

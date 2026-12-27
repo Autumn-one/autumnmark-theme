@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "huangHint": "Gedrückt halten und loslassen für die Hand des Himmels. Zeichne einen Kreis für Kunpeng. Rechtsklick löst die Wiedergeburt aus, die mittlere Taste den Blitz.",
+      "huangEffects": {
+        "click": "Schwertgras",
+        "context": "Wiedergeburt",
+        "charge": "Hand des Himmels",
+        "middle": "Donnerkaiser",
+        "circle": "Kunpeng",
+        "hover": "Goldfeder",
+        "combo": "Wahrer Drache",
+        "stroke": "Schwertspur",
+        "flick": "Fliegendes Schwert",
+        "dwell": "Höchster Knochen",
+        "wheel": "Nordflut",
+        "arrival": "Zehn Himmel",
+        "departure": "Zeitschnitt",
+        "scene": "Resonanz",
+        "selection": "Seitenschutz",
+        "writing": "Tintenrunen",
+        "save": "Turmsiegel",
+        "reward": "Erwachen"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Herr der Zeitalter",
+        "2": "Kunpeng erhebt sich",
+        "3": "Das geteilte Meer"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "huangHint": "Hold and release for the Hand of Heaven. Draw a circle for Kunpeng, right-click for Rebirth, middle-click for lightning or double-click for the True Dragon.",
+      "huangEffects": {
+        "click": "Click · Sword Grass",
+        "context": "Right click · Rebirth",
+        "charge": "Hold · Hand of Heaven",
+        "middle": "Middle click · Thunder Emperor",
+        "circle": "Circle · Kunpeng",
+        "hover": "Move · Golden feather",
+        "combo": "Combo · True Dragon",
+        "stroke": "Drag · Sword trail",
+        "flick": "Flick · Flying sword",
+        "dwell": "Hover · Supreme Bone",
+        "wheel": "Scroll · Northern tide",
+        "arrival": "Enter · Ten heavens unite",
+        "departure": "Leave · Sever the ages",
+        "scene": "Cover · Resonance",
+        "selection": "Select · Page ward",
+        "writing": "Type · Ink runes",
+        "save": "Save · Tower seal",
+        "reward": "Check · Bone awakening"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Sovereign of the Ages",
+        "2": "Kunpeng Rising",
+        "3": "A Blade Divides the Sea"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "huangHint": "Mantén pulsado y suelta para invocar la mano del cielo. Traza un círculo para Kunpeng, haz clic derecho para renacer o pulsa la rueda para lanzar un rayo.",
+      "huangEffects": {
+        "click": "Hierba espada",
+        "context": "Renacimiento",
+        "charge": "Mano del cielo",
+        "middle": "Señor del trueno",
+        "circle": "Kunpeng",
+        "hover": "Pluma dorada",
+        "combo": "Dragón verdadero",
+        "stroke": "Rastro de espada",
+        "flick": "Espada voladora",
+        "dwell": "Hueso supremo",
+        "wheel": "Marea del norte",
+        "arrival": "Diez cielos unidos",
+        "departure": "Corte del tiempo",
+        "scene": "Resonancia",
+        "selection": "Página protegida",
+        "writing": "Runas de tinta",
+        "save": "Sello de la torre",
+        "reward": "Despertar"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Señor de las eras",
+        "2": "El vuelo de Kunpeng",
+        "3": "El mar partido"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "huangHint": "Maintenez puis relâchez le bouton gauche pour la main céleste. Tracez un cercle pour Kunpeng, faites un clic droit pour la renaissance ou un clic central pour la foudre.",
+      "huangEffects": {
+        "click": "Herbe-épée",
+        "context": "Renaissance",
+        "charge": "Main céleste",
+        "middle": "Roi du tonnerre",
+        "circle": "Kunpeng",
+        "hover": "Plume dorée",
+        "combo": "Dragon véritable",
+        "stroke": "Trace de lame",
+        "flick": "Épée volante",
+        "dwell": "Os suprême",
+        "wheel": "Marée du Nord",
+        "arrival": "Dix cieux réunis",
+        "departure": "Faille du temps",
+        "scene": "Résonance",
+        "selection": "Page protégée",
+        "writing": "Runes d’encre",
+        "save": "Sceau de la tour",
+        "reward": "Éveil"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Maître des âges",
+        "2": "Envol de Kunpeng",
+        "3": "La mer fendue"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "huangHint": "Tieni premuto e rilascia per la mano celeste. Disegna un cerchio per Kunpeng. Usa il tasto destro per la rinascita e quello centrale per il fulmine.",
+      "huangEffects": {
+        "click": "Erba spada",
+        "context": "Rinascita",
+        "charge": "Mano celeste",
+        "middle": "Re del tuono",
+        "circle": "Kunpeng",
+        "hover": "Piuma dorata",
+        "combo": "Vero drago",
+        "stroke": "Scia di lama",
+        "flick": "Spada volante",
+        "dwell": "Osso supremo",
+        "wheel": "Marea del nord",
+        "arrival": "Dieci cieli uniti",
+        "departure": "Taglio nel tempo",
+        "scene": "Risonanza",
+        "selection": "Scudo di pagina",
+        "writing": "Rune di inchiostro",
+        "save": "Sigillo della torre",
+        "reward": "Risveglio"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Signore delle ere",
+        "2": "Il volo di Kunpeng",
+        "3": "Il mare diviso"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "huangHint": "左ボタンを長押しして離すと上蒼の手、円を描くと鯤鵬宝術、右クリックで輪廻宝術、中クリックで雷帝宝術が発動します。",
+      "huangEffects": {
+        "click": "草字剣訣",
+        "context": "輪廻宝術",
+        "charge": "上蒼の手",
+        "middle": "雷帝宝術",
+        "circle": "鯤鵬宝術",
+        "hover": "鯤鵬の金羽",
+        "combo": "真龍宝術",
+        "stroke": "剣気の軌跡",
+        "flick": "飛剣",
+        "dwell": "至尊骨",
+        "wheel": "北冥の潮",
+        "arrival": "十洞天合一",
+        "departure": "独断万古",
+        "scene": "洞天の共鳴",
+        "selection": "洞天の守り",
+        "writing": "墨の符文",
+        "save": "小塔の印",
+        "reward": "至尊骨の覚醒"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "独断万古",
+        "2": "鯤鵬、海を出る",
+        "3": "界海を断つ一剣"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "huangHint": "왼쪽 버튼을 길게 눌렀다 놓으면 하늘의 손이 나타납니다. 원을 그리면 곤붕보술, 우클릭하면 윤회보술, 휠을 누르면 뇌제보술이 펼쳐집니다.",
+      "huangEffects": {
+        "click": "초자검결",
+        "context": "윤회보술",
+        "charge": "하늘의 손",
+        "middle": "뇌제보술",
+        "circle": "곤붕보술",
+        "hover": "황금 깃털",
+        "combo": "진룡보술",
+        "stroke": "검의 흔적",
+        "flick": "비검",
+        "dwell": "지존골",
+        "wheel": "북명의 파도",
+        "arrival": "십동천합일",
+        "departure": "독단만고",
+        "scene": "동천의 공명",
+        "selection": "동천의 수호",
+        "writing": "먹빛 부문",
+        "save": "탑의 인장",
+        "reward": "지존골 각성"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "독단만고",
+        "2": "바다를 나는 곤붕",
+        "3": "계해를 가르는 검"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "huangHint": "Houd ingedrukt en laat los voor de hemelse hand. Teken een cirkel voor Kunpeng. Klik rechts voor wedergeboorte of met de middelste knop voor bliksem.",
+      "huangEffects": {
+        "click": "Zwaardgras",
+        "context": "Wedergeboorte",
+        "charge": "Hemelse hand",
+        "middle": "Donderkeizer",
+        "circle": "Kunpeng",
+        "hover": "Gouden veer",
+        "combo": "Ware draak",
+        "stroke": "Zwaardspoor",
+        "flick": "Vliegend zwaard",
+        "dwell": "Heilig bot",
+        "wheel": "Noordergetij",
+        "arrival": "Tien hemels samen",
+        "departure": "Tijdsnede",
+        "scene": "Weerklank",
+        "selection": "Bladschild",
+        "writing": "Inktrunen",
+        "save": "Torenzegel",
+        "reward": "Ontwaken"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Heerser der eeuwen",
+        "2": "Kunpeng stijgt op",
+        "3": "De gespleten zee"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "huangHint": "Mantenha o botão pressionado e solte para a mão celestial. Desenhe um círculo para Kunpeng. Clique com o botão direito para o renascimento ou com o central para o raio.",
+      "huangEffects": {
+        "click": "Erva-espada",
+        "context": "Renascimento",
+        "charge": "Mão celestial",
+        "middle": "Rei do trovão",
+        "circle": "Kunpeng",
+        "hover": "Pena dourada",
+        "combo": "Dragão verdadeiro",
+        "stroke": "Rastro de lâmina",
+        "flick": "Espada voadora",
+        "dwell": "Osso supremo",
+        "wheel": "Maré do norte",
+        "arrival": "Dez céus unidos",
+        "departure": "Corte no tempo",
+        "scene": "Ressonância",
+        "selection": "Escudo da página",
+        "writing": "Runas de tinta",
+        "save": "Selo da torre",
+        "reward": "Despertar"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Senhor das eras",
+        "2": "O voo de Kunpeng",
+        "3": "O mar dividido"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "huangHint": "Зажмите и отпустите левую кнопку для длани небес. Нарисуйте круг для Кунпэна. Правая кнопка вызывает перерождение, средняя — молнию.",
+      "huangEffects": {
+        "click": "Трава-клинок",
+        "context": "Перерождение",
+        "charge": "Длань небес",
+        "middle": "Владыка грома",
+        "circle": "Кунпэн",
+        "hover": "Золотое перо",
+        "combo": "Истинный дракон",
+        "stroke": "След меча",
+        "flick": "Летящий меч",
+        "dwell": "Высшая кость",
+        "wheel": "Северный прилив",
+        "arrival": "Десять небес",
+        "departure": "Разлом времён",
+        "scene": "Резонанс",
+        "selection": "Щит страницы",
+        "writing": "Чернильные руны",
+        "save": "Печать башни",
+        "reward": "Пробуждение"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Владыка веков",
+        "2": "Взлёт Кунпэна",
+        "3": "Расколотое море"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "huangHint": "Göğün eli için sol tuşu basılı tutup bırakın. Kunpeng için daire çizin. Yeniden doğuş için sağ tuşa, yıldırım için orta tuşa basın.",
+      "huangEffects": {
+        "click": "Kılıç otu",
+        "context": "Yeniden doğuş",
+        "charge": "Göğün eli",
+        "middle": "Gök gürültüsü",
+        "circle": "Kunpeng",
+        "hover": "Altın tüy",
+        "combo": "Gerçek ejderha",
+        "stroke": "Kılıç izi",
+        "flick": "Uçan kılıç",
+        "dwell": "Yüce kemik",
+        "wheel": "Kuzey dalgası",
+        "arrival": "On göğün birliği",
+        "departure": "Zaman yarığı",
+        "scene": "Yankı",
+        "selection": "Sayfa kalkanı",
+        "writing": "Mürekkep rünleri",
+        "save": "Kule mührü",
+        "reward": "Uyanış"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "Çağların hükümdarı",
+        "2": "Kunpeng yükseliyor",
+        "3": "Denizi yaran kılıç"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "huangHint": "按住左键凝聚至尊骨，松开唤出上苍之手。画圈施展鲲鹏宝术，右键逆转轮回，中键引落雷矛，双击唤醒真龙。",
+      "huangEffects": {
+        "click": "左键 · 草字剑诀",
+        "context": "右键 · 轮回宝术",
+        "charge": "长按 · 上苍之手",
+        "middle": "中键 · 雷帝宝术",
+        "circle": "画圈 · 鲲鹏宝术",
+        "hover": "移动 · 鲲鹏金羽",
+        "combo": "连击 · 真龙宝术",
+        "stroke": "拖动 · 剑气留痕",
+        "flick": "甩动 · 一剑横空",
+        "dwell": "悬停 · 至尊骨",
+        "wheel": "滚轮 · 北冥翻潮",
+        "arrival": "进入 · 十洞天合一",
+        "departure": "离开 · 独断万古",
+        "scene": "封面 · 洞天共鸣",
+        "selection": "划选 · 洞天护卷",
+        "writing": "输入 · 符文入墨",
+        "save": "保存 · 小塔镇卷",
+        "reward": "勾选 · 至尊骨觉醒"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "独断万古",
+        "2": "鲲鹏出海",
+        "3": "一剑断界海"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "huangHint": "按住左鍵凝聚至尊骨，放開喚出上蒼之手。畫圈施展鯤鵬寶術，右鍵逆轉輪迴，中鍵引落雷矛，按兩下喚醒真龍。",
+      "huangEffects": {
+        "click": "左鍵 · 草字劍訣",
+        "context": "右鍵 · 輪迴寶術",
+        "charge": "長按 · 上蒼之手",
+        "middle": "中鍵 · 雷帝寶術",
+        "circle": "畫圈 · 鯤鵬寶術",
+        "hover": "移動 · 鯤鵬金羽",
+        "combo": "連擊 · 真龍寶術",
+        "stroke": "拖曳 · 劍氣留痕",
+        "flick": "甩動 · 一劍橫空",
+        "dwell": "懸停 · 至尊骨",
+        "wheel": "滾輪 · 北冥翻潮",
+        "arrival": "進入 · 十洞天合一",
+        "departure": "離開 · 獨斷萬古",
+        "scene": "封面 · 洞天共鳴",
+        "selection": "選取 · 洞天護卷",
+        "writing": "輸入 · 符文入墨",
+        "save": "儲存 · 小塔鎮卷",
+        "reward": "勾選 · 至尊骨覺醒"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "huang-tiandi": {
+        "1": "獨斷萬古",
+        "2": "鯤鵬出海",
+        "3": "一劍斷界海"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

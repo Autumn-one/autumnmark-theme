@@ -1,0 +1,72 @@
+# 独立主题插件
+
+`catalog.json` 继续提供普通主题。支持插件 API 1 的桌面客户端在打开在线主题时还读取 `plugins.json`。每一项都能单独安装、更新或下架。没有安装时只显示静态预览。
+
+## 维护现有主题
+
+在仓库根目录用 Node 22.12 或更高版本和 pnpm 运行以下命令。
+
+```sh
+pnpm install --frozen-lockfile
+pnpm build
+pnpm test
+```
+
+`collection.json` 决定上架的 ID。`collection/<id>/source.json` 包含版本、色彩、音轨、样式层和素材清单。同目录还有两种语言的示例、预览和文案。修改已发布的主题时提高其 `revision`。如果修改共用文件，检查受影响的所有主题并一起提高版本。构建后检查 `plugins.json` 以及 `plugins/<id>/<revision>/` 的变更，将它们与引用的源文件放在同一次提交中。
+
+`src/` 保存绘制和交互的 TypeScript 源码。`compile.mjs` 按主题选择入口和绘制表。素材直接引用仓库内的文件，插件清单记录大小和 SHA-256。`pnpm test` 重新构建并比较清单和发布文件。
+
+在本机有已安装依赖并已构建的桌面仓库时，可运行 `node test/desktop.mjs ../autumnmark`。追加主题 ID 可以缩小检查范围。该测试使用一次性用户目录，加载本地插件，检查编辑器、封面、点击和画廊。`test/legacy` 保留原客户端内置主题时期的测试用例，供核对历史交互细节。它们依赖旧的桌面目录和 DOM，当前测试命令不会直接执行它们。
+
+## 独立编写新插件
+
+新插件可直接使用 API 1，无须加入旧主题的构建逻辑。创建 `collection/comet-station/` 并把 `comet-station` 加入 `collection.json`。该目录至少包含 `preview.png`、`plugin.json` 和 `main.js`。`plugin.json` 的最小示例如下。
+
+```json
+{
+  "entry": {
+    "id": "comet-station",
+    "name": "Comet Station",
+    "author": "Studio",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": true,
+    "background": "#182032"
+  },
+  "styles": [":root{--themeColor:#8ed0fa}"],
+  "options": {},
+  "media": []
+}
+```
+
+`main.js` 在与编辑器隔离的页面运行。每个图层有自己的 `window.themePlugin`。例如在用户单击处显示一个实心圆。
+
+```js
+const api = window.themePlugin
+if (api.layer === 'interaction') {
+  api.listen(({ type, value }) => {
+    if (type !== 'event' || value.name !== 'click') return
+    const circle = document.createElement('div')
+    Object.assign(circle.style, {
+      position: 'absolute', left: value.x + 'px', top: value.y + 'px',
+      width: '12px', height: '12px', borderRadius: '50%', background: '#8ed0fa'
+    })
+    document.body.append(circle)
+    setTimeout(() => circle.remove(), 500)
+  })
+}
+```
+
+- `layer` 为 `background`（正文下层）、`motion`（封面）、`interaction` 或 `gallery`。`id`、`settings` 和 `media` 分别提供主题 ID、动效选项和本地媒体数据地址。画廊还可读取 `locale`、`slot` 和 `compare`。
+- `listen` 接收 `{type, value}`。`layout` 传递可见标题的矩形和封面序号，`selection` 传递选区矩形，`event` 传递指针、滚轮、任务和输入事件类型。坐标单位为相对于编辑器区域左上角的 CSS 像素。`active`、`document`、`scroll`、`focus`、`progress`、`celebrate` 和 `blur` 用于控制生命周期。输入事件不包含输入文本。
+- `send('cue', 'tap')` 请求宿主按用户设置播放声音。画廊通过 `send('close')` 退出。声明 `options.link` 的配套主题可以通过 `send('link', true)` 和 `linked` 共享本次窗口会话的一个布尔值。
+- 在 `media` 中列出相对文件名，在样式中使用 `am-file(filename.webp)` 引用图片或字体。禁止外部链接、任意 URL 和导入。脚本只能访问自己的页面。应用不会提供文件路径、文档内容或 Electron 接口。
+- 可选字段见桌面端 `shared/themePlugin.ts`。索引上限为 1 MiB，每个插件最多 512 个文件、32 MiB，单文件最多 8 MiB。预览 PNG 最多 2 MiB。单段样式最多 64 KiB。
+
+## 下架
+
+运行 `node unlist.mjs <id> [更多 ID]`，检查 `collection.json` 和 `plugins.json`，然后运行 `pnpm test` 并发布这两个文件。新的安装、更新和未安装时的预览需要在线索引确认。已安装的完整副本独立于在线目录，用户仍可离线使用和手动卸载。
+
+如果还要从当前分支删除资源，先确认本地已提交需要保留的修改，运行 `node unlist.mjs --purge <id> [更多 ID]`。这个选项会删除对应的创作目录、全部发布版本及没有其他主题引用的独立源码和素材。工具会读取各版本的 manifest 以及构建生成的 inputs.json，保留共用文件。普通下架后仍然可以按 ID 执行清理。完成后运行 `pnpm test` 并审阅 Git 差异，确认只包含预期文件再发布。
+
+公开历史、分叉、他人保留的副本及共用源码中的部分逻辑可能依然存在。该命令不会重写历史、修改桌面应用或远程删除用户本地文件。

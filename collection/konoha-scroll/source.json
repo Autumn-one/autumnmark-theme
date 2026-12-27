@@ -1,0 +1,30 @@
+{
+  "id": "konoha-scroll",
+  "name": "木叶忍卷",
+  "dark": false,
+  "background": "#fdf8ee",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "unroll",
+    "music": "pines",
+    "ambient": "leaves",
+    "effects": "bell",
+    "primary": "#98ae43",
+    "secondary": "#eb8127"
+  },
+  "styles": [
+    "folio",
+    "konoha-scroll.theme"
+  ],
+  "media": [],
+  "audio": [
+    "bell",
+    "chime",
+    "leaves",
+    "paper",
+    "pines"
+  ],
+  "sidebar": 45,
+  "writing": false
+}

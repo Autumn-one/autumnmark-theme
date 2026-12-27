@@ -1,0 +1,46 @@
+{
+  "id": "rain-bells",
+  "name": "雨中钟声",
+  "dark": true,
+  "background": "#171719",
+  "keywords": "死亡笔记 死亡筆記 夜神月 雷姆 沉默 Death Note Light Yagami L Silence",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "lastBell",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "bell",
+    "primary": "#c9cbd8",
+    "secondary": "#ed6376"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "arc-folio",
+    "rain-bells.theme"
+  ],
+  "media": [
+    "assets/themes/rain-bells-mark.svg",
+    "assets/themes/rain-bells-rule.svg",
+    "assets/themes/rain-bells.webp",
+    "themeCovers/art/rain-bells-1-wide.webp",
+    "themeCovers/art/rain-bells-2-wide.webp",
+    "themeCovers/art/rain-bells-2.webp",
+    "themeCovers/art/rain-bells-3-wide.webp",
+    "themeCovers/art/rain-bells-3.webp",
+    "themeCovers/art/rain-bells-4-wide.webp",
+    "themeCovers/art/rain-bells-4.webp",
+    "themeCovers/art/rain-bells-5-wide.webp",
+    "themeCovers/art/rain-bells-5.webp"
+  ],
+  "audio": [
+    "bell",
+    "chime",
+    "midnight",
+    "paper",
+    "rain"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

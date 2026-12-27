@@ -1,0 +1,54 @@
+{
+  "id": "xianni-danxin",
+  "name": "雾海丹心",
+  "dark": true,
+  "background": "#071a24",
+  "keywords": "仙逆 Xian Ni Renegade Immortal 霧海丹心 修魔海 王林 马良 馬良 李慕婉 结丹 結丹 青龙玉简 Wang Lin Li Muwan Sea of Devils",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "danxin",
+    "music": "reunion",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#87e2ce",
+    "secondary": "#f3d59f"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni",
+    "xianni-danxin.theme"
+  ],
+  "media": [
+    "assets/themes/xianni-danxin-brush.ttf",
+    "assets/themes/xianni-danxin-end.svg",
+    "assets/themes/xianni-danxin-mark.svg",
+    "assets/themes/xianni-danxin-sea.webp",
+    "assets/themes/xianni-danxin-side.webp",
+    "assets/themes/xianni-danxin-song.ttf",
+    "assets/themes/xianni-danxin.webp",
+    "assets/themes/xianni-mashanzheng.ttf",
+    "themeCovers/art/xianni-danxin-1-wide.webp",
+    "themeCovers/art/xianni-danxin-2-wide.webp",
+    "themeCovers/art/xianni-danxin-2.webp",
+    "themeCovers/art/xianni-danxin-3-wide.webp",
+    "themeCovers/art/xianni-danxin-3.webp",
+    "themeCovers/art/xianni-danxin-4-wide.webp",
+    "themeCovers/art/xianni-danxin-4.webp",
+    "themeCovers/art/xianni-danxin-5-wide.webp",
+    "themeCovers/art/xianni-danxin-5.webp",
+    "themeInteraction/danxin/atlas.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "reunion",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "danxinHint",
+  "gallery": "replay"
+}

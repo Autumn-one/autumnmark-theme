@@ -1,0 +1,626 @@
+{
+  "de": {
+    "experience": {
+      "gearFourthHint": "Mittelklick aktiviert Gear Fourth, Shift + Mittelklick löst Leo Bazooka aus. Halten und loslassen für King Kong Gun, Rechtsklick für Culverin und Kreis für Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Klick · Kong Gun",
+        "context": "Rechtsklick · Culverin",
+        "charge": "Halten · King Kong Gun",
+        "middle": "Mittelklick · Gear Fourth aktivieren",
+        "bazooka": "Shift + Mittelklick · Leo Bazooka",
+        "circle": "Kreis · Black Mamba",
+        "hover": "Mausspur",
+        "arrival": "Eintritt",
+        "departure": "Austritt",
+        "combo": "Dreifachklick · Kong Organ",
+        "double": "Doppelklick · Double Culverin",
+        "flick": "Schnippen · Jet Culverin",
+        "wheel": "Scrollen",
+        "dwell": "Verweilen",
+        "stroke": "Ziehen",
+        "cobra": "Titelbild · King Cobra",
+        "reward": "Aufgabe · Cannonball",
+        "selection": "Auswahl",
+        "type": "Tippen",
+        "save": "Speichern",
+        "chapter": "Überschrift"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "gearFourthHint": "Hold and release for King Kong Gun. Middle-click to transform or use Shift + middle-click for Leo Bazooka. Right-click for Culverin or draw a circle for Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Click · Kong Gun",
+        "context": "Right-click · Culverin",
+        "charge": "Hold · King Kong Gun",
+        "middle": "Middle-click · Gear Fourth transformation",
+        "bazooka": "Shift + Middle-click · Leo Bazooka",
+        "circle": "Circle · Black Mamba",
+        "hover": "Steam trail",
+        "arrival": "Enter",
+        "departure": "Leave",
+        "combo": "Triple click · Kong Organ",
+        "double": "Double click · Double Culverin",
+        "flick": "Flick · Jet Culverin",
+        "wheel": "Scroll",
+        "dwell": "Hover",
+        "stroke": "Drag",
+        "cobra": "Cover · King Cobra",
+        "reward": "Task · Cannonball",
+        "selection": "Select",
+        "type": "Type",
+        "save": "Save",
+        "chapter": "Heading"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "gearFourthHint": "Clic central para activar Gear Fourth y Shift + clic central para Leo Bazooka. Mantén pulsado y suelta para King Kong Gun. Clic derecho para Culverin y un círculo para Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Clic · Kong Gun",
+        "context": "Clic derecho · Culverin",
+        "charge": "Mantener · King Kong Gun",
+        "middle": "Clic central · Transformación Gear Fourth",
+        "bazooka": "Shift + Clic central · Leo Bazooka",
+        "circle": "Círculo · Black Mamba",
+        "hover": "Rastro",
+        "arrival": "Entrada",
+        "departure": "Salida",
+        "combo": "Triple clic · Kong Organ",
+        "double": "Doble clic · Double Culverin",
+        "flick": "Gesto rápido · Jet Culverin",
+        "wheel": "Desplazar",
+        "dwell": "Posar",
+        "stroke": "Arrastrar",
+        "cobra": "Portada · King Cobra",
+        "reward": "Tarea · Cannonball",
+        "selection": "Selección",
+        "type": "Escribir",
+        "save": "Guardar",
+        "chapter": "Título"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "gearFourthHint": "Clic central pour activer le Gear Fourth et Maj + clic central pour Leo Bazooka. Maintenez puis relâchez pour King Kong Gun. Clic droit pour Culverin et cercle pour Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Clic · Kong Gun",
+        "context": "Clic droit · Culverin",
+        "charge": "Appui long · King Kong Gun",
+        "middle": "Clic central · Passage en Gear Fourth",
+        "bazooka": "Maj + Clic central · Leo Bazooka",
+        "circle": "Cercle · Black Mamba",
+        "hover": "Traînée",
+        "arrival": "Entrée",
+        "departure": "Sortie",
+        "combo": "Triple clic · Kong Organ",
+        "double": "Double clic · Double Culverin",
+        "flick": "Balayage · Jet Culverin",
+        "wheel": "Défilement",
+        "dwell": "Survol",
+        "stroke": "Glisser",
+        "cobra": "Couverture · King Cobra",
+        "reward": "Tâche · Cannonball",
+        "selection": "Sélection",
+        "type": "Saisie",
+        "save": "Enregistrer",
+        "chapter": "Titre"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "gearFourthHint": "Clic centrale per attivare Gear Fourth e Maiusc + clic centrale per Leo Bazooka. Tieni premuto e rilascia per King Kong Gun. Clic destro per Culverin e un cerchio per Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Clic · Kong Gun",
+        "context": "Clic destro · Culverin",
+        "charge": "Pressione lunga · King Kong Gun",
+        "middle": "Clic centrale · Attiva Gear Fourth",
+        "bazooka": "Maiusc + Clic centrale · Leo Bazooka",
+        "circle": "Cerchio · Black Mamba",
+        "hover": "Scia",
+        "arrival": "Ingresso",
+        "departure": "Uscita",
+        "combo": "Triplo clic · Kong Organ",
+        "double": "Doppio clic · Double Culverin",
+        "flick": "Scatto · Jet Culverin",
+        "wheel": "Scorrimento",
+        "dwell": "Sosta",
+        "stroke": "Trascina",
+        "cobra": "Copertina · King Cobra",
+        "reward": "Attività · Cannonball",
+        "selection": "Selezione",
+        "type": "Scrittura",
+        "save": "Salva",
+        "chapter": "Titolo"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "gearFourthHint": "中クリックでギア4に変身、Shift + 中クリックで獅子バズーカ。左ボタンを長押しして離すと大猿王銃、右クリックで大蛇砲、円を描くとブラックマンバ。",
+      "gearFourthEffects": {
+        "click": "クリック · Kong Gun",
+        "context": "右クリック · Culverin",
+        "charge": "長押し · King Kong Gun",
+        "middle": "中クリック · ギア4に変身",
+        "bazooka": "Shift + 中クリック · 獅子バズーカ",
+        "circle": "円 · Black Mamba",
+        "hover": "移動",
+        "arrival": "入場",
+        "departure": "退場",
+        "combo": "三連打 · Kong Organ",
+        "double": "ダブルクリック · Double Culverin",
+        "flick": "フリック · Jet Culverin",
+        "wheel": "スクロール",
+        "dwell": "ホバー",
+        "stroke": "ドラッグ",
+        "cobra": "表紙 · King Cobra",
+        "reward": "タスク · Cannonball",
+        "selection": "選択",
+        "type": "入力",
+        "save": "保存",
+        "chapter": "見出し"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "ギア4",
+        "2": "大猿王銃",
+        "3": "タンクマン",
+        "4": "スネイクマン",
+        "5": "王蛇"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "gearFourthHint": "휠 클릭으로 기어 4로 변신하고 Shift + 휠 클릭으로 레오 바주카를 발동합니다. 길게 누른 후 놓으면 킹 콩 건, 우클릭은 컬버린, 원을 그리면 블랙 맘바가 발동합니다.",
+      "gearFourthEffects": {
+        "click": "클릭 · Kong Gun",
+        "context": "우클릭 · Culverin",
+        "charge": "길게 누르기 · King Kong Gun",
+        "middle": "휠 클릭 · 기어 4 변신",
+        "bazooka": "Shift + 휠 클릭 · 레오 바주카",
+        "circle": "원 · Black Mamba",
+        "hover": "이동",
+        "arrival": "입장",
+        "departure": "퇴장",
+        "combo": "세 번 클릭 · Kong Organ",
+        "double": "더블 클릭 · Double Culverin",
+        "flick": "휙 밀기 · Jet Culverin",
+        "wheel": "스크롤",
+        "dwell": "대기",
+        "stroke": "드래그",
+        "cobra": "표지 · King Cobra",
+        "reward": "작업 · Cannonball",
+        "selection": "선택",
+        "type": "입력",
+        "save": "저장",
+        "chapter": "제목"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "기어 4",
+        "2": "킹 콩 건",
+        "3": "탱크맨",
+        "4": "스네이크맨",
+        "5": "킹 코브라"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "gearFourthHint": "Middelklik voor Gear Fourth en Shift + middelklik voor Leo Bazooka. Houd ingedrukt en laat los voor King Kong Gun. Rechtsklik voor Culverin en teken een cirkel voor Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Klik · Kong Gun",
+        "context": "Rechtsklik · Culverin",
+        "charge": "Vasthouden · King Kong Gun",
+        "middle": "Middelklik · Gear Fourth activeren",
+        "bazooka": "Shift + Middelklik · Leo Bazooka",
+        "circle": "Cirkel · Black Mamba",
+        "hover": "Muispad",
+        "arrival": "Ingang",
+        "departure": "Uitgang",
+        "combo": "Driemaal klikken · Kong Organ",
+        "double": "Dubbelklik · Double Culverin",
+        "flick": "Veeg · Jet Culverin",
+        "wheel": "Scrollen",
+        "dwell": "Stilhouden",
+        "stroke": "Slepen",
+        "cobra": "Omslag · King Cobra",
+        "reward": "Taak · Cannonball",
+        "selection": "Selectie",
+        "type": "Typen",
+        "save": "Opslaan",
+        "chapter": "Kop"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "gearFourthHint": "Use o botão do meio para ativar Gear Fourth ou Shift + botão do meio para Leo Bazooka. Segure e solte para King Kong Gun. Clique direito para Culverin e um círculo para Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Clique · Kong Gun",
+        "context": "Clique direito · Culverin",
+        "charge": "Segurar · King Kong Gun",
+        "middle": "Clique central · Transformação Gear Fourth",
+        "bazooka": "Shift + Clique central · Leo Bazooka",
+        "circle": "Círculo · Black Mamba",
+        "hover": "Rastro",
+        "arrival": "Entrada",
+        "departure": "Saída",
+        "combo": "Clique triplo · Kong Organ",
+        "double": "Clique duplo · Double Culverin",
+        "flick": "Gesto rápido · Jet Culverin",
+        "wheel": "Rolagem",
+        "dwell": "Pausa",
+        "stroke": "Arrastar",
+        "cobra": "Capa · King Cobra",
+        "reward": "Tarefa · Cannonball",
+        "selection": "Seleção",
+        "type": "Digitar",
+        "save": "Salvar",
+        "chapter": "Título"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "gearFourthHint": "Средняя кнопка включает четвёртый гир, Shift + средняя кнопка — Leo Bazooka. Удерживайте и отпустите для King Kong Gun. Правая кнопка — Culverin, круг — Black Mamba.",
+      "gearFourthEffects": {
+        "click": "Щелчок · Kong Gun",
+        "context": "Правая кнопка · Culverin",
+        "charge": "Удержание · King Kong Gun",
+        "middle": "Средняя кнопка · Переход в четвёртый гир",
+        "bazooka": "Shift + Средняя кнопка · Leo Bazooka",
+        "circle": "Круг · Black Mamba",
+        "hover": "След курсора",
+        "arrival": "Вход",
+        "departure": "Выход",
+        "combo": "Тройной щелчок · Kong Organ",
+        "double": "Двойной щелчок · Double Culverin",
+        "flick": "Взмах · Jet Culverin",
+        "wheel": "Прокрутка",
+        "dwell": "Наведение",
+        "stroke": "Перетаскивание",
+        "cobra": "Обложка · King Cobra",
+        "reward": "Задача · Cannonball",
+        "selection": "Выделение",
+        "type": "Ввод",
+        "save": "Сохранение",
+        "chapter": "Заголовок"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "gearFourthHint": "Gear Fourth için orta tıklayın, Leo Bazooka için Shift + orta tıklamayı kullanın. King Kong Gun için basılı tutup bırakın. Culverin için sağ tıklayın ve Black Mamba için daire çizin.",
+      "gearFourthEffects": {
+        "click": "Tıkla · Kong Gun",
+        "context": "Sağ tık · Culverin",
+        "charge": "Basılı tut · King Kong Gun",
+        "middle": "Orta tık · Gear Fourth dönüşümü",
+        "bazooka": "Shift + Orta tık · Leo Bazooka",
+        "circle": "Daire · Black Mamba",
+        "hover": "İz",
+        "arrival": "Giriş",
+        "departure": "Çıkış",
+        "combo": "Üç tık · Kong Organ",
+        "double": "Çift tık · Double Culverin",
+        "flick": "Savur · Jet Culverin",
+        "wheel": "Kaydır",
+        "dwell": "Bekle",
+        "stroke": "Sürükle",
+        "cobra": "Kapak · King Cobra",
+        "reward": "Görev · Cannonball",
+        "selection": "Seçim",
+        "type": "Yaz",
+        "save": "Kaydet",
+        "chapter": "Başlık"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "Gear Fourth",
+        "2": "King Kong Gun",
+        "3": "Tankman",
+        "4": "Snakeman",
+        "5": "King Cobra"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "gearFourthHint": "中键发动四档变身，Shift + 中键使出狮子火箭炮。长按左键蓄力，松手打出大猿王枪。右键触发大蛇炮，画圈发动黑曼巴。",
+      "gearFourthEffects": {
+        "click": "单击 · 猿王枪",
+        "context": "右键 · 大蛇炮",
+        "charge": "蓄力 · 大猿王枪",
+        "middle": "中键 · 四档变身",
+        "bazooka": "Shift + 中键 · 狮子火箭炮",
+        "circle": "画圈 · 黑曼巴",
+        "hover": "移动 · 蒸汽尾迹",
+        "arrival": "进入 · 四档",
+        "departure": "离开 · 解除四档",
+        "combo": "三连击 · 猿群鸦炮",
+        "double": "双击 · 双重大蛇炮",
+        "flick": "甩动 · 喷射大蛇炮",
+        "wheel": "滚动 · 弹跳推进",
+        "dwell": "悬停 · 武装色",
+        "stroke": "拖动 · 蛇行",
+        "cobra": "卷首 · 王蛇",
+        "reward": "任务 · 坦克反弹",
+        "selection": "选字 · 霸气缠绕",
+        "type": "输入 · 火星",
+        "save": "保存 · 落印",
+        "chapter": "标题 · 裂空"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "四档",
+        "2": "大猿王枪",
+        "3": "坦克人",
+        "4": "蛇人",
+        "5": "王蛇"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "gearFourthHint": "按中鍵發動四檔變身，Shift + 中鍵使出獅子火箭砲。按住左鍵蓄力，放開使出大猿王槍。右鍵發動大蛇砲，畫圈發動黑曼巴。",
+      "gearFourthEffects": {
+        "click": "點擊 · 猿王槍",
+        "context": "右鍵 · 大蛇砲",
+        "charge": "蓄力 · 大猿王槍",
+        "middle": "中鍵 · 四檔變身",
+        "bazooka": "Shift + 中鍵 · 獅子火箭砲",
+        "circle": "畫圈 · 黑曼巴",
+        "hover": "移動 · 蒸汽尾跡",
+        "arrival": "進入 · 四檔",
+        "departure": "離開 · 解除四檔",
+        "combo": "三連擊 · 猿群鴉砲",
+        "double": "按兩下 · 雙重大蛇砲",
+        "flick": "甩動 · 噴射大蛇砲",
+        "wheel": "捲動 · 彈跳推進",
+        "dwell": "停留 · 武裝色",
+        "stroke": "拖曳 · 蛇行",
+        "cobra": "封面 · 王蛇",
+        "reward": "任務 · 坦克反彈",
+        "selection": "選取 · 霸氣纏繞",
+        "type": "輸入 · 火星",
+        "save": "儲存 · 落印",
+        "chapter": "標題 · 裂空"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "gear-fourth": {
+        "1": "四檔",
+        "2": "大猿王槍",
+        "3": "坦克人",
+        "4": "蛇人",
+        "5": "王蛇"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

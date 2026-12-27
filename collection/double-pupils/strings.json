@@ -1,0 +1,665 @@
+{
+  "de": {
+    "experience": {
+      "doublePupilsHint": "Klick für den Blick, Rechtsklick für Ketten. Halten und loslassen für das Himmelsgericht, Mittelklick für den Qilin. Ein Kreis ruft acht Siegel.",
+      "doublePupilsEffects": {
+        "click": "Stechender Blick",
+        "right": "Goldene Ketten",
+        "charge": "Himmelsgericht",
+        "middle": "Neun Qilin-Schritte",
+        "circle": "Acht Siegel",
+        "move": "Doppelspur",
+        "enter": "Himmelstor",
+        "leave": "Rückkehr ins Nichts",
+        "combo": "Dreifacher Blick",
+        "drag": "Himmelsriss",
+        "flick": "Leerenklinge",
+        "dwell": "Fixieren",
+        "wheel": "Wolkenwirbel",
+        "mend": "Himmel heilen",
+        "eclipse": "Doppelfinsternis",
+        "heading": "Leitrune",
+        "type": "Schriftrune",
+        "select": "Goldfaden",
+        "save": "Augensiegel",
+        "task": "Jadesiegel",
+        "allDone": "Qilin-Siegel",
+        "focus": "Einsicht",
+        "quote": "Abendlicht",
+        "chapter": "Doppelpupillen"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Doppelpupillen",
+        "2": "Der Qilin steigt auf",
+        "3": "Himmelsgericht",
+        "4": "Den Himmel flicken",
+        "5": "Tausend Jahre"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "doublePupilsHint": "Click for Twin Sight or right-click for golden chains. Hold and release for Heavenly Judgment, middle-click for the Qilin, or trace a circle for eight seals.",
+      "doublePupilsEffects": {
+        "click": "Click · Piercing gaze",
+        "right": "Right click · Golden chains",
+        "charge": "Hold · Heavenly judgment",
+        "middle": "Middle click · Qilin steps",
+        "circle": "Circle · Eight seals",
+        "move": "Move · Twin trails",
+        "enter": "Enter · Sky gate",
+        "leave": "Leave · Return to the void",
+        "combo": "Combo · Triple gaze",
+        "drag": "Drag · Sky rift",
+        "flick": "Flick · Void blade",
+        "dwell": "Hover · Steady gaze",
+        "wheel": "Scroll · Cloud spiral",
+        "mend": "Double click · Mend the sky",
+        "eclipse": "Final cover · Twin eclipse",
+        "heading": "Heading · Guiding rune",
+        "type": "Type · Rune",
+        "select": "Select · Gold thread",
+        "save": "Save · Eye seal",
+        "task": "Check · Jade seal",
+        "allDone": "Complete · Qilin seal",
+        "focus": "Focus · Insight",
+        "quote": "Quote · Aurora",
+        "chapter": "First cover · Twin sight"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Twin Sight",
+        "2": "The Qilin Ascends",
+        "3": "Heavenly Judgment",
+        "4": "Mending the Sky",
+        "5": "A Thousand Years"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "doublePupilsHint": "Clic para la mirada, clic derecho para las cadenas. Mantén y suelta para el juicio celestial, pulsa el botón central para el qilin o dibuja un círculo para los ocho sellos.",
+      "doublePupilsEffects": {
+        "click": "Mirada penetrante",
+        "right": "Cadenas de oro",
+        "charge": "Juicio celestial",
+        "middle": "Nueve pasos del qilin",
+        "circle": "Ocho sellos",
+        "move": "Rastro doble",
+        "enter": "Puerta celeste",
+        "leave": "Retorno al vacío",
+        "combo": "Triple mirada",
+        "drag": "Grieta celeste",
+        "flick": "Corte del vacío",
+        "dwell": "Mirada fija",
+        "wheel": "Espiral de nubes",
+        "mend": "Reparar el cielo",
+        "eclipse": "Eclipse doble",
+        "heading": "Runa guía",
+        "type": "Runa escrita",
+        "select": "Hilo dorado",
+        "save": "Sello ocular",
+        "task": "Sello de jade",
+        "allDone": "Sello del qilin",
+        "focus": "Claridad",
+        "quote": "Aurora",
+        "chapter": "Pupilas dobles"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Pupilas dobles",
+        "2": "El ascenso del qilin",
+        "3": "Juicio celestial",
+        "4": "Reparar el cielo",
+        "5": "Mil años"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "doublePupilsHint": "Clic pour le regard, clic droit pour les chaînes. Maintenez puis relâchez pour le jugement céleste, cliquez avec la molette pour le qilin ou tracez un cercle pour les huit sceaux.",
+      "doublePupilsEffects": {
+        "click": "Regard perçant",
+        "right": "Chaînes dorées",
+        "charge": "Jugement céleste",
+        "middle": "Neuf pas du qilin",
+        "circle": "Huit sceaux",
+        "move": "Double sillage",
+        "enter": "Porte céleste",
+        "leave": "Retour au néant",
+        "combo": "Triple regard",
+        "drag": "Faille céleste",
+        "flick": "Lame du vide",
+        "dwell": "Regard fixe",
+        "wheel": "Tourbillon de nuages",
+        "mend": "Réparer le ciel",
+        "eclipse": "Double éclipse",
+        "heading": "Rune guide",
+        "type": "Rune écrite",
+        "select": "Fil doré",
+        "save": "Sceau du regard",
+        "task": "Sceau de jade",
+        "allDone": "Sceau du qilin",
+        "focus": "Clairvoyance",
+        "quote": "Aurore",
+        "chapter": "Pupilles doubles"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Pupilles doubles",
+        "2": "Ascension du qilin",
+        "3": "Jugement céleste",
+        "4": "Réparer le ciel",
+        "5": "Mille ans"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "doublePupilsHint": "Clic per lo sguardo, clic destro per le catene. Tieni premuto e rilascia per il giudizio celeste, premi la rotella per il qilin o traccia un cerchio per gli otto sigilli.",
+      "doublePupilsEffects": {
+        "click": "Sguardo penetrante",
+        "right": "Catene dorate",
+        "charge": "Giudizio celeste",
+        "middle": "Nove passi del qilin",
+        "circle": "Otto sigilli",
+        "move": "Doppia scia",
+        "enter": "Porta celeste",
+        "leave": "Ritorno al vuoto",
+        "combo": "Triplo sguardo",
+        "drag": "Fenditura nel cielo",
+        "flick": "Lama del vuoto",
+        "dwell": "Sguardo fisso",
+        "wheel": "Vortice di nubi",
+        "mend": "Ricucire il cielo",
+        "eclipse": "Doppia eclissi",
+        "heading": "Runa guida",
+        "type": "Runa scritta",
+        "select": "Filo dorato",
+        "save": "Sigillo dello sguardo",
+        "task": "Sigillo di giada",
+        "allDone": "Sigillo del qilin",
+        "focus": "Intuizione",
+        "quote": "Aurora",
+        "chapter": "Pupille doppie"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Pupille doppie",
+        "2": "Ascesa del qilin",
+        "3": "Giudizio celeste",
+        "4": "Ricucire il cielo",
+        "5": "Mille anni"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "doublePupilsHint": "左クリックで重瞳、右クリックで金鎖。長押しして離すと上蒼劫光、中クリックで麒麟、円を描くと八つの瞳印が現れます。",
+      "doublePupilsEffects": {
+        "click": "重瞳の眼光",
+        "right": "重瞳の鎖",
+        "charge": "上蒼劫光",
+        "middle": "麒麟九踏",
+        "circle": "八つの瞳印",
+        "move": "双瞳の軌跡",
+        "enter": "天門の開放",
+        "leave": "虚空への帰還",
+        "combo": "三連の眼光",
+        "drag": "空の裂け目",
+        "flick": "断空斬",
+        "dwell": "凝視",
+        "wheel": "雲海の渦",
+        "mend": "補天術",
+        "eclipse": "双日食",
+        "heading": "導きの符",
+        "type": "筆跡の紋",
+        "select": "金の糸",
+        "save": "重瞳の印",
+        "task": "玉印",
+        "allDone": "麒麟の印",
+        "focus": "洞察",
+        "quote": "霞の光",
+        "chapter": "重瞳の顕現"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "生来の重瞳",
+        "2": "麒麟、天を踏む",
+        "3": "上蒼劫光",
+        "4": "補天の術",
+        "5": "一瞬の万年"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "doublePupilsHint": "클릭하면 겹눈동자, 우클릭하면 황금 사슬이 나타납니다. 길게 눌렀다 놓으면 심판의 빛, 가운데 클릭하면 기린, 원을 그리면 여덟 인장이 나타납니다.",
+      "doublePupilsEffects": {
+        "click": "겹눈동자의 빛",
+        "right": "황금 사슬",
+        "charge": "하늘의 심판",
+        "middle": "기린의 아홉 걸음",
+        "circle": "여덟 눈의 인장",
+        "move": "두 줄기 빛",
+        "enter": "천문 열기",
+        "leave": "공허로 귀환",
+        "combo": "세 번의 섬광",
+        "drag": "공간의 균열",
+        "flick": "허공 가르기",
+        "dwell": "응시",
+        "wheel": "구름 소용돌이",
+        "mend": "보천술",
+        "eclipse": "쌍일식",
+        "heading": "길잡이 룬",
+        "type": "글자 문양",
+        "select": "금실",
+        "save": "눈의 인장",
+        "task": "옥인",
+        "allDone": "기린 인장",
+        "focus": "통찰",
+        "quote": "노을빛",
+        "chapter": "겹눈동자 발현"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "타고난 겹눈동자",
+        "2": "하늘을 밟는 기린",
+        "3": "하늘의 심판",
+        "4": "하늘을 꿰매다",
+        "5": "한눈에 만 년"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "doublePupilsHint": "Klik voor de blik of rechtsklik voor ketens. Houd vast en laat los voor het hemels oordeel, klik met de middelste knop voor de qilin of teken een cirkel voor acht zegels.",
+      "doublePupilsEffects": {
+        "click": "Doordringende blik",
+        "right": "Gouden ketens",
+        "charge": "Hemels oordeel",
+        "middle": "Negen qilin-stappen",
+        "circle": "Acht zegels",
+        "move": "Dubbel spoor",
+        "enter": "Hemelpoort",
+        "leave": "Terug naar de leegte",
+        "combo": "Drievoudige blik",
+        "drag": "Hemelscheur",
+        "flick": "Leegtezwaard",
+        "dwell": "Vaste blik",
+        "wheel": "Wolkenwervel",
+        "mend": "Hemelherstel",
+        "eclipse": "Dubbele eclips",
+        "heading": "Leidrune",
+        "type": "Schriftrune",
+        "select": "Gouddraad",
+        "save": "Oogzegel",
+        "task": "Jadezegel",
+        "allDone": "Qilin-zegel",
+        "focus": "Inzicht",
+        "quote": "Dageraad",
+        "chapter": "Dubbele pupillen"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Dubbele pupillen",
+        "2": "De qilin stijgt op",
+        "3": "Hemels oordeel",
+        "4": "De hemel herstellen",
+        "5": "Duizend jaar"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "doublePupilsHint": "Clique para o olhar ou use o botão direito para as correntes. Segure e solte para o julgamento celestial, clique com o botão do meio para o qilin ou trace um círculo para os oito selos.",
+      "doublePupilsEffects": {
+        "click": "Olhar penetrante",
+        "right": "Correntes douradas",
+        "charge": "Julgamento celestial",
+        "middle": "Nove passos do qilin",
+        "circle": "Oito selos",
+        "move": "Rastro duplo",
+        "enter": "Portal celeste",
+        "leave": "Retorno ao vazio",
+        "combo": "Olhar triplo",
+        "drag": "Fenda no céu",
+        "flick": "Lâmina do vazio",
+        "dwell": "Olhar fixo",
+        "wheel": "Espiral de nuvens",
+        "mend": "Restaurar o céu",
+        "eclipse": "Eclipse duplo",
+        "heading": "Runa guia",
+        "type": "Runa escrita",
+        "select": "Fio dourado",
+        "save": "Selo do olhar",
+        "task": "Selo de jade",
+        "allDone": "Selo do qilin",
+        "focus": "Percepção",
+        "quote": "Aurora",
+        "chapter": "Pupilas duplas"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Pupilas duplas",
+        "2": "A ascensão do qilin",
+        "3": "Julgamento celestial",
+        "4": "Restaurar o céu",
+        "5": "Mil anos"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "doublePupilsHint": "Щелчок вызывает взгляд, правый щелчок — цепи. Удерживайте и отпустите для небесного суда, нажмите колесо для цилиня или нарисуйте круг для восьми печатей.",
+      "doublePupilsEffects": {
+        "click": "Пронзительный взгляд",
+        "right": "Золотые цепи",
+        "charge": "Небесный суд",
+        "middle": "Девять шагов цилиня",
+        "circle": "Восемь печатей",
+        "move": "Двойной след",
+        "enter": "Небесные врата",
+        "leave": "Возврат в пустоту",
+        "combo": "Тройной взгляд",
+        "drag": "Разлом неба",
+        "flick": "Клинок пустоты",
+        "dwell": "Пристальный взгляд",
+        "wheel": "Вихрь облаков",
+        "mend": "Исцеление небес",
+        "eclipse": "Двойное затмение",
+        "heading": "Путеводная руна",
+        "type": "Руна пера",
+        "select": "Золотая нить",
+        "save": "Печать глаза",
+        "task": "Печать нефрита",
+        "allDone": "Печать цилиня",
+        "focus": "Прозрение",
+        "quote": "Сияние",
+        "chapter": "Двойные зрачки"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Двойные зрачки",
+        "2": "Восхождение цилиня",
+        "3": "Небесный суд",
+        "4": "Исцеление небес",
+        "5": "Тысяча лет"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "doublePupilsHint": "Bakış için tıklayın, zincirler için sağ tıklayın. Göksel yargı için basılı tutup bırakın, Qilin için orta tuşa tıklayın veya sekiz mühür için daire çizin.",
+      "doublePupilsEffects": {
+        "click": "Keskin bakış",
+        "right": "Altın zincirler",
+        "charge": "Göksel yargı",
+        "middle": "Qilin’in dokuz adımı",
+        "circle": "Sekiz mühür",
+        "move": "Çift iz",
+        "enter": "Gök kapısı",
+        "leave": "Boşluğa dönüş",
+        "combo": "Üçlü bakış",
+        "drag": "Gökyüzü yarığı",
+        "flick": "Boşluk kılıcı",
+        "dwell": "Sabit bakış",
+        "wheel": "Bulut girdabı",
+        "mend": "Göğü onarma",
+        "eclipse": "Çifte tutulma",
+        "heading": "Rehber rün",
+        "type": "Yazı rünü",
+        "select": "Altın iplik",
+        "save": "Göz mührü",
+        "task": "Yeşim mühür",
+        "allDone": "Qilin mührü",
+        "focus": "İçgörü",
+        "quote": "Şafak",
+        "chapter": "Çift göz bebeği"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "Çift göz bebeği",
+        "2": "Qilin yükseliyor",
+        "3": "Göksel yargı",
+        "4": "Göğü onarmak",
+        "5": "Bin yıl"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "doublePupilsHint": "左键开启重瞳，右键落下金锁。按住左键蓄力，松开降下上苍劫光。中键召来麒麟，画圈展开八枚瞳印。",
+      "doublePupilsEffects": {
+        "click": "左键 · 重瞳破虚",
+        "right": "右键 · 重瞳禁锢",
+        "charge": "蓄力 · 上苍劫光",
+        "middle": "中键 · 麒麟九踏",
+        "circle": "画圈 · 重瞳开天",
+        "move": "移动 · 双瞳流光",
+        "enter": "进入 · 天门初启",
+        "leave": "离开 · 万象归墟",
+        "combo": "连击 · 三重瞳光",
+        "drag": "拖动 · 划破虚空",
+        "flick": "甩动 · 断空斩",
+        "dwell": "悬停 · 凝眸",
+        "wheel": "滚轮 · 云海回旋",
+        "mend": "双击 · 补天术",
+        "eclipse": "终卷 · 日月同瞳",
+        "heading": "标题 · 符骨引路",
+        "type": "输入 · 落笔成纹",
+        "select": "划选 · 金丝缚字",
+        "save": "保存 · 重瞳落印",
+        "task": "勾选 · 玉印点亮",
+        "allDone": "完成 · 麒麟归印",
+        "focus": "专注 · 洞察入定",
+        "quote": "引用 · 字里流霞",
+        "chapter": "首卷 · 重瞳显化"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "天生重瞳",
+        "2": "麒麟踏天",
+        "3": "上苍劫光",
+        "4": "补天之术",
+        "5": "一眼万年"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "doublePupilsHint": "左鍵開啟重瞳，右鍵落下金鎖。按住左鍵蓄力，放開降下上蒼劫光。中鍵召來麒麟，畫圈展開八枚瞳印。",
+      "doublePupilsEffects": {
+        "click": "左鍵 · 重瞳破虛",
+        "right": "右鍵 · 重瞳禁錮",
+        "charge": "蓄力 · 上蒼劫光",
+        "middle": "中鍵 · 麒麟九踏",
+        "circle": "畫圈 · 重瞳開天",
+        "move": "移動 · 雙瞳流光",
+        "enter": "進入 · 天門初啟",
+        "leave": "離開 · 萬象歸墟",
+        "combo": "連擊 · 三重瞳光",
+        "drag": "拖曳 · 劃破虛空",
+        "flick": "甩動 · 斷空斬",
+        "dwell": "懸停 · 凝眸",
+        "wheel": "滾輪 · 雲海迴旋",
+        "mend": "雙擊 · 補天術",
+        "eclipse": "終卷 · 日月同瞳",
+        "heading": "標題 · 符骨引路",
+        "type": "輸入 · 落筆成紋",
+        "select": "選取 · 金絲縛字",
+        "save": "儲存 · 重瞳落印",
+        "task": "勾選 · 玉印點亮",
+        "allDone": "完成 · 麒麟歸印",
+        "focus": "專注 · 洞察入定",
+        "quote": "引用 · 字裡流霞",
+        "chapter": "首卷 · 重瞳顯化"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "double-pupils": {
+        "1": "天生重瞳",
+        "2": "麒麟踏天",
+        "3": "上蒼劫光",
+        "4": "補天之術",
+        "5": "一眼萬年"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

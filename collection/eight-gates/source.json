@@ -1,0 +1,40 @@
+{
+  "id": "eight-gates",
+  "name": "八门遁甲 · 夜凯",
+  "dark": true,
+  "background": "#100e10",
+  "keywords": "火影忍者 八门凯 八門遁甲 迈特凯 邁特凱 迈特·凯 夜凱 死门 夕象 昼虎 朝孔雀 マイト・ガイ Naruto Might Guy Maito Gai Eight Gates Night Guy",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "eightGates",
+    "music": "rift",
+    "ambient": "leaves",
+    "effects": "spark",
+    "primary": "#ff5337",
+    "secondary": "#ffcb89"
+  },
+  "styles": [
+    "folio",
+    "eight-gates.theme"
+  ],
+  "media": [
+    "assets/themes/eight-gates/arena.webp",
+    "assets/themes/eight-gates/dragon.webp",
+    "assets/themes/eight-gates/flame.svg",
+    "assets/themes/eight-gates/guy.webp",
+    "assets/themes/eight-gates/tiger.webp",
+    "assets/themes/eight-gates/titles.webp",
+    "assets/themes/eight-gates/type.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "rift",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": false,
+  "hint": "eightGatesHint"
+}

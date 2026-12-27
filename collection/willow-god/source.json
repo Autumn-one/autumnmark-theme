@@ -1,0 +1,52 @@
+{
+  "id": "willow-god",
+  "name": "柳神 · 一叶三千界",
+  "dark": true,
+  "background": "#0c1e1b",
+  "keywords": "完美世界 一葉三千界 祖祭灵 祖祭靈 石村 柳枝 Perfect World Liu Shen Liushen Willow God Willow Deity",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "willow",
+    "music": "pines",
+    "ambient": "brook",
+    "effects": "drop",
+    "primary": "#90dfbe",
+    "secondary": "#e5c37e"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "willow-god.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "assets/themes/anime/willow-god-branch.svg",
+    "assets/themes/anime/willow-god-brush.ttf",
+    "assets/themes/anime/willow-god-mark.svg",
+    "assets/themes/anime/willow-god-side.webp",
+    "assets/themes/anime/willow-god.webp",
+    "themeCovers/art/willow-god-1-wide.webp",
+    "themeCovers/art/willow-god-2-wide.webp",
+    "themeCovers/art/willow-god-2.webp",
+    "themeCovers/art/willow-god-3-wide.webp",
+    "themeCovers/art/willow-god-3.webp",
+    "themeInteraction/willow/flow.webp",
+    "themeInteraction/willow/power.webp",
+    "themeInteraction/willow/touch.webp",
+    "themeInteraction/willow/writing.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "drop",
+    "paper",
+    "pines"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "willowHint",
+  "gallery": "replay"
+}

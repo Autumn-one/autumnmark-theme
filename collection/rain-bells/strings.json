@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Regen auf dem Dach",
+        "2": "Erinnerungen",
+        "3": "Dreizehn Tage",
+        "4": "Rems Entscheidung",
+        "5": "Der leere Stuhl"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Rooftop rain",
+        "2": "Memories return",
+        "3": "Thirteen days",
+        "4": "Rem’s choice",
+        "5": "The empty chair"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Lluvia en la azotea",
+        "2": "Vuelven los recuerdos",
+        "3": "Trece días",
+        "4": "La decisión de Rem",
+        "5": "La silla vacía"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Pluie sur le toit",
+        "2": "Souvenirs retrouvés",
+        "3": "Treize jours",
+        "4": "Le choix de Rem",
+        "5": "La chaise vide"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Pioggia sul tetto",
+        "2": "Ricordi ritrovati",
+        "3": "Tredici giorni",
+        "4": "La scelta di Rem",
+        "5": "La sedia vuota"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "屋上の雨",
+        "2": "記憶の復活",
+        "3": "十三日の疑惑",
+        "4": "レムの選択",
+        "5": "空席と銀の匙"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "옥상의 빗소리",
+        "2": "되살아난 기억",
+        "3": "13일의 의혹",
+        "4": "렘의 선택",
+        "5": "빈 의자와 은수저"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Regen op het dak",
+        "2": "Herinneringen",
+        "3": "Dertien dagen",
+        "4": "Rems keuze",
+        "5": "De lege stoel"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Chuva no terraço",
+        "2": "Memórias de volta",
+        "3": "Treze dias",
+        "4": "A escolha de Rem",
+        "5": "A cadeira vazia"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Дождь на крыше",
+        "2": "Память вернулась",
+        "3": "Тринадцать дней",
+        "4": "Выбор Рэм",
+        "5": "Пустое кресло"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "Çatıda yağmur",
+        "2": "Anılar geri döndü",
+        "3": "On üç gün",
+        "4": "Rem’in seçimi",
+        "5": "Boş sandalye"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "天台听雨",
+        "2": "记忆回流",
+        "3": "十三日之疑",
+        "4": "雷姆的选择",
+        "5": "空椅与银匙"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "rain-bells": {
+        "1": "天臺聽雨",
+        "2": "記憶回流",
+        "3": "十三日之疑",
+        "4": "雷姆的選擇",
+        "5": "空椅與銀匙"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

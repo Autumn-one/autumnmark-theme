@@ -1,0 +1,587 @@
+{
+  "de": {
+    "experience": {
+      "monvHint": "Klicke für Licht oder nutze die rechte Maustaste für Blüten. Halte und löse für zehn Strahlen, klicke mit der mittleren Taste für Donner oder zeichne einen Kreis für das Schlachtfeld.",
+      "monvEffects": {
+        "click": "Lichtstrahl",
+        "context": "Runenblüten",
+        "charge": "Himmelsschnitt",
+        "middle": "Sonnendonner",
+        "circle": "Götterschlachtfeld",
+        "hover": "Lichtspur",
+        "combo": "Geisterperle",
+        "stroke": "Siegelspur",
+        "flick": "Himmelsstrahl",
+        "dwell": "Steinperle",
+        "wheel": "Blütenregen",
+        "arrival": "Offener Schleier",
+        "departure": "Stiller See",
+        "scene": "Licht und Blüten",
+        "selection": "Geistessiegel",
+        "writing": "Blütenfall",
+        "save": "Perlensiegel",
+        "reward": "Blüte"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "monv": {
+        "1": "Schwarzes Gewand",
+        "2": "Wahre Gestalt",
+        "3": "Begegnung im Nordmeer",
+        "4": "Himmlische Fuchsfee",
+        "5": "Geisterperle"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "monvHint": "Click for a ray or right-click for petals. Hold and release for ten rays, middle-click for solar thunder, trace a circle to open the battlefield, or triple-click for the spirit pearl.",
+      "monvEffects": {
+        "click": "Click · Prism ray",
+        "context": "Right click · Inscribed petals",
+        "charge": "Hold · Heaven severing",
+        "middle": "Middle click · Solar thunder",
+        "circle": "Circle · Divine battlefield",
+        "hover": "Move · Prism trail",
+        "combo": "Combo · Spirit pearl",
+        "stroke": "Drag · Seal tracing",
+        "flick": "Flick · Sky streak",
+        "dwell": "Hover · Stone pearl",
+        "wheel": "Scroll · Petal shower",
+        "arrival": "Enter · Veil parts",
+        "departure": "Leave · Still lake",
+        "scene": "Cover interactions · Rays and petals",
+        "selection": "Select · Mind seal",
+        "writing": "Type · Falling petal",
+        "save": "Save · Pearl seal",
+        "reward": "Check · Bloom"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "monv": {
+        "1": "Black robes",
+        "2": "True form",
+        "3": "North Sea encounter",
+        "4": "Celestial Fox Fairy",
+        "5": "Spirit pearl"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "monvHint": "Haz clic para lanzar un rayo o clic derecho para invocar pétalos. Mantén y suelta para lanzar diez rayos, pulsa la rueda para el trueno o dibuja un círculo para abrir el campo de batalla.",
+      "monvEffects": {
+        "click": "Rayo de luz",
+        "context": "Pétalos grabados",
+        "charge": "Corte celestial",
+        "middle": "Trueno solar",
+        "circle": "Campo divino",
+        "hover": "Estela de luz",
+        "combo": "Perla espiritual",
+        "stroke": "Trazar un sello",
+        "flick": "Rayo celeste",
+        "dwell": "Perla de piedra",
+        "wheel": "Lluvia de flores",
+        "arrival": "Se abre el velo",
+        "departure": "Lago en calma",
+        "scene": "Luz y pétalos",
+        "selection": "Sello mental",
+        "writing": "Pétalo al viento",
+        "save": "Sello de perla",
+        "reward": "Floración"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "monv": {
+        "1": "Túnica negra",
+        "2": "Forma verdadera",
+        "3": "Encuentro en el mar del Norte",
+        "4": "Hada zorro celestial",
+        "5": "Perla espiritual"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "monvHint": "Cliquez pour un rayon ou faites un clic droit pour les pétales. Maintenez puis relâchez pour dix rayons, appuyez sur la molette pour le tonnerre ou tracez un cercle pour ouvrir le champ de bataille.",
+      "monvEffects": {
+        "click": "Rayon de lumière",
+        "context": "Pétales gravés",
+        "charge": "Frappe céleste",
+        "middle": "Tonnerre solaire",
+        "circle": "Champ divin",
+        "hover": "Sillage de lumière",
+        "combo": "Perle spirituelle",
+        "stroke": "Tracé du sceau",
+        "flick": "Éclair céleste",
+        "dwell": "Perle de pierre",
+        "wheel": "Pluie de pétales",
+        "arrival": "Voile levé",
+        "departure": "Lac paisible",
+        "scene": "Rayons et pétales",
+        "selection": "Sceau mental",
+        "writing": "Pétale au vent",
+        "save": "Sceau de perle",
+        "reward": "Éclosion"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "monv": {
+        "1": "Robe noire",
+        "2": "Vraie forme",
+        "3": "Rencontre en mer du Nord",
+        "4": "Fée renarde céleste",
+        "5": "Perle spirituelle"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "monvHint": "Fai clic per un raggio o clic destro per i petali. Tieni premuto e rilascia per dieci raggi, premi la rotella per il tuono o traccia un cerchio per aprire il campo di battaglia.",
+      "monvEffects": {
+        "click": "Raggio di luce",
+        "context": "Petali incisi",
+        "charge": "Taglio celeste",
+        "middle": "Tuono solare",
+        "circle": "Campo divino",
+        "hover": "Scia di luce",
+        "combo": "Perla spirituale",
+        "stroke": "Traccia del sigillo",
+        "flick": "Lampo celeste",
+        "dwell": "Perla di pietra",
+        "wheel": "Pioggia di petali",
+        "arrival": "Velo aperto",
+        "departure": "Lago calmo",
+        "scene": "Luce e petali",
+        "selection": "Sigillo mentale",
+        "writing": "Petalo al vento",
+        "save": "Sigillo di perla",
+        "reward": "Fioritura"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "monv": {
+        "1": "Veste nera",
+        "2": "Vera forma",
+        "3": "Incontro nel Mare del Nord",
+        "4": "Fata volpe celeste",
+        "5": "Perla spirituale"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "monvHint": "クリックで虹光、右クリックで花弁が現れます。長押しして離すと截天術、中クリックで雷霆、円を描くと神魔戦域、3 回連続クリックで鎮神珠が発動します。",
+      "monvEffects": {
+        "click": "指先の虹光",
+        "context": "道紋の花弁",
+        "charge": "截天術",
+        "middle": "日輪と雷霆",
+        "circle": "神魔戦域",
+        "hover": "虹の軌跡",
+        "combo": "鎮神珠",
+        "stroke": "陣を描く",
+        "flick": "飛虹",
+        "dwell": "石珠の出現",
+        "wheel": "花吹雪",
+        "arrival": "戦域の開幕",
+        "departure": "静かな湖",
+        "scene": "虹光と花印",
+        "selection": "封印の紋",
+        "writing": "散る花",
+        "save": "石珠の印",
+        "reward": "開花"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "monv": {
+        "1": "黒衣",
+        "2": "真の姿",
+        "3": "北海の出会い",
+        "4": "天狐仙子",
+        "5": "鎮神珠"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "monvHint": "클릭하면 빛이, 우클릭하면 꽃잎이 나타납니다. 길게 누른 뒤 놓으면 절천술이 발동합니다. 휠 클릭으로 번개를 부르고 원을 그려 신마전역을 여세요.",
+      "monvEffects": {
+        "click": "손끝의 빛",
+        "context": "문양 꽃잎",
+        "charge": "절천술",
+        "middle": "태양과 천둥",
+        "circle": "신마전역",
+        "hover": "빛의 궤적",
+        "combo": "진신주",
+        "stroke": "봉인 그리기",
+        "flick": "하늘빛",
+        "dwell": "돌구슬",
+        "wheel": "꽃비",
+        "arrival": "전장 개방",
+        "departure": "고요한 호수",
+        "scene": "빛과 꽃잎",
+        "selection": "봉인 문양",
+        "writing": "떨어지는 꽃잎",
+        "save": "구슬 봉인",
+        "reward": "개화"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "monv": {
+        "1": "흑의",
+        "2": "본모습",
+        "3": "북해의 첫 만남",
+        "4": "천호선자",
+        "5": "진신주"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "monvHint": "Klik voor licht of klik rechts voor bloemen. Houd vast en laat los voor tien stralen. Druk op het muiswiel voor donder of teken een cirkel voor het slagveld.",
+      "monvEffects": {
+        "click": "Lichtstraal",
+        "context": "Runenblaadjes",
+        "charge": "Hemelsnede",
+        "middle": "Zonnedonder",
+        "circle": "Goddelijk slagveld",
+        "hover": "Lichtspoor",
+        "combo": "Geestparel",
+        "stroke": "Zegel tekenen",
+        "flick": "Hemelstraal",
+        "dwell": "Stenen parel",
+        "wheel": "Bloemenregen",
+        "arrival": "Open sluier",
+        "departure": "Stil meer",
+        "scene": "Licht en bloesem",
+        "selection": "Geestzegel",
+        "writing": "Vallend blaadje",
+        "save": "Parelzegel",
+        "reward": "Bloei"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "monv": {
+        "1": "Zwart gewaad",
+        "2": "Ware gedaante",
+        "3": "Ontmoeting op de Noordzee",
+        "4": "Hemelse vossenfee",
+        "5": "Geestparel"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "monvHint": "Clique para lançar um raio ou clique com o botão direito para invocar pétalas. Segure e solte para dez raios, pressione a roda para o trovão ou desenhe um círculo para abrir o campo de batalha.",
+      "monvEffects": {
+        "click": "Raio de luz",
+        "context": "Pétalas gravadas",
+        "charge": "Corte celestial",
+        "middle": "Trovão solar",
+        "circle": "Campo divino",
+        "hover": "Rastro de luz",
+        "combo": "Pérola espiritual",
+        "stroke": "Traçar selo",
+        "flick": "Raio celeste",
+        "dwell": "Pérola de pedra",
+        "wheel": "Chuva de pétalas",
+        "arrival": "Véu aberto",
+        "departure": "Lago calmo",
+        "scene": "Luz e pétalas",
+        "selection": "Selo mental",
+        "writing": "Pétala ao vento",
+        "save": "Selo de pérola",
+        "reward": "Floração"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "monv": {
+        "1": "Manto negro",
+        "2": "Forma verdadeira",
+        "3": "Encontro no Mar do Norte",
+        "4": "Fada raposa celestial",
+        "5": "Pérola espiritual"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "monvHint": "Щелчок вызывает луч, правый щелчок — лепестки. Зажмите и отпустите кнопку для десяти лучей, нажмите колёсико для грома или нарисуйте круг для открытия поля битвы.",
+      "monvEffects": {
+        "click": "Луч света",
+        "context": "Резные лепестки",
+        "charge": "Рассечение небес",
+        "middle": "Солнечный гром",
+        "circle": "Поле битвы",
+        "hover": "След света",
+        "combo": "Жемчужина духа",
+        "stroke": "Контур печати",
+        "flick": "Небесный луч",
+        "dwell": "Каменная бусина",
+        "wheel": "Ливень лепестков",
+        "arrival": "Открытие поля",
+        "departure": "Тихое озеро",
+        "scene": "Свет и лепестки",
+        "selection": "Печать разума",
+        "writing": "Лепесток",
+        "save": "Печать жемчуга",
+        "reward": "Цветение"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "monv": {
+        "1": "Чёрное одеяние",
+        "2": "Истинный облик",
+        "3": "Встреча в Северном море",
+        "4": "Небесная лисица",
+        "5": "Жемчужина духа"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "monvHint": "Işık için tıklayın, çiçekler için sağ tıklayın. On ışın için basılı tutup bırakın, gök gürültüsü için tekerleğe basın veya savaş alanı için bir daire çizin.",
+      "monvEffects": {
+        "click": "Işık ışını",
+        "context": "İşlemeli yapraklar",
+        "charge": "Gök yarılması",
+        "middle": "Güneş gürültüsü",
+        "circle": "İlahi savaş alanı",
+        "hover": "Işık izi",
+        "combo": "Ruh incisi",
+        "stroke": "Mühür çizimi",
+        "flick": "Gök ışını",
+        "dwell": "Taş inci",
+        "wheel": "Çiçek yağmuru",
+        "arrival": "Perde açılışı",
+        "departure": "Durgun göl",
+        "scene": "Işık ve çiçekler",
+        "selection": "Zihin mührü",
+        "writing": "Düşen yaprak",
+        "save": "İnci mührü",
+        "reward": "Çiçeklenme"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "monv": {
+        "1": "Siyah giysi",
+        "2": "Gerçek biçim",
+        "3": "Kuzey Denizi’nde karşılaşma",
+        "4": "Göksel tilki perisi",
+        "5": "Ruh incisi"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "monvHint": "左键射出虹芒，右键唤起道纹花瓣。长按蓄力后松开施展截天术，中键化日引雷，画圈展开神魔战域，三连击祭出镇神珠。",
+      "monvEffects": {
+        "click": "左键 · 指尖虹芒",
+        "context": "右键 · 道纹花瓣",
+        "charge": "长按 · 截天术",
+        "middle": "中键 · 宝具化日",
+        "circle": "画圈 · 神魔战域",
+        "hover": "移动 · 虹芒留痕",
+        "combo": "连击 · 镇神珠",
+        "stroke": "拖动 · 刻纹成阵",
+        "flick": "甩动 · 截天飞虹",
+        "dwell": "悬停 · 石珠显形",
+        "wheel": "滚轮 · 花雨翻卷",
+        "arrival": "进入 · 战域初开",
+        "departure": "离开 · 碧湖归寂",
+        "scene": "封面交互 · 虹芒与花印",
+        "selection": "划选 · 锁识封纹",
+        "writing": "输入 · 指间落花",
+        "save": "保存 · 石珠定印",
+        "reward": "勾选 · 花印绽放"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "monv": {
+        "1": "黑衣",
+        "2": "真身",
+        "3": "北海初逢",
+        "4": "天狐仙子",
+        "5": "镇神珠"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "monvHint": "左鍵射出虹芒，右鍵喚起道紋花瓣。長按蓄力後放開施展截天術，中鍵化日引雷，畫圈展開神魔戰域，連按三次祭出鎮神珠。",
+      "monvEffects": {
+        "click": "左鍵 · 指尖虹芒",
+        "context": "右鍵 · 道紋花瓣",
+        "charge": "長按 · 截天術",
+        "middle": "中鍵 · 寶具化日",
+        "circle": "畫圈 · 神魔戰域",
+        "hover": "移動 · 虹芒留痕",
+        "combo": "連擊 · 鎮神珠",
+        "stroke": "拖曳 · 刻紋成陣",
+        "flick": "甩動 · 截天飛虹",
+        "dwell": "懸停 · 石珠顯形",
+        "wheel": "滾輪 · 花雨翻捲",
+        "arrival": "進入 · 戰域初開",
+        "departure": "離開 · 碧湖歸寂",
+        "scene": "封面互動 · 虹芒與花印",
+        "selection": "選取 · 鎖識封紋",
+        "writing": "輸入 · 指間落花",
+        "save": "儲存 · 石珠定印",
+        "reward": "勾選 · 花印綻放"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "monv": {
+        "1": "黑衣",
+        "2": "真身",
+        "3": "北海初逢",
+        "4": "天狐仙子",
+        "5": "鎮神珠"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

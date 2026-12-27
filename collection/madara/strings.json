@@ -1,0 +1,444 @@
+{
+  "de": {
+    "experience": {
+      "madaraHint": "Klick für Sharingan, Rechtsklick zur Abwehr, Doppelklick für Lichtfang. Eine Sekunde halten und loslassen für zwei Meteore. Mit der mittleren Taste zuschlagen oder für das Ewige Tsukuyomi einen Kreis ziehen.",
+      "madaraEffects": {
+        "click": "Klick · Sharingan",
+        "context": "Rechtsklick · Uchiha-Abwehr",
+        "release": "Halten · Zwei Meteore",
+        "middle": "Mittelklick · Susanoo",
+        "circle": "Kreis · Ewiges Tsukuyomi",
+        "hover": "Bewegen · Drachenfeuer",
+        "arrival": "Eintritt · Feuerwand",
+        "departure": "Austritt · Limbo",
+        "double": "Doppelklick · Lichtfang"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "madara": {
+        "1": "Blutmond",
+        "2": "Schrein im Mondlicht",
+        "3": "Schlachtfeld"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "madaraHint": "Click for Sharingan, right-click to reflect, or double-click for Light Fang. Hold for a second and release to drop two meteors. Middle-click to slash or trace a circle for Infinite Tsukuyomi.",
+      "madaraEffects": {
+        "click": "Click · Sharingan",
+        "context": "Right click · Uchiha Reflection",
+        "release": "Hold and release · Twin Meteors",
+        "middle": "Middle click · Susanoo",
+        "circle": "Circle · Infinite Tsukuyomi",
+        "hover": "Move · Dragon Flame",
+        "arrival": "Enter · Great Fire",
+        "departure": "Leave · Limbo",
+        "double": "Double click · Light Fang"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "madara": {
+        "1": "Blood Moon",
+        "2": "Moonlit Shrine",
+        "3": "Battlefield"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "madaraHint": "Haz clic para activar el Sharingan, clic derecho para reflejar o doble clic para el Colmillo de Luz. Mantén pulsado un segundo y suelta para invocar dos meteoritos. Pulsa el botón central para cortar o traza un círculo para el Tsukuyomi Infinito.",
+      "madaraEffects": {
+        "click": "Clic · Sharingan",
+        "context": "Clic derecho · Reflejo Uchiha",
+        "release": "Mantener · Dos meteoritos",
+        "middle": "Botón central · Susanoo",
+        "circle": "Círculo · Tsukuyomi Infinito",
+        "hover": "Movimiento · Dragón de fuego",
+        "arrival": "Entrada · Muro de fuego",
+        "departure": "Salida · Limbo",
+        "double": "Doble clic · Colmillo de Luz"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "madara": {
+        "1": "Luna de sangre",
+        "2": "Santuario lunar",
+        "3": "Campo de batalla"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "madaraHint": "Un clic active le Sharingan, un clic droit renvoie le choc, un double-clic lance le Croc de lumière. Maintenez une seconde puis relâchez pour faire tomber deux météores. Cliquez sur la molette pour trancher ou tracez un cercle pour le Tsukuyomi infini.",
+      "madaraEffects": {
+        "click": "Clic · Sharingan",
+        "context": "Clic droit · Reflet Uchiwa",
+        "release": "Appui long · Deux météores",
+        "middle": "Clic central · Susanoo",
+        "circle": "Cercle · Tsukuyomi infini",
+        "hover": "Mouvement · Dragon de feu",
+        "arrival": "Entrée · Mur de feu",
+        "departure": "Sortie · Limbo",
+        "double": "Double-clic · Croc de lumière"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "madara": {
+        "1": "Lune de sang",
+        "2": "Sanctuaire au clair de lune",
+        "3": "Champ de bataille"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "madaraHint": "Clic per lo Sharingan, clic destro per respingere, doppio clic per la Zanna di luce. Tieni premuto per un secondo e rilascia per far cadere due meteore. Premi la rotella per colpire o traccia un cerchio per lo Tsukuyomi infinito.",
+      "madaraEffects": {
+        "click": "Clic · Sharingan",
+        "context": "Clic destro · Riflesso Uchiha",
+        "release": "Pressione lunga · Due meteore",
+        "middle": "Clic centrale · Susanoo",
+        "circle": "Cerchio · Tsukuyomi infinito",
+        "hover": "Movimento · Drago di fuoco",
+        "arrival": "Entrata · Muro di fuoco",
+        "departure": "Uscita · Limbo",
+        "double": "Doppio clic · Zanna di luce"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "madara": {
+        "1": "Luna di sangue",
+        "2": "Santuario al chiaro di luna",
+        "3": "Campo di battaglia"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "madaraHint": "クリックで写輪眼、右クリックでうちは返し、ダブルクリックで光牙。左ボタンを1秒押して離すと隕石が二つ落下します。中クリックで斬撃、円を描くと無限月読。",
+      "madaraEffects": {
+        "click": "左クリック · 写輪眼",
+        "context": "右クリック · うちは返し",
+        "release": "長押し · 天碍震星",
+        "middle": "中クリック · 須佐能乎",
+        "circle": "円 · 無限月読",
+        "hover": "移動 · 龍炎放歌",
+        "arrival": "入場 · 豪火滅却",
+        "departure": "退場 · 輪墓・辺獄",
+        "double": "ダブルクリック · 嵐遁光牙"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "madara": {
+        "1": "血月降臨",
+        "2": "月下の神社",
+        "3": "忍界の戦場"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "madaraHint": "클릭하면 사륜안, 우클릭하면 우치하 반사, 더블 클릭하면 광아가 발동합니다. 1초간 눌렀다 놓으면 운석이 두 개 떨어집니다. 휠 클릭으로 베고 원을 그려 무한 츠쿠요미를 발동하세요.",
+      "madaraEffects": {
+        "click": "클릭 · 사륜안",
+        "context": "우클릭 · 우치하 반사",
+        "release": "길게 누르기 · 천애진성",
+        "middle": "휠 클릭 · 스사노오",
+        "circle": "원 · 무한 츠쿠요미",
+        "hover": "이동 · 용염방가",
+        "arrival": "진입 · 호화멸각",
+        "departure": "퇴장 · 윤묘변옥",
+        "double": "더블 클릭 · 광아"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "madara": {
+        "1": "붉은 달",
+        "2": "달빛 신사",
+        "3": "닌자 전장"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "madaraHint": "Klik voor Sharingan, rechtsklik om af te weren of dubbelklik voor Lichttand. Houd één seconde vast en laat los voor twee meteoren. Druk op de middelste knop voor een zwaardslag of teken een cirkel voor de Oneindige Tsukuyomi.",
+      "madaraEffects": {
+        "click": "Klik · Sharingan",
+        "context": "Rechtsklik · Uchiha-afweer",
+        "release": "Vasthouden · Twee meteoren",
+        "middle": "Middelklik · Susanoo",
+        "circle": "Cirkel · Oneindige Tsukuyomi",
+        "hover": "Bewegen · Vuurdraak",
+        "arrival": "Binnenkomen · Vuurmuur",
+        "departure": "Verlaten · Limbo",
+        "double": "Dubbelklik · Lichttand"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "madara": {
+        "1": "Bloedmaan",
+        "2": "Schrijn in maanlicht",
+        "3": "Slagveld"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "madaraHint": "Clique para ativar o Sharingan, clique com o botão direito para refletir ou duas vezes para a Presa de Luz. Segure por um segundo e solte para invocar dois meteoros. Clique com o botão do meio para cortar ou trace um círculo para o Tsukuyomi Infinito.",
+      "madaraEffects": {
+        "click": "Clique · Sharingan",
+        "context": "Botão direito · Reflexo Uchiha",
+        "release": "Segurar · Dois meteoros",
+        "middle": "Botão do meio · Susanoo",
+        "circle": "Círculo · Tsukuyomi Infinito",
+        "hover": "Mover · Dragão de fogo",
+        "arrival": "Entrada · Muralha de fogo",
+        "departure": "Saída · Limbo",
+        "double": "Clique duplo · Presa de Luz"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "madara": {
+        "1": "Lua de sangue",
+        "2": "Santuário ao luar",
+        "3": "Campo de batalha"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "madaraHint": "Щелчок активирует Шаринган, правый щелчок отражает удар, двойной вызывает Клык света. Удерживайте кнопку секунду и отпустите, чтобы обрушить два метеорита. Нажмите колёсико для удара мечом или начертите круг для Бесконечного Цукуёми.",
+      "madaraEffects": {
+        "click": "Щелчок · Шаринган",
+        "context": "Правая кнопка · Отражение Учиха",
+        "release": "Удержание · Два метеорита",
+        "middle": "Колёсико · Сусаноо",
+        "circle": "Круг · Бесконечное Цукуёми",
+        "hover": "Движение · Огненный дракон",
+        "arrival": "Вход · Стена огня",
+        "departure": "Выход · Лимбо",
+        "double": "Двойной щелчок · Клык света"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "madara": {
+        "1": "Кровавая луна",
+        "2": "Храм в лунном свете",
+        "3": "Поле битвы"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "madaraHint": "Sharingan için tıklayın, yansıtmak için sağ tıklayın, Işık Dişi için çift tıklayın. İki gök taşı için bir saniye basılı tutup bırakın. Kılıç darbesi için orta tuşa basın veya Sonsuz Tsukuyomi için daire çizin.",
+      "madaraEffects": {
+        "click": "Tıklama · Sharingan",
+        "context": "Sağ tık · Uchiha yansıması",
+        "release": "Basılı tutma · İki gök taşı",
+        "middle": "Orta tık · Susanoo",
+        "circle": "Daire · Sonsuz Tsukuyomi",
+        "hover": "Hareket · Alev ejderi",
+        "arrival": "Giriş · Ateş duvarı",
+        "departure": "Çıkış · Limbo",
+        "double": "Çift tık · Işık Dişi"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "madara": {
+        "1": "Kanlı Ay",
+        "2": "Ay ışığında tapınak",
+        "3": "Savaş alanı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "madaraHint": "单击开写轮眼，右击以团扇反弹，双击释放光牙。按住左键一秒后松开降下双陨星，按下中键挥斩，移动鼠标画圈发动无限月读。",
+      "madaraEffects": {
+        "click": "左键 · 写轮眼",
+        "context": "右键 · 宇智波反弹",
+        "release": "蓄力松开 · 天碍震星",
+        "middle": "中键 · 须佐能乎",
+        "circle": "画圈 · 无限月读",
+        "hover": "移动 · 龙炎放歌",
+        "arrival": "进入 · 豪火灭却",
+        "departure": "离开 · 轮墓·边狱",
+        "double": "双击 · 岚遁·光牙"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "madara": {
+        "1": "血月降临",
+        "2": "月下神社",
+        "3": "忍界战场"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "madaraHint": "按一下開寫輪眼，按右鍵以團扇反彈，按兩下釋放光牙。按住左鍵一秒後放開降下雙隕星，按中鍵揮斬，移動滑鼠畫圈發動無限月讀。",
+      "madaraEffects": {
+        "click": "左鍵 · 寫輪眼",
+        "context": "右鍵 · 宇智波反彈",
+        "release": "蓄力放開 · 天礙震星",
+        "middle": "中鍵 · 須佐能乎",
+        "circle": "畫圈 · 無限月讀",
+        "hover": "移動 · 龍炎放歌",
+        "arrival": "進入 · 豪火滅卻",
+        "departure": "離開 · 輪墓·邊獄",
+        "double": "按兩下 · 嵐遁·光牙"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "madara": {
+        "1": "血月降臨",
+        "2": "月下神社",
+        "3": "忍界戰場"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

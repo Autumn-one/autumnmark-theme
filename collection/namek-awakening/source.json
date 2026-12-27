@@ -1,0 +1,46 @@
+{
+  "id": "namek-awakening",
+  "name": "金色觉醒",
+  "dark": false,
+  "background": "#fbfdf3",
+  "keywords": "七龙珠 七龍珠 龙珠Z 那美克星 超级赛亚人 孙悟空 弗利萨 Dragon Ball Z Namek Goku Frieza",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "kiSurge",
+    "music": "flight",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#ffae14",
+    "secondary": "#fff3aa"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "arc-folio",
+    "namek-awakening.theme"
+  ],
+  "media": [
+    "assets/themes/namek-awakening-mark.svg",
+    "assets/themes/namek-awakening-rule.svg",
+    "assets/themes/namek-awakening.webp",
+    "themeCovers/art/namek-awakening-1-wide.webp",
+    "themeCovers/art/namek-awakening-2-wide.webp",
+    "themeCovers/art/namek-awakening-2.webp",
+    "themeCovers/art/namek-awakening-3-wide.webp",
+    "themeCovers/art/namek-awakening-3.webp",
+    "themeCovers/art/namek-awakening-4-wide.webp",
+    "themeCovers/art/namek-awakening-4.webp",
+    "themeCovers/art/namek-awakening-5-wide.webp",
+    "themeCovers/art/namek-awakening-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "flight",
+    "paper",
+    "space",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

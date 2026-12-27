@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Goldenes Erwachen",
+        "2": "Porunga erscheint",
+        "3": "Letzte Form",
+        "4": "Hände zum Himmel",
+        "5": "Countdown"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Golden awakening",
+        "2": "Porunga appears",
+        "3": "Final form",
+        "4": "Hands to the sky",
+        "5": "Countdown"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Despertar dorado",
+        "2": "Aparece Porunga",
+        "3": "Forma final",
+        "4": "Manos al cielo",
+        "5": "Cuenta atrás"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Éveil doré",
+        "2": "Porunga apparaît",
+        "3": "Forme finale",
+        "4": "Mains vers le ciel",
+        "5": "Compte à rebours"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Risveglio dorato",
+        "2": "Appare Porunga",
+        "3": "Forma finale",
+        "4": "Mani al cielo",
+        "5": "Conto alla rovescia"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "金色の覚醒",
+        "2": "ポルンガ出現",
+        "3": "最終形態",
+        "4": "両手を空へ",
+        "5": "星の最期"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "황금빛 각성",
+        "2": "포룽가의 등장",
+        "3": "최종 형태",
+        "4": "하늘로 두 손을",
+        "5": "별의 최후"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Gouden ontwaken",
+        "2": "Porunga verschijnt",
+        "3": "Laatste vorm",
+        "4": "Handen omhoog",
+        "5": "Aftellen"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Despertar dourado",
+        "2": "Surge Porunga",
+        "3": "Forma final",
+        "4": "Mãos ao céu",
+        "5": "Contagem regressiva"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Золотое пробуждение",
+        "2": "Появление Порунги",
+        "3": "Последняя форма",
+        "4": "Руки к небу",
+        "5": "Обратный отсчёт"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "Altın uyanış",
+        "2": "Porunga beliriyor",
+        "3": "Son biçim",
+        "4": "Eller gökyüzüne",
+        "5": "Geri sayım"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "金色觉醒",
+        "2": "神龙现身",
+        "3": "最后形态",
+        "4": "举起双手",
+        "5": "星球倒数"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "namek-awakening": {
+        "1": "金色覺醒",
+        "2": "神龍現身",
+        "3": "最終型態",
+        "4": "舉起雙手",
+        "5": "星球倒數"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

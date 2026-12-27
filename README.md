@@ -21,3 +21,7 @@ Export your theme from AutumnMark’s theme editor and add it under
 `catalog.json` with a stable lowercase ID, the built-in base theme, and the
 SHA-256 of the published JSON file. Increase the revision when updating a
 theme and retain earlier revisions for cached catalogs.
+
+## Interactive theme plugins
+
+Desktop clients that support the plugin API also read [plugins.json](plugins.json). See the [plugin guide](PLUGINS.md) for development, validation, publishing and withdrawal. Existing installations work offline after withdrawal.

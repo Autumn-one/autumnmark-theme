@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Segel setzen",
+        "2": "Durch die Wellen",
+        "3": "Strohhut und Seekarte",
+        "4": "Himmelsinsel",
+        "5": "Abschied in der Dämmerung"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Setting Sail",
+        "2": "Through the Waves",
+        "3": "Straw Hat and Chart",
+        "4": "Sky Island",
+        "5": "Farewell at Dusk"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Izar las velas",
+        "2": "Entre las olas",
+        "3": "Sombrero y carta náutica",
+        "4": "Isla del cielo",
+        "5": "Despedida al atardecer"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Hisser les voiles",
+        "2": "À travers les vagues",
+        "3": "Chapeau de paille et carte",
+        "4": "Île céleste",
+        "5": "Adieux au crépuscule"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Salpare",
+        "2": "Tra le onde",
+        "3": "Cappello e carta nautica",
+        "4": "Isola del cielo",
+        "5": "Addio al tramonto"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "出航",
+        "2": "波を越えて",
+        "3": "麦わら帽子と海図",
+        "4": "空島",
+        "5": "夕暮れの別れ"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "출항",
+        "2": "파도를 헤치며",
+        "3": "밀짚모자와 해도",
+        "4": "하늘섬",
+        "5": "황혼의 작별"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "De zeilen hijsen",
+        "2": "Door de golven",
+        "3": "Strohoed en zeekaart",
+        "4": "Hemeleiland",
+        "5": "Afscheid bij avondlicht"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Içar as velas",
+        "2": "Entre as ondas",
+        "3": "Chapéu de palha e mapa",
+        "4": "Ilha do céu",
+        "5": "Despedida ao entardecer"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Поднять паруса",
+        "2": "Сквозь волны",
+        "3": "Соломенная шляпа и карта",
+        "4": "Небесный остров",
+        "5": "Прощание на закате"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "Yelken açmak",
+        "2": "Dalgaların arasından",
+        "3": "Hasır şapka ve harita",
+        "4": "Gökyüzü adası",
+        "5": "Gün batımında veda"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "扬帆远航",
+        "2": "羊首破浪",
+        "3": "草帽海图",
+        "4": "冲上云海",
+        "5": "黄昏告别"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "merry-voyage": {
+        "1": "揚帆遠航",
+        "2": "羊首破浪",
+        "3": "草帽海圖",
+        "4": "衝上雲海",
+        "5": "黃昏告別"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

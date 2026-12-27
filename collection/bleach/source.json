@@ -1,0 +1,51 @@
+{
+  "id": "bleach",
+  "name": "月牙天冲",
+  "dark": true,
+  "background": "#17181b",
+  "keywords": "死神 境界 月牙天衝 斩月 斬月 黑崎一护 黑崎一護 卍解 Bleach Getsuga Tensho Ichigo",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "bleach",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "wing",
+    "primary": "#ff6c5c",
+    "secondary": "#fffaf2"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "bleach.theme"
+  ],
+  "media": [
+    "assets/themes/anime/bleach-end.svg",
+    "assets/themes/anime/bleach-mark.svg",
+    "assets/themes/anime/bleach-quote.svg",
+    "assets/themes/anime/bleach-side.webp",
+    "assets/themes/anime/bleach.webp",
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/bleach-1-wide.webp",
+    "themeCovers/art/bleach-2-wide.webp",
+    "themeCovers/art/bleach-2.webp",
+    "themeCovers/art/bleach-3-wide.webp",
+    "themeCovers/art/bleach-3.webp",
+    "themeCovers/art/bleach-4-wide.webp",
+    "themeCovers/art/bleach-4.webp",
+    "themeCovers/art/bleach-5-wide.webp",
+    "themeCovers/art/bleach-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "midnight",
+    "paper",
+    "rain",
+    "wing"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "animeHint"
+}

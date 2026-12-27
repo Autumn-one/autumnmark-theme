@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "animeHint": "Bewege die Maus, klicke einmal, doppelt oder rechts. Verweile über einer H1 für den Titeleffekt.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Morgen an der Mauer",
+        "2": "Wald der Riesenbäume",
+        "3": "Rückeroberung",
+        "4": "Kellerschlüssel",
+        "5": "Jenseits des Meeres"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "animeHint": "Move the pointer, click, double-click or right-click. Hover over an H1 to animate its cover.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Dawn on the Wall",
+        "2": "Forest of Giant Trees",
+        "3": "Reclamation Day",
+        "4": "The Basement Key",
+        "5": "Beyond the Sea"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "animeHint": "Mueve el puntero, haz clic, doble clic o clic derecho. Deja el puntero sobre un H1 para animar su portada.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Alba en la muralla",
+        "2": "Bosque de árboles gigantes",
+        "3": "La reconquista",
+        "4": "La llave del sótano",
+        "5": "Más allá del mar"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "animeHint": "Déplacez la souris, cliquez, double-cliquez ou faites un clic droit. Survolez un titre H1 pour animer sa couverture.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Aube sur le mur",
+        "2": "Forêt des arbres géants",
+        "3": "La reconquête",
+        "4": "La clé du sous-sol",
+        "5": "Au-delà de la mer"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "animeHint": "Muovi il mouse, fai clic, doppio clic o clic destro. Fermati su un titolo H1 per animare la copertina.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Alba sulle mura",
+        "2": "Foresta dei giganti",
+        "3": "La riconquista",
+        "4": "La chiave della cantina",
+        "5": "Oltre il mare"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "animeHint": "マウスの移動、クリック、ダブルクリック、右クリックを試せます。大見出しにカーソルを置くと表紙が動きます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "壁上の夜明け",
+        "2": "巨大樹の森",
+        "3": "奪還の日",
+        "4": "地下室の鍵",
+        "5": "海の向こう"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "animeHint": "마우스를 움직이거나 클릭, 두 번 클릭, 오른쪽 클릭을 해 보세요. 큰 제목에 마우스를 올리면 표지가 움직입니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "성벽의 새벽",
+        "2": "거대나무 숲",
+        "3": "탈환의 날",
+        "4": "지하실 열쇠",
+        "5": "바다 너머"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "animeHint": "Beweeg de muis, klik, dubbelklik of klik met rechts. Houd de muis boven een H1 om de omslag te animeren.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Dageraad op de muur",
+        "2": "Woud van reuzenbomen",
+        "3": "De herovering",
+        "4": "De keldersleutel",
+        "5": "Voorbij de zee"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "animeHint": "Mova o ponteiro, clique, clique duas vezes ou use o botão direito. Passe sobre um título H1 para animar a capa.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Amanhecer na muralha",
+        "2": "Floresta de árvores gigantes",
+        "3": "A reconquista",
+        "4": "A chave do porão",
+        "5": "Além do mar"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "animeHint": "Двигайте мышью, нажимайте левую или правую кнопку, попробуйте двойной щелчок. Наведите указатель на заголовок H1 для анимации обложки.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Рассвет на стене",
+        "2": "Лес гигантских деревьев",
+        "3": "День возвращения",
+        "4": "Ключ от подвала",
+        "5": "За морем"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "animeHint": "Fareyi hareket ettirin, tıklayın, çift tıklayın veya sağ tıklayın. Kapağı canlandırmak için bir H1 üzerinde bekleyin.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "Surlarda Şafak",
+        "2": "Dev Ağaçlar Ormanı",
+        "3": "Geri Alış",
+        "4": "Bodrum Anahtarı",
+        "5": "Denizin Ötesinde"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "animeHint": "移动鼠标、单击、双击或右键试试。停在一级标题上可触发封面特效。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "墙上黎明",
+        "2": "巨木之森",
+        "3": "夺回之日",
+        "4": "地下室的钥匙",
+        "5": "海的彼岸"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "animeHint": "試試移動滑鼠、按一下、按兩下或按右鍵。停在一級標題上可觸發封面特效。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "attack-on-titan": {
+        "1": "牆上黎明",
+        "2": "巨木之森",
+        "3": "奪回之日",
+        "4": "地下室的鑰匙",
+        "5": "海的彼岸"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

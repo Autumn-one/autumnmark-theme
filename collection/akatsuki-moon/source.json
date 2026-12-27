@@ -1,0 +1,30 @@
+{
+  "id": "akatsuki-moon",
+  "name": "晓月写轮",
+  "dark": true,
+  "background": "#0d0f16",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "crimsonIris",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "bell",
+    "primary": "#ff4145",
+    "secondary": "#ffa28c"
+  },
+  "styles": [
+    "folio",
+    "akatsuki-moon.theme"
+  ],
+  "media": [],
+  "audio": [
+    "bell",
+    "chime",
+    "midnight",
+    "paper",
+    "rain"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

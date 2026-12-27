@@ -1,0 +1,288 @@
+{
+  "de": {
+    "experience": {
+      "shanksHint": "Linke Taste halten und für Kamusari loslassen. Rechtsklick entfesselt Königshaki, Mittelklick spaltet den Himmel. Ein Kreis hisst die Flagge.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Rothaar-Shanks",
+        "2": "Kamusari"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "shanksHint": "Hold and release the left button for Divine Departure. Right-click for Conqueror’s Haki, middle-click to split the sky or draw a circle to raise the flag.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Red-Haired Shanks",
+        "2": "Divine Departure"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "shanksHint": "Mantén pulsado el botón izquierdo y suéltalo para usar Kamusari. El clic derecho libera el haki del rey y el central parte el cielo. Traza un círculo para izar la bandera.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Shanks el Pelirrojo",
+        "2": "Kamusari"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "shanksHint": "Maintenez le bouton gauche puis relâchez pour Kamusari. Clic droit pour le fluide royal, clic central pour fendre le ciel. Tracez un cercle pour hisser le pavillon.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Shanks le Roux",
+        "2": "Kamusari"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "shanksHint": "Tieni premuto il tasto sinistro e rilascialo per Kamusari. Il clic destro scatena l’ambizione del re, quello centrale squarcia il cielo. Disegna un cerchio per issare la bandiera.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Shanks il Rosso",
+        "2": "Kamusari"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "shanksHint": "左ボタンを長押しして離すと神避、右クリックで覇王色の覇気、中央クリックで天割れ。円を描くと赤髪海賊団の旗が現れます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "shanks": {
+        "1": "赤髪のシャンクス",
+        "2": "神避"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "shanksHint": "왼쪽 버튼을 길게 눌렀다 놓으면 카무사리, 우클릭하면 패왕색 패기, 휠 클릭으로 하늘을 가릅니다. 원을 그리면 해적기가 나타납니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "shanks": {
+        "1": "빨간 머리 샹크스",
+        "2": "카무사리"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "shanksHint": "Houd de linkermuisknop vast en laat los voor Kamusari. Rechtsklik voor koningshaki, klik met de middelste knop om de hemel te splijten. Teken een cirkel om de vlag te hijsen.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Shanks de Roodharige",
+        "2": "Kamusari"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "shanksHint": "Mantenha o botão esquerdo pressionado e solte para usar Kamusari. O botão direito libera o Haki do Rei e o central divide o céu. Desenhe um círculo para içar a bandeira.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Shanks, o Ruivo",
+        "2": "Kamusari"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "shanksHint": "Зажмите и отпустите левую кнопку для Камусари. Правая кнопка высвободит королевскую волю, средняя расколет небо. Нарисуйте круг, чтобы поднять флаг.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Рыжеволосый Шанкс",
+        "2": "Камусари"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "shanksHint": "Kamusari için sol düğmeyi basılı tutup bırakın. Sağ tık kral hakisini açığa çıkarır, orta tık göğü yarar. Bayrağı çekmek için bir daire çizin.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "shanks": {
+        "1": "Kızıl Saçlı Shanks",
+        "2": "Kamusari"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "shanksHint": "按住左键蓄力，松开使出神避。右键释放霸王色，中键裂天，画圈升起红发海贼旗。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "shanks": {
+        "1": "红发香克斯",
+        "2": "神避"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "shanksHint": "按住左鍵蓄力，放開使出神避。右鍵釋放霸王色，中鍵裂天，畫圈升起紅髮海賊旗。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "shanks": {
+        "1": "紅髮傑克",
+        "2": "神避"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Kampf der Jutsu",
+        "2": "Am Wasserfall",
+        "3": "Der erste Schweif",
+        "4": "Schwarzes Chidori",
+        "5": "Stirnband im Regen"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Clashing Jutsu",
+        "2": "At the Falls",
+        "3": "One Tail Awakens",
+        "4": "Black Chidori",
+        "5": "A Headband in the Rain"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Choque de jutsus",
+        "2": "Frente a la cascada",
+        "3": "Despierta una cola",
+        "4": "Chidori negro",
+        "5": "Banda bajo la lluvia"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Choc des techniques",
+        "2": "Face à la cascade",
+        "3": "Éveil de la première queue",
+        "4": "Chidori noir",
+        "5": "Bandeau sous la pluie"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Scontro di tecniche",
+        "2": "Alla cascata",
+        "3": "Il risveglio della prima coda",
+        "4": "Chidori nero",
+        "5": "Coprifronte sotto la pioggia"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "術の激突",
+        "2": "滝前の対峙",
+        "3": "一本尾の覚醒",
+        "4": "黒い千鳥",
+        "5": "雨の中の額当て"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "두 술법의 격돌",
+        "2": "폭포 앞의 대치",
+        "3": "첫 번째 꼬리의 각성",
+        "4": "검은 치도리",
+        "5": "빗속의 이마 보호대"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Botsende jutsu",
+        "2": "Bij de waterval",
+        "3": "De eerste staart ontwaakt",
+        "4": "Zwarte Chidori",
+        "5": "Hoofdband in de regen"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Choque de jutsus",
+        "2": "Diante da cachoeira",
+        "3": "O despertar da primeira cauda",
+        "4": "Chidori negro",
+        "5": "Bandana na chuva"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "Столкновение техник",
+        "2": "У водопада",
+        "3": "Пробуждение первого хвоста",
+        "4": "Чёрный Чидори",
+        "5": "Повязка под дождём"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "İki tekniğin çarpışması",
+        "2": "Şelalede karşılaşma",
+        "3": "İlk kuyruğun uyanışı",
+        "4": "Kara Chidori",
+        "5": "Yağmurda alın bandı"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "双术交锋",
+        "2": "瀑前对峙",
+        "3": "一尾觉醒",
+        "4": "黑色千鸟",
+        "5": "雨中护额"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "valley-scar": {
+        "1": "雙術交鋒",
+        "2": "瀑前對峙",
+        "3": "一尾覺醒",
+        "4": "黑色千鳥",
+        "5": "雨中護額"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

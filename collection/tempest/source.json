@@ -1,0 +1,50 @@
+{
+  "id": "tempest",
+  "name": "绝园的暴风雨",
+  "dark": true,
+  "background": "#0d1e28",
+  "keywords": "絶園のテンペスト 絕園的暴風雨 不破爱花 不破愛花 泷川吉野 滝川吉野 不破真广 不破真広 锁部叶风 鎖部葉風 始源之树 绝园之树 Zetsuen no Tempest Blast of Tempest Aika Fuwa Hakaze Yoshino Mahiro",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "tempest",
+    "music": "midnight",
+    "ambient": "waves",
+    "effects": "wing",
+    "primary": "#ff755b",
+    "secondary": "#80e5e0"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "tempest.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "assets/themes/anime/tempest-butterfly.webp",
+    "assets/themes/anime/tempest-chapter-1.webp",
+    "assets/themes/anime/tempest-chapter-2.webp",
+    "assets/themes/anime/tempest-chapter-3.webp",
+    "assets/themes/anime/tempest-chapter-4.webp",
+    "assets/themes/anime/tempest-side.webp",
+    "assets/themes/anime/tempest.webp",
+    "themeCovers/art/tempest-1-wide.webp",
+    "themeCovers/art/tempest-2-wide.webp",
+    "themeCovers/art/tempest-2.webp",
+    "themeCovers/art/tempest-3-wide.webp",
+    "themeCovers/art/tempest-3.webp"
+  ],
+  "audio": [
+    "chime",
+    "midnight",
+    "paper",
+    "waves",
+    "wing"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "tempestHint",
+  "gallery": "replay"
+}

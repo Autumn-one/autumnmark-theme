@@ -1,0 +1,56 @@
+{
+  "id": "fujihana",
+  "name": "藤花夜行",
+  "dark": true,
+  "background": "#0c161f",
+  "keywords": "鬼灭之刃 鬼滅之刃 鬼滅の刃 炭治郎 祢豆子 禰豆子 善逸 炼狱 煉獄 蝴蝶忍 紫藤 水之呼吸 无限列车 無限列車 Demon Slayer Kimetsu no Yaiba Wisteria",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "water",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "drop",
+    "primary": "#77d6df",
+    "secondary": "#e0bc82"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "fujihana.theme"
+  ],
+  "media": [
+    "assets/themes/fujihana/bolt.svg",
+    "assets/themes/fujihana/brush.woff2",
+    "assets/themes/fujihana/checks.svg",
+    "assets/themes/fujihana/crow.webp",
+    "assets/themes/fujihana/earring.svg",
+    "assets/themes/fujihana/flame.svg",
+    "assets/themes/fujihana/gate.svg",
+    "assets/themes/fujihana/guard.svg",
+    "assets/themes/fujihana/heirlooms.webp",
+    "assets/themes/fujihana/miniSword.svg",
+    "assets/themes/fujihana/sword.svg",
+    "assets/themes/fujihana/water.webp",
+    "assets/themes/fujihana/wave.svg",
+    "assets/themes/fujihana/wing.svg",
+    "themeCovers/art/fujihana-1-wide.webp",
+    "themeCovers/art/fujihana-2-wide.webp",
+    "themeCovers/art/fujihana-2.webp",
+    "themeCovers/art/fujihana-3-wide.webp",
+    "themeCovers/art/fujihana-3.webp",
+    "themeCovers/art/fujihana-4-wide.webp",
+    "themeCovers/art/fujihana-4.webp",
+    "themeCovers/art/fujihana-5-wide.webp",
+    "themeCovers/art/fujihana-5.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "drop",
+    "midnight",
+    "paper"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

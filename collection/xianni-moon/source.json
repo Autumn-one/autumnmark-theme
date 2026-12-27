@@ -1,0 +1,53 @@
+{
+  "id": "xianni-moon",
+  "name": "二战天道",
+  "dark": true,
+  "background": "#101628",
+  "keywords": "仙逆 Xian Ni Renegade Immortal",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "soulPearl",
+    "music": "orbit",
+    "ambient": "space",
+    "effects": "spark",
+    "primary": "#91defd",
+    "secondary": "#edabdf"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni",
+    "xianni-moon.theme"
+  ],
+  "media": [
+    "assets/themes/xianni-mashanzheng.ttf",
+    "assets/themes/xianni-moon-end.svg",
+    "assets/themes/xianni-moon-mark.svg",
+    "assets/themes/xianni-moon-side.webp",
+    "assets/themes/xianni-moon.webp",
+    "themeCovers/art/xianni-moon-1-wide.webp",
+    "themeCovers/art/xianni-moon-2-wide.webp",
+    "themeCovers/art/xianni-moon-2.webp",
+    "themeCovers/art/xianni-moon-3-wide.webp",
+    "themeCovers/art/xianni-moon-3.webp",
+    "themeCovers/art/xianni-moon-4-wide.webp",
+    "themeCovers/art/xianni-moon-4.webp",
+    "themeCovers/art/xianni-moon-5-wide.webp",
+    "themeCovers/art/xianni-moon-5.webp",
+    "themeInteraction/moon/energy.webp",
+    "themeInteraction/moon/landscape.webp",
+    "themeInteraction/moon/relics.webp"
+  ],
+  "audio": [
+    "chime",
+    "orbit",
+    "paper",
+    "space",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": false,
+  "hint": "moonHint",
+  "gallery": "replay"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "valley-rift",
+  "name": "山河两断",
+  "dark": false,
+  "background": "#fcf4e2",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "ripple",
+    "music": "rift",
+    "ambient": "brook",
+    "effects": "skip",
+    "primary": "#559ca8",
+    "secondary": "#df8039"
+  },
+  "styles": [
+    "folio",
+    "valley",
+    "valley-rift.theme"
+  ],
+  "media": [
+    "assets/themes/valley-rift.webp",
+    "themeCovers/art/valley-rift-1-wide.webp",
+    "themeCovers/art/valley-rift-2-wide.webp",
+    "themeCovers/art/valley-rift-2.webp",
+    "themeCovers/art/valley-rift-3-wide.webp",
+    "themeCovers/art/valley-rift-3.webp",
+    "themeCovers/art/valley-rift-4-wide.webp",
+    "themeCovers/art/valley-rift-4.webp",
+    "themeCovers/art/valley-rift-5-wide.webp",
+    "themeCovers/art/valley-rift-5.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "paper",
+    "rift",
+    "skip"
+  ],
+  "sidebar": 86,
+  "writing": false,
+  "hint": "riftHint"
+}

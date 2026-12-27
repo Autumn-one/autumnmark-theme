@@ -1,0 +1,31 @@
+{
+  "id": "konoha-dawn",
+  "name": "木叶初晴",
+  "dark": false,
+  "background": "#fffcf4",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "sunlitLeaves",
+    "music": "flight",
+    "ambient": "leaves",
+    "effects": "leaf",
+    "primary": "#73aa43",
+    "secondary": "#f9b32b"
+  },
+  "styles": [
+    "folio",
+    "shinobi",
+    "konoha-dawn.theme"
+  ],
+  "media": [],
+  "audio": [
+    "chime",
+    "flight",
+    "leaf",
+    "leaves",
+    "paper"
+  ],
+  "sidebar": 44,
+  "writing": false
+}

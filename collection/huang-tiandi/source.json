@@ -1,0 +1,51 @@
+{
+  "id": "huang-tiandi",
+  "name": "荒天帝 · 独断万古",
+  "dark": true,
+  "background": "#0d151f",
+  "keywords": "完美世界 石昊 荒天帝 獨斷萬古 鲲鹏 鯤鵬 轮回 輪迴 上苍之手 上蒼之手 Perfect World Shi Hao Shihao Huang Tiandi Huangtiandi",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "huang",
+    "music": "rift",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#efc781",
+    "secondary": "#74ccff"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "huang-tiandi.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/huang-tiandi-mark.svg",
+    "assets/themes/anime/huang-tiandi-side.webp",
+    "assets/themes/anime/huang-tiandi-sword.svg",
+    "assets/themes/anime/huang-tiandi-title.webp",
+    "assets/themes/anime/huang-tiandi.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/huang-tiandi-1-wide.webp",
+    "themeCovers/art/huang-tiandi-2-wide.webp",
+    "themeCovers/art/huang-tiandi-2.webp",
+    "themeCovers/art/huang-tiandi-3-wide.webp",
+    "themeCovers/art/huang-tiandi-3.webp",
+    "themeInteraction/huang/blade.webp",
+    "themeInteraction/huang/power.webp",
+    "themeInteraction/huang/relic.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rift",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "huangHint",
+  "gallery": "replay"
+}

@@ -1,0 +1,103 @@
+import { createRequire } from 'node:module'
+import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
+import { join, resolve, dirname } from 'node:path'
+import { tmpdir } from 'node:os'
+import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
+
+const desktop = resolve(process.argv[2] ?? '../autumnmark', 'packages/desktop')
+const themes = resolve(import.meta.dirname, '..')
+const require = createRequire(join(desktop, 'package.json'))
+require('tsx/cjs')
+const { launchWithMarkdown } = require('./test/e2e/helpers.ts')
+const { expect } = require('@playwright/test')
+const dir = mkdtempSync(join(tmpdir(), 'am-plugin-test-'))
+const folder = join(dir, 'theme-plugins')
+mkdirSync(join(folder, 'files'), {recursive:true})
+const releases = JSON.parse(readFileSync(join(themes, 'plugins.json'))).plugins
+  .filter(entry => process.argv.length <= 3 || process.argv.slice(3).includes(entry.id))
+assert(releases.length)
+const manifests = new Map()
+for(const release of releases){
+  const manifest = JSON.parse(readFileSync(join(themes,release.manifest.path)))
+  for(const file of [release.manifest,...Object.values(manifest.files)]){
+    const source = join(themes,file.path)
+    assert.equal(createHash('sha256').update(readFileSync(source)).digest('hex'),file.sha256)
+    copyFileSync(source,join(folder,'files',file.sha256))
+  }
+  manifests.set(release.id,manifest)
+}
+writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
+const { app, page } = await launchWithMarkdown('# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2\n\nParagraph.', {
+  userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
+    themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
+})
+const errors = []
+let name = ''
+page.on('pageerror', error=>{ errors.push([name,error.message,error.stack?.slice(0,280)]) })
+page.on('console', msg=>{if(msg.type()==='error'&&/am-theme:|Content Security Policy/.test(msg.text()))errors.push([name,msg.text().slice(0,250)])})
+try{
+  await page.bringToFront()
+  const result = await page.evaluate(()=>window.electron.ipcRenderer.sendSync('mt::theme::plugins').installed.map(i=>i.id))
+  assert.deepEqual(result,releases.map(i=>i.id))
+  for(const release of releases){
+    name = release.id
+    const manifest = manifests.get(name)
+    await page.evaluate(async theme => {
+      const result=await window.electron.ipcRenderer.invoke('mt::preferences::update',{theme})
+      if(result.status!=='persisted')throw new Error('Failed to select ' + theme)
+    },name)
+    try{
+      const selector = layer => 'iframe[data-plugin-layer="'+layer+'"][src="am-theme://effects/'+name+'/'+release.revision+'"]'
+      const frame = page.frameLocator(selector('interaction'))
+      const motion = page.frameLocator(selector('motion'))
+      await expect(motion.locator('.theme-motion-scene')).toBeAttached({timeout:3500})
+      const background = page.frameLocator(selector('background'))
+      await expect(page.locator(selector('background'))).toHaveCSS('z-index', '-1')
+      await expect(background.locator('.am-title-fx')).toHaveCount(0)
+      await expect(motion.locator('.am-air')).toHaveCount(0)
+      await expect(background.locator('html')).toHaveCSS('--editor-area-width', /^\d+(\.\d+)?(px|ch|em|rem|%)$/)
+      await expect(frame.locator('#pane')).toBeAttached({timeout:3500})
+      const line=page.locator('.mu-container p').first()
+      const box=await line.boundingBox()
+      await page.mouse.move(box.x+30,box.y+8)
+      await page.mouse.click(box.x+24,box.y+8)
+      await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
+      await line.evaluate(el=>{
+        const bounds = el.getBoundingClientRect()
+        const point = {clientX:bounds.left+25,clientY:bounds.top+6,bubbles:true, pointerId:1, isPrimary:true, pointerType:'mouse'}
+        el.dispatchEvent(new WheelEvent('wheel',{...point,deltaY:30}))
+        el.dispatchEvent(new MouseEvent('dblclick',{...point,detail:2}))
+        el.dispatchEvent(new PointerEvent('pointerdown',{...point,buttons:4,button:1}))
+        el.dispatchEvent(new PointerEvent('pointerup',{...point,button:1}))
+        document.getSelection().selectAllChildren(el)
+      })
+      await page.waitForTimeout(100)
+      await line.evaluate(()=>document.getSelection().removeAllRanges())
+      if(manifest.options.cover){
+        await expect(page.locator('.mu-container > h1').nth(1)).toHaveCSS('--am-slot','2',{timeout:1400})
+        const preview=await page.locator('.mu-container > h1').nth(1).evaluate(el=>getComputedStyle(el).getPropertyValue('--am-picture'))
+        assert(preview.includes('data:image'), 'Missing illustration for second cover')
+      }
+      if(manifest.options.gallery){
+        await page.locator('.covers-trigger').first().click({timeout:1800})
+        await page.locator('.covers-menu .effects-trigger').click({timeout:1800})
+        const gallery=page.frameLocator(selector('gallery'))
+        await expect(gallery.locator('dialog[open] canvas').first()).toBeVisible({timeout:2200})
+        await gallery.locator('dialog[open] button').first().click({timeout:1800})
+        await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))
+      }
+      console.log(name,'ok')
+    }catch(error){
+      errors.push([name,error.message.slice(0,420)])
+      console.log(name,JSON.stringify(errors.slice(-3)))
+      await page.evaluate(()=>document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close()))
+      await page.keyboard.press('Escape')
+    }
+  }
+  assert.deepEqual(Array.from(new Map(errors.map(item=>[item[0]+' '+item[1], item])).values()),[])
+}finally{
+  await app.close()
+  assert.equal(dirname(resolve(dir)),resolve(tmpdir()))
+  rmSync(dir,{recursive:true,force:true})
+}

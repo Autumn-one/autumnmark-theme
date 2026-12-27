@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "shisuiHint": "Für Kotoamatsukami ganz aufladen und loslassen oder einen Kreis ziehen. Mittelklick für Shunshin, Umschalt + Mittelklick für smaragdgrüne Nadeln.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui der Blitz",
+        "2": "Fluss Naka",
+        "3": "Nachbilder",
+        "4": "Tanz des Lichtrings",
+        "5": "Susanoo"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "shisuiHint": "Hold and release at full charge or trace a circle for Kotoamatsukami. Middle-click for Body Flicker, Shift + middle-click for emerald needles.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui the Teleporter",
+        "2": "Naka River",
+        "3": "Afterimages",
+        "4": "Halo Dance",
+        "5": "Susanoo"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "shisuiHint": "Suelta al completar la carga o dibuja un círculo para usar Kotoamatsukami. Clic central para el desplazamiento veloz, Mayús + clic central para las agujas esmeralda.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui el Teletransportador",
+        "2": "Río Naka",
+        "3": "Imágenes residuales",
+        "4": "Danza del halo",
+        "5": "Susanoo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "shisuiHint": "Maintenez puis relâchez à pleine charge ou tracez un cercle pour Kotoamatsukami. Clic du milieu pour le déplacement instantané, Maj + clic du milieu pour les aiguilles émeraude.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui le Téléporteur",
+        "2": "Rivière Naka",
+        "3": "Images rémanentes",
+        "4": "Danse du halo",
+        "5": "Susanoo"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "shisuiHint": "Rilascia a carica completa o traccia un cerchio per Kotoamatsukami. Clic centrale per lo spostamento istantaneo, Maiusc + clic centrale per gli aghi di smeraldo.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui il Fulmineo",
+        "2": "Fiume Naka",
+        "3": "Immagini residue",
+        "4": "Danza del sole",
+        "5": "Susanoo"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "shisuiHint": "左ボタンを長押しして溜めてから離すか、円を描くと別天神。中クリックで瞬身の術、Shift＋中クリックで翠の千本。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "shisui": {
+        "1": "瞬身のシスイ",
+        "2": "南賀ノ川",
+        "3": "瞬身の残像",
+        "4": "日暈の舞",
+        "5": "須佐能乎"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "shisuiHint": "왼쪽 버튼을 길게 눌렀다 놓거나 원을 그리면 코토아마츠카미가 발동합니다. 가운데 버튼은 순신, Shift와 가운데 버튼은 비취색 천본입니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "shisui": {
+        "1": "순신의 시스이",
+        "2": "나카 강",
+        "3": "순신의 잔상",
+        "4": "해무리 춤",
+        "5": "스사노오"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "shisuiHint": "Laat bij volledige lading los of teken een cirkel voor Kotoamatsukami. Klik met de middelste muisknop voor Shunshin en houd daarbij Shift ingedrukt voor smaragdgroene naalden.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui de Teleporteerder",
+        "2": "Naka-rivier",
+        "3": "Nabeelden",
+        "4": "Dans van de halo",
+        "5": "Susanoo"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "shisuiHint": "Solte com a carga completa ou desenhe um círculo para usar Kotoamatsukami. Clique do meio para o deslocamento instantâneo, Shift + clique do meio para as agulhas esmeralda.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Shisui do Teletransporte",
+        "2": "Rio Naka",
+        "3": "Imagens residuais",
+        "4": "Dança do halo",
+        "5": "Susanoo"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "shisuiHint": "Отпустите кнопку после полной зарядки или начертите круг для Котоамацуками. Средняя кнопка вызывает мерцание тела, Shift и средняя кнопка — изумрудные иглы.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Шисуи Телепортатор",
+        "2": "Река Нака",
+        "3": "Остаточные образы",
+        "4": "Танец ореола",
+        "5": "Сусаноо"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "shisuiHint": "Kotoamatsukami için tamamen dolunca bırakın veya bir daire çizin. Ani hareket için orta tuşa, zümrüt iğneler için Shift ile orta tuşa basın.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "shisui": {
+        "1": "Işınlanan Shisui",
+        "2": "Naka Nehri",
+        "3": "Ardıl görüntüler",
+        "4": "Hale Dansı",
+        "5": "Susanoo"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "shisuiHint": "长按左键蓄满后松开，或画圈发动别天神。中键触发瞬身叠影，Shift + 中键释放翠色千本。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "shisui": {
+        "1": "瞬身止水",
+        "2": "南贺川",
+        "3": "瞬身叠影",
+        "4": "日晕舞",
+        "5": "须佐能乎"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "shisuiHint": "長按左鍵蓄滿後放開，或畫圈發動別天神。中鍵觸發瞬身疊影，Shift + 中鍵釋放翠色千本。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "shisui": {
+        "1": "瞬身止水",
+        "2": "南賀川",
+        "3": "瞬身疊影",
+        "4": "日暈舞",
+        "5": "須佐能乎"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

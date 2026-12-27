@@ -1,0 +1,45 @@
+{
+  "id": "kikyo-starlight",
+  "name": "星落桔梗",
+  "dark": true,
+  "background": "#171a30",
+  "keywords": "犬夜叉 桔梗 戈薇 完结篇 Inuyasha Kikyo Kikyō Kagome",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "spiritArrow",
+    "music": "reunion",
+    "ambient": "brook",
+    "effects": "chime",
+    "primary": "#d8bbff",
+    "secondary": "#97f3eb"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "arc-folio",
+    "kikyo-starlight.theme"
+  ],
+  "media": [
+    "assets/themes/kikyo-starlight-mark.svg",
+    "assets/themes/kikyo-starlight-rule.svg",
+    "assets/themes/kikyo-starlight.webp",
+    "themeCovers/art/kikyo-starlight-1-wide.webp",
+    "themeCovers/art/kikyo-starlight-2-wide.webp",
+    "themeCovers/art/kikyo-starlight-2.webp",
+    "themeCovers/art/kikyo-starlight-3-wide.webp",
+    "themeCovers/art/kikyo-starlight-3.webp",
+    "themeCovers/art/kikyo-starlight-4-wide.webp",
+    "themeCovers/art/kikyo-starlight-4.webp",
+    "themeCovers/art/kikyo-starlight-5-wide.webp",
+    "themeCovers/art/kikyo-starlight-5.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "paper",
+    "reunion"
+  ],
+  "sidebar": 81,
+  "writing": false
+}

@@ -1,0 +1,53 @@
+{
+  "id": "sand-bone",
+  "name": "砂海骨林",
+  "dark": false,
+  "background": "#fbf8ef",
+  "keywords": "火影忍者 砂隐 砂隱 我爱罗 我愛羅 君麻吕 君麻呂 尸骨脉 屍骨脈 砂瀑大葬 沙瀑大葬 守鹤之盾 守鶴之盾 早蕨之舞 Naruto Gaara Kimimaro Sand and Bone",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "sandBone",
+    "music": "rift",
+    "ambient": "leaves",
+    "effects": "rustle",
+    "primary": "#b44326",
+    "secondary": "#e8ab49"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "sand-bone.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/sand-bone-dunes.svg",
+    "assets/themes/anime/sand-bone-mark.svg",
+    "assets/themes/anime/sand-bone-ridge.svg",
+    "assets/themes/anime/sand-bone-side.webp",
+    "assets/themes/anime/sand-bone.ttf",
+    "assets/themes/anime/sand-bone.webp",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/sand-bone-1-wide.webp",
+    "themeCovers/art/sand-bone-2-wide.webp",
+    "themeCovers/art/sand-bone-2.webp",
+    "themeCovers/art/sand-bone-3-wide.webp",
+    "themeCovers/art/sand-bone-3.webp",
+    "themeCovers/art/sand-bone-4-wide.webp",
+    "themeCovers/art/sand-bone-4.webp",
+    "themeCovers/art/sand-bone-5-wide.webp",
+    "themeCovers/art/sand-bone-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "rift",
+    "rustle"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "sandBoneHint",
+  "gallery": "replay"
+}

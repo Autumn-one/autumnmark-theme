@@ -1,0 +1,301 @@
+{
+  "de": {
+    "experience": {
+      "moonLionsHint": "Halte die linke Maustaste zum Aufladen und lass sie zum Angriff los. Zeichne einen Kreis für die Schutzkuppel oder drücke die mittlere Taste für die Vakuumhand.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Löwen im Mondlicht",
+        "2": "Byakugan",
+        "3": "Zwillingslöwenfäuste"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "moonLionsHint": "Hold the left button to charge and release to strike. Trace a circle for a protective dome or middle-click for Vacuum Palm.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Moonlit Lions",
+        "2": "Byakugan",
+        "3": "Twin Lion Fists"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "moonLionsHint": "Mantén pulsado el botón izquierdo y suéltalo para atacar. Traza un círculo para crear una barrera o pulsa el botón central para lanzar la Palma de Vacío.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Leones a la luz de la luna",
+        "2": "Byakugan",
+        "3": "Puños de leones gemelos"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "moonLionsHint": "Maintenez le bouton gauche pour charger, puis relâchez pour frapper. Tracez un cercle pour former un dôme ou cliquez sur le bouton central pour libérer la Paume du Vide.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Lions au clair de lune",
+        "2": "Byakugan",
+        "3": "Poings des lions jumeaux"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "moonLionsHint": "Tieni premuto il pulsante sinistro e rilascialo per attaccare. Traccia un cerchio per creare una barriera o premi il pulsante centrale per il Palmo del Vuoto.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Leoni al chiaro di luna",
+        "2": "Byakugan",
+        "3": "Pugni dei leoni gemelli"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "moonLionsHint": "左ボタンを長押しし、離すと双獅拳を放ちます。円を描くと守護八卦六十四掌、中央ボタンで空掌を発動します。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "月下の双獅",
+        "2": "白眼",
+        "3": "柔歩双獅拳"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "moonLionsHint": "왼쪽 버튼을 길게 눌렀다 놓으면 쌍사권을 날립니다. 원을 그리면 수호팔괘육십사장, 가운데 버튼을 누르면 공장이 발동합니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "달빛 아래 두 사자",
+        "2": "백안",
+        "3": "유보쌍사권"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "moonLionsHint": "Houd de linkermuisknop ingedrukt en laat los om toe te slaan. Teken een cirkel voor een schild of druk op de middelste muisknop voor de vacuümpalm.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Leeuwen in het maanlicht",
+        "2": "Byakugan",
+        "3": "Tweelingleeuwenvuisten"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "moonLionsHint": "Segure o botão esquerdo e solte para atacar. Desenhe um círculo para criar uma barreira ou pressione o botão do meio para usar a Palma de Vácuo.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Leões ao luar",
+        "2": "Byakugan",
+        "3": "Punhos dos leões gêmeos"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "moonLionsHint": "Удерживайте левую кнопку мыши и отпустите для удара. Очертите круг для защитного купола или нажмите среднюю кнопку для удара Вакуумной ладонью.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Львы в лунном свете",
+        "2": "Бьякуган",
+        "3": "Кулаки львов-близнецов"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "moonLionsHint": "Güç toplamak için sol tuşu basılı tutup saldırmak için bırakın. Kalkan için daire çizin, Vakum Avucu için orta tuşa basın.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "Ay ışığında aslanlar",
+        "2": "Byakugan",
+        "3": "İkiz aslan yumrukları"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "moonLionsHint": "长按左键蓄力，松开打出双狮拳。画圈展开守护八卦六十四掌，中键打出空掌。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "月下双狮",
+        "2": "白眼凝望",
+        "3": "柔步双狮拳"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "moonLionsHint": "按住滑鼠左鍵蓄力，放開打出雙獅拳。畫圈展開守護八卦六十四掌，按中鍵打出空掌。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "moon-lions": {
+        "1": "月下雙獅",
+        "2": "白眼凝望",
+        "3": "柔步雙獅拳"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

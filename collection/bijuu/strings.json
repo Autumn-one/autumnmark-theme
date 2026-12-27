@@ -1,0 +1,1315 @@
+{
+  "de": {
+    "experience": {
+      "bijuuHint": "Schnelle Bewegungen und Randübertritte folgen dem Kapitelbild. Halten und loslassen für die Biju-Kugel, Kreis zum Versiegeln.",
+      "bijuu": {
+        "compare": "Gestenvergleich",
+        "playNine": "Alle neun",
+        "open": "Befreien",
+        "leave": "Versiegeln",
+        "actions": {
+          "circle": "Kreis",
+          "click": "Klick",
+          "double": "Doppelklick",
+          "middle": "Mittelklick",
+          "wheel": "Scrollen",
+          "dwell": "Verweilen",
+          "hover": "Bewegen",
+          "context": "Rechtsklick",
+          "release": "Loslassen",
+          "open": "Öffnen",
+          "leave": "Verlassen",
+          "arrival": "Eintritt",
+          "departure": "Austritt",
+          "flick": "Wischen",
+          "combo": "Dreifachklick",
+          "selection": "Auswählen",
+          "type": "Tippen"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "bijuuHint": "Flicks and pointer crossings follow the chapter cover. Hold and release for a Beast Ball, or circle to seal.",
+      "bijuu": {
+        "compare": "Compare gestures",
+        "playNine": "Play all nine",
+        "open": "Unseal",
+        "leave": "Seal",
+        "actions": {
+          "circle": "Circle",
+          "click": "Click",
+          "double": "Double-click",
+          "middle": "Middle click",
+          "wheel": "Scroll",
+          "dwell": "Hover",
+          "hover": "Move",
+          "context": "Right click",
+          "release": "Hold & release",
+          "open": "Open",
+          "leave": "Leave",
+          "arrival": "Pointer in",
+          "departure": "Pointer out",
+          "flick": "Flick",
+          "combo": "Triple click",
+          "selection": "Select",
+          "type": "Type"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "bijuuHint": "Los gestos rápidos y el cruce del borde cambian con la portada. Mantén pulsado y suelta para lanzar la bomba. Traza un círculo para sellar.",
+      "bijuu": {
+        "compare": "Comparar gestos",
+        "playNine": "Los nueve",
+        "open": "Liberar",
+        "leave": "Sellar",
+        "actions": {
+          "circle": "Círculo",
+          "click": "Clic",
+          "double": "Doble clic",
+          "middle": "Clic central",
+          "wheel": "Desplazar",
+          "dwell": "Pausa",
+          "hover": "Mover",
+          "context": "Clic derecho",
+          "release": "Soltar",
+          "open": "Abrir",
+          "leave": "Salir",
+          "arrival": "Entrada",
+          "departure": "Salida",
+          "flick": "Deslizar",
+          "combo": "Triple clic",
+          "selection": "Selección",
+          "type": "Escribir"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "bijuuHint": "Les gestes rapides et les passages du pointeur suivent la couverture. Maintenez puis relâchez pour une orbe. Tracez un cercle pour sceller.",
+      "bijuu": {
+        "compare": "Comparer les gestes",
+        "playNine": "Les neuf",
+        "open": "Libérer",
+        "leave": "Sceller",
+        "actions": {
+          "circle": "Cercle",
+          "click": "Clic",
+          "double": "Double clic",
+          "middle": "Clic milieu",
+          "wheel": "Défilement",
+          "dwell": "Survol",
+          "hover": "Mouvement",
+          "context": "Clic droit",
+          "release": "Relâcher",
+          "open": "Ouvrir",
+          "leave": "Quitter",
+          "arrival": "Entrée",
+          "departure": "Sortie",
+          "flick": "Balayage",
+          "combo": "Triple clic",
+          "selection": "Sélection",
+          "type": "Saisie"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "bijuuHint": "Gli scatti e gli attraversamenti del bordo seguono la copertina. Tieni premuto e rilascia per la sfera. Disegna un cerchio per sigillare.",
+      "bijuu": {
+        "compare": "Confronta gesti",
+        "playNine": "Tutti e nove",
+        "open": "Libera",
+        "leave": "Sigilla",
+        "actions": {
+          "circle": "Cerchio",
+          "click": "Clic",
+          "double": "Doppio clic",
+          "middle": "Clic centrale",
+          "wheel": "Scorri",
+          "dwell": "Sosta",
+          "hover": "Movimento",
+          "context": "Clic destro",
+          "release": "Rilascia",
+          "open": "Apri",
+          "leave": "Esci",
+          "arrival": "Entrata",
+          "departure": "Uscita",
+          "flick": "Scatto",
+          "combo": "Triplo clic",
+          "selection": "Seleziona",
+          "type": "Digita"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "bijuuHint": "素早い移動と出入りの効果は表紙に連動します。長押しして離すと尾獣玉、円を描くと封印が発動します。",
+      "bijuu": {
+        "compare": "操作の比較",
+        "playNine": "九体を連続再生",
+        "open": "解放",
+        "leave": "封印",
+        "actions": {
+          "circle": "円を描く",
+          "click": "クリック",
+          "double": "ダブルクリック",
+          "middle": "中クリック",
+          "wheel": "スクロール",
+          "dwell": "ホバー",
+          "hover": "マウス移動",
+          "context": "右クリック",
+          "release": "長押しして離す",
+          "open": "開く",
+          "leave": "離れる",
+          "arrival": "進入",
+          "departure": "退出",
+          "flick": "フリック",
+          "combo": "3回クリック",
+          "selection": "選択",
+          "type": "入力"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "九喇嘛",
+        "2": "守鶴",
+        "3": "又旅",
+        "4": "磯撫",
+        "5": "孫悟空",
+        "6": "穆王",
+        "7": "犀犬",
+        "8": "重明",
+        "9": "牛鬼"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "bijuuHint": "빠른 이동과 문서 진입 및 이탈 효과는 표지에 따라 바뀝니다. 길게 눌렀다 놓으면 미수옥이 발동하고 원을 그리면 봉인됩니다.",
+      "bijuu": {
+        "compare": "동작 비교",
+        "playNine": "아홉 미수 재생",
+        "open": "해방",
+        "leave": "봉인",
+        "actions": {
+          "circle": "원 그리기",
+          "click": "클릭",
+          "double": "두 번 클릭",
+          "middle": "가운데 클릭",
+          "wheel": "스크롤",
+          "dwell": "머무르기",
+          "hover": "이동",
+          "context": "우클릭",
+          "release": "길게 눌렀다 놓기",
+          "open": "열기",
+          "leave": "나가기",
+          "arrival": "포인터 진입",
+          "departure": "포인터 이탈",
+          "flick": "빠른 이동",
+          "combo": "세 번 클릭",
+          "selection": "선택",
+          "type": "입력"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "bijuuHint": "Snelle bewegingen en randpassages volgen de omslag. Houd ingedrukt en laat los voor de bal. Teken een cirkel om te verzegelen.",
+      "bijuu": {
+        "compare": "Gebaren vergelijken",
+        "playNine": "Alle negen",
+        "open": "Bevrijden",
+        "leave": "Verzegelen",
+        "actions": {
+          "circle": "Cirkel",
+          "click": "Klik",
+          "double": "Dubbelklik",
+          "middle": "Middelklik",
+          "wheel": "Scrollen",
+          "dwell": "Stilstaan",
+          "hover": "Bewegen",
+          "context": "Rechtsklik",
+          "release": "Loslaten",
+          "open": "Openen",
+          "leave": "Verlaten",
+          "arrival": "Naar binnen",
+          "departure": "Naar buiten",
+          "flick": "Veeg",
+          "combo": "Driemaal",
+          "selection": "Selectie",
+          "type": "Typen"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "bijuuHint": "Os movimentos rápidos e a passagem pelas bordas seguem a capa. Segure e solte para lançar a esfera. Desenhe um círculo para selar.",
+      "bijuu": {
+        "compare": "Comparar gestos",
+        "playNine": "Os nove",
+        "open": "Liberar",
+        "leave": "Selar",
+        "actions": {
+          "circle": "Círculo",
+          "click": "Clique",
+          "double": "Duplo clique",
+          "middle": "Clique central",
+          "wheel": "Rolagem",
+          "dwell": "Pausa",
+          "hover": "Mover",
+          "context": "Clique direito",
+          "release": "Soltar",
+          "open": "Abrir",
+          "leave": "Sair",
+          "arrival": "Entrada",
+          "departure": "Saída",
+          "flick": "Deslizar",
+          "combo": "Clique triplo",
+          "selection": "Seleção",
+          "type": "Digitar"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "bijuuHint": "Рывки и пересечение границы зависят от обложки. Удерживайте и отпустите кнопку для удара. Нарисуйте круг для печати.",
+      "bijuu": {
+        "compare": "Сравнить жесты",
+        "playNine": "Все девять",
+        "open": "Освобождение",
+        "leave": "Печать",
+        "actions": {
+          "circle": "Круг",
+          "click": "Щелчок",
+          "double": "Двойной",
+          "middle": "Средняя кнопка",
+          "wheel": "Прокрутка",
+          "dwell": "Наведение",
+          "hover": "Движение",
+          "context": "Правая кнопка",
+          "release": "Отпустить",
+          "open": "Открытие",
+          "leave": "Выход",
+          "arrival": "Ввод курсора",
+          "departure": "Вывод курсора",
+          "flick": "Рывок",
+          "combo": "Тройной",
+          "selection": "Выделение",
+          "type": "Ввод"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "bijuuHint": "Hızlı hareketler ve sınır geçişleri kapağa göre değişir. Küre için basılı tutup bırakın, mühürlemek için daire çizin.",
+      "bijuu": {
+        "compare": "Hareketleri karşılaştır",
+        "playNine": "Dokuzunu oynat",
+        "open": "Serbest bırak",
+        "leave": "Mühürle",
+        "actions": {
+          "circle": "Daire",
+          "click": "Tıkla",
+          "double": "Çift tık",
+          "middle": "Orta tuş",
+          "wheel": "Kaydır",
+          "dwell": "Beklet",
+          "hover": "Hareket",
+          "context": "Sağ tık",
+          "release": "Bırak",
+          "open": "Aç",
+          "leave": "Ayrıl",
+          "arrival": "Giriş",
+          "departure": "Çıkış",
+          "flick": "Hızlı kaydır",
+          "combo": "Üçlü tık",
+          "selection": "Seçim",
+          "type": "Yaz"
+        },
+        "moves": {
+          "circle": "Sand Seal",
+          "click": "Azure Claws",
+          "double": "Coral Breakers",
+          "middle": "Lava Eruption",
+          "wheel": "Boil Release",
+          "dwell": "Caustic Mist",
+          "hover": "Scale Powder",
+          "context": "Eight Ink Arms",
+          "release": "Tailed Beast Ball",
+          "combo": "Chakra Barrage",
+          "selection": "Sand Bind",
+          "type": "Ink Stamp"
+        },
+        "flick": {
+          "1": "Sand Volley",
+          "2": "Flame Claws",
+          "3": "Shell Charge",
+          "4": "Lava Bomb",
+          "5": "Horn Rush",
+          "6": "Acid Shot",
+          "7": "Scale Gust",
+          "8": "Tentacle Sweep",
+          "9": "Beast Ball Shot"
+        },
+        "arrival": {
+          "1": "Sand Wall",
+          "2": "Twin Flames",
+          "3": "Coral Palm",
+          "4": "Volcanic Rise",
+          "5": "Steam Pressure",
+          "6": "Bubble Veil",
+          "7": "Six Wings",
+          "8": "Eightfold Coil",
+          "9": "Nine Tails"
+        },
+        "departure": {
+          "1": "Sand Burial",
+          "2": "Ghost Flame",
+          "3": "Whirlpool",
+          "4": "Cooling Crust",
+          "5": "Steam Vent",
+          "6": "Corrosion",
+          "7": "Scale Screen",
+          "8": "Ink Seal",
+          "9": "Chakra Core"
+        }
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "Kurama",
+        "2": "Shukaku",
+        "3": "Matatabi",
+        "4": "Isobu",
+        "5": "Son Gokū",
+        "6": "Kokuō",
+        "7": "Saiken",
+        "8": "Chōmei",
+        "9": "Gyūki"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "bijuuHint": "快划与进出文档跟随当前封面。长按蓄力，松开释放尾兽玉，画圈结印。",
+      "bijuu": {
+        "compare": "手势对照",
+        "playNine": "九兽连播",
+        "open": "破封",
+        "leave": "归印",
+        "actions": {
+          "circle": "画圈",
+          "click": "单击",
+          "double": "双击",
+          "middle": "中键单击",
+          "wheel": "滚动滚轮",
+          "dwell": "悬停",
+          "hover": "鼠标移动",
+          "context": "右键单击",
+          "release": "长按后松开",
+          "open": "开卷",
+          "leave": "合卷",
+          "arrival": "鼠标移入",
+          "departure": "鼠标移出",
+          "flick": "快速划动",
+          "combo": "三连击",
+          "selection": "划选文字",
+          "type": "输入文字"
+        },
+        "moves": {
+          "circle": "磁遁 · 砂之封印",
+          "click": "猫爪 · 苍焰",
+          "double": "珊瑚 · 叠浪",
+          "middle": "熔遁 · 花果山",
+          "wheel": "沸遁 · 怪力无双",
+          "dwell": "腐雾 · 泡沫",
+          "hover": "鳞粉 · 流光",
+          "context": "墨流 · 八卷",
+          "release": "尾兽玉",
+          "combo": "查克拉 · 连爆",
+          "selection": "砂缚 · 落印",
+          "type": "墨点 · 落笔"
+        },
+        "flick": {
+          "1": "砂弹连射",
+          "2": "猫爪焰斩",
+          "3": "甲壳冲撞",
+          "4": "熔岩弹",
+          "5": "沸遁角击",
+          "6": "腐蚀液弹",
+          "7": "鳞粉穿风",
+          "8": "腕足横扫",
+          "9": "尾兽玉疾射"
+        },
+        "arrival": {
+          "1": "砂壁升起",
+          "2": "双尾蓝焰",
+          "3": "珊瑚掌",
+          "4": "花果山",
+          "5": "蒸汽增压",
+          "6": "黏液泡膜",
+          "7": "六翼展振",
+          "8": "八卷缠绕",
+          "9": "九尾查克拉"
+        },
+        "departure": {
+          "1": "砂层大葬封印",
+          "2": "鬼火收焰",
+          "3": "涡潮回卷",
+          "4": "岩壳凝结",
+          "5": "沸遁泄压",
+          "6": "腐雾溶解",
+          "7": "鳞粉障幕",
+          "8": "墨缚封印",
+          "9": "尾兽玉凝聚"
+        }
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "九喇嘛",
+        "2": "守鹤",
+        "3": "又旅",
+        "4": "矶抚",
+        "5": "孙悟空",
+        "6": "穆王",
+        "7": "犀犬",
+        "8": "重明",
+        "9": "牛鬼"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "bijuuHint": "快劃與進出文件的特效隨目前封面變化。長按蓄力，放開施放尾獸玉，畫圈結印。",
+      "bijuu": {
+        "compare": "手勢對照",
+        "playNine": "九獸連播",
+        "open": "破封",
+        "leave": "歸印",
+        "actions": {
+          "circle": "畫圈",
+          "click": "按一下",
+          "double": "按兩下",
+          "middle": "按中鍵",
+          "wheel": "捲動滾輪",
+          "dwell": "停留",
+          "hover": "移動滑鼠",
+          "context": "按右鍵",
+          "release": "長按後放開",
+          "open": "開卷",
+          "leave": "合卷",
+          "arrival": "滑鼠移入",
+          "departure": "滑鼠移出",
+          "flick": "快速劃動",
+          "combo": "連按三下",
+          "selection": "選取文字",
+          "type": "輸入文字"
+        },
+        "moves": {
+          "circle": "磁遁 · 砂之封印",
+          "click": "貓爪 · 蒼焰",
+          "double": "珊瑚 · 疊浪",
+          "middle": "熔遁 · 花果山",
+          "wheel": "沸遁 · 怪力無雙",
+          "dwell": "腐霧 · 泡沫",
+          "hover": "鱗粉 · 流光",
+          "context": "墨流 · 八卷",
+          "release": "尾獸玉",
+          "combo": "查克拉 · 連爆",
+          "selection": "砂縛 · 落印",
+          "type": "墨點 · 落筆"
+        },
+        "flick": {
+          "1": "砂彈連射",
+          "2": "貓爪焰斬",
+          "3": "甲殼衝撞",
+          "4": "熔岩彈",
+          "5": "沸遁角擊",
+          "6": "腐蝕液彈",
+          "7": "鱗粉穿風",
+          "8": "腕足橫掃",
+          "9": "尾獸玉疾射"
+        },
+        "arrival": {
+          "1": "砂壁升起",
+          "2": "雙尾藍焰",
+          "3": "珊瑚掌",
+          "4": "花果山",
+          "5": "蒸汽增壓",
+          "6": "黏液泡膜",
+          "7": "六翼展振",
+          "8": "八卷纏繞",
+          "9": "九尾查克拉"
+        },
+        "departure": {
+          "1": "砂層大葬封印",
+          "2": "鬼火收焰",
+          "3": "渦潮回捲",
+          "4": "岩殼凝結",
+          "5": "沸遁洩壓",
+          "6": "腐霧溶解",
+          "7": "鱗粉障幕",
+          "8": "墨縛封印",
+          "9": "尾獸玉凝聚"
+        }
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "bijuu": {
+        "1": "九喇嘛",
+        "2": "守鶴",
+        "3": "又旅",
+        "4": "磯撫",
+        "5": "孫悟空",
+        "6": "穆王",
+        "7": "犀犬",
+        "8": "重明",
+        "9": "牛鬼"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "haku": {
+        "1": "Ohne Maske · Frontal",
+        "2": "Kräutersuche",
+        "3": "Eisspiegel",
+        "4": "Fliegende Senbon",
+        "5": "Über die Brücke",
+        "6": "Ohne Maske · Profil"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "haku": {
+        "1": "Unmasked · Front",
+        "2": "Gathering herbs",
+        "3": "Crystal ice mirrors",
+        "4": "Flying senbon",
+        "5": "Across the bridge",
+        "6": "Unmasked · Profile"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "haku": {
+        "1": "Sin máscara · De frente",
+        "2": "Recogiendo hierbas",
+        "3": "Espejos de hielo",
+        "4": "Agujas al vuelo",
+        "5": "Cruzando el puente",
+        "6": "Sin máscara · De perfil"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "haku": {
+        "1": "Sans masque · De face",
+        "2": "Cueillette en forêt",
+        "3": "Miroirs de glace",
+        "4": "Vol de senbon",
+        "5": "Sur le pont",
+        "6": "Sans masque · De profil"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "haku": {
+        "1": "Senza maschera · Fronte",
+        "2": "Raccolta di erbe",
+        "3": "Specchi di ghiaccio",
+        "4": "Senbon in volo",
+        "5": "Sul ponte",
+        "6": "Senza maschera · Profilo"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "haku": {
+        "1": "雪中の素顔・正面",
+        "2": "森の薬草摘み",
+        "3": "魔鏡氷晶",
+        "4": "飛び交う千本",
+        "5": "橋を渡る二人",
+        "6": "雪中の素顔・横顔"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "haku": {
+        "1": "눈 속 맨얼굴 · 정면",
+        "2": "숲에서 약초 캐기",
+        "3": "마경빙정",
+        "4": "날아가는 천본",
+        "5": "다리를 건너는 두 사람",
+        "6": "눈 속 맨얼굴 · 옆모습"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "haku": {
+        "1": "Zonder masker · Vooraanzicht",
+        "2": "Kruiden plukken",
+        "3": "IJsspiegels",
+        "4": "Vliegende senbon",
+        "5": "Over de brug",
+        "6": "Zonder masker · Profiel"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "haku": {
+        "1": "Sem máscara · De frente",
+        "2": "Colheita de ervas",
+        "3": "Espelhos de gelo",
+        "4": "Agulhas no ar",
+        "5": "Travessia da ponte",
+        "6": "Sem máscara · De perfil"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "haku": {
+        "1": "Без маски · Анфас",
+        "2": "Сбор трав",
+        "3": "Ледяные зеркала",
+        "4": "Полёт сэнбонов",
+        "5": "Вместе по мосту",
+        "6": "Без маски · Профиль"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "haku": {
+        "1": "Maskesiz · Önden",
+        "2": "Ot toplama",
+        "3": "Buz aynaları",
+        "4": "Uçan senbonlar",
+        "5": "Köprüden geçiş",
+        "6": "Maskesiz · Profilden"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "haku": {
+        "1": "雪中摘面 · 正面",
+        "2": "林间采药",
+        "3": "魔镜冰晶",
+        "4": "千本破空",
+        "5": "桥上同行",
+        "6": "雪中摘面 · 侧望"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "haku": {
+        "1": "雪中摘面 · 正面",
+        "2": "林間採藥",
+        "3": "魔鏡冰晶",
+        "4": "千本破空",
+        "5": "橋上同行",
+        "6": "雪中摘面 · 側望"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

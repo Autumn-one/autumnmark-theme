@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Strohhut",
+        "2": "Bushaltestelle",
+        "3": "Zeichen der Gefährten",
+        "4": "Tor im See",
+        "5": "Lagerfeuer"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Straw Hat",
+        "2": "Bus Stop",
+        "3": "Partner Signal",
+        "4": "Lake Portal",
+        "5": "Campfire"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Sombrero de paja",
+        "2": "Parada de autobús",
+        "3": "Señal de los compañeros",
+        "4": "Portal del lago",
+        "5": "Hoguera"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Chapeau de paille",
+        "2": "Arrêt de bus",
+        "3": "Signe des compagnons",
+        "4": "Portail du lac",
+        "5": "Feu de camp"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Cappello di paglia",
+        "2": "Fermata dell’autobus",
+        "3": "Segnale dei compagni",
+        "4": "Portale del lago",
+        "5": "Falò"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "august-story": {
+        "1": "麦わら帽子",
+        "2": "バス停",
+        "3": "仲間の合図",
+        "4": "湖の扉",
+        "5": "焚き火"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "august-story": {
+        "1": "밀짚모자",
+        "2": "버스 정류장",
+        "3": "동료의 신호",
+        "4": "호수의 문",
+        "5": "모닥불"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Strohoed",
+        "2": "Bushalte",
+        "3": "Teken van vrienden",
+        "4": "Poort in het meer",
+        "5": "Kampvuur"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Chapéu de palha",
+        "2": "Ponto de ônibus",
+        "3": "Sinal dos parceiros",
+        "4": "Portal do lago",
+        "5": "Fogueira"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Соломенная шляпа",
+        "2": "Автобусная остановка",
+        "3": "Сигнал друзей",
+        "4": "Портал у озера",
+        "5": "Костёр"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "august-story": {
+        "1": "Hasır şapka",
+        "2": "Otobüs durağı",
+        "3": "Dostların işareti",
+        "4": "Göl kapısı",
+        "5": "Kamp ateşi"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "august-story": {
+        "1": "风起草帽",
+        "2": "巴士站台",
+        "3": "伙伴信号",
+        "4": "湖上之门",
+        "5": "星夜营火"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "august-story": {
+        "1": "風起草帽",
+        "2": "巴士站臺",
+        "3": "夥伴訊號",
+        "4": "湖上之門",
+        "5": "星夜營火"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

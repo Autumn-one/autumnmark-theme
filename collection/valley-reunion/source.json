@@ -1,0 +1,43 @@
+{
+  "id": "valley-reunion",
+  "name": "和解之印",
+  "dark": true,
+  "background": "#071328",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "lights",
+    "music": "reunion",
+    "ambient": "falls",
+    "effects": "spark",
+    "primary": "#ffae54",
+    "secondary": "#85b5ff"
+  },
+  "styles": [
+    "folio",
+    "valley",
+    "valley-reunion.theme"
+  ],
+  "media": [
+    "assets/themes/valley-reunion.webp",
+    "themeCovers/art/valley-reunion-1-wide.webp",
+    "themeCovers/art/valley-reunion-2-wide.webp",
+    "themeCovers/art/valley-reunion-2.webp",
+    "themeCovers/art/valley-reunion-3-wide.webp",
+    "themeCovers/art/valley-reunion-3.webp",
+    "themeCovers/art/valley-reunion-4-wide.webp",
+    "themeCovers/art/valley-reunion-4.webp",
+    "themeCovers/art/valley-reunion-5-wide.webp",
+    "themeCovers/art/valley-reunion-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "falls",
+    "paper",
+    "reunion",
+    "spark"
+  ],
+  "sidebar": 86,
+  "writing": false,
+  "hint": "reunionHint"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "madara",
+  "name": "血月降临",
+  "dark": true,
+  "background": "#151315",
+  "keywords": "血月降臨 火影忍者 宇智波斑 うちはマダラ 写轮眼 寫輪眼 轮回眼 輪迴眼 须佐能乎 須佐能乎 天碍震星 无限月读 無限月讀 Naruto Uchiha Madara Blood Moon",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "madara",
+    "music": "rift",
+    "ambient": "rain",
+    "effects": "spark",
+    "primary": "#ff5650",
+    "secondary": "#dbac80"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "madara.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/madara-eye.svg",
+    "assets/themes/anime/madara-fan.svg",
+    "assets/themes/anime/madara-ink.webp",
+    "assets/themes/anime/madara-side.webp",
+    "assets/themes/anime/madara.webp",
+    "assets/themes/anime/madara.woff2",
+    "assets/themes/anime/serif.woff2",
+    "themeCovers/art/madara-1-wide.webp",
+    "themeCovers/art/madara-2-wide.webp",
+    "themeCovers/art/madara-2.webp",
+    "themeCovers/art/madara-3-wide.webp",
+    "themeCovers/art/madara-3.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rain",
+    "rift",
+    "spark"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "madaraHint",
+  "gallery": "replay"
+}

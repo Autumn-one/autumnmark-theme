@@ -1,0 +1,47 @@
+{
+  "id": "marineford-embers",
+  "name": "顶上余烬",
+  "dark": false,
+  "background": "#fdfaf2",
+  "keywords": "海贼王 海賊王 航海王 顶上战争 马林梵多 路飞 艾斯 One Piece Marineford Luffy Ace",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "fireOath",
+    "music": "flight",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#e45721",
+    "secondary": "#ffce79"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "arc-folio",
+    "marineford-embers.theme"
+  ],
+  "media": [
+    "assets/themes/marineford-embers-mark.svg",
+    "assets/themes/marineford-embers-rule.svg",
+    "assets/themes/marineford-embers.webp",
+    "assets/themes/shonan-title.svg",
+    "themeCovers/art/marineford-embers-1-wide.webp",
+    "themeCovers/art/marineford-embers-2-wide.webp",
+    "themeCovers/art/marineford-embers-2.webp",
+    "themeCovers/art/marineford-embers-3-wide.webp",
+    "themeCovers/art/marineford-embers-3.webp",
+    "themeCovers/art/marineford-embers-4-wide.webp",
+    "themeCovers/art/marineford-embers-4.webp",
+    "themeCovers/art/marineford-embers-5-wide.webp",
+    "themeCovers/art/marineford-embers-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "flight",
+    "paper",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 62,
+  "writing": false
+}

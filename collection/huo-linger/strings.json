@@ -1,0 +1,561 @@
+{
+  "de": {
+    "experience": {
+      "huoLingerHint": "Ein Klick öffnet die Blüte, ein Rechtsklick ruft zwei Falter. Gedrückt halten und loslassen entfacht die Flamme. Mittelklick wirft eine Feder. Ein Kreis ruft den zinnoberroten Vogel.",
+      "huoLingerEffects": {
+        "click": "Blüte in der Hand",
+        "context": "Zwei Falter",
+        "charge": "Heilige Flamme",
+        "middle": "Rote Feder",
+        "circle": "Zinnoberroter Vogel",
+        "hover": "Glutspur",
+        "combo": "Blüten und Federn",
+        "stroke": "Seidenband",
+        "flick": "Roter Blitz",
+        "dwell": "Ruhender Falter",
+        "wheel": "Wind im Hain",
+        "arrival": "Blühende Zweige",
+        "departure": "Letzte Glut",
+        "scene": "Blütenbrief",
+        "selection": "Goldener Zweig",
+        "writing": "Tintenblüte",
+        "save": "Federsiegel",
+        "reward": "Falterbote"
+      },
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Blüte in der Hand",
+        "2": "Feuermaulbeerhain",
+        "3": "Blick im Mondlicht"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "huoLingerHint": "Click to bloom or right-click for twin butterflies. Hold and release to unleash the sacred flame. Middle-click for a scarlet plume or draw a circle to summon the Vermilion Bird.",
+      "huoLingerEffects": {
+        "click": "Click · Palm blossom",
+        "context": "Right click · Twin butterflies",
+        "charge": "Hold · Sacred flame",
+        "middle": "Middle click · Scarlet plume",
+        "circle": "Circle · Vermilion Bird",
+        "hover": "Move · Ember trail",
+        "combo": "Combo · Flowers and plumes",
+        "stroke": "Drag · Silk ribbon",
+        "flick": "Flick · Scarlet streak",
+        "dwell": "Hover · Resting butterfly",
+        "wheel": "Scroll · Wind in the grove",
+        "arrival": "Enter · Blooming branches",
+        "departure": "Leave · Last ember",
+        "scene": "Cover · Flower letter",
+        "selection": "Select · Golden bough",
+        "writing": "Type · Ink blossom",
+        "save": "Save · Feather seal",
+        "reward": "Check · Butterfly messenger"
+      },
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "A blossom in hand",
+        "2": "Fire mulberry grove",
+        "3": "Moonlit glance"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "huoLingerHint": "Haz clic para abrir la flor o clic derecho para soltar dos mariposas. Mantén pulsado y suelta para encender la llama. El clic central lanza una pluma. Dibuja un círculo para invocar al ave bermellón.",
+      "huoLingerEffects": {
+        "click": "Flor en la palma",
+        "context": "Dos mariposas",
+        "charge": "Llama sagrada",
+        "middle": "Pluma roja",
+        "circle": "Ave bermellón",
+        "hover": "Estela de brasas",
+        "combo": "Flores y plumas",
+        "stroke": "Cinta de seda",
+        "flick": "Destello rojo",
+        "dwell": "Mariposa en reposo",
+        "wheel": "Viento del bosque",
+        "arrival": "Ramas en flor",
+        "departure": "Última brasa",
+        "scene": "Carta floral",
+        "selection": "Rama dorada",
+        "writing": "Flor de tinta",
+        "save": "Sello de pluma",
+        "reward": "Mariposa mensajera"
+      },
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Flor en la mano",
+        "2": "Bosque de moreras de fuego",
+        "3": "Mirada a la luz de la luna"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "huoLingerHint": "Cliquez pour ouvrir la fleur, faites un clic droit pour libérer deux papillons. Maintenez puis relâchez pour allumer la flamme. Le clic du milieu lance une plume. Tracez un cercle pour invoquer l’oiseau vermillon.",
+      "huoLingerEffects": {
+        "click": "Fleur en main",
+        "context": "Deux papillons",
+        "charge": "Flamme sacrée",
+        "middle": "Plume écarlate",
+        "circle": "Oiseau vermillon",
+        "hover": "Traînée de braises",
+        "combo": "Fleurs et plumes",
+        "stroke": "Ruban de soie",
+        "flick": "Éclair rouge",
+        "dwell": "Papillon au repos",
+        "wheel": "Vent dans les arbres",
+        "arrival": "Branches fleuries",
+        "departure": "Dernière braise",
+        "scene": "Lettre fleurie",
+        "selection": "Branche dorée",
+        "writing": "Fleur d’encre",
+        "save": "Sceau de plume",
+        "reward": "Papillon messager"
+      },
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Fleur au creux de la main",
+        "2": "Mûriers de feu",
+        "3": "Regard au clair de lune"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "huoLingerHint": "Fai clic per aprire il fiore o clic destro per liberare due farfalle. Tieni premuto e rilascia per la fiamma. Il clic centrale lancia una piuma. Disegna un cerchio per evocare l’uccello vermiglio.",
+      "huoLingerEffects": {
+        "click": "Fiore sul palmo",
+        "context": "Due farfalle",
+        "charge": "Fiamma sacra",
+        "middle": "Piuma scarlatta",
+        "circle": "Uccello vermiglio",
+        "hover": "Scia di brace",
+        "combo": "Fiori e piume",
+        "stroke": "Nastro di seta",
+        "flick": "Lampo rosso",
+        "dwell": "Farfalla a riposo",
+        "wheel": "Vento nel bosco",
+        "arrival": "Rami fioriti",
+        "departure": "Ultima brace",
+        "scene": "Lettera fiorita",
+        "selection": "Ramo dorato",
+        "writing": "Fiore d’inchiostro",
+        "save": "Sigillo di piuma",
+        "reward": "Farfalla messaggera"
+      },
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Fiore nella mano",
+        "2": "Gelsi di fuoco",
+        "3": "Sguardo al chiaro di luna"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "huoLingerHint": "クリックで火桑の花、右クリックで二匹の蝶。長押しして離すと朱雀の炎、中クリックで赤い羽が現れます。円を描くと朱雀が舞い降ります。",
+      "huoLingerEffects": {
+        "click": "掌に咲く花",
+        "context": "二匹の蝶",
+        "charge": "朱雀の炎",
+        "middle": "空を裂く赤い羽",
+        "circle": "朱雀降臨",
+        "hover": "炎の軌跡",
+        "combo": "三花五羽",
+        "stroke": "炎の絹帯",
+        "flick": "紅の閃光",
+        "dwell": "枝に憩う蝶",
+        "wheel": "森の風",
+        "arrival": "花咲く枝",
+        "departure": "残り火",
+        "scene": "花便り",
+        "selection": "金の枝",
+        "writing": "筆先の花",
+        "save": "羽の封印",
+        "reward": "蝶の使い"
+      },
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "手のひらの花",
+        "2": "火桑の森",
+        "3": "月下のまなざし"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "huoLingerHint": "클릭하면 꽃이 피고 우클릭하면 나비 한 쌍이 날아오릅니다. 길게 눌렀다 떼면 불꽃이 퍼지고 휠을 누르면 붉은 깃털이 날아갑니다. 원을 그려 주작을 불러내세요.",
+      "huoLingerEffects": {
+        "click": "손바닥에 핀 꽃",
+        "context": "나비 한 쌍",
+        "charge": "주작의 불꽃",
+        "middle": "붉은 깃털",
+        "circle": "주작 강림",
+        "hover": "불꽃의 자취",
+        "combo": "꽃과 깃털",
+        "stroke": "비단 불꽃",
+        "flick": "노을빛 섬광",
+        "dwell": "가지에 앉은 나비",
+        "wheel": "숲의 바람",
+        "arrival": "꽃이 핀 가지",
+        "departure": "마지막 불씨",
+        "scene": "꽃편지",
+        "selection": "금빛 가지",
+        "writing": "붓끝의 꽃",
+        "save": "깃털 봉인",
+        "reward": "나비 전령"
+      },
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "손안의 꽃",
+        "2": "불뽕나무 숲",
+        "3": "달빛 아래 시선"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "huoLingerHint": "Klik voor een bloem of rechtsklik voor twee vlinders. Houd ingedrukt en laat los voor de vlam. Een middelklik werpt een veer. Teken een cirkel om de vermiljoenrode vogel te roepen.",
+      "huoLingerEffects": {
+        "click": "Bloem in de hand",
+        "context": "Twee vlinders",
+        "charge": "Heilige vlam",
+        "middle": "Rode veer",
+        "circle": "Vermiljoenrode vogel",
+        "hover": "Vuurspoor",
+        "combo": "Bloemen en veren",
+        "stroke": "Zijden lint",
+        "flick": "Rode flits",
+        "dwell": "Rustende vlinder",
+        "wheel": "Wind in het bos",
+        "arrival": "Bloeiende takken",
+        "departure": "Laatste vonk",
+        "scene": "Bloemenbrief",
+        "selection": "Gouden tak",
+        "writing": "Inktbloem",
+        "save": "Vederzegel",
+        "reward": "Vlinderbode"
+      },
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Bloem in de hand",
+        "2": "Vuurmoerbeibos",
+        "3": "Blik in het maanlicht"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "huoLingerHint": "Clique para abrir a flor ou use o botão direito para soltar duas borboletas. Segure e solte para criar a chama. O botão do meio lança uma pena. Desenhe um círculo para invocar a ave vermelha.",
+      "huoLingerEffects": {
+        "click": "Flor na palma",
+        "context": "Duas borboletas",
+        "charge": "Chama sagrada",
+        "middle": "Pena escarlate",
+        "circle": "Ave vermelha",
+        "hover": "Rastro de brasas",
+        "combo": "Flores e penas",
+        "stroke": "Fita de seda",
+        "flick": "Clarão vermelho",
+        "dwell": "Borboleta em repouso",
+        "wheel": "Vento no bosque",
+        "arrival": "Ramos floridos",
+        "departure": "Última brasa",
+        "scene": "Carta floral",
+        "selection": "Ramo dourado",
+        "writing": "Flor de tinta",
+        "save": "Selo de pena",
+        "reward": "Borboleta mensageira"
+      },
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Flor na mão",
+        "2": "Bosque de amoreiras de fogo",
+        "3": "Olhar ao luar"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "huoLingerHint": "Щелчок раскрывает цветок, правая кнопка выпускает двух бабочек. Зажмите и отпустите кнопку для вспышки огня. Средняя кнопка бросает перо. Нарисуйте круг, чтобы призвать алую птицу.",
+      "huoLingerEffects": {
+        "click": "Цветок на ладони",
+        "context": "Две бабочки",
+        "charge": "Священное пламя",
+        "middle": "Алое перо",
+        "circle": "Алая птица",
+        "hover": "Огненный след",
+        "combo": "Цветы и перья",
+        "stroke": "Шёлковая лента",
+        "flick": "Алая вспышка",
+        "dwell": "Бабочка на ветке",
+        "wheel": "Ветер в роще",
+        "arrival": "Цветущие ветви",
+        "departure": "Последняя искра",
+        "scene": "Письмо с цветком",
+        "selection": "Золотая ветвь",
+        "writing": "Чернильный цветок",
+        "save": "Печать пера",
+        "reward": "Бабочка-вестница"
+      },
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Цветок на ладони",
+        "2": "Роща огненных тутовников",
+        "3": "Взгляд при луне"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "huoLingerHint": "Çiçek için tıklayın, iki kelebek için sağ tıklayın. Alev için basılı tutup bırakın. Orta tuşla bir tüy fırlatın. Kızıl kuşu çağırmak için daire çizin.",
+      "huoLingerEffects": {
+        "click": "Avuçta çiçek",
+        "context": "İki kelebek",
+        "charge": "Kutsal alev",
+        "middle": "Kızıl tüy",
+        "circle": "Kızıl kuş",
+        "hover": "Kor izi",
+        "combo": "Çiçekler ve tüyler",
+        "stroke": "İpek kurdele",
+        "flick": "Kızıl şimşek",
+        "dwell": "Dinlenen kelebek",
+        "wheel": "Koruda rüzgâr",
+        "arrival": "Çiçekli dallar",
+        "departure": "Son kıvılcım",
+        "scene": "Çiçekli mektup",
+        "selection": "Altın dal",
+        "writing": "Mürekkep çiçeği",
+        "save": "Tüy mührü",
+        "reward": "Haberci kelebek"
+      },
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "Avuçta çiçek",
+        "2": "Ateş dutu korusu",
+        "3": "Ay ışığında bakış"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "huoLingerHint": "轻点绽开火桑花，右键放飞双蝶。按住左键蓄力，松手释放朱雀真火。中键掷出赤羽，画圈召唤朱雀。",
+      "huoLingerEffects": {
+        "click": "左键 · 掌上花开",
+        "context": "右键 · 双蝶赴约",
+        "charge": "蓄力 · 朱雀真火",
+        "middle": "中键 · 赤羽破空",
+        "circle": "画圈 · 朱雀降世",
+        "hover": "移动 · 流焰引路",
+        "combo": "连击 · 三花五羽",
+        "stroke": "拖划 · 绫罗成焰",
+        "flick": "甩动 · 一线赤霞",
+        "dwell": "悬停 · 灵蝶栖枝",
+        "wheel": "滚轮 · 桑林起风",
+        "arrival": "进入 · 一树花开",
+        "departure": "离开 · 落花归烬",
+        "scene": "封面 · 掌心花信",
+        "selection": "选字 · 金枝缀字",
+        "writing": "书写 · 笔底生花",
+        "save": "保存 · 赤羽封笺",
+        "reward": "勾选 · 火蝶传信"
+      },
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "掌心花",
+        "2": "火桑林",
+        "3": "月下回眸"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "huoLingerHint": "輕點綻開火桑花，右鍵放飛雙蝶。按住左鍵蓄力，鬆手釋放朱雀真火。中鍵擲出赤羽，畫圈召喚朱雀。",
+      "huoLingerEffects": {
+        "click": "左鍵 · 掌上花開",
+        "context": "右鍵 · 雙蝶赴約",
+        "charge": "蓄力 · 朱雀真火",
+        "middle": "中鍵 · 赤羽破空",
+        "circle": "畫圈 · 朱雀降世",
+        "hover": "移動 · 流焰引路",
+        "combo": "連擊 · 三花五羽",
+        "stroke": "拖曳 · 綾羅成焰",
+        "flick": "甩動 · 一線赤霞",
+        "dwell": "懸停 · 靈蝶棲枝",
+        "wheel": "滾輪 · 桑林起風",
+        "arrival": "進入 · 一樹花開",
+        "departure": "離開 · 落花歸燼",
+        "scene": "封面 · 掌心花信",
+        "selection": "選字 · 金枝綴字",
+        "writing": "書寫 · 筆底生花",
+        "save": "儲存 · 赤羽封箋",
+        "reward": "勾選 · 火蝶傳信"
+      },
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "huo-linger": {
+        "1": "掌心花",
+        "2": "火桑林",
+        "3": "月下回眸"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

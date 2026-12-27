@@ -1,0 +1,314 @@
+{
+  "de": {
+    "experience": {
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Fuchsmaske im Wasser",
+        "2": "Flammenzug",
+        "3": "Donnerschlag",
+        "4": "Mond über dem Schmetterlingshaus",
+        "5": "Morgenrot am Fujikasane"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Fox Mask on the Waves",
+        "2": "Flame Train",
+        "3": "Thunderclap and Flash",
+        "4": "Butterfly Mansion",
+        "5": "Dawn on Fujikasane"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Máscara sobre las olas",
+        "2": "Tren de fuego",
+        "3": "Trueno y relámpago",
+        "4": "Mansión Mariposa",
+        "5": "Amanecer en Fujikasane"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Masque sur les vagues",
+        "2": "Train de feu",
+        "3": "Éclair fulgurant",
+        "4": "Domaine des papillons",
+        "5": "Aube sur le Fujikasane"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Maschera tra le onde",
+        "2": "Treno di fuoco",
+        "3": "Rombo di tuono",
+        "4": "Dimora delle farfalle",
+        "5": "Alba sul Fujikasane"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "波間の狐面",
+        "2": "炎の列車",
+        "3": "霹靂一閃",
+        "4": "月夜の蝶屋敷",
+        "5": "藤襲山の夜明け"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "물결 속 여우 가면",
+        "2": "불꽃 열차",
+        "3": "벽력일섬",
+        "4": "달빛 아래 나비 저택",
+        "5": "후지카사네산의 새벽"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Vossenmasker op de golven",
+        "2": "Vlammentrein",
+        "3": "Donderslag",
+        "4": "Vlinderhuis bij maanlicht",
+        "5": "Dageraad op Fujikasane"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Máscara entre as ondas",
+        "2": "Trem de fogo",
+        "3": "Trovão e relâmpago",
+        "4": "Mansão Borboleta",
+        "5": "Alvorada em Fujikasane"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Маска лисы на волнах",
+        "2": "Огненный поезд",
+        "3": "Раскат грома",
+        "4": "Поместье бабочки",
+        "5": "Рассвет на Фудзикасанэ"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "Dalgalarda tilki maskesi",
+        "2": "Alev treni",
+        "3": "Şimşek çakması",
+        "4": "Kelebek Konağı",
+        "5": "Fujikasane’de şafak"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "水纹狐面",
+        "2": "炎车破夜",
+        "3": "霹雳一闪",
+        "4": "蝶屋月影",
+        "5": "藤袭破晓"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "fujihana": {
+        "1": "水紋狐面",
+        "2": "炎車破夜",
+        "3": "霹靂一閃",
+        "4": "蝶屋月影",
+        "5": "藤襲破曉"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "shisui",
+  "name": "瞬身止水",
+  "dark": true,
+  "background": "#071417",
+  "keywords": "火影忍者 宇智波止水 宇智波シスイ うちはシスイ 瞬身之术 万花筒写轮眼 萬花筒寫輪眼 别天神 別天神 南贺川 须佐能乎 Naruto Shisui Uchiha Kotoamatsukami Sharingan",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "shisui",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "leaf",
+    "primary": "#89e3c3",
+    "secondary": "#fa4c46"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "shisui.theme"
+  ],
+  "media": [
+    "assets/themes/fujihana/brush.woff2",
+    "assets/themes/haku/brush.woff2",
+    "assets/themes/shisui/fan.svg",
+    "assets/themes/shisui/iris.svg",
+    "assets/themes/shisui/river.webp",
+    "themeCovers/art/shisui-1-wide.webp",
+    "themeCovers/art/shisui-2-wide.webp",
+    "themeCovers/art/shisui-2.webp",
+    "themeCovers/art/shisui-3-wide.webp",
+    "themeCovers/art/shisui-3.webp",
+    "themeCovers/art/shisui-4-wide.webp",
+    "themeCovers/art/shisui-4.webp",
+    "themeCovers/art/shisui-5-wide.webp",
+    "themeCovers/art/shisui-5.webp",
+    "themeInteraction/shisui/cut.webp",
+    "themeInteraction/shisui/eye.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "leaf",
+    "midnight",
+    "paper"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "shisuiHint"
+}

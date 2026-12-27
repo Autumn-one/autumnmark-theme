@@ -1,0 +1,50 @@
+{
+  "id": "hinata",
+  "name": "向阳而立",
+  "dark": false,
+  "background": "#fffdfa",
+  "keywords": "向陽而立 火影忍者 日向雏田 日向雛田 日向ヒナタ 鸣人 鳴人 佩恩 告白 Naruto Hinata Hyuga Pain Facing the Sun",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "lionGuard",
+    "music": "spring",
+    "ambient": "leaves",
+    "effects": "chime",
+    "primary": "#ce7137",
+    "secondary": "#9474b6"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "hinata.theme"
+  ],
+  "media": [
+    "assets/themes/hinata/brush.woff2",
+    "assets/themes/hinata/confession.webp",
+    "assets/themes/hinata/fall.svg",
+    "assets/themes/hinata/flame.svg",
+    "assets/themes/hinata/leaf.svg",
+    "assets/themes/hinata/sidebar.webp",
+    "assets/themes/hinata/sun.svg",
+    "assets/themes/hinata/sunflower.webp",
+    "themeCovers/art/hinata-1-wide.webp",
+    "themeCovers/art/hinata-2-wide.webp",
+    "themeCovers/art/hinata-2.webp",
+    "themeCovers/art/hinata-3-wide.webp",
+    "themeCovers/art/hinata-3.webp",
+    "themeCovers/art/hinata-4-wide.webp",
+    "themeCovers/art/hinata-4.webp",
+    "themeCovers/art/hinata-5-wide.webp",
+    "themeCovers/art/hinata-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "spring"
+  ],
+  "sidebar": 76,
+  "writing": false,
+  "hint": "hinataHint"
+}

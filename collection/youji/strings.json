@@ -1,0 +1,574 @@
+{
+  "de": {
+    "experience": {
+      "youjiHint": "Klicken setzt das Siegel, ein Rechtsklick öffnet den Fächer, ein Mittelklick ruft den Zinnobervogel. Gedrückt halten und loslassen für den Silberstrahl. Zeichne einen Kreis im Uhrzeigersinn für den Feuerhimmel oder gegen den Uhrzeigersinn für den Spiegelbruch.",
+      "youjiEffects": {
+        "click": "Klick · Rotes Siegel",
+        "context": "Rechtsklick · Federschutz",
+        "charge": "Halten · Doppelfeder",
+        "release": "Loslassen · Silberstrahl",
+        "middle": "Mittelklick · Zinnobervogel",
+        "circle": "Im Uhrzeigersinn · Feuerhimmel",
+        "reverseCircle": "Gegen den Uhrzeigersinn · Spiegelbruch",
+        "arrival": "Eintritt · Offene Flügel",
+        "departure": "Austritt · Nachtschleier",
+        "hover": "Bewegen · Glutspur",
+        "wheel": "Mausrad · Federwirbel",
+        "dwell": "Verweilen · Schwebende Feder",
+        "combo": "Dreifachklick · Dreifachsiegel",
+        "flick": "Schnippen · Federflug",
+        "stroke": "Ziehen · Seidenspur",
+        "selection": "Auswahl · Federsaum",
+        "type": "Tippen · Silbertinte"
+      },
+      "youjiCompare": "Beide vergleichen",
+      "youjiCircleHint": "Bewege die Maus im Kreis, mit oder ohne gedrückte Taste. Im Uhrzeigersinn erscheint der Feuervogel, in Gegenrichtung zerbricht der Spiegel.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "youji": {
+        "1": "Feder in der Hand",
+        "2": "Mond über dem Huqi",
+        "3": "Fluchbrecher"
+      },
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "youjiHint": "Click to stamp the seal, right-click for a feather shield, or middle-click to summon the Vermilion Bird. Hold for 0.42 seconds, charge for up to 1.1 seconds, then release the beam. Circle clockwise for Blazing Sky or counterclockwise to shatter the mirror.",
+      "youjiEffects": {
+        "click": "Click · Vermilion seal",
+        "context": "Right click · Feather guard",
+        "charge": "Hold · Twin feathers",
+        "release": "Release · Silver beam",
+        "middle": "Middle click · Vermilion Bird",
+        "circle": "Clockwise · Blazing sky",
+        "reverseCircle": "Counterclockwise · Shattered mirror",
+        "arrival": "Enter · Wings unfold",
+        "departure": "Leave · Veil of dusk",
+        "hover": "Move · Ember trail",
+        "wheel": "Wheel · Rising feathers",
+        "dwell": "Hover · Floating plume",
+        "combo": "Triple click · Triple seal",
+        "flick": "Flick · Swift plume",
+        "stroke": "Drag · Silk stroke",
+        "selection": "Select · Feather trim",
+        "type": "Type · Silver ink"
+      },
+      "youjiCompare": "Compare both",
+      "youjiCircleHint": "Move or drag across the scene in a circle. Go clockwise to summon the firebird or counterclockwise to shatter the mirror.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "youji": {
+        "1": "Feather in hand",
+        "2": "Moon over Mount Huqi",
+        "3": "Breaking the curse"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "youjiHint": "Haz clic para estampar el sello o clic derecho para abrir el abanico. Mantén pulsado 0,42 s y carga hasta 1,1 s más. Suelta para emitir un rayo de plata. El botón central invoca al Ave Bermellón. Dibuja un círculo con el ratón, con o sin pulsar. En sentido horario aparece el ave de fuego y en sentido contrario se rompe el espejo.",
+      "youjiEffects": {
+        "click": "Clic · Sello rojo",
+        "context": "Clic derecho · Escudo de plumas",
+        "charge": "Mantener · Plumas gemelas",
+        "release": "Soltar · Rayo de plata",
+        "middle": "Botón central · Ave Bermellón",
+        "circle": "Sentido horario · Cielo en llamas",
+        "reverseCircle": "Sentido antihorario · Espejo roto",
+        "arrival": "Entrada · Alas abiertas",
+        "departure": "Salida · Velo nocturno",
+        "hover": "Mover · Rastro de brasas",
+        "wheel": "Rueda · Plumas al viento",
+        "dwell": "Reposo · Pluma flotante",
+        "combo": "Triple clic · Triple sello",
+        "flick": "Gesto rápido · Vuelo veloz",
+        "stroke": "Arrastrar · Trazo de seda",
+        "selection": "Selección · Borde de plumas",
+        "type": "Escribir · Tinta de plata"
+      },
+      "youjiCompare": "Comparar ambos",
+      "youjiCircleHint": "Dibuja un círculo con el ratón, con o sin pulsar. En sentido horario aparece el ave de fuego y en sentido contrario se rompe el espejo.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "youji": {
+        "1": "Pluma en la mano",
+        "2": "Luna sobre Huqi",
+        "3": "Romper el hechizo"
+      },
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "youjiHint": "Cliquez pour poser le sceau ou faites un clic droit pour déployer les plumes. Maintenez 0,42 s, puis chargez pendant 1,1 s au maximum. Relâchez pour libérer le rayon argenté. Le clic central invoque l’oiseau vermillon. Tracez un cercle avec ou sans clic. Le sens horaire invoque l’oiseau de feu, le sens inverse brise le miroir.",
+      "youjiEffects": {
+        "click": "Clic · Sceau écarlate",
+        "context": "Clic droit · Bouclier de plumes",
+        "charge": "Maintien · Plumes jumelles",
+        "release": "Relâcher · Rayon argenté",
+        "middle": "Clic central · Oiseau vermillon",
+        "circle": "Sens horaire · Ciel en feu",
+        "reverseCircle": "Sens antihoraire · Miroir brisé",
+        "arrival": "Entrée · Ailes déployées",
+        "departure": "Sortie · Voile du soir",
+        "hover": "Déplacement · Sillage de braises",
+        "wheel": "Molette · Plumes au vent",
+        "dwell": "Survol · Plume suspendue",
+        "combo": "Triple clic · Triple sceau",
+        "flick": "Geste vif · Vol rapide",
+        "stroke": "Glisser · Trait de soie",
+        "selection": "Sélection · Bord de plumes",
+        "type": "Saisie · Encre argentée"
+      },
+      "youjiCompare": "Comparer les deux",
+      "youjiCircleHint": "Tracez un cercle avec ou sans clic. Le sens horaire invoque l’oiseau de feu, le sens inverse brise le miroir.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "youji": {
+        "1": "Plume en main",
+        "2": "Lune sur le mont Huqi",
+        "3": "Sort brisé"
+      },
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "youjiHint": "Fai clic per imprimere il sigillo o usa il tasto destro per aprire il ventaglio di piume. Tieni premuto per 0,42 s, carica per altri 1,1 s e rilascia il raggio argentato. Il tasto centrale evoca l’uccello vermiglio. Traccia un cerchio con il mouse, con o senza clic. In senso orario evochi l’uccello di fuoco, in senso antiorario infrangi lo specchio.",
+      "youjiEffects": {
+        "click": "Clic · Sigillo rosso",
+        "context": "Clic destro · Scudo di piume",
+        "charge": "Pressione · Piume gemelle",
+        "release": "Rilascia · Raggio argentato",
+        "middle": "Tasto centrale · Uccello vermiglio",
+        "circle": "Senso orario · Cielo di fuoco",
+        "reverseCircle": "Senso antiorario · Specchio infranto",
+        "arrival": "Ingresso · Ali spiegate",
+        "departure": "Uscita · Velo notturno",
+        "hover": "Movimento · Scia di brace",
+        "wheel": "Rotella · Piume al vento",
+        "dwell": "Sosta · Piuma sospesa",
+        "combo": "Triplo clic · Triplo sigillo",
+        "flick": "Scatto · Volo rapido",
+        "stroke": "Trascina · Tratto di seta",
+        "selection": "Selezione · Bordo di piume",
+        "type": "Scrittura · Inchiostro argentato"
+      },
+      "youjiCompare": "Confronta",
+      "youjiCircleHint": "Traccia un cerchio con il mouse, con o senza clic. In senso orario evochi l’uccello di fuoco, in senso antiorario infrangi lo specchio.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "youji": {
+        "1": "Piuma in mano",
+        "2": "Luna su Huqi",
+        "3": "Incantesimo spezzato"
+      },
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "youjiHint": "左クリックで印、右クリックで紫の羽、中クリックで朱雀を呼びます。長押しして離すと銀光を放ちます。時計回りに円を描くと朱雀焚天、反時計回りなら玄鏡破呪が発動します。",
+      "youjiEffects": {
+        "click": "左クリック · 朱印",
+        "context": "右クリック · 玄羽の守り",
+        "charge": "長押し · 双羽の印",
+        "release": "離す · 銀光の破呪",
+        "middle": "中クリック · 朱雀降臨",
+        "circle": "時計回り · 朱雀焚天",
+        "reverseCircle": "反時計回り · 玄鏡破呪",
+        "arrival": "入場 · 開巻の翼",
+        "departure": "退場 · 宵の薄絹",
+        "hover": "移動 · 残り火の軌跡",
+        "wheel": "ホイール · 風に舞う羽",
+        "dwell": "静止 · 浮かぶ朱羽",
+        "combo": "3回クリック · 三重の印",
+        "flick": "フリック · 飛羽",
+        "stroke": "ドラッグ · 紫絹の跡",
+        "selection": "選択 · 朱羽の縁取り",
+        "type": "入力 · 銀の墨"
+      },
+      "youjiCompare": "両方向を比較",
+      "youjiCircleHint": "マウスの移動またはドラッグで円を描きます。時計回りで朱雀が舞い上がり、反時計回りで鏡が砕けます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "youji": {
+        "1": "掌の朱羽",
+        "2": "狐岐山の月",
+        "3": "銀光の破呪"
+      },
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "youjiHint": "클릭하면 인장을 찍고 우클릭하면 보랏빛 깃털이 펼쳐집니다. 길게 눌렀다 놓으면 은빛 광선이 나옵니다. 가운데 버튼으로 주작을 부르세요. 시계 방향으로 원을 그리면 주작이 솟아오르고 반시계 방향으로 그리면 거울이 깨집니다.",
+      "youjiEffects": {
+        "click": "클릭 · 붉은 인장",
+        "context": "우클릭 · 깃털 방패",
+        "charge": "길게 누르기 · 쌍익의 인장",
+        "release": "놓기 · 은빛 광선",
+        "middle": "가운데 클릭 · 주작 강림",
+        "circle": "시계 방향 · 주작의 불꽃",
+        "reverseCircle": "반시계 방향 · 거울 파쇄",
+        "arrival": "입장 · 펼친 날개",
+        "departure": "퇴장 · 황혼의 장막",
+        "hover": "이동 · 불씨의 자취",
+        "wheel": "휠 · 바람에 날리는 깃털",
+        "dwell": "정지 · 떠오르는 깃털",
+        "combo": "세 번 클릭 · 삼중 인장",
+        "flick": "휘두르기 · 날깃",
+        "stroke": "드래그 · 비단 자취",
+        "selection": "선택 · 깃털 테두리",
+        "type": "입력 · 은빛 먹물"
+      },
+      "youjiCompare": "두 방향 비교",
+      "youjiCircleHint": "마우스를 움직이거나 드래그해 원을 그리세요. 시계 방향으로 그리면 주작이 솟아오르고 반시계 방향으로 그리면 거울이 깨집니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "youji": {
+        "1": "손안의 붉은 깃털",
+        "2": "호기산의 달",
+        "3": "은빛 해주"
+      },
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "youjiHint": "Klik voor het zegel of rechtsklik om de veren uit te spreiden. Houd 0,42 s ingedrukt, laad nog maximaal 1,1 s op en laat los voor een zilveren straal. De middelste knop roept de vermiljoenvogel op. Teken een cirkel met of zonder de muisknop ingedrukt. Rechtsom verschijnt de vuurvogel, linksom breekt de spiegel.",
+      "youjiEffects": {
+        "click": "Klik · Rood zegel",
+        "context": "Rechtsklik · Verenschild",
+        "charge": "Vasthouden · Twee veren",
+        "release": "Loslaten · Zilverstraal",
+        "middle": "Middenklik · Vermiljoenvogel",
+        "circle": "Rechtsom · Vuurhemel",
+        "reverseCircle": "Linksom · Gebroken spiegel",
+        "arrival": "Binnenkomst · Open vleugels",
+        "departure": "Vertrek · Nachtsluier",
+        "hover": "Bewegen · Vonkenpad",
+        "wheel": "Wiel · Wervelende veren",
+        "dwell": "Stilhouden · Zwevende veer",
+        "combo": "Driemaal klikken · Drievoudig zegel",
+        "flick": "Veeg · Snelle vlucht",
+        "stroke": "Slepen · Zijden spoor",
+        "selection": "Selectie · Verenrand",
+        "type": "Typen · Zilverinkt"
+      },
+      "youjiCompare": "Beide vergelijken",
+      "youjiCircleHint": "Teken een cirkel met of zonder de muisknop ingedrukt. Rechtsom verschijnt de vuurvogel, linksom breekt de spiegel.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "youji": {
+        "1": "Veer in de hand",
+        "2": "Maan boven Huqi",
+        "3": "Vloek verbroken"
+      },
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "youjiHint": "Clique para estampar o selo ou use o botão direito para abrir as penas. Mantenha pressionado por 0,42 s, carregue por até mais 1,1 s e solte para emitir um raio prateado. O botão do meio invoca a Ave Vermelha. Desenhe um círculo movendo ou arrastando o mouse. No sentido horário, a ave de fogo aparece. No sentido anti-horário, o espelho se parte.",
+      "youjiEffects": {
+        "click": "Clique · Selo vermelho",
+        "context": "Botão direito · Escudo de penas",
+        "charge": "Segurar · Penas gêmeas",
+        "release": "Soltar · Raio prateado",
+        "middle": "Botão do meio · Ave Vermelha",
+        "circle": "Sentido horário · Céu em chamas",
+        "reverseCircle": "Sentido anti-horário · Espelho partido",
+        "arrival": "Entrada · Asas abertas",
+        "departure": "Saída · Véu noturno",
+        "hover": "Mover · Rastro de brasas",
+        "wheel": "Roda · Penas ao vento",
+        "dwell": "Repouso · Pena flutuante",
+        "combo": "Clique triplo · Selo triplo",
+        "flick": "Gesto rápido · Voo rápido",
+        "stroke": "Arrastar · Traço de seda",
+        "selection": "Seleção · Borda de penas",
+        "type": "Digitar · Tinta prateada"
+      },
+      "youjiCompare": "Comparar ambos",
+      "youjiCircleHint": "Desenhe um círculo movendo ou arrastando o mouse. No sentido horário, a ave de fogo aparece. No sentido anti-horário, o espelho se parte.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "youji": {
+        "1": "Pena na mão",
+        "2": "Lua sobre Huqi",
+        "3": "Quebra do feitiço"
+      },
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "youjiHint": "Щелчок ставит печать, а правая кнопка раскрывает веер перьев. Удерживайте кнопку 0,42 с, затем заряжайте до 1,1 с и отпустите, чтобы выпустить серебряный луч. Средняя кнопка призывает Алую птицу. Опишите круг мышью, зажав левую кнопку или без нажатия. По часовой стрелке появится огненная птица, против часовой разобьётся зеркало.",
+      "youjiEffects": {
+        "click": "Щелчок · Алая печать",
+        "context": "Правая кнопка · Щит из перьев",
+        "charge": "Удержание · Два пера",
+        "release": "Отпускание · Серебряный луч",
+        "middle": "Средняя кнопка · Алая птица",
+        "circle": "По часовой · Огненное небо",
+        "reverseCircle": "Против часовой · Разбитое зеркало",
+        "arrival": "Вход · Взмах крыльев",
+        "departure": "Выход · Вечерняя вуаль",
+        "hover": "Движение · След искр",
+        "wheel": "Колесо · Вихрь перьев",
+        "dwell": "Пауза · Парящее перо",
+        "combo": "Тройной щелчок · Тройная печать",
+        "flick": "Рывок · Быстрый полёт",
+        "stroke": "Перетаскивание · Шёлковый след",
+        "selection": "Выделение · Кайма из перьев",
+        "type": "Ввод · Серебряная тушь"
+      },
+      "youjiCompare": "Сравнить",
+      "youjiCircleHint": "Опишите круг мышью, зажав левую кнопку или без нажатия. По часовой стрелке появится огненная птица, против часовой разобьётся зеркало.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "youji": {
+        "1": "Перо на ладони",
+        "2": "Луна над Хуци",
+        "3": "Снятие проклятия"
+      },
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "youjiHint": "Mühür için tıklayın, tüyler için sağ tıklayın. Basılı tutup bırakınca gümüş ışın çıkar. Orta tuşla Kızıl Kuş’u çağırın. Saat yönünde daire çizerseniz ateş kuşu belirir, ters yönde ayna kırılır.",
+      "youjiEffects": {
+        "click": "Tık · Kızıl mühür",
+        "context": "Sağ tık · Tüy kalkanı",
+        "charge": "Basılı tut · İkiz tüyler",
+        "release": "Bırak · Gümüş ışın",
+        "middle": "Orta tık · Kızıl Kuş",
+        "circle": "Saat yönü · Alevli gök",
+        "reverseCircle": "Saat yönünün tersi · Kırık ayna",
+        "arrival": "Giriş · Açılan kanatlar",
+        "departure": "Çıkış · Gece tülü",
+        "hover": "Hareket · Kor izi",
+        "wheel": "Tekerlek · Rüzgârda tüyler",
+        "dwell": "Bekleme · Süzülen tüy",
+        "combo": "Üç tık · Üçlü mühür",
+        "flick": "Savurma · Hızlı uçuş",
+        "stroke": "Sürükleme · İpek izi",
+        "selection": "Seçim · Tüy kenarı",
+        "type": "Yazma · Gümüş mürekkep"
+      },
+      "youjiCompare": "İkisini karşılaştır",
+      "youjiCircleHint": "Fareyi hareket ettirerek veya sürükleyerek daire çizin. Saat yönünde ateş kuşu belirir, ters yönde ayna kırılır.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "youji": {
+        "1": "Avuçtaki tüy",
+        "2": "Huqi üzerinde ay",
+        "3": "Bozulan büyü"
+      },
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "youjiHint": "左键落印，右键展开玄羽。按住左键 0.42 秒起印，再蓄 1.1 秒满印，松手破咒。中键唤出朱雀。顺时针画圈触发朱雀焚天，逆时针画圈触发玄镜破咒。",
+      "youjiEffects": {
+        "click": "左键 · 落印",
+        "context": "右键 · 玄羽护印",
+        "charge": "蓄力 · 正反合印",
+        "release": "松手 · 银芒破咒",
+        "middle": "中键 · 朱雀凌空",
+        "circle": "顺时针 · 朱雀焚天",
+        "reverseCircle": "逆时针 · 玄镜破咒",
+        "arrival": "进入 · 展翎开卷",
+        "departure": "离开 · 玄纱归隐",
+        "hover": "移动 · 烬羽随行",
+        "wheel": "滚轮 · 逆风翻羽",
+        "dwell": "悬停 · 一羽悬光",
+        "combo": "三击 · 三叠朱印",
+        "flick": "甩动 · 飞羽掠影",
+        "stroke": "拖划 · 紫绡留痕",
+        "selection": "选字 · 朱羽勾边",
+        "type": "输入 · 银星点墨"
+      },
+      "youjiCompare": "双向对照",
+      "youjiCircleHint": "在画面上直接移动鼠标画圈，也可以按住左键拖画。顺时针唤朱雀，逆时针击碎玄镜。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "youji": {
+        "1": "掌中朱羽",
+        "2": "狐岐月下",
+        "3": "银芒破咒"
+      },
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "youjiHint": "左鍵落印，右鍵展開玄羽。按住左鍵 0.42 秒起印，再蓄 1.1 秒滿印，放開破咒。中鍵喚出朱雀。順時針畫圓觸發朱雀焚天，逆時針畫圓觸發玄鏡破咒。",
+      "youjiEffects": {
+        "click": "左鍵 · 落印",
+        "context": "右鍵 · 玄羽護印",
+        "charge": "蓄力 · 正反合印",
+        "release": "放開 · 銀芒破咒",
+        "middle": "中鍵 · 朱雀凌空",
+        "circle": "順時針 · 朱雀焚天",
+        "reverseCircle": "逆時針 · 玄鏡破咒",
+        "arrival": "進入 · 展翎開卷",
+        "departure": "離開 · 玄紗歸隱",
+        "hover": "移動 · 燼羽隨行",
+        "wheel": "滾輪 · 逆風翻羽",
+        "dwell": "停留 · 一羽懸光",
+        "combo": "三擊 · 三疊朱印",
+        "flick": "揮動 · 飛羽掠影",
+        "stroke": "拖曳 · 紫綃留痕",
+        "selection": "選字 · 朱羽勾邊",
+        "type": "輸入 · 銀星點墨"
+      },
+      "youjiCompare": "雙向對照",
+      "youjiCircleHint": "直接移動滑鼠畫圓，也可以按住左鍵拖曳。順時針召喚朱雀，逆時針擊碎玄鏡。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "youji": {
+        "1": "掌中朱羽",
+        "2": "狐岐月下",
+        "3": "銀芒破咒"
+      },
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

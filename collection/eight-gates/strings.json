@@ -1,0 +1,236 @@
+{
+  "de": {
+    "experience": {
+      "eightGatesHint": "Klicke bis zu fünfmal für den Abendelefanten. Rechtsklick löst den Mittagstiger aus, die mittlere Taste den Morgenpfau. Für Nacht-Guy gedrückt halten und loslassen. Ein Kreis öffnet alle acht Tore.",
+      "stop": "Stopp",
+      "playAll": "Alle abspielen"
+    },
+    "covers": {
+      "gallery": "Effektgalerie",
+      "replay": "Wiederholen"
+    },
+    "dialog": {
+      "close": "Schließen"
+    },
+    "scores": {
+      "rift": "Getrennte Ufer",
+      "reunion": "Wiedersehen"
+    }
+  },
+  "en": {
+    "experience": {
+      "eightGatesHint": "Click up to five times for Evening Elephant. Right-click for Daytime Tiger, middle-click for Morning Peacock, or hold and release for Night Guy. Trace a circle to open all eight gates.",
+      "stop": "Stop preview",
+      "playAll": "Play all"
+    },
+    "covers": {
+      "gallery": "Effect gallery",
+      "replay": "Replay"
+    },
+    "dialog": {
+      "close": "Close"
+    },
+    "scores": {
+      "rift": "River Rift",
+      "reunion": "Reunion"
+    }
+  },
+  "es": {
+    "experience": {
+      "eightGatesHint": "Haz hasta cinco clics para el Elefante del Atardecer. El botón derecho activa el Tigre Diurno y el central, el Pavo Real Matutino. Mantén pulsado y suelta para Guy Nocturno. Traza un círculo para abrir las ocho puertas.",
+      "stop": "Detener",
+      "playAll": "Reproducir todo"
+    },
+    "covers": {
+      "gallery": "Galería de efectos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Cerrar"
+    },
+    "scores": {
+      "rift": "Riberas separadas",
+      "reunion": "Reencuentro"
+    }
+  },
+  "fr": {
+    "experience": {
+      "eightGatesHint": "Cliquez jusqu’à cinq fois pour l’Éléphant du soir. Le clic droit déclenche le Tigre du midi et le clic central le Paon matinal. Maintenez puis relâchez pour Gaï de la nuit. Tracez un cercle pour ouvrir les huit portes.",
+      "stop": "Arrêter",
+      "playAll": "Tout lire"
+    },
+    "covers": {
+      "gallery": "Galerie des effets",
+      "replay": "Rejouer"
+    },
+    "dialog": {
+      "close": "Fermer"
+    },
+    "scores": {
+      "rift": "Rives séparées",
+      "reunion": "Retrouvailles"
+    }
+  },
+  "it": {
+    "experience": {
+      "eightGatesHint": "Fai fino a cinque clic per l’Elefante della sera. Usa il tasto destro per la Tigre diurna e quello centrale per il Pavone del mattino. Tieni premuto e rilascia per Guy notturno. Disegna un cerchio per aprire le otto porte.",
+      "stop": "Interrompi",
+      "playAll": "Riproduci tutto"
+    },
+    "covers": {
+      "gallery": "Galleria effetti",
+      "replay": "Riproduci"
+    },
+    "dialog": {
+      "close": "Chiudi"
+    },
+    "scores": {
+      "rift": "Rive divise",
+      "reunion": "Ritrovo"
+    }
+  },
+  "ja": {
+    "experience": {
+      "eightGatesHint": "左クリックを最大5回繰り返すと夕象、右クリックで昼虎、中クリックで朝孔雀、長押しして離すと夜ガイを放ちます。円を描くと八門が開きます。",
+      "stop": "停止",
+      "playAll": "すべて再生"
+    },
+    "covers": {
+      "gallery": "エフェクト一覧",
+      "replay": "再生"
+    },
+    "dialog": {
+      "close": "閉じる"
+    },
+    "scores": {
+      "rift": "川の両岸",
+      "reunion": "再会"
+    }
+  },
+  "ko": {
+    "experience": {
+      "eightGatesHint": "왼쪽 버튼을 최대 다섯 번 클릭하면 석상, 오른쪽 버튼은 점심 호랑이, 가운데 버튼은 아침 공작이 발동합니다. 길게 눌렀다 놓으면 밤 가이, 원을 그리면 팔문이 열립니다.",
+      "stop": "중지",
+      "playAll": "모두 재생"
+    },
+    "covers": {
+      "gallery": "효과 모음",
+      "replay": "다시 재생"
+    },
+    "dialog": {
+      "close": "닫기"
+    },
+    "scores": {
+      "rift": "갈라진 강변",
+      "reunion": "재회"
+    }
+  },
+  "nl": {
+    "experience": {
+      "eightGatesHint": "Klik tot vijf keer voor de Avondolifant. Rechtsklik voor de Middagtijger en gebruik de middelste knop voor de Ochtendpauw. Houd ingedrukt en laat los voor Nacht-Guy. Teken een cirkel om alle acht poorten te openen.",
+      "stop": "Stoppen",
+      "playAll": "Alles afspelen"
+    },
+    "covers": {
+      "gallery": "Effectengalerij",
+      "replay": "Opnieuw"
+    },
+    "dialog": {
+      "close": "Sluiten"
+    },
+    "scores": {
+      "rift": "Gescheiden oevers",
+      "reunion": "Weerzien"
+    }
+  },
+  "pt": {
+    "experience": {
+      "eightGatesHint": "Clique até cinco vezes para o Elefante do Entardecer. O botão direito ativa o Tigre Diurno e o central, o Pavão Matinal. Mantenha pressionado e solte para Guy Noturno. Trace um círculo para abrir os oito portões.",
+      "stop": "Parar",
+      "playAll": "Reproduzir tudo"
+    },
+    "covers": {
+      "gallery": "Galeria de efeitos",
+      "replay": "Repetir"
+    },
+    "dialog": {
+      "close": "Fechar"
+    },
+    "scores": {
+      "rift": "Margens separadas",
+      "reunion": "Reencontro"
+    }
+  },
+  "ru": {
+    "experience": {
+      "eightGatesHint": "Нажмите до пяти раз для «Вечернего слона». Правая кнопка вызывает «Дневного тигра», средняя — «Утреннего павлина». Зажмите и отпустите для «Ночного Гая». Очертите круг, чтобы открыть все восемь врат.",
+      "stop": "Остановить",
+      "playAll": "Показать всё"
+    },
+    "covers": {
+      "gallery": "Галерея эффектов",
+      "replay": "Повторить"
+    },
+    "dialog": {
+      "close": "Закрыть"
+    },
+    "scores": {
+      "rift": "Разные берега",
+      "reunion": "Встреча"
+    }
+  },
+  "tr": {
+    "experience": {
+      "eightGatesHint": "Akşam Fili için beş kereye kadar tıklayın. Gündüz Kaplanı için sağ, Sabah Tavusu için orta tuşa tıklayın. Gece Guy için basılı tutup bırakın. Sekiz kapıyı açmak için bir daire çizin.",
+      "stop": "Durdur",
+      "playAll": "Tümünü oynat"
+    },
+    "covers": {
+      "gallery": "Efekt galerisi",
+      "replay": "Tekrar oynat"
+    },
+    "dialog": {
+      "close": "Kapat"
+    },
+    "scores": {
+      "rift": "Ayrı kıyılar",
+      "reunion": "Kavuşma"
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "eightGatesHint": "左键连点施展夕象，五击合围。右键触发昼虎，中键触发朝孔雀，按住左键蓄力后松开施展夜凯。画圈开启八门。",
+      "stop": "停止试听",
+      "playAll": "全部演示"
+    },
+    "covers": {
+      "gallery": "特效图鉴",
+      "replay": "回放"
+    },
+    "dialog": {
+      "close": "关闭"
+    },
+    "scores": {
+      "rift": "山河两断",
+      "reunion": "和解之印"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "eightGatesHint": "連按左鍵施展夕象，五擊合圍。右鍵觸發晝虎，中鍵觸發朝孔雀，按住左鍵蓄力後放開施展夜凱。畫圈開啟八門。",
+      "stop": "停止試聽",
+      "playAll": "全部播放"
+    },
+    "covers": {
+      "gallery": "特效圖鑑",
+      "replay": "重播"
+    },
+    "dialog": {
+      "close": "關閉"
+    },
+    "scores": {
+      "rift": "山河兩斷",
+      "reunion": "和解之印"
+    }
+  }
+}

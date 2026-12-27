@@ -1,0 +1,46 @@
+{
+  "id": "merry-voyage",
+  "name": "梅利远航",
+  "dark": false,
+  "background": "#fdf7e8",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "seaChart",
+    "music": "reunion",
+    "ambient": "waves",
+    "effects": "drop",
+    "primary": "#37bcce",
+    "secondary": "#ffdc80"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "merry-voyage.theme"
+  ],
+  "media": [
+    "assets/themes/merry-detail.svg",
+    "assets/themes/merry-divider.svg",
+    "assets/themes/merry-end.svg",
+    "assets/themes/merry-mark.svg",
+    "assets/themes/merry-voyage.webp",
+    "themeCovers/art/merry-voyage-1-wide.webp",
+    "themeCovers/art/merry-voyage-2-wide.webp",
+    "themeCovers/art/merry-voyage-2.webp",
+    "themeCovers/art/merry-voyage-3-wide.webp",
+    "themeCovers/art/merry-voyage-3.webp",
+    "themeCovers/art/merry-voyage-4-wide.webp",
+    "themeCovers/art/merry-voyage-4.webp",
+    "themeCovers/art/merry-voyage-5-wide.webp",
+    "themeCovers/art/merry-voyage-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "drop",
+    "paper",
+    "reunion",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

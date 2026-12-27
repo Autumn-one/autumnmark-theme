@@ -1,0 +1,47 @@
+{
+  "id": "xianni-heaven",
+  "name": "一战天道",
+  "dark": false,
+  "background": "#fcfaf5",
+  "keywords": "仙逆 Xian Ni Renegade Immortal",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "heavenWheel",
+    "music": "theatre",
+    "ambient": "leaves",
+    "effects": "chime",
+    "primary": "#d89539",
+    "secondary": "#fff1bb"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni",
+    "xianni-heaven.theme"
+  ],
+  "media": [
+    "assets/themes/xianni-heaven-end.svg",
+    "assets/themes/xianni-heaven-mark.svg",
+    "assets/themes/xianni-heaven-side.webp",
+    "assets/themes/xianni-heaven.webp",
+    "assets/themes/xianni-mashanzheng.ttf",
+    "themeCovers/art/xianni-heaven-1-wide.webp",
+    "themeCovers/art/xianni-heaven-2-wide.webp",
+    "themeCovers/art/xianni-heaven-2.webp",
+    "themeCovers/art/xianni-heaven-3-wide.webp",
+    "themeCovers/art/xianni-heaven-3.webp",
+    "themeCovers/art/xianni-heaven-4-wide.webp",
+    "themeCovers/art/xianni-heaven-4.webp",
+    "themeCovers/art/xianni-heaven-5-wide.webp",
+    "themeCovers/art/xianni-heaven-5.webp"
+  ],
+  "audio": [
+    "chime",
+    "leaves",
+    "paper",
+    "theatre"
+  ],
+  "sidebar": 76,
+  "writing": false
+}

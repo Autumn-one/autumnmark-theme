@@ -1,0 +1,51 @@
+{
+  "id": "gear-fourth",
+  "name": "四档 · 路飞",
+  "dark": true,
+  "background": "#151214",
+  "keywords": "海贼王 航海王 海賊王 路飞 魯夫 路飛 四檔 弹跳人 坦克人 蛇人 武装色 猿王枪 大蛇炮 黑曼巴 ルフィ ギア4 One Piece Monkey D. Luffy Gear 4 Fourth Boundman Tankman Snakeman",
+  "revision": 1,
+  "author": "AutumnMark",
+  "scene": {
+    "effect": "gearFourth",
+    "music": "rift",
+    "ambient": "waves",
+    "effects": "spark",
+    "primary": "#ff5038",
+    "secondary": "#ffbc6e"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "gear-fourth.theme"
+  ],
+  "media": [
+    "assets/themes/gear-fourth/boundman.webp",
+    "assets/themes/gear-fourth/brush.woff2",
+    "assets/themes/gear-fourth/dressrosa.webp",
+    "assets/themes/gear-fourth/mark.svg",
+    "themeCovers/art/gear-fourth-1-wide.webp",
+    "themeCovers/art/gear-fourth-2-wide.webp",
+    "themeCovers/art/gear-fourth-2.webp",
+    "themeCovers/art/gear-fourth-3-wide.webp",
+    "themeCovers/art/gear-fourth-3.webp",
+    "themeCovers/art/gear-fourth-4-wide.webp",
+    "themeCovers/art/gear-fourth-4.webp",
+    "themeCovers/art/gear-fourth-5-wide.webp",
+    "themeCovers/art/gear-fourth-5.webp",
+    "themeInteraction/gearFourth/charge.webp",
+    "themeInteraction/gearFourth/palm.webp",
+    "themeInteraction/gearFourth/strike.webp"
+  ],
+  "audio": [
+    "chime",
+    "paper",
+    "rift",
+    "spark",
+    "waves"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "gearFourthHint",
+  "gallery": "replay"
+}
