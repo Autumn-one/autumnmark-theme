@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "id": "kuja-reverie",
+    "name": "九蛇绮梦 · 汉库克",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": true,
+    "background": "#1b111e",
+    "keywords": "海贼王 航海王 ONE PIECE ワンピース 波雅·汉库克 波雅汉库克 波雅·漢考克 女帝 蛇姬 九蛇海贼团 女儿岛 甜甜果实 甜甜甘风 俘虏之箭 芳香脚 手枪之吻 霸王色霸气 Boa Hancock Kuja Reverie Amazon Lily Mero Mero ボア・ハンコック"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--kuja-chapter:'I';--kuja-accent:#ffcb81}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--kuja-chapter:'II';--kuja-accent:#ff9fc6}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--kuja-chapter:'III';--kuja-accent:#f1aeff}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--kuja-chapter:'IV';--kuja-accent:#a4f2e1}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--kuja-chapter:'V';--kuja-accent:#ffcfaa}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 73,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "theatre",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#ff82ab",
+      "secondary": "#f6c67c"
+    },
+    "cues": {
+      "wheel": "drop",
+      "circle": "altar",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "左键发射手枪之吻，右键使出芳香脚，中键释放霸王色。长按左键拉开心弓，松手射出俘虏之箭。不按键画圈，顺时针以甜甜甘风石化红心，逆时针唤出九重箭阵。点击五幅题图的右侧，或打开特效画廊逐招回放。",
+        "names": {
+          "1": "蛇姬临海",
+          "2": "一吻穿心",
+          "3": "俘虏之箭",
+          "4": "芳香碎岩",
+          "5": "唯独是你"
+        }
+      },
+      "en": {
+        "hint": "Click for Pistol Kiss, right-click for Perfume Femur, or middle-click for Conqueror’s Haki. Hold to draw a heart bow, then release. Circle without pressing a button, clockwise for Love-Love Mellow or counterclockwise for a ninefold volley. Click the right side of a cover or replay every move in the gallery.",
+        "names": {
+          "1": "Empress at Sea",
+          "2": "Pistol Kiss",
+          "3": "Slave Arrow",
+          "4": "Perfume Femur",
+          "5": "Only You"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 蛇姬临海\n\n> 女儿岛的宫门开了。九蛇的战士们一齐抬头，只有女帝把下巴抬得更高。\n\n## 无风带来信\n\n海面平得能映出整座宫殿。汉库克倚着盘起的萨罗梅，拆开那封绕了半个伟大航路才送来的信。\n\n“又是海军？”\n\n### 航海日志\n\n- 今日无风，照常升起**九蛇海贼团**的旗。\n- 蛇姬大人说，明日的宴席多备一份肉。\n\n# 一吻穿心\n\n她抬起指尖，轻轻一吻。甲板上的人只记得那一点粉红，连心口的疼都迟了一拍。\n\n---\n\n# 俘虏之箭\n\n炮弹遮住天光的一瞬，巨大的心形弓弦绷紧了。万箭迎着炮火逆飞，落进海里的只剩石头。\n\n| 招式 | 船上见闻 |\n| --- | --- |\n| 甜甜甘风 | 心形光波一道接着一道 |\n| 俘虏之箭 | 飞来的炮弹也会变成石头 |\n\n# 芳香碎岩\n\n一抹绯红从白烟中掠过。她收回脚，石化的断面才沿着踢痕裂开。\n\n> 谁准你挡在他面前了？\n\n# 唯独是你\n\n望远镜里，一顶草帽越过了船舷。\n\n方才还不可一世的女帝忽然捂住了脸。信纸翻到背面，那里只写了两个字，墨迹已经被描过很多遍。\n\n**路飞。**\n\n- [x] 备好送行的便当\n- [ ] 等他下次来\n",
+      "en": "# Empress at Sea\n\n> The palace gates opened. Every warrior of the Kuja lifted her head. Their empress raised her chin higher still.\n\n## News from the Calm Belt\n\nThe sea held a perfect reflection of the palace. Leaning against Salome’s coils, Hancock opened a letter that had crossed half the Grand Line.\n\n“The Navy again?”\n\n### Ship’s log\n\n- No wind today. Hoist the **Kuja Pirates’** colors as usual.\n- The Empress wants an extra helping of meat set aside for tomorrow.\n\n# Pistol Kiss\n\nA kiss brushed her fingertip. All the sailors remembered was a speck of pink. Even the pain arrived a heartbeat late.\n\n---\n\n# Slave Arrow\n\nAs cannonballs blotted out the sun, she drew back a great heart. A thousand arrows flew to meet the barrage. Only stones fell into the sea.\n\n| Technique | From the deck |\n| --- | --- |\n| Love-Love Mellow | One heart-shaped wave after another |\n| Slave Arrow | Even cannonballs turned to stone |\n\n# Perfume Femur\n\nScarlet flashed through the smoke. By the time a crack split the petrified surface, her foot was already back on the ground.\n\n> Who gave you permission to stand in his way?\n\n# Only You\n\nThrough her spyglass a straw hat rose over the rail.\n\nThe Empress hid her face in both hands. On the back of the letter she had traced one name, over and over.\n\n**Luffy.**\n\n- [x] Pack his lunch for the voyage\n- [ ] Wait for his next visit\n"
+    }
+  },
+  "media": [
+    "throne.webp",
+    "kiss.webp",
+    "arrows.webp",
+    "stone.webp",
+    "dawn.webp",
+    "earring.svg"
+  ],
+  "audio": [
+    "theatre",
+    "waves",
+    "spark",
+    "paper",
+    "chime",
+    "drop",
+    "altar",
+    "shatter",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight"
+  ]
+}

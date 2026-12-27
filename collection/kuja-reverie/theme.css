@@ -1,0 +1,213 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #1b111e;
+  --editorColor: #f1dfe3;
+  --themeColor: #ff82ab;
+  --deleteColor: #f390a9;
+  --focusColor: var(--themeColor);
+  --selectionColor: #ea578953;
+  --highlightColor: #ca692c72;
+  --sideBarBgColor: #150e19;
+  --sideBarBorderColor: #462939;
+  --sideBarColor: #e7cfd9;
+  --sideBarTextColor: #c9acb7;
+  --sideBarTitleColor: #fada9f;
+  --sideBarIconColor: #c096ab;
+  --sideBarItemHoverBgColor: #3b2033;
+  --itemBgColor: #492338;
+  --floatBgColor: #2b192a;
+  --floatBorderColor: #583147;
+  --floatHoverColor: #482438;
+  --floatFontColor: var(--editorColor);
+  --inputBgColor: #1e1120;
+  --iconColor: #d39bb1;
+  --buttonBgColor: #452638;
+  --buttonBgColorHover: #573047;
+  --buttonBgColorActive: #371c30;
+  --buttonPrimaryBgColor: var(--themeColor);
+  --buttonPrimaryFontColor: #300b1f;
+  --buttonPrimaryFontColorHover: #300b1f;
+  --buttonPrimaryFontColorActive: #300b1f;
+  --buttonPrimaryBgColorHover: #ffafc3;
+  --buttonPrimaryBgColorActive: #f66b95;
+  --strongColor: #ffd690;
+  --emColor: #ffaabb;
+  --blockquoteTextColor: #f8dce1;
+  --blockquoteBorderColor: #e3ae68;
+  --codeBgColor: #41273b;
+  --codeBlockBgColor: #130e1a;
+  --codeBlockColor: #f7e5db;
+  --footnoteBgColor: #352133;
+  --hrColor: #644053;
+  --tableBorderColor: #573449;
+  --linkColor: #ff9ebf;
+  --listMarkerColor: #efb86c;
+  --headingColor: #ffecde;
+  --h1Color: #fff3d5;
+  --h2Color: #ffcc83;
+  --h3Color: #ffa7b7;
+  --h4Color: #f4dfdb;
+  --h5Color: #f9bba2;
+  --h6Color: #cfaac3;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+  --kuja-serif: 'Georgia', 'STKaiti', 'Kaiti SC', KaiTi, 'Songti SC', 'Noto Serif CJK SC', serif;
+  --kuja-earring: am-file(earring.svg);
+  --am-art-1: am-file(throne.webp);
+  --am-art-2: am-file(kiss.webp);
+  --am-art-3: am-file(arrows.webp);
+  --am-art-4: am-file(stone.webp);
+  --am-art-5: am-file(dawn.webp);
+  --cover-art: var(--am-art-1);
+  --scene-side: var(--am-art-2);
+}
+
+:root body.dark {
+  background-color: var(--editorBgColor);
+  color: var(--editorColor);
+  filter: none;
+}
+
+.theme-sidebar::before {
+  background: var(--scene-side) 73% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 65%, #0009);
+  opacity: .35;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: clamp(116px, 33.333cqi, 460px);
+    position: relative;
+    isolation: isolate;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    gap: clamp(7px, 1.7cqi, 21px);
+    min-height: var(--am-height);
+    margin: 22px 0 26px;
+    padding: .55em 53% .55em 5.8%;
+    border: 0;
+    border-radius: 5px;
+    font: 600 clamp(17px, var(--am-title-size, 8cqi), 86px)/1.18 var(--kuja-serif);
+    color: var(--h1Color);
+    letter-spacing: .025em;
+    text-shadow: 0 2px 6px #200714, 0 2px 21px #30021d;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, #190717a3, #280b2099 33%, transparent 58%),
+      var(--am-picture, var(--cover-art)) 72% 35% / cover no-repeat #280e20;
+    box-shadow: inset 0 0 0 1px #ffda972e, inset 0 -1.8em 3em -.8em #23041350;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: 'KUJA  ✦  ' var(--kuja-chapter, 'I');
+    grid-row: 1;
+    width: max-content;
+    user-select: none;
+    pointer-events: none;
+    font: 600 clamp(10px, 1.65cqi, 19px)/1.65 Georgia, serif;
+    letter-spacing: .24em;
+    padding: 0 4.6em 0 1.75em;
+    color: var(--kuja-accent, #ffcb81);
+    background:
+      var(--kuja-earring) left center / auto 100% no-repeat,
+      linear-gradient(90deg, currentColor, transparent) right center / 4em 1px no-repeat;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  :scope :is(h2,h3,h4,h5,h6):is(.mu-atx-heading, .mu-setext-heading) {
+    font-family: var(--kuja-serif);
+    letter-spacing: .045em;
+    border: 0;
+    line-height: 1.48;
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    margin: 1.45em 0 .6em;
+    padding: 0 0 .23em 1.58em;
+    background:
+      var(--kuja-earring) left .04em / 1.2em no-repeat,
+      linear-gradient(90deg, #d99d5e, #b83a5c 26%, transparent 90%) left bottom / 100% 1px no-repeat;
+  }
+
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1em;
+    background: conic-gradient(from 45deg, #ffc387, #ec486d, #911d45, #ffc387) left center / .55em .55em no-repeat;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    margin: 1.3em 0;
+    padding: .7em 1.3em;
+    color: var(--blockquoteTextColor);
+    border: none;
+    border-left: 2px solid var(--blockquoteBorderColor);
+    background: linear-gradient(105deg, #4a1e36, #391b3277 64%, transparent);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert)::before { content: none; }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    font: 1.1em/1.75 var(--kuja-serif);
+    margin: .14em 0;
+  }
+
+  :scope .mu-paragraph { line-height: max(1.78, var(--mu-line-height, 1.7)); }
+  :scope code.mu-inline-rule { color: #ffbcce; background: var(--codeBgColor); }
+  :scope mark { color: #fff2d0; background: #883354; }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    border: 0 !important;
+    height: 1.65em;
+    background:
+      var(--kuja-earring) center / auto 100% no-repeat,
+      linear-gradient(90deg, transparent, #a94361 32%, #e7bc78 46%, transparent 48% 52%, #e7bc78 54%, #a94361 68%, transparent)
+      center / 100% 1px no-repeat !important;
+  }
+
+  @container (width < 420px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 4% 50%;
+      font-size: clamp(16px, var(--am-title-size, 8cqi), 32px);
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      background-size: auto 100%, 0;
+      padding-right: 0;
+    }
+  }
+
+  @container (width < 265px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after { display: none; }
+  }
+}

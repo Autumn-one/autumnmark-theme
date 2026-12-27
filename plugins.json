@@ -1545,6 +1545,27 @@
         "bytes": 227465,
         "sha256": "4d61eb346d4e54a79d754961abb1fa1f19a9a7b891cc9e228af7b9bb8d9fd81d"
       }
+    },
+    {
+      "id": "kuja-reverie",
+      "name": "九蛇绮梦 · 汉库克",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": true,
+      "background": "#1b111e",
+      "keywords": "海贼王 航海王 ONE PIECE ワンピース 波雅·汉库克 波雅汉库克 波雅·漢考克 女帝 蛇姬 九蛇海贼团 女儿岛 甜甜果实 甜甜甘风 俘虏之箭 芳香脚 手枪之吻 霸王色霸气 Boa Hancock Kuja Reverie Amazon Lily Mero Mero ボア・ハンコック",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/kuja-reverie/1/manifest.json",
+        "bytes": 18562,
+        "sha256": "cdfc019829638ddbabae264c4993d8596b31d440460a655ed7a937c8a4a56fc5"
+      },
+      "preview": {
+        "path": "collection/kuja-reverie/preview.png",
+        "bytes": 158593,
+        "sha256": "3abf62f8b59528c863fb96d3d2903785c3c0d711d0c1b1f743bb40c6e5572e68"
+      }
     }
   ]
 }
