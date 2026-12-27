@@ -1,0 +1,105 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0c1726;
+  --editorColor: #d2e1ec;
+  --sideBarBgColor: #0a1220;
+  --themeColor: #83f1e6;
+  --folio-ink: #e9f6ff;
+  --folio-soft: #a1b9cf;
+  --folio-rule: #2a465d;
+  --folio-print: #80d4de;
+  --folio-second: #f6d49d;
+  --folio-tint: #162b40;
+  --folio-quote: #102337;
+  --folio-inline: #a7e4ff;
+  --folio-literal: #ffccba;
+  --folio-mark: #b0ecdc;
+  --folio-mark-ink: #092336;
+  --h1Color: #f0fffe;
+  --story-font: 'Noto Serif SC', 'Songti SC', SimSun, Georgia, serif;
+  --cover-font: 'STKaiti', 'KaiTi', 'Kaiti SC', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --cover-art: url('./qingyi/moon.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #091524;
+  --cover-veil: #091524;
+  --cover-shadow: 0 2px 6px #010712, 0 0 18px #a0fff042;
+  --chapter-icon: url('./qingyi/crest.svg?inline');
+  --chapter-end: url('./qingyi/flute.svg?inline');
+  --chapter-rule: linear-gradient(90deg, #77ddd78a, #87bde81c 72%, #f6d49d80);
+  --subheading-mark: var(--chapter-icon) center / contain no-repeat;
+  --divider-icon: var(--chapter-icon);
+  --quote-icon: var(--chapter-icon);
+  --quote-symbol: var(--chapter-end);
+}
+
+.theme-sidebar::before {
+  background: var(--am-art-5) 64% bottom / auto 100% no-repeat;
+  mask-image: linear-gradient(transparent, black 68%);
+  max-height: 42%;
+  opacity: 0.47;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0px;
+    --am-extension: none;
+    --am-feather: none;
+    --am-glow: none;
+    padding: 1.5cqi 54% 1.5cqi 7%;
+    font: 600 var(--am-title-size, clamp(22px, 8cqi, 80px)) / 1.24 var(--cover-font);
+    color: var(--h1Color);
+    letter-spacing: 0.06em;
+    border-radius: 7px;
+    outline: 1px solid #bdedf738;
+    outline-offset: -1px;
+    box-shadow: 0 8px 24px -14px #000a;
+    text-shadow: var(--cover-shadow);
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #040e203d, transparent 56%),
+      var(--am-picture, var(--cover-art)) center / cover no-repeat;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    content: '';
+    display: block;
+    width: 22cqi;
+    height: clamp(12px, 2.5cqi, 26px);
+    margin: 1.4cqi 0 0;
+    background:
+      var(--chapter-icon) center / contain no-repeat,
+      linear-gradient(90deg, transparent, #ebd6af 40%, transparent 40% 60%, #ebd6af 60%, transparent) center / 100% 1px no-repeat;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    color: #c9f8f3;
+    letter-spacing: 0.08em;
+    font-family: var(--cover-font);
+    font-weight: 600;
+  }
+  :scope .mu-paragraph {
+    line-height: max(1.95, var(--mu-line-height, 1.95));
+    letter-spacing: 0.034em;
+    --strong-color: #a4f8ee;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {
+    border-left: 2px solid #81dbd6;
+    padding: 0.9em 3.3em 0.9em 1.3em;
+    background:
+      var(--chapter-end) right 0.8em center / 2em auto no-repeat,
+      linear-gradient(104deg, #71ded517, #617bba0d);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: #c2dddd;
+    font-family: var(--story-font);
+  }
+  @container (width < 640px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      font-size: max(16px, calc(var(--am-title-size, 8cqi) * 0.85));
+    }
+  }
+  @container (width < 400px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 51%;
+    }
+  }
+}

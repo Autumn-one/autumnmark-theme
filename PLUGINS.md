@@ -20,6 +20,8 @@ pnpm test
 
 ## 独立编写新插件
 
+沿用 `source.json`、封面轮换和素材打包的主题也可以直接使用 API 1。在 `source.json` 中设置 `"standalone": true`，从 `src/themeInteraction/<id>/main.ts` 导出 `mount(api)`。该入口接管背景、封面、交互和画廊四层。深色主题应让各层的 `color-scheme` 与编辑器一致，避免透明画布遮住正文。可参考清漪插件，在桌面仓库构建后运行 `node test/qingyi.mjs ../autumnmark` 验证封面、双向画圈和特效画廊。
+
 新插件可直接使用 API 1，无须加入旧主题的构建逻辑。创建 `collection/comet-station/` 并把 `comet-station` 加入 `collection.json`。该目录至少包含 `preview.png`、`plugin.json` 和 `main.js`。`plugin.json` 的最小示例如下。
 
 ```json

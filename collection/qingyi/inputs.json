@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/qingyi.theme.css",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/qingyi/draw.ts",
+  "src/themeInteraction/qingyi/gallery.ts",
+  "src/themeInteraction/qingyi/ink.ts",
+  "src/themeInteraction/qingyi/interaction.ts",
+  "src/themeInteraction/qingyi/main.ts",
+  "src/themeInteraction/qingyi/moon.ts",
+  "src/themeInteraction/qingyi/motion.ts",
+  "src/themeInteraction/qingyi/spells.ts"
+]

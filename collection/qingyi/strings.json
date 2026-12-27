@@ -1,0 +1,30 @@
+{
+  "zh": {
+    "experience": {
+      "qingyiHint": "单击点亮眉间月印，右键展开天蝉衣，中键开启识海金门。长按 0.42 秒聚焰，松手斩出神识之刃。直接移动鼠标画圈，顺时针燃起青月焰，逆时针以补天术重合碎片。封面菜单中可逐招回放。"
+    },
+    "covers": {
+      "qingyi": {
+        "1": "青月焰",
+        "2": "玉笛花雨",
+        "3": "玉剑分霖",
+        "4": "识海金门",
+        "5": "一体双身"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "qingyiHint": "Click for the crescent seal, right-click for the cicada mantle, or middle-click to open the golden gate. Hold for 0.42 s and release a spirit blade. Trace a circle clockwise for Azure Moon Flame or counterclockwise to mend the sky. Replay each gesture from the cover menu."
+    },
+    "covers": {
+      "qingyi": {
+        "1": "Azure Moon Flame",
+        "2": "Jade Flute",
+        "3": "Parting the Rain",
+        "4": "The Golden Gate",
+        "5": "Two Reflections"
+      }
+    }
+  }
+}

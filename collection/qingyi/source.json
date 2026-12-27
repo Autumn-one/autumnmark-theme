@@ -1,0 +1,44 @@
+{
+  "id": "qingyi",
+  "name": "清漪 · 青月焰",
+  "dark": true,
+  "background": "#0c1726",
+  "keywords": "完美世界 完美世界动画 清漪 清漪仙子 月婵 月嬋 青月焰 补天术 補天術 玉笛 神识 金色识海 Perfect World Qing Yi Qingyi Yuechan Azure Moon Flame",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "scene": {
+    "effect": "moonflame",
+    "music": "pines",
+    "ambient": "brook",
+    "effects": "chime",
+    "primary": "#83f1e6",
+    "secondary": "#f2d5a0"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "qingyi.theme"
+  ],
+  "media": [
+    "assets/themes/qingyi/moon.webp",
+    "assets/themes/qingyi/crest.svg",
+    "assets/themes/qingyi/flute.svg",
+    "themeCovers/art/qingyi-2.webp",
+    "themeCovers/art/qingyi-3.webp",
+    "themeCovers/art/qingyi-4.webp",
+    "themeCovers/art/qingyi-5.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "pines",
+    "paper"
+  ],
+  "sidebar": 76,
+  "writing": true,
+  "hint": "qingyiHint",
+  "gallery": "replay",
+  "fitTitles": true
+}
