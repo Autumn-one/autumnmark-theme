@@ -1,0 +1,30 @@
+{
+  "zh": {
+    "experience": {
+      "sunTaiHint": "鼠标空划一圈，顺时针引雷，逆时针收魂。按住左键聚雷，松开落雷。右键缚魂，中键启棺。打开「封面」可逐招回放。"
+    },
+    "covers": {
+      "xianni-sun-tai": {
+        "1": "尸阴长老",
+        "2": "本命魂血",
+        "3": "第四魂",
+        "4": "雷之意境",
+        "5": "落月村"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "sunTaiHint": "Circle without pressing a button. Clockwise calls down lightning, counterclockwise seals the fourth soul. Hold and release to strike, right-click to bind or middle-click to open the coffin. Replay each gesture under Covers."
+    },
+    "covers": {
+      "xianni-sun-tai": {
+        "1": "The Elder",
+        "2": "Soul Blood",
+        "3": "The Fourth Soul",
+        "4": "Thunder Domain",
+        "5": "Moonfall Village"
+      }
+    }
+  }
+}

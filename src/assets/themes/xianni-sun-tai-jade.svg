@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="jade" cx=".32" cy=".26" r=".75">
+      <stop stop-color="#f7ffed"/><stop offset=".2" stop-color="#58c9ae"/><stop offset=".58" stop-color="#0b393e"/><stop offset=".85" stop-color="#166753"/><stop offset="1" stop-color="#7ef1bf"/>
+    </radialGradient>
+  </defs>
+  <g fill="none" stroke="#e3b776" stroke-width="2">
+    <path d="M32 1 39 11 53 11 53 24 63 32 53 40 53 53 39 53 32 63 25 53 11 53 11 40 1 32 11 24 11 11 25 11Z"/>
+    <circle cx="32" cy="32" r="23" stroke-dasharray="27 9.13" transform="rotate(11 32 32)"/>
+    <circle cx="32" cy="32" r="16.5" fill="url(#jade)"/>
+  </g>
+  <path fill="#ffe7ac" d="m37 17-14 18 9-1-5 13 15-20-9 2Z"/>
+</svg>

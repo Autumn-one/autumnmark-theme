@@ -1,0 +1,101 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0e131d;
+  --editorColor: #d3dcea;
+  --themeColor: #79e4c8;
+  --sideBarBgColor: #0c101a;
+  --folio-ink: #fff2d6;
+  --folio-soft: #afbfce;
+  --folio-rule: #394551;
+  --folio-print: #d5a968;
+  --folio-second: #f1c783;
+  --folio-tint: #202a39;
+  --folio-quote: #171f2e;
+  --folio-inline: #cbb6ff;
+  --folio-literal: #86e7c4;
+  --folio-mark: #433150;
+  --folio-mark-ink: #fff0cd;
+  --h1Color: #fff4dc;
+  --cover-sky: #0d121d;
+  --cover-art: url('./xianni-sun-tai.webp?inline');
+  --cover-caption: '尸阴宗';
+  --cover-caption-1: '卷壹　尸阴宗';
+  --cover-caption-2: '卷贰　魂血契';
+  --cover-caption-3: '卷叁　玄棺启';
+  --cover-caption-4: '卷肆　雷意生';
+  --cover-caption-5: '卷伍　落月村';
+  --cover-size: 7.2cqi;
+  --cover-shadow: 0 2px 6px #080b15, 0 0 22px #030512;
+  --xianni-landscape: var(--am-art-5);
+  --chapter-icon: url('./xianni-sun-tai-jade.svg?inline');
+  --chapter-end: url('./xianni-sun-tai-chain.svg?inline');
+  --subheading-mark: radial-gradient(circle at 40% 32%, #ffe5be, #ed5653 20%, #7d1b29 56%, #d48a62 64%, transparent 68%);
+  --chapter-rule: linear-gradient(90deg, #c39657, #8a7157a8 56%, #be905d);
+  --am-color-1: #81ead0;
+}
+
+.theme-sidebar::before {
+  background-position: 69% center;
+  opacity: 0.38;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0px;
+    --am-width: 100%;
+    --am-feather: none;
+    --cover-height: max(114px, 31.5cqi);
+    --caption-color: var(--am-color, var(--themeColor));
+    --am-extension: linear-gradient(90deg, #101520, #172033);
+    padding: max(12px, 2cqi) 54% max(12px, 2cqi) 5.4%;
+    font-size: min(var(--am-title-size, 7.2cqi), clamp(26px, 7.2cqi, 80px));
+    line-height: 1.25;
+    letter-spacing: 0.045em;
+    border-radius: 5px;
+    box-shadow: 0 4px 16px #03071045;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #05091676 0%, #06091350 34%, transparent 54%),
+      var(--am-picture, var(--cover-art)) 66% 46% / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #f7cb7945;
+    animation: none;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    content: '仙逆　' var(--am-caption, var(--cover-caption));
+    font-family: KaiTi, 'Kaiti SC', var(--story-font);
+    font-size: clamp(11px, 1.65cqi, 18px);
+    letter-spacing: 0.1em;
+    border-radius: 2px;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {
+    rotate: 0deg;
+  }
+
+  :scope.mu-container > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {
+    font-size: clamp(16px, 4cqi, 32px);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    border-inline-start: 2px solid #b18b55;
+    border-radius: 0 4px 4px 0;
+  }
+
+  @container (width < 440px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 51%;
+      font-size: clamp(16px, 6.3cqi, 24px);
+    }
+  }
+  @container (width < 280px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 6%;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background-image: linear-gradient(#03071690, #03071690), var(--am-picture, var(--cover-art));
+    }
+  }
+}

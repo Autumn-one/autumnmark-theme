@@ -1,0 +1,17 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/xianni-sun-tai.theme.css",
+  "src/assets/themes/xianni.css",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/xianni-sun-tai/ambient.ts",
+  "src/themeInteraction/xianni-sun-tai/api.ts",
+  "src/themeInteraction/xianni-sun-tai/art.ts",
+  "src/themeInteraction/xianni-sun-tai/effects.ts",
+  "src/themeInteraction/xianni-sun-tai/gallery.ts",
+  "src/themeInteraction/xianni-sun-tai/interaction.ts",
+  "src/themeInteraction/xianni-sun-tai/main.ts",
+  "src/themeInteraction/xianni-sun-tai/relics.ts",
+  "src/themeInteraction/xianni-sun-tai/rituals.ts"
+]

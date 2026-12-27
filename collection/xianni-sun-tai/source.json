@@ -1,0 +1,50 @@
+{
+  "id": "xianni-sun-tai",
+  "name": "孙泰 · 雷锁四魂",
+  "dark": true,
+  "background": "#0e131d",
+  "keywords": "仙逆 尸阴宗 婴变 大长老 孙爷爷 本命魂血 元神锁链 雷之意境 第四魂 落月村 王平 孙泰 Sun Tai Xian Ni Renegade Immortal",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "fourSouls",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "spark",
+    "primary": "#79e4c8",
+    "secondary": "#f1c783"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni",
+    "xianni-sun-tai.theme"
+  ],
+  "media": [
+    "assets/themes/xianni-sun-tai.webp",
+    "themeCovers/art/xianni-sun-tai-2.webp",
+    "themeCovers/art/xianni-sun-tai-3.webp",
+    "themeCovers/art/xianni-sun-tai-4.webp",
+    "themeCovers/art/xianni-sun-tai-5.webp"
+  ],
+  "audio": [
+    "midnight",
+    "rain",
+    "spark",
+    "skyfall",
+    "altar",
+    "shatter"
+  ],
+  "cues": {
+    "wheel": "altar",
+    "circle": "skyfall",
+    "middle": "shatter"
+  },
+  "sidebar": 70,
+  "writing": true,
+  "hint": "sunTaiHint",
+  "gallery": "replay"
+}

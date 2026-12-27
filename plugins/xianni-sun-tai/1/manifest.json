@@ -1,0 +1,222 @@
+{
+  "id": "xianni-sun-tai",
+  "api": 1,
+  "revision": 1,
+  "options": {
+    "gallery": "replay",
+    "sidebar": 70,
+    "illustratedSample": false,
+    "writing": true,
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:1;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-1,var(--cover-caption));\n    --am-picture:var(--am-art-1,var(--cover-art));\n    --am-panorama:var(--am-wide-1,none);\n    --am-light:var(--am-light-1,center);\n    --am-color:var(--am-color-1,transparent);\n    \n    --am-frame-name:--am-original;\n    --am-glow:none;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:2;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-2,var(--cover-caption));\n    --am-picture:var(--am-art-2,var(--cover-art));\n    --am-panorama:var(--am-wide-2,none);\n    --am-light:var(--am-light-2,center);\n    --am-color:var(--am-color-2,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:3;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-3,var(--cover-caption));\n    --am-picture:var(--am-art-3,var(--cover-art));\n    --am-panorama:var(--am-wide-3,none);\n    --am-light:var(--am-light-3,center);\n    --am-color:var(--am-color-3,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:4;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-4,var(--cover-caption));\n    --am-picture:var(--am-art-4,var(--cover-art));\n    --am-panorama:var(--am-wide-4,none);\n    --am-light:var(--am-light-4,center);\n    --am-color:var(--am-color-4,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:5;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-5,var(--cover-caption));\n    --am-picture:var(--am-art-5,var(--cover-art));\n    --am-panorama:var(--am-wide-5,none);\n    --am-light:var(--am-light-5,center);\n    --am-color:var(--am-color-5,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        }
+      ],
+      "all": false,
+      "fullWidth": true,
+      "matches": [],
+      "fit": true,
+      "long": "",
+      "vertical": "",
+      "wind": false,
+      "paper": ""
+    },
+    "labels": {
+      "zh": {
+        "hint": "鼠标空划一圈，顺时针引雷，逆时针收魂。按住左键聚雷，松开落雷。右键缚魂，中键启棺。打开「封面」可逐招回放。",
+        "names": {
+          "1": "尸阴长老",
+          "2": "本命魂血",
+          "3": "第四魂",
+          "4": "雷之意境",
+          "5": "落月村"
+        }
+      },
+      "en": {
+        "hint": "Circle without pressing a button. Clockwise calls down lightning, counterclockwise seals the fourth soul. Hold and release to strike, right-click to bind or middle-click to open the coffin. Replay each gesture under Covers.",
+        "names": {
+          "1": "The Elder",
+          "2": "Soul Blood",
+          "3": "The Fourth Soul",
+          "4": "Thunder Domain",
+          "5": "Moonfall Village"
+        }
+      }
+    },
+    "samples": {
+      "en": "# Sun Tai\n\n## Elder of the Corpse Yin Sect\n\nStones hang in the rain. A single jade bead clicks against its neighbour. **Sun Tai** waits for the other man to make the first move.\n\n> He only ever let them see three souls.\n\nMove the pointer to draw a thread of jade. Click for a spark of thunder.\n\n# Soul Blood\n\n## The price of a drop\n\nOne drop left his hand. For a thousand years he would remember who held it.\n\n- Right-click to bind the soul. Double-click to break the seal.\n- Tap three times to call the four flames.\n\n# The Fourth Soul\n\n## Beneath the lid\n\nThree flames go out, one by one. A fourth flickers in the crack of the coffin.\n\nMiddle-click to open it. Trace a **counterclockwise** circle with no buttons held to draw the spirits back inside.\n\n---\n\n# Thunder Domain\n\n## Holding the pass\n\nThe beads fall still. By the time the first thunder reaches the valley the sky is white.\n\n| Gesture | Effect |\n| --- | --- |\n| Hold and release | Gather and strike |\n| Circle clockwise | Thunder formation |\n| Flick | Lightning lash |\n| Scroll | Rolling storm |\n\n# Moonfall Village\n\n## Grandfather\n\nA voice calls from the path. The old man cups the last spark of light in his hand and waves to Wang Ping.\n\n- [x] Put away the jade beads\n- [ ] Leave a lantern burning\n\nMove the pointer out of the document to send the lanterns on their way.\n",
+      "zh": "# 孙泰\n\n## 尸阴宗大长老\n\n雨之仙界，碎石悬空。黑袍老者拂袖而过，胸前一串青珠碰出一声轻响。**孙泰**在等，等前面那人先出手。\n\n> 他留给旁人看的，从来只有三魂。\n\n移动鼠标，青珠会沿着雷丝滚过纸面。轻点一下，试试指尖的雷。\n\n# 本命魂血\n\n## 一滴血的分量\n\n交出去的只有一滴。此后千年，他每一次起念，都要掂量那滴血在谁手里。\n\n- 右键唤出**元神锁链**，双击让血印裂开。\n- 连点三下，看锁链能否困住第四道魂火。\n\n# 第四魂\n\n## 棺里还有谁\n\n三道魂火依次熄灭。最后一点幽光，却从他身后的棺缝里透了出来。\n\n中键开启玄棺。松开按键，沿**逆时针**画一个圆，看四道魂火如何归位。\n\n---\n\n# 雷之意境\n\n## 一人挡关\n\n青珠骤停。第一声雷传到山下时，云里已经亮了一片。\n\n| 手势 | 术法 |\n| --- | --- |\n| 按住左键再松开 | 蓄雷，落雷 |\n| 顺时针空画圈 | 万雷破阵 |\n| 快速甩动鼠标 | 雷鞭横空 |\n| 滚动文档 | 雷云过境 |\n\n# 落月村\n\n## 孙爷爷\n\n王平跑上坡，远远喊了一声。老人愣了一下，把手里最后一点灵光拢进掌心，笑着朝他招手。\n\n- [x] 收好旧日的青珠\n- [ ] 给平儿留一盏灯\n\n把鼠标移出文档，看看那些灯会飘向哪里。\n"
+    },
+    "scene": {
+      "effect": "fourSouls",
+      "music": "midnight",
+      "ambient": "rain",
+      "effects": "spark",
+      "primary": "#79e4c8",
+      "secondary": "#f1c783"
+    },
+    "cues": {
+      "wheel": "altar",
+      "circle": "skyfall",
+      "middle": "shatter"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeThumbnailZoom: 0.46;\n  --themeThumbnailTitlePadding: 30px;\n  --themeThumbnailTitleWrap: normal;\n  --proseAccent: var(--themeColor);\n  --codeBlockBgColor: var(--folio-quote);\n  --codeBlockColor: var(--editorColor);\n  --inputBgColor: var(--folio-tint);\n  --iconColor: var(--folio-soft);\n  --headingColor: var(--folio-ink);\n  --h1-color: var(--h1Color);\n  --h2-color: var(--h2Color);\n  --h3-color: var(--h3Color);\n  --h4-color: var(--h4Color);\n  --h5-color: var(--h5Color);\n  --h6-color: var(--h6Color);\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --highlightColor: var(--folio-mark);\n  --selectionColor: var(--themeColor20);\n  --sideBarBorderColor: var(--folio-rule);\n  --sideBarColor: var(--editorColor);\n  --sideBarTitleColor: var(--folio-ink);\n  --sideBarTextColor: var(--folio-soft);\n  --sideBarIconColor: var(--folio-soft);\n  --sideBarItemHoverBgColor: var(--themeColor10);\n  --itemBgColor: var(--themeColor10);\n  --buttonPrimaryBgColor: var(--themeColor);\n  --buttonPrimaryBgColorHover: color-mix(in srgb, var(--themeColor), var(--folio-ink) 22%);\n  --buttonPrimaryFontColor: var(--editorBgColor);\n  --buttonPrimaryFontColorHover: var(--editorBgColor);\n  --buttonPrimaryBgColorActive: var(--buttonPrimaryBgColorHover);\n  --buttonPrimaryFontColorActive: var(--editorBgColor);\n  --floatBgColor: var(--folio-quote);\n  --floatFontColor: var(--editorColor);\n  --floatHoverColor: var(--themeColor10);\n  --floatBorderColor: var(--folio-rule);\n  --strongColor: var(--folio-ink);\n  --linkColor: var(--themeColor);\n  --emColor: var(--folio-second);\n  --blockquoteTextColor: var(--folio-soft);\n  --blockquoteBorderColor: var(--folio-print);\n  --hrColor: var(--folio-rule);\n  --listMarkerColor: var(--themeColor);\n  --tableBorderColor: var(--folio-rule);\n  --theme-color: var(--themeColor);\n  --editor-bg-color: var(--editorBgColor);\n  --editor-color: var(--editorColor);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --selection-color: var(--selectionColor);\n  --list-marker-color: var(--listMarkerColor);\n  --blockquote-text-color: var(--blockquoteTextColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n  --hr-color: var(--hrColor);\n}\n.side-bar,\n.title-bar-editor-bg {\n  --editorColor: var(--sideBarColor);\n}\n.side-bar .side-bar-file.active,\n.side-bar\n  .side-bar-toc\n  .el-tree--highlight-current\n  .el-tree-node.is-current\n  > .el-tree-node__content {\n  background: var(--itemBgColor);\n  color: var(--themeColor);\n  box-shadow: none;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    margin-block: 0.5em 0.72em;\n    font-family: var(--proseFont, var(--mu-font-family));\n    font-size: 1em;\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    letter-spacing: var(--folio-prose-spacing);\n    --strong-color: var(--folio-ink);\n    --link-color: var(--themeColor);\n  }\n  :scope .mu-tight-list > li > .mu-paragraph {\n    margin: 0;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    width: auto;\n    max-width: 100%;\n    margin-block: 1.25em 0.42em;\n    padding: 0;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n    font-weight: 700;\n    line-height: 1.45;\n    letter-spacing: var(--folio-heading-spacing);\n    text-align: start;\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background: none;\n    overflow-wrap: anywhere;\n    --strong-color: currentColor;\n    --link-color: currentColor;\n  }\n  :scope\n    :is(h1, h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > span.mu-content {\n    white-space: normal;\n    text-wrap: balance;\n    overflow: visible;\n    text-overflow: clip;\n    overflow-wrap: anywhere;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::after,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::after {\n    box-sizing: border-box;\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h1Color);\n    font-size: clamp(1.8em, 7.25cqi, 2.65em);\n    margin-block: 0.6em 0.5em;\n    line-height: 1.34;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h2Color);\n    font-size: 1.62em;\n    margin-block: 1.12em 0.46em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h3Color);\n    font-size: 1.34em;\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h4Color);\n    font-size: 1.16em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h5Color);\n    font-size: 1.06em;\n    font-weight: 650;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h6Color);\n    font-size: 0.96em;\n    font-weight: 600;\n    letter-spacing: 0.09em;\n  }\n  :scope .mu-atx-heading:not(.mu-active) .mu-header-tight-space {\n    margin-left: -0.22em;\n    letter-spacing: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.12em 1.32em;\n    border: 0;\n    border-radius: 0;\n    background: var(--folio-quote);\n  }\n  :scope\n    .mu-block-quote:not(.mu-github-alert):not(\n      :has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)\n    ) {\n    padding: 0.9em 1.36em 0.9em 1.7em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    inset: 0 auto 0 0;\n    width: 3px;\n    background: var(--folio-print);\n    border-radius: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-soft);\n    margin-block: 0.45em;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:first-child {\n    margin-top: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:last-child {\n    margin-bottom: 0;\n  }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker {\n    color: var(--themeColor);\n  }\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-underline-offset: 0.24em;\n    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);\n  }\n  :scope mark {\n    background: var(--folio-mark);\n    color: var(--folio-mark-ink);\n    border-radius: 0.15em;\n    padding: 0.02em 0.16em;\n    box-decoration-break: clone;\n  }\n  :scope code.mu-inline-rule {\n    background: var(--codeBgColor);\n    color: var(--folio-inline);\n    padding: 0.1em 0.32em;\n    font-size: 0.92em;\n    border-radius: 0.26em;\n    box-decoration-break: clone;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) code.mu-inline-rule {\n    padding: 0;\n    color: inherit;\n    background: transparent;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1px;\n    border: none !important;\n    background: var(--folio-rule) !important;\n  }\n  :scope .mu-content:not(.mu-hide)::selection,\n  :scope .mu-content :not(.mu-hide)::selection {\n    background: var(--themeColor30);\n    color: inherit;\n  }\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox::before {\n  border: 1px solid var(--themeColor);\n  background: var(--folio-tint);\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n  background: var(--themeColor);\n}\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: var(--folio-soft);\n}\n.mu-container .mu-table-inner {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n  font-variant-numeric: tabular-nums;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--folio-tint);\n  color: var(--folio-ink);\n}\n.mu-container .mu-code-block {\n  border: 1px solid var(--folio-rule);\n  border-radius: var(--folio-code-radius);\n}\n.mu-container .mu-code-panel {\n  --editor-color: var(--codeBlockColor);\n  --editor-color-50: var(--folio-soft);\n  --mu-code-line-highlight: var(--themeColor10);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n}\n.mu-container pre.mu-code-panel > code.mu-code {\n  color: var(--codeBlockColor);\n  text-shadow: none;\n}\n.mu-container pre.mu-code-panel .token {\n  text-shadow: none;\n}\n.mu-container\n  pre.mu-code-panel\n  .token:is(.keyword, .atrule, .tag, .function, .class-name, .selector) {\n  color: var(--themeColor);\n}\n.mu-container pre.mu-code-panel .token:is(.operator, .boolean, .number, .property, .variable) {\n  color: var(--folio-second);\n  background: transparent;\n}\n.mu-container pre.mu-code-panel .token:is(.comment, .prolog, .punctuation) {\n  color: var(--folio-soft);\n}\n.mu-container pre.mu-code-panel .token:is(.string, .char, .attr-value, .builtin) {\n  color: var(--folio-literal);\n}\n.source-code .CodeMirror[class] {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n}\n.source-code .CodeMirror[class] :is(.cm-header, .cm-link, .cm-url, .cm-keyword) {\n  color: var(--themeColor);\n}\n.source-code .CodeMirror[class] :is(.cm-comment, .cm-quote, .CodeMirror-linenumber) {\n  color: var(--folio-soft);\n}\n.source-code .CodeMirror[class] :is(.cm-string, .cm-string-2, .cm-variable-2) {\n  color: var(--folio-literal);\n}\n",
+    ":root {\n  --folio-prose-spacing: 0.026em;\n  --folio-heading-spacing: 0.045em;\n  --folio-code-radius: 7px;\n  --codeBgColor: var(--folio-tint);\n  --themeThumbnailTitlePadding: 0.14em;\n  --h2Color: var(--folio-ink);\n  --h3Color: var(--themeColor);\n  --h4Color: var(--folio-second);\n  --h5Color: var(--folio-inline);\n  --h6Color: var(--folio-soft);\n  --story-font: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;\n  --cover-font: var(--story-font);\n  --strongColor: var(--themeColor);\n}\n.use-theme-font .mu-container {\n  --proseFont: var(--story-font);\n  --proseHeadingFont: var(--story-font);\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-align: calc(100% - var(--am-width));\n    --am-feather: linear-gradient(90deg, transparent, black 22%);\n    padding: 0.24em calc(var(--am-width) * 0.57) 0.24em min(5%, 54px);\n    align-content: center;\n    border-radius: 8px;\n    box-shadow: 0 4px 18px #1b252c0d;\n    font: 900 clamp(1.5em, min(var(--cover-size), 4cqi + 4px), 2.55em) / 1.18 var(--cover-font);\n    letter-spacing: 0.04em;\n    text-wrap: balance;\n    overflow-wrap: anywhere;\n    text-shadow: var(--cover-shadow);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    content: var(--cover-caption);\n    position: static;\n    display: block;\n    width: fit-content;\n    margin-top: 1.6cqi;\n    color: var(--caption-color, currentColor);\n    font: 750 clamp(10px, 1.75cqi, 18px) / 1.35 var(--caption-font, var(--story-font));\n    letter-spacing: 0.18em;\n    text-shadow: none;\n    white-space: nowrap;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: 0.14em 2.9em 0.14em 2.08em;\n    font-family: var(--story-font);\n    font-weight: 800;\n    background: var(--chapter-rule) center right 2.8em / calc(100% - 5.2em) 2px no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    background-color: var(--editorBgColor);\n    padding-right: 0.56em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    width: fit-content;\n    max-width: 100%;\n  }\n  :scope .mu-paragraph {\n    --strong-color: var(--themeColor);\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: '';\n    top: 50%;\n    translate: 0 -50%;\n    width: 1.72em;\n    height: 1.72em;\n    left: 0;\n    background: var(--chapter-icon) center / contain no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    left: auto;\n    right: 0.1em;\n    width: 2.22em;\n    background-image: var(--chapter-end);\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-left: 1.34em;\n    font-size: 1.22em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    top: 50%;\n    left: 0.12em;\n    translate: 0 -50%;\n    width: 0.85em;\n    height: 0.85em;\n    background: var(--subheading-mark);\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 0.82em;\n    background: linear-gradient(var(--folio-print), var(--folio-print)) left center / 0.22em 80% no-repeat;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    width: fit-content;\n    background: linear-gradient(transparent 68%, var(--folio-mark) 68%);\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 1.9em;\n    background: linear-gradient(var(--folio-soft), var(--folio-soft)) left center / 1.24em 1px no-repeat;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    border-radius: 4px;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-ink);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {\n    padding: 1em 16% 1em 3em;\n    background: var(--quote-symbol) left 1em center / 1.25em auto no-repeat,\n      var(--quote-icon) right 2.4% center / 11% auto no-repeat var(--folio-quote);\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    background: linear-gradient(to right, var(--folio-rule) calc(50% - 1.7em), transparent 0 calc(50% + 1.7em), var(--folio-rule) 0) !important;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::after {\n    content: '';\n    position: absolute;\n    pointer-events: none;\n    top: calc(50% - 0.75em);\n    left: calc(50% - 0.75em);\n    width: 1.5em;\n    height: 1.5em;\n    background: var(--divider-icon) center / contain no-repeat;\n  }\n  @container (width < 500px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: clamp(1.35em, 5cqi, 1.6em);\n    }\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: 1.34em;\n      padding-right: 0;\n      background: none;\n    }\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n      display: none;\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 6%;\n    }\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n      display: none;\n    }\n  }\n}\n",
+    "@font-face {\n  font-family: 'Xianni Brush';\n  src: am-file(assets/themes/xianni-mashanzheng.ttf) format('truetype');\n  font-display: swap;\n}\n:root {\n  --story-font: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;\n  --cover-font: 'Xianni Brush', KaiTi, 'Kaiti SC', STKaiti, var(--story-font);\n  --cover-shadow: 0 1px 6px var(--cover-sky);\n  --cover-veil: color-mix(in srgb, var(--cover-sky) 78%, transparent);\n  --chapter-rule: linear-gradient(90deg, var(--folio-print), var(--folio-rule));\n  --divider-icon: var(--chapter-icon);\n  --folio-heading-spacing: 0.066em;\n}\n.theme-sidebar::before {\n  max-height: 58%;\n  background: var(--xianni-landscape) center 83% / cover no-repeat;\n  mask-image: linear-gradient(transparent, #000 54%, #000 80%, #0003);\n  opacity: 0.62;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: 0.22em calc(var(--am-width) * 0.61) 0.22em min(4.5%, 54px);\n    font-weight: 400;\n    letter-spacing: 0.01em;\n    font-size: clamp(1.4em, min(var(--cover-size), 4cqi + 4px), 2.6em);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    row-gap: min(1.3cqi, 12px);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    content: '仙逆　' var(--cover-caption);\n    grid-row: 1;\n    margin: 0;\n    padding: 0 4em 0 0.36em;\n    font: 600 clamp(10px, 1.65cqi, 16px) / 1.65 var(--cover-font);\n    letter-spacing: 0.06em;\n    color: transparent;\n    background:\n      linear-gradient(90deg, #fff2dc 2.8em, var(--caption-color) 2.8em) text,\n      linear-gradient(#b3362d, #b3362d) left / 2.8em 100% no-repeat,\n      linear-gradient(90deg, var(--caption-color), transparent) right center / 3.5em 1px no-repeat;\n    text-shadow: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    rotate: -3deg;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    background-size: calc(100% - 5.2em) 1px;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {\n    width: 1.5em;\n    height: 1.5em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    width: 3em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {\n    padding: 0.85em 1.2em 0.85em 3.1em;\n    background:\n      linear-gradient(90deg, var(--folio-quote) 67%, color-mix(in srgb, var(--folio-quote) 70%, transparent)),\n      var(--xianni-landscape) right 54% / 32% auto no-repeat var(--folio-quote);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child {\n    margin: 0;\n    font-family: KaiTi, 'Kaiti SC', STKaiti, var(--story-font);\n    font-size: 1.1em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video))::after {\n    content: '“';\n    position: absolute;\n    top: 0.17em;\n    left: 0.3em;\n    color: var(--folio-print);\n    font: 3em / 1 Georgia, serif;\n    pointer-events: none;\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding: 0.4em 5%;\n    }\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      display: none;\n    }\n  }\n}\n",
+    ":root {\n  color-scheme: dark;\n  --editorBgColor: #0e131d;\n  --editorColor: #d3dcea;\n  --themeColor: #79e4c8;\n  --sideBarBgColor: #0c101a;\n  --folio-ink: #fff2d6;\n  --folio-soft: #afbfce;\n  --folio-rule: #394551;\n  --folio-print: #d5a968;\n  --folio-second: #f1c783;\n  --folio-tint: #202a39;\n  --folio-quote: #171f2e;\n  --folio-inline: #cbb6ff;\n  --folio-literal: #86e7c4;\n  --folio-mark: #433150;\n  --folio-mark-ink: #fff0cd;\n  --h1Color: #fff4dc;\n  --cover-sky: #0d121d;\n  --cover-art: am-file(assets/themes/xianni-sun-tai.webp);\n  --cover-caption: '尸阴宗';\n  --cover-caption-1: '卷壹　尸阴宗';\n  --cover-caption-2: '卷贰　魂血契';\n  --cover-caption-3: '卷叁　玄棺启';\n  --cover-caption-4: '卷肆　雷意生';\n  --cover-caption-5: '卷伍　落月村';\n  --cover-size: 7.2cqi;\n  --cover-shadow: 0 2px 6px #080b15, 0 0 22px #030512;\n  --xianni-landscape: var(--am-art-5);\n  --chapter-icon: am-file(assets/themes/xianni-sun-tai-jade.svg);\n  --chapter-end: am-file(assets/themes/xianni-sun-tai-chain.svg);\n  --subheading-mark: radial-gradient(circle at 40% 32%, #ffe5be, #ed5653 20%, #7d1b29 56%, #d48a62 64%, transparent 68%);\n  --chapter-rule: linear-gradient(90deg, #c39657, #8a7157a8 56%, #be905d);\n  --am-color-1: #81ead0;\n}\n\n.theme-sidebar::before {\n  background-position: 69% center;\n  opacity: 0.38;\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-align: 0px;\n    --am-width: 100%;\n    --am-feather: none;\n    --cover-height: max(114px, 31.5cqi);\n    --caption-color: var(--am-color, var(--themeColor));\n    --am-extension: linear-gradient(90deg, #101520, #172033);\n    padding: max(12px, 2cqi) 54% max(12px, 2cqi) 5.4%;\n    font-size: min(var(--am-title-size, 7.2cqi), clamp(26px, 7.2cqi, 80px));\n    line-height: 1.25;\n    letter-spacing: 0.045em;\n    border-radius: 5px;\n    box-shadow: 0 4px 16px #03071045;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    background:\n      linear-gradient(90deg, #05091676 0%, #06091350 34%, transparent 54%),\n      var(--am-picture, var(--cover-art)) 66% 46% / cover no-repeat;\n    box-shadow: inset 0 0 0 1px #f7cb7945;\n    animation: none;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    content: '仙逆　' var(--am-caption, var(--cover-caption));\n    font-family: KaiTi, 'Kaiti SC', var(--story-font);\n    font-size: clamp(11px, 1.65cqi, 18px);\n    letter-spacing: 0.1em;\n    border-radius: 2px;\n  }\n\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    rotate: 0deg;\n  }\n\n  :scope.mu-container > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {\n    font-size: clamp(16px, 4cqi, 32px);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    border-inline-start: 2px solid #b18b55;\n    border-radius: 0 4px 4px 0;\n  }\n\n  @container (width < 440px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 5% 51%;\n      font-size: clamp(16px, 6.3cqi, 24px);\n    }\n  }\n  @container (width < 280px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 6%;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background-image: linear-gradient(#03071690, #03071690), var(--am-picture, var(--cover-art));\n    }\n  }\n}\n",
+    ":root {\n  --am-scene-anchor: --am-original;\n}\n@property --am-glint {\n  syntax: '<color>';\n  inherits: false;\n  initial-value: transparent;\n}\n@keyframes am-cover-glow {\n  0%, 100% { --am-glint: transparent; }\n  50% { --am-glint: color-mix(in srgb, var(--am-color) 45%, transparent); }\n}\n@media screen {\n  [data-motion-theme] .mu-container > h1:is(:first-of-type, :hover, .mu-active)::before {\n    animation: var(--am-glow, none) 4s ease-in-out infinite;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    /* Beyond the 10:1 panorama, grow the whole scene at its native aspect ratio. */\n    --am-height: var(--cover-height, max(10cqi, min(100cqi / 3, 15.4cqi + 73px, 210px)));\n    --am-width: calc(3 * var(--am-height));\n    --am-wash: transparent;\n    --am-tint: color-mix(in srgb, var(--cover-sky) 60%, transparent);\n    --am-landscape:\n      linear-gradient(var(--am-tint), var(--am-tint)),\n      var(--am-panorama, none) right center / auto var(--am-height) no-repeat;\n    min-height: var(--am-height);\n    margin-block: 22px 18px;\n    background: var(--am-extension, var(--am-landscape)) var(--cover-sky);\n    overflow-wrap: anywhere;\n  }\n\n  /* The 3:1 frame is also the anchor for effects when the title needs extra lines. */\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: calc(50% - var(--am-height) / 2) auto auto var(--am-align);\n    width: var(--am-width);\n    height: var(--am-height);\n    border-radius: inherit;\n    mask-image: var(--am-feather);\n    background:\n      radial-gradient(circle at var(--am-light, center), var(--am-glint, transparent), transparent 11%),\n      linear-gradient(var(--am-wash), var(--am-wash)), var(--am-picture, var(--cover-art)) center / contain no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type::before {\n    anchor-name: var(--am-gallery-anchor, var(--am-frame-name, --am-original));\n  }\n  @container (width < 440px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-feather: none;\n      --am-wash: color-mix(in srgb, var(--cover-veil) 52%, transparent);\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-wash: var(--cover-veil);\n      background: var(--cover-sky);\n    }\n  }\n}\n",
+    ":root{--am-art-1:var(--cover-art);--am-art-2:am-file(themeCovers/art/xianni-sun-tai-2.webp);--am-light-2:71% 44%;--am-color-2:#ff665a;--am-art-3:am-file(themeCovers/art/xianni-sun-tai-3.webp);--am-light-3:67% 40%;--am-color-3:#50ffdb;--am-art-4:am-file(themeCovers/art/xianni-sun-tai-4.webp);--am-light-4:56% 47%;--am-color-4:#b294ff;--am-art-5:am-file(themeCovers/art/xianni-sun-tai-5.webp);--am-light-5:58% 39%;--am-color-5:#ffc375}"
+  ],
+  "files": {
+    "assets/themes/xianni-mashanzheng.ttf": {
+      "path": "src/assets/themes/xianni-mashanzheng.ttf",
+      "bytes": 11300,
+      "sha256": "41c271d71f0a7488eada18bfa7761d8a3b1ae8eef260cf48f7305877f5c512f7"
+    },
+    "assets/themes/xianni-sun-tai-chain.svg": {
+      "path": "src/assets/themes/xianni-sun-tai-chain.svg",
+      "bytes": 439,
+      "sha256": "01f2e497dc2c6534b3bd61b7c628e78d9cd0fc55232d125fa35000ac5f7466b9"
+    },
+    "assets/themes/xianni-sun-tai-jade.svg": {
+      "path": "src/assets/themes/xianni-sun-tai-jade.svg",
+      "bytes": 745,
+      "sha256": "f61bd5048525d12205248e7dea9e51630046a39cc3200ddd8a4bd3353beba7e3"
+    },
+    "assets/themes/xianni-sun-tai.webp": {
+      "path": "src/assets/themes/xianni-sun-tai.webp",
+      "bytes": 243344,
+      "sha256": "04c15c15d0963b0efdd37d15b318eeac97bcfc256ecc5807d1407de37de4234a"
+    },
+    "main.js": {
+      "path": "plugins/xianni-sun-tai/1/main.js",
+      "bytes": 30040,
+      "sha256": "37df080fc9124f74c5de9815a4432e29247ca287463bdb7db747ba3e7868619e"
+    },
+    "preview.png": {
+      "path": "collection/xianni-sun-tai/preview.png",
+      "bytes": 151952,
+      "sha256": "389bbcff8c3a3d7c9913b3574d31c79ea1d28c1a804d49283779a9a10fa706aa"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/rain.ogg": {
+      "path": "src/themeAudio/sounds/rain.ogg",
+      "bytes": 56474,
+      "sha256": "a47fffc6d52261a94749e854a35b2a0bdb9e2be38baf8cb23b098af5806a9111"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/skyfall.ogg": {
+      "path": "src/themeAudio/sounds/skyfall.ogg",
+      "bytes": 37921,
+      "sha256": "e0453bd240502fcb7266f413305f13a8cda9e6303f0ac97e44743d12a500a6a5"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeCovers/art/xianni-sun-tai-2.webp": {
+      "path": "src/themeCovers/art/xianni-sun-tai-2.webp",
+      "bytes": 179292,
+      "sha256": "12d9b249327b1bda8c852e3a33d5b2e5b5ea134ef1ddd64c2b8bb40ec199774a"
+    },
+    "themeCovers/art/xianni-sun-tai-3.webp": {
+      "path": "src/themeCovers/art/xianni-sun-tai-3.webp",
+      "bytes": 226080,
+      "sha256": "f113957f067feacff539c559beff822ad790c0cf97d917315c4adfa42f06a86a"
+    },
+    "themeCovers/art/xianni-sun-tai-4.webp": {
+      "path": "src/themeCovers/art/xianni-sun-tai-4.webp",
+      "bytes": 294410,
+      "sha256": "8d8069e86f93a8dd92ae26233505dabb971c96289d8b957f817c38166fcfefc6"
+    },
+    "themeCovers/art/xianni-sun-tai-5.webp": {
+      "path": "src/themeCovers/art/xianni-sun-tai-5.webp",
+      "bytes": 254510,
+      "sha256": "18baea1afdf77f039b59da0d4da7e288762740de655678a336f29499bfc14d47"
+    }
+  }
+}

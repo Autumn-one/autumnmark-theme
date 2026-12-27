@@ -60,6 +60,7 @@ const accents = {
   'xianni-danxin': [[90, 44, '#8ce9d3'], [74, 84, '#ffd883'], [73, 51, '#ff634b'], [57, 43, '#ff6952']],
   'xianni-teng': [[69, 30, '#fc4a4a'], [80, 40, '#90ef74'], [85, 37, '#d4c1ff'], [76, 50, '#ff9f47']],
   'xianni-heaven': [[67, 31, '#fff1b9'], [72, 43, '#fff6b8'], [67, 56, '#ffbf53'], [78, 62, '#ffda59']],
+  'xianni-sun-tai': [[71, 44, '#ff665a'], [67, 40, '#50ffdb'], [56, 47, '#b294ff'], [58, 39, '#ffc375']],
   'xianni-moon': [[61, 50, '#71dbff'], [80, 19, '#d589ff'], [58, 39, '#a8e8ff'], [74, 54, '#85deff']]
 } as const satisfies Record<string, readonly [Accent, ...Accent[]]>
 

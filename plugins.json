@@ -350,6 +350,27 @@
       }
     },
     {
+      "id": "xianni-sun-tai",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "孙泰 · 雷锁四魂",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#0e131d",
+      "keywords": "仙逆 尸阴宗 婴变 大长老 孙爷爷 本命魂血 元神锁链 雷之意境 第四魂 落月村 王平 孙泰 Sun Tai Xian Ni Renegade Immortal",
+      "manifest": {
+        "path": "plugins/xianni-sun-tai/1/manifest.json",
+        "bytes": 40268,
+        "sha256": "e6e155eb521c8b99edeee6fbd31c923dd3e90d0232be20a36a6b537892fc5ca0"
+      },
+      "preview": {
+        "path": "collection/xianni-sun-tai/preview.png",
+        "bytes": 151952,
+        "sha256": "389bbcff8c3a3d7c9913b3574d31c79ea1d28c1a804d49283779a9a10fa706aa"
+      }
+    },
+    {
       "id": "jujutsu",
       "revision": 2,
       "api": 1,
