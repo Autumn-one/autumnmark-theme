@@ -1,0 +1,50 @@
+{
+  "id": "orochimaru",
+  "name": "大蛇丸 · 不尸转生",
+  "dark": true,
+  "background": "#100e18",
+  "keywords": "火影忍者 传说三忍 傳說三忍 音隱 音隐村 白蛇 蛇叔 大蛇丸 不屍轉生 草薙剑 草薙劍 潜影蛇手 咒印 八岐之术 八岐之術 秽土转生 穢土轉生 罗生门 羅生門 Naruto Orochimaru Sannin Kusanagi Edo Tensei",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "orochimaru",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "wing",
+    "primary": "#d6afff",
+    "secondary": "#ffce74"
+  },
+  "styles": [
+    "folio",
+    "orochimaru.theme"
+  ],
+  "media": [
+    "assets/themes/orochimaru/moon.webp",
+    "themeCovers/art/orochimaru-2.webp",
+    "themeCovers/art/orochimaru-3.webp",
+    "themeCovers/art/orochimaru-4.webp",
+    "themeCovers/art/orochimaru-5.webp",
+    "themeCovers/art/orochimaru-6.webp"
+  ],
+  "audio": [
+    "midnight",
+    "brook",
+    "wing",
+    "rustle",
+    "altar",
+    "shatter"
+  ],
+  "cues": {
+    "wheel": "rustle",
+    "circle": "altar",
+    "middle": "shatter"
+  },
+  "sidebar": 69,
+  "writing": true,
+  "hint": "orochimaruHint",
+  "gallery": "replay"
+}

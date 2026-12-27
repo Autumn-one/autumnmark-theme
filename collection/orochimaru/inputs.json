@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/orochimaru.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/orochimaru/gallery.ts",
+  "src/themeInteraction/orochimaru/ink.ts",
+  "src/themeInteraction/orochimaru/interaction.ts",
+  "src/themeInteraction/orochimaru/main.ts",
+  "src/themeInteraction/orochimaru/motion.ts",
+  "src/themeInteraction/orochimaru/stage.ts",
+  "src/themeInteraction/orochimaru/summons.ts",
+  "src/themeInteraction/orochimaru/techniques.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

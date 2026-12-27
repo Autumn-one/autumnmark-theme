@@ -1,0 +1,139 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #100e18;
+  --editorColor: #ded9ea;
+  --themeColor: #ccabfa;
+  --sideBarBgColor: #14101f;
+  --codeBgColor: #302540;
+  --folio-ink: #f8efff;
+  --folio-soft: #c6bbd7;
+  --folio-rule: #40354e;
+  --folio-print: #d6a765;
+  --folio-second: #f2cb87;
+  --folio-tint: #2a2238;
+  --folio-quote: #201a2d;
+  --folio-inline: #c7f2dc;
+  --folio-literal: #efbb87;
+  --folio-mark: #64418b;
+  --folio-mark-ink: #fff7ff;
+  --folio-prose-spacing: 0.024em;
+  --folio-heading-spacing: 0.055em;
+  --folio-code-radius: 5px;
+  --selectionColor: #574075;
+  --h1Color: #fff9ea;
+  --h2Color: #f7e8cd;
+  --h3Color: #dbb9ff;
+  --h4Color: #c2e8d7;
+  --h5Color: #ddc1a0;
+  --h6Color: #baadc9;
+  --cover-art: url('./orochimaru/moon.webp?inline');
+  --am-color-1: #ebc997;
+  --cover-sky: #120f1e;
+  --cover-veil: #140e2285;
+  --cover-caption-1: '巻ノ壱';
+  --cover-caption-2: '巻ノ弐';
+  --cover-caption-3: '巻ノ参';
+  --cover-caption-4: '巻ノ肆';
+  --cover-caption-5: '巻ノ伍';
+  --cover-caption-6: '巻ノ陸';
+  --sidebar-landscape: var(--cover-art);
+  --snake-brush: KaiTi, STKaiti, 'Kaiti SC', 'Noto Serif CJK SC', serif;
+}
+
+.theme-sidebar::before {
+  opacity: 0.46;
+  mask-image: linear-gradient(transparent 8%, #000 78%);
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: max(116px, 33cqi);
+    --am-width: 100%;
+    --am-align: 0px;
+    --am-extension: linear-gradient(90deg, #100c1d, #2a1d3c);
+    display: grid;
+    align-content: center;
+    padding: max(35px, 7cqi) 56% max(20px, 5cqi) 6%;
+    font: bold var(--am-title-size, clamp(24px, 8cqi, 86px)) / 1.18 var(--snake-brush);
+    letter-spacing: 0.075em;
+    text-shadow: 0 2px 6px #090413, 0 0 22px #0c0517;
+    border-radius: 4px;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    inset: 0;
+    height: 100%;
+    background:
+      linear-gradient(90deg, #0b0716bd, #100b207a 33%, transparent 55%),
+      var(--am-picture, var(--cover-art)) 70% center / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #e7c6ff26;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: var(--am-caption, '巻ノ壱');
+    inset: clamp(10px, 3cqi, 38px) auto auto 6.3%;
+    width: 23%;
+    color: var(--am-color, #ebc997);
+    font: 600 clamp(10px, 1.55cqi, 17px) / 1.2 var(--snake-brush);
+    letter-spacing: 0.32em;
+    background: linear-gradient(90deg, currentColor, transparent) right center / max(0px, 100% - 4.8em) 1px no-repeat;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  :scope > h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {
+    padding-inline-start: 1.35em;
+    font-family: var(--snake-brush);
+  }
+
+  :scope > h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)::before {
+    content: '';
+    inset: 0.41em auto auto 0.04em;
+    width: 0.86em;
+    height: 0.62em;
+    border-radius: 90% 8%;
+    transform: rotate(16deg);
+    background: radial-gradient(ellipse 12% 64% at center, #170e22 58%, transparent 74%),
+      radial-gradient(circle, #fff2ac 12%, #de9b32 50%, #552369 56%, #a95eda 74%);
+    box-shadow: 0 0 0.52em #d999ff40;
+  }
+
+  :scope > h3:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {
+    border-inline-start: 3px double #ae85d7;
+    padding-inline-start: 0.6em;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    background: linear-gradient(100deg, #3c264d80, #261e3633);
+    --folio-print: #bd93e9;
+    --folio-soft: #e2d4ef;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    font-family: var(--snake-brush);
+    font-size: 1.12em;
+  }
+
+  :scope .mu-paragraph {
+    --strong-color: #f3d59a;
+  }
+
+  :scope.mu-container .mu-thematic-break:not(.mu-active)::before {
+    background: linear-gradient(90deg, transparent, #9c75c7 42%, #ffdc8b 50%, #9c75c7 58%, transparent) !important;
+  }
+
+  @container (width < 470px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 52%;
+      letter-spacing: 0.03em;
+    }
+
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background: linear-gradient(90deg, #120f21ed, #120f2182 43%, transparent 65%),
+        var(--am-picture, var(--cover-art)) 77% center / cover no-repeat;
+    }
+  }
+}

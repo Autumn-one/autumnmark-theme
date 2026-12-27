@@ -1,0 +1,47 @@
+{
+  "zh-CN": {
+    "experience": {
+      "orochimaruHint": "左键潜影蛇手，右键天之咒印。按住左键蓄力，松开伸出草薙剑。中键召出三重罗生门。不按键顺时针画圈发动八岐之术，逆时针画圈发动秽土转生。移入编辑区时蛇瞳睁开，移出时蛇蜕消散。打开封面菜单可回放术式。"
+    },
+    "covers": {
+      "orochimaru": {
+        "1": "月下白蛇",
+        "2": "草薙寒雨",
+        "3": "音隐密室",
+        "4": "秽土归来",
+        "5": "花间遗蜕",
+        "6": "蛇窟残照"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "orochimaruHint": "左鍵潛影蛇手，右鍵天之咒印。按住左鍵蓄力，鬆開伸出草薙劍。中鍵召出三重羅生門。順時針畫圈發動八岐之術，逆時針畫圈發動穢土轉生。移入編輯區時蛇瞳睜開，移出時蛇蛻消散。打開封面選單可重播術式。"
+    },
+    "covers": {
+      "orochimaru": {
+        "1": "月下白蛇",
+        "2": "草薙寒雨",
+        "3": "音隱密室",
+        "4": "穢土歸來",
+        "5": "花間遺蛻",
+        "6": "蛇窟殘照"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "orochimaruHint": "Click for Hidden Shadow Snake Hands, right-click for the Curse Mark, hold and release for Kusanagi, or middle-click for Triple Rashomon. Trace a clockwise circle for Eight Branches or a counterclockwise circle for Reanimation. Enter the page to open the serpent eye and leave to shed its skin. Replay the techniques in the cover menu."
+    },
+    "covers": {
+      "orochimaru": {
+        "1": "White Snake",
+        "2": "Rain on Kusanagi",
+        "3": "The Laboratory",
+        "4": "Reanimation",
+        "5": "The Slough",
+        "6": "Last Light"
+      }
+    }
+  }
+}

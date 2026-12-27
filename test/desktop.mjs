@@ -153,6 +153,10 @@ try{
       await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBe(0)
       await expect(wheel).toBeAttached({timeout:1500})
       if (name === 'sasuke') await checkSasuke(frame)
+      if (name === 'orochimaru') {
+        const { checkOrochimaru } = await import('./orochimaru.mjs')
+        await checkOrochimaru(page, frame, expect)
+      }
       await line.evaluate(el=>{
         const bounds = el.getBoundingClientRect()
         const point = {clientX:bounds.left+25,clientY:bounds.top+6,bubbles:true, pointerId:1, isPrimary:true, pointerType:'mouse'}
