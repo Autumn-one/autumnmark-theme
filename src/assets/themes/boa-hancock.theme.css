@@ -1,0 +1,171 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #170f19;
+  --editorColor: #eee0e3;
+  --sideBarBgColor: #201321;
+  --sideBarColor: #e9cdd4;
+  --themeColor: #ff7a9e;
+  --selectionColor: #be336c85;
+  --itemBgColor: #512036;
+  --folio-ink: #ffdfab;
+  --folio-soft: #d9b6bd;
+  --folio-rule: #583147;
+  --folio-print: #da4169;
+  --folio-second: #ffc083;
+  --folio-tint: #331a2b;
+  --folio-quote: #291725;
+  --folio-inline: #ffabbf;
+  --folio-literal: #ffc385;
+  --folio-mark: #782643;
+  --folio-mark-ink: #fff1cd;
+  --folio-code-radius: 6px;
+  --proseHeadingFont: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'Yu Mincho', SimSun, Georgia, serif;
+  --h1Color: #fff5d9;
+  --h2Color: #ffda9b;
+  --h3Color: #ff91a7;
+  --h4Color: #f8c3a7;
+  --h5Color: #efafc7;
+  --h6Color: #cfa3bd;
+  --cover-sky: #210e20;
+  --cover-veil: #20071bcc;
+  --cover-art: url('./boa-hancock/empress.webp?inline');
+  --kuja: url('./boa-hancock/kuja.svg?inline');
+  --cover-height: clamp(134px, 39cqi, 490px);
+  --cover-caption-1: 'AMAZON LILY';
+  --cover-caption-2: 'MERO MERO MELLOW';
+  --cover-caption-3: 'SLAVE ARROW';
+  --cover-caption-4: 'PERFUME FEMUR';
+  --cover-caption-5: 'MOONLIT PEONY';
+}
+.theme-sidebar::before {
+  background: var(--am-art-5) 69% center / cover no-repeat;
+  aspect-ratio: 4 / 5;
+  max-height: 45%;
+  mask-image: linear-gradient(transparent, #000 42%);
+  opacity: 0.63;
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope .mu-paragraph {
+    --strong-color: #ffbd92;
+    --em-color: #ff98b6;
+    line-height: max(var(--mu-line-height, 1.85), 1.85);
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-extension: linear-gradient(120deg, #250e21, #160d16);
+    --am-align: 0;
+    --am-width: 100%;
+    --am-feather: none;
+    isolation: isolate;
+    margin-block: 1.6rem 1.25rem;
+    text-align: center;
+    align-content: center;
+    padding: min(9cqi, 102px) 53% min(9cqi, 102px) 4%;
+    color: var(--h1Color);
+    font: 700 var(--am-title-size, clamp(20px, 6.75cqi, 86px)) / 1.24 'STKaiti', KaiTi, var(--proseHeadingFont);
+    letter-spacing: 0.045em;
+    border-radius: 5px;
+    text-shadow: 0 3px 10px #150313, 0 1px 1px #210519;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    --am-height: 100%;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    background:
+      linear-gradient(90deg, #1c071aca 0, #1b061695 36%, #1b061600 61%),
+      var(--am-picture, var(--cover-art)) 67% top / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #ffda9c63, inset 0 0 20px #1c071a55;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {
+    position: relative;
+    display: block;
+    width: 100%;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    content: '';
+    inset: auto 0 calc(100% + 1.5cqi);
+    height: clamp(18px, 5.8cqi, 65px);
+    background:
+      var(--kuja) center / contain no-repeat,
+      linear-gradient(90deg, transparent, #ffcb7f) left 20% center / 26% 1px no-repeat,
+      linear-gradient(90deg, #ffcb7f, transparent) right 20% center / 26% 1px no-repeat;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {
+    content: var(--am-caption, var(--cover-caption-1));
+    inset: calc(100% + 2.4cqi) 0 auto;
+    text-align: center;
+    font: 600 clamp(9px, 1.42cqi, 17px) / 1.28 Georgia, serif;
+    color: #ffdb9d;
+    letter-spacing: 0.29em;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: 0 0 0.3em 1.52em;
+    letter-spacing: 0.06em;
+    background: linear-gradient(90deg, #de9057, #a43757 26%, transparent 88%) left bottom / 100% 1px no-repeat;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.1em auto auto 0;
+    width: 1.18em;
+    height: 1.18em;
+    background: var(--kuja) center / contain no-repeat;
+  }
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-inline-start: 1.05em;
+  }
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.47em auto auto 0.06em;
+    width: 0.5em;
+    height: 0.5em;
+    border: 1px solid #ffd795;
+    background: linear-gradient(135deg, #ff9ca5, #9b0532);
+    transform: rotate(45deg);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+    background: linear-gradient(104deg, #3f1c30, #2b1629 70%, #241525);
+    padding: 1.1em 2em 1.1em 3.75em;
+    border-inline-start: 3px solid #ed557b;
+    border-radius: 1px 12px 1px 1px;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video))::before {
+    content: '“';
+    font: 4em / 1 Georgia, serif;
+    color: #eea077;
+    inset: 0.12em auto auto 0.17em;
+    background: none;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    font: 500 1.08em / 1.8 var(--proseHeadingFont);
+    color: #ffdad4;
+  }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 1.55em;
+    top: calc(50% - 0.775em);
+    background:
+      var(--kuja) center / contain no-repeat,
+      linear-gradient(90deg, transparent, #b26e56) left center / 44% 1px no-repeat,
+      linear-gradient(90deg, #b26e56, transparent) right center / 44% 1px no-repeat !important;
+  }
+  @container (width < 445px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {
+      display: none;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-block: 34px 19px;
+    }
+  }
+  @container (width < 300px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding: 55px 8% 12px;
+      align-content: end;
+      font-size: 19px;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background: linear-gradient(transparent 22%, #18091bdf 89%), var(--am-picture, var(--cover-art)) 65% top / cover;
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::before {
+      display: none;
+    }
+  }
+}
