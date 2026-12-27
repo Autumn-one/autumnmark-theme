@@ -55,6 +55,10 @@ async function checkTenCrowns(frame, motion, manifest) {
   assert.equal(manifest.options.cover.slots.length, 5)
   const images = Object.values(manifest.files).filter(file => /\/ten-crowns(?:-[2-5])?\.webp$/.test(file.path))
   assert.equal(new Set(images.map(file => file.sha256)).size, 5)
+  const [portrait, next] = await host.locator('.mu-container > h1').evaluateAll(headings =>
+    headings.map(heading => getComputedStyle(heading, '::before').backgroundImage.includes('data:image/webp')))
+  assert.equal(portrait, true, 'The first cover should show the original face')
+  assert.equal(next, false, 'The portrait must not carry over to the dragon cover')
   const response = kind => frame.locator('canvas[data-response="' + kind + '"]')
   await host.evaluate(el => {
     const r = el.getBoundingClientRect()

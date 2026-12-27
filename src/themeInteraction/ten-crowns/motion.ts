@@ -17,6 +17,7 @@ function cover(c: Brush, chapter: Chapter, time: number, full: boolean) {
     const p = (seed(i) + t * (0.08 + seed(i + 18) * 0.16)) % 1
     const sx = (0.41 + seed(i + 5) * 0.62 + Math.sin(t + i) * 0.045) * w
     const sy = slot === 3 ? h * p : h * (1 - p)
+    if (slot === 1 && sx > 0.58 * w && sx < 0.78 * w && sy < 0.62 * h) continue
     const size = (0.014 + seed(i + 27) * 0.028) * h * Math.sin(p * Math.PI)
     if (slot === 3 && i % 4 === 0) leaf(c, sx, sy, p * 4 + i, size * 0.86, i % 2 ? jade : gold)
     else if (i % 6 === 0) star(c, sx, sy, size, color)
@@ -45,7 +46,7 @@ function cover(c: Brush, chapter: Chapter, time: number, full: boolean) {
     star(c, w * 0.658, h * 0.296, h * 0.15 * intensity, gold)
     glow(c, w * 0.5, h * 0.82, h * 0.73, gold, 0.74 * intensity, h * 0.12)
   } else {
-    star(c, w * 0.909, h * 0.185, h * 0.065 * intensity, ice)
+    star(c, w * 0.928, h * 0.124, h * 0.065 * intensity, ice)
     const u = (t / 6) % 1
     glow(c, w * (0.05 + u * 0.9), h * 0.97, h * 0.55, gold, 0.8, 3)
   }

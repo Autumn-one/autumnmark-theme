@@ -1,0 +1,227 @@
+{
+  "id": "ten-crowns",
+  "api": 1,
+  "revision": 2,
+  "options": {
+    "gallery": "replay",
+    "sidebar": 78,
+    "illustratedSample": false,
+    "writing": true,
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:1;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-1,var(--cover-caption));\n    --am-picture:var(--am-art-1,var(--cover-art));\n    --am-panorama:var(--am-wide-1,none);\n    --am-light:var(--am-light-1,center);\n    --am-color:var(--am-color-1,transparent);\n    \n    --am-frame-name:--am-original;\n    --am-glow:none;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:2;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-2,var(--cover-caption));\n    --am-picture:var(--am-art-2,var(--cover-art));\n    --am-panorama:var(--am-wide-2,none);\n    --am-light:var(--am-light-2,center);\n    --am-color:var(--am-color-2,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:3;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-3,var(--cover-caption));\n    --am-picture:var(--am-art-3,var(--cover-art));\n    --am-panorama:var(--am-wide-3,none);\n    --am-light:var(--am-light-3,center);\n    --am-color:var(--am-color-3,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:4;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-4,var(--cover-caption));\n    --am-picture:var(--am-art-4,var(--cover-art));\n    --am-panorama:var(--am-wide-4,none);\n    --am-light:var(--am-light-4,center);\n    --am-color:var(--am-color-4,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:5;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-5,var(--cover-caption));\n    --am-picture:var(--am-art-5,var(--cover-art));\n    --am-panorama:var(--am-wide-5,none);\n    --am-light:var(--am-light-5,center);\n    --am-color:var(--am-color-5,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        }
+      ],
+      "all": false,
+      "fullWidth": true,
+      "matches": [],
+      "fit": true,
+      "long": "",
+      "vertical": "",
+      "wind": false,
+      "paper": ""
+    },
+    "labels": {
+      "zh-CN": {
+        "hint": "左击出龙拳，右击扫出世界树枝。按住左键聚起十枚冠印，松开破空。中键唤三道仙气。鼠标空划一圈，顺时针真龙盘天，逆时针世界树开界。",
+        "names": {
+          "1": "十世天子",
+          "2": "真龙出渊",
+          "3": "一叶一界",
+          "4": "三气化龙",
+          "5": "仙古擂台"
+        }
+      },
+      "zh-TW": {
+        "hint": "左鍵出龍拳，右鍵掃出世界樹枝。按住左鍵聚起十枚冠印，鬆開破空。中鍵喚三道仙氣。滑鼠空畫一圈，順時針真龍盤天，逆時針世界樹開界。",
+        "names": {
+          "1": "十世天子",
+          "2": "真龍出淵",
+          "3": "一葉一界",
+          "4": "三氣化龍",
+          "5": "仙古擂台"
+        }
+      },
+      "en": {
+        "hint": "Click for Dragon Fist or right-click to sweep the World Tree. Hold and release to break the sky. Middle-click for three streams of immortal qi. Circle without pressing a button, clockwise for the dragon or counterclockwise for the World Tree.",
+        "names": {
+          "1": "Ten Crowns",
+          "2": "Dragon Fist",
+          "3": "A World in a Leaf",
+          "4": "Three Dragons",
+          "5": "The Ancient Arena"
+        }
+      }
+    },
+    "samples": {
+      "en": "# Ten Crowns\n\n## Tianzi returns\n\nDust filled ten deep notches in the arena floor. When the gates opened and the keeper caught sight of that silver crown, he closed his register.\n\n> The challengers changed with every age. The champion gave the same name each time.\n\n# Dragon Fist\n\nA spark catches on his knuckles. A ridge of scales breaks the clouds.\n\n**Hold the left button** until the ten seals burn gold. Release to send the dragon across the sky.\n\n# World Tree\n\nThe sapling fits in one hand. An entire night sky rests on the tip of a leaf.\n\n- [x] Right-click to sweep the branches\n- [ ] Trace a counterclockwise circle without holding a button to grow the tree\n\n# Immortal Qi\n\n## The Sea of Death\n\nThe first current turns the waves to silver. The second lights the horizon. The third coils around his shoulder guard.\n\n**Middle-click** to call all three. Trace a clockwise circle to summon the dragon.\n\n# The Arena\n\n## One more age\n\nSunlight breaks through the wheel of stone. A second shadow falls across the arena. Tianzi puts away the sapling.\n\nAt last, someone worth fighting.\n",
+      "zh": "# 十冠王\n\n## 天子入场\n\n仙古擂台上，第十道刻痕已经落满了尘。山门又开时，守擂人远远望见那顶银冠，便把手里的名册合上了。\n\n> 十世过去，台上的人换了十回。他始终只报一个名字，天子。\n\n# 龙拳\n\n## 真龙出渊\n\n他并不急着出拳。先是指节透出一点金光，接着，云层里有一截龙脊翻了过来。\n\n**按住左键**，等十枚冠印次第亮起。松手时，看看拳锋穿过了几层云。\n\n# 世界树\n\n## 一叶一界\n\n树苗只有一尺高，叶尖上却压着整片星海。天子抬腕，万缕道则从枝头扫过，落在擂台的裂缝里。\n\n- [x] 右击，让枝叶拂过纸面\n- [ ] 松开鼠标按键，逆时针画一圈，看树苗展开枝冠\n\n# 三道仙气\n\n## 死亡之海\n\n海上没有风。第一道仙气出水，浪尖凝成银鳞。第二道映亮天边，第三道绕过他的肩甲。三声龙吟落下，海面才重新起伏。\n\n试试**中键**，再空手顺时针画一圈。\n\n# 十世称冠\n\n## 再登仙古\n\n日光穿过石轮，擂台上终于多了一道影子。天子望向来人，收起了那株小树。\n\n这一世，他想痛痛快快地打一场。\n"
+    },
+    "scene": {
+      "effect": "tenCrowns",
+      "music": "rift",
+      "ambient": "space",
+      "effects": "spark",
+      "primary": "#f2c47e",
+      "secondary": "#83e6cb"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeThumbnailZoom: 0.46;\n  --themeThumbnailTitlePadding: 30px;\n  --themeThumbnailTitleWrap: normal;\n  --proseAccent: var(--themeColor);\n  --codeBlockBgColor: var(--folio-quote);\n  --codeBlockColor: var(--editorColor);\n  --inputBgColor: var(--folio-tint);\n  --iconColor: var(--folio-soft);\n  --headingColor: var(--folio-ink);\n  --h1-color: var(--h1Color);\n  --h2-color: var(--h2Color);\n  --h3-color: var(--h3Color);\n  --h4-color: var(--h4Color);\n  --h5-color: var(--h5Color);\n  --h6-color: var(--h6Color);\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --highlightColor: var(--folio-mark);\n  --selectionColor: var(--themeColor20);\n  --sideBarBorderColor: var(--folio-rule);\n  --sideBarColor: var(--editorColor);\n  --sideBarTitleColor: var(--folio-ink);\n  --sideBarTextColor: var(--folio-soft);\n  --sideBarIconColor: var(--folio-soft);\n  --sideBarItemHoverBgColor: var(--themeColor10);\n  --itemBgColor: var(--themeColor10);\n  --buttonPrimaryBgColor: var(--themeColor);\n  --buttonPrimaryBgColorHover: color-mix(in srgb, var(--themeColor), var(--folio-ink) 22%);\n  --buttonPrimaryFontColor: var(--editorBgColor);\n  --buttonPrimaryFontColorHover: var(--editorBgColor);\n  --buttonPrimaryBgColorActive: var(--buttonPrimaryBgColorHover);\n  --buttonPrimaryFontColorActive: var(--editorBgColor);\n  --floatBgColor: var(--folio-quote);\n  --floatFontColor: var(--editorColor);\n  --floatHoverColor: var(--themeColor10);\n  --floatBorderColor: var(--folio-rule);\n  --strongColor: var(--folio-ink);\n  --linkColor: var(--themeColor);\n  --emColor: var(--folio-second);\n  --blockquoteTextColor: var(--folio-soft);\n  --blockquoteBorderColor: var(--folio-print);\n  --hrColor: var(--folio-rule);\n  --listMarkerColor: var(--themeColor);\n  --tableBorderColor: var(--folio-rule);\n  --theme-color: var(--themeColor);\n  --editor-bg-color: var(--editorBgColor);\n  --editor-color: var(--editorColor);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --selection-color: var(--selectionColor);\n  --list-marker-color: var(--listMarkerColor);\n  --blockquote-text-color: var(--blockquoteTextColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n  --hr-color: var(--hrColor);\n}\n.side-bar,\n.title-bar-editor-bg {\n  --editorColor: var(--sideBarColor);\n}\n.side-bar .side-bar-file.active,\n.side-bar\n  .side-bar-toc\n  .el-tree--highlight-current\n  .el-tree-node.is-current\n  > .el-tree-node__content {\n  background: var(--itemBgColor);\n  color: var(--themeColor);\n  box-shadow: none;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    margin-block: 0.5em 0.72em;\n    font-family: var(--proseFont, var(--mu-font-family));\n    font-size: 1em;\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    letter-spacing: var(--folio-prose-spacing);\n    --strong-color: var(--folio-ink);\n    --link-color: var(--themeColor);\n  }\n  :scope .mu-tight-list > li > .mu-paragraph {\n    margin: 0;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    width: auto;\n    max-width: 100%;\n    margin-block: 1.25em 0.42em;\n    padding: 0;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n    font-weight: 700;\n    line-height: 1.45;\n    letter-spacing: var(--folio-heading-spacing);\n    text-align: start;\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background: none;\n    overflow-wrap: anywhere;\n    --strong-color: currentColor;\n    --link-color: currentColor;\n  }\n  :scope\n    :is(h1, h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > span.mu-content {\n    white-space: normal;\n    text-wrap: balance;\n    overflow: visible;\n    text-overflow: clip;\n    overflow-wrap: anywhere;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::after,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::after {\n    box-sizing: border-box;\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h1Color);\n    font-size: clamp(1.8em, 7.25cqi, 2.65em);\n    margin-block: 0.6em 0.5em;\n    line-height: 1.34;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h2Color);\n    font-size: 1.62em;\n    margin-block: 1.12em 0.46em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h3Color);\n    font-size: 1.34em;\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h4Color);\n    font-size: 1.16em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h5Color);\n    font-size: 1.06em;\n    font-weight: 650;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h6Color);\n    font-size: 0.96em;\n    font-weight: 600;\n    letter-spacing: 0.09em;\n  }\n  :scope .mu-atx-heading:not(.mu-active) .mu-header-tight-space {\n    margin-left: -0.22em;\n    letter-spacing: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.12em 1.32em;\n    border: 0;\n    border-radius: 0;\n    background: var(--folio-quote);\n  }\n  :scope\n    .mu-block-quote:not(.mu-github-alert):not(\n      :has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)\n    ) {\n    padding: 0.9em 1.36em 0.9em 1.7em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    inset: 0 auto 0 0;\n    width: 3px;\n    background: var(--folio-print);\n    border-radius: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-soft);\n    margin-block: 0.45em;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:first-child {\n    margin-top: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:last-child {\n    margin-bottom: 0;\n  }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker {\n    color: var(--themeColor);\n  }\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-underline-offset: 0.24em;\n    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);\n  }\n  :scope mark {\n    background: var(--folio-mark);\n    color: var(--folio-mark-ink);\n    border-radius: 0.15em;\n    padding: 0.02em 0.16em;\n    box-decoration-break: clone;\n  }\n  :scope code.mu-inline-rule {\n    background: var(--codeBgColor);\n    color: var(--folio-inline);\n    padding: 0.1em 0.32em;\n    font-size: 0.92em;\n    border-radius: 0.26em;\n    box-decoration-break: clone;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) code.mu-inline-rule {\n    padding: 0;\n    color: inherit;\n    background: transparent;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1px;\n    border: none !important;\n    background: var(--folio-rule) !important;\n  }\n  :scope .mu-content:not(.mu-hide)::selection,\n  :scope .mu-content :not(.mu-hide)::selection {\n    background: var(--themeColor30);\n    color: inherit;\n  }\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox::before {\n  border: 1px solid var(--themeColor);\n  background: var(--folio-tint);\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n  background: var(--themeColor);\n}\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: var(--folio-soft);\n}\n.mu-container .mu-table-inner {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n  font-variant-numeric: tabular-nums;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--folio-tint);\n  color: var(--folio-ink);\n}\n.mu-container .mu-code-block {\n  border: 1px solid var(--folio-rule);\n  border-radius: var(--folio-code-radius);\n}\n.mu-container .mu-code-panel {\n  --editor-color: var(--codeBlockColor);\n  --editor-color-50: var(--folio-soft);\n  --mu-code-line-highlight: var(--themeColor10);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n}\n.mu-container pre.mu-code-panel > code.mu-code {\n  color: var(--codeBlockColor);\n  text-shadow: none;\n}\n.mu-container pre.mu-code-panel .token {\n  text-shadow: none;\n}\n.mu-container\n  pre.mu-code-panel\n  .token:is(.keyword, .atrule, .tag, .function, .class-name, .selector) {\n  color: var(--themeColor);\n}\n.mu-container pre.mu-code-panel .token:is(.operator, .boolean, .number, .property, .variable) {\n  color: var(--folio-second);\n  background: transparent;\n}\n.mu-container pre.mu-code-panel .token:is(.comment, .prolog, .punctuation) {\n  color: var(--folio-soft);\n}\n.mu-container pre.mu-code-panel .token:is(.string, .char, .attr-value, .builtin) {\n  color: var(--folio-literal);\n}\n.source-code .CodeMirror[class] {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n}\n.source-code .CodeMirror[class] :is(.cm-header, .cm-link, .cm-url, .cm-keyword) {\n  color: var(--themeColor);\n}\n.source-code .CodeMirror[class] :is(.cm-comment, .cm-quote, .CodeMirror-linenumber) {\n  color: var(--folio-soft);\n}\n.source-code .CodeMirror[class] :is(.cm-string, .cm-string-2, .cm-variable-2) {\n  color: var(--folio-literal);\n}\n",
+    ":root {\n  --folio-prose-spacing: 0.026em;\n  --folio-heading-spacing: 0.045em;\n  --folio-code-radius: 7px;\n  --codeBgColor: var(--folio-tint);\n  --themeThumbnailTitlePadding: 0.14em;\n  --h2Color: var(--folio-ink);\n  --h3Color: var(--themeColor);\n  --h4Color: var(--folio-second);\n  --h5Color: var(--folio-inline);\n  --h6Color: var(--folio-soft);\n  --story-font: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;\n  --cover-font: var(--story-font);\n  --strongColor: var(--themeColor);\n}\n.use-theme-font .mu-container {\n  --proseFont: var(--story-font);\n  --proseHeadingFont: var(--story-font);\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-align: calc(100% - var(--am-width));\n    --am-feather: linear-gradient(90deg, transparent, black 22%);\n    padding: 0.24em calc(var(--am-width) * 0.57) 0.24em min(5%, 54px);\n    align-content: center;\n    border-radius: 8px;\n    box-shadow: 0 4px 18px #1b252c0d;\n    font: 900 clamp(1.5em, min(var(--cover-size), 4cqi + 4px), 2.55em) / 1.18 var(--cover-font);\n    letter-spacing: 0.04em;\n    text-wrap: balance;\n    overflow-wrap: anywhere;\n    text-shadow: var(--cover-shadow);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    content: var(--cover-caption);\n    position: static;\n    display: block;\n    width: fit-content;\n    margin-top: 1.6cqi;\n    color: var(--caption-color, currentColor);\n    font: 750 clamp(10px, 1.75cqi, 18px) / 1.35 var(--caption-font, var(--story-font));\n    letter-spacing: 0.18em;\n    text-shadow: none;\n    white-space: nowrap;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: 0.14em 2.9em 0.14em 2.08em;\n    font-family: var(--story-font);\n    font-weight: 800;\n    background: var(--chapter-rule) center right 2.8em / calc(100% - 5.2em) 2px no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    background-color: var(--editorBgColor);\n    padding-right: 0.56em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    width: fit-content;\n    max-width: 100%;\n  }\n  :scope .mu-paragraph {\n    --strong-color: var(--themeColor);\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: '';\n    top: 50%;\n    translate: 0 -50%;\n    width: 1.72em;\n    height: 1.72em;\n    left: 0;\n    background: var(--chapter-icon) center / contain no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    left: auto;\n    right: 0.1em;\n    width: 2.22em;\n    background-image: var(--chapter-end);\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-left: 1.34em;\n    font-size: 1.22em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    top: 50%;\n    left: 0.12em;\n    translate: 0 -50%;\n    width: 0.85em;\n    height: 0.85em;\n    background: var(--subheading-mark);\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 0.82em;\n    background: linear-gradient(var(--folio-print), var(--folio-print)) left center / 0.22em 80% no-repeat;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    width: fit-content;\n    background: linear-gradient(transparent 68%, var(--folio-mark) 68%);\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 1.9em;\n    background: linear-gradient(var(--folio-soft), var(--folio-soft)) left center / 1.24em 1px no-repeat;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    border-radius: 4px;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-ink);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {\n    padding: 1em 16% 1em 3em;\n    background: var(--quote-symbol) left 1em center / 1.25em auto no-repeat,\n      var(--quote-icon) right 2.4% center / 11% auto no-repeat var(--folio-quote);\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    background: linear-gradient(to right, var(--folio-rule) calc(50% - 1.7em), transparent 0 calc(50% + 1.7em), var(--folio-rule) 0) !important;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::after {\n    content: '';\n    position: absolute;\n    pointer-events: none;\n    top: calc(50% - 0.75em);\n    left: calc(50% - 0.75em);\n    width: 1.5em;\n    height: 1.5em;\n    background: var(--divider-icon) center / contain no-repeat;\n  }\n  @container (width < 500px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: clamp(1.35em, 5cqi, 1.6em);\n    }\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: 1.34em;\n      padding-right: 0;\n      background: none;\n    }\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n      display: none;\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 6%;\n    }\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n      display: none;\n    }\n  }\n}\n",
+    "@font-face {\n  font-family: 'Autumn Brush';\n  src: am-file(assets/themes/anime/brush.woff2) format('woff2');\n  font-display: swap;\n}\n@font-face {\n  font-family: 'Autumn Serif';\n  src: am-file(assets/themes/anime/serif.woff2) format('woff2');\n  font-weight: 200 900;\n  font-display: swap;\n}\n:root {\n  --story-font: 'Autumn Serif', 'Noto Serif SC', 'Songti SC', SimSun, serif;\n  --cover-font: 'Autumn Brush', KaiTi, 'Kaiti SC', var(--story-font);\n  --chapter-rule: linear-gradient(90deg, var(--folio-print), var(--folio-rule) 56%);\n  --subheading-mark: var(--quote-symbol) center / contain no-repeat;\n  --divider-icon: var(--chapter-icon);\n  --scene-side: none;\n}\n.theme-sidebar::before {\n  background: var(--scene-side) center bottom / cover;\n  mask-image: linear-gradient(transparent, #000 54%);\n  opacity: 0.7;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-feather: linear-gradient(90deg, transparent, black 15%);\n    padding: 0.24em calc(var(--am-width) * 0.46) 0.24em min(5%, 54px);\n    border-radius: var(--cover-radius, 10px);\n    font: var(--cover-weight, 400) var(--am-title-size, clamp(18px, var(--cover-size), 52px)) / 1.1 var(--cover-font);\n    letter-spacing: 0.015em;\n    box-shadow: 0 4px 14px #0001;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    outline: var(--frame-line, 0) solid #f8dd9990;\n    outline-offset: calc(-1 * var(--cover-inset, 0px));\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    justify-items: start;\n    padding-top: clamp(21px, 4cqi, 34px);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    position: relative;\n    width: fit-content;\n    max-width: 100%;\n    box-sizing: border-box;\n    padding-right: var(--seal-room, 0.65em);\n    transform: rotate(var(--cover-tilt, 0deg));\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {\n    content: var(--cover-series);\n    bottom: calc(100% + min(1cqi, 10px));\n    left: 0;\n    padding-left: 4.8cqi;\n    background: linear-gradient(var(--folio-print), var(--folio-print)) left center / 3.6cqi 2px no-repeat;\n    font: 700 clamp(9px, 1.38cqi, 15px) / 1.2 Georgia, serif;\n    letter-spacing: 0.3em;\n    white-space: nowrap;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {\n    content: var(--cover-seal);\n    right: 0.05em;\n    top: 50%;\n    translate: 0 -50%;\n    rotate: 5deg;\n    writing-mode: vertical-rl;\n    white-space: nowrap;\n    font: 400 clamp(9px, 1.75cqi, 18px) / 1.2 var(--cover-font);\n    padding: 0.28em 0.13em;\n    color: #ffecd2;\n    background: #b52a20;\n    border: 1px solid #f5ae8a;\n    box-shadow: 0 0 0 1px #ab2f1e;\n    border-radius: 3px;\n    text-shadow: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    content: var(--am-caption, var(--cover-caption));\n    margin-top: min(1.5cqi, 12px);\n    font: 600 clamp(9px, 1.55cqi, 16px) / 1.4 var(--story-font);\n    letter-spacing: 0.2em;\n    text-shadow: var(--cover-shadow);\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline: 1.88em 17%;\n    background-size: calc(100% - 17% - 2em) 1px;\n    background-position: center right 16%;\n    font-size: 1.5em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {\n    width: 1.34em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    width: 16%;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {\n    border-left: 3px solid var(--folio-print);\n    padding: 0.9em 10% 0.9em 3.65em;\n    background:\n      var(--quote-symbol) left 1em center / 1.55em auto no-repeat,\n      linear-gradient(90deg, var(--folio-quote) 66%, color-mix(in srgb, var(--folio-quote) 63%, transparent)),\n      var(--scene-side) right 70% / 35% auto no-repeat;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child {\n    font: 500 1.15em / 1.7 KaiTi, 'Kaiti SC', var(--story-font);\n    color: var(--quote-ink);\n    margin: 0;\n  }\n  @container (width < 500px) {\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-right: 0;\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 6%;\n    }\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::before {\n      display: none;\n    }\n  }\n}\n",
+    ":root {\n  color-scheme: dark;\n  --editorBgColor: #08121f;\n  --editorColor: #d7e1ed;\n  --sideBarBgColor: #080f1c;\n  --themeColor: #f2c47e;\n  --folio-ink: #ffdfa8;\n  --folio-soft: #9bb1c9;\n  --folio-rule: #364659;\n  --folio-print: #ce974d;\n  --folio-second: #83e6cb;\n  --folio-tint: #12243a;\n  --folio-quote: #132536;\n  --folio-inline: #9fe8dc;\n  --folio-literal: #a3ebda;\n  --folio-mark: #ffe2a9;\n  --folio-mark-ink: #452812;\n  --quote-ink: #e7d5af;\n  --h1Color: #fff1cc;\n  --cover-sky: #07101c;\n  --cover-veil: #060f1c8c;\n  --cover-shadow: 0 2px 5px #020916, 0 0 16px #071020cc;\n  --cover-art: am-file(assets/themes/anime/ten-crowns.webp);\n  --am-wide-1: am-file(assets/themes/anime/ten-crowns-face.webp);\n  --cover-height: calc(100cqi / 3);\n  --cover-series: '完美世界';\n  --cover-seal: '天子';\n  --cover-caption: '壹　十世称冠';\n  --cover-caption-2: '贰　真龙出渊';\n  --cover-caption-3: '叁　一叶一界';\n  --cover-caption-4: '肆　三气化龙';\n  --cover-caption-5: '伍　仙古擂台';\n  --am-color-1: #b7dcff;\n  --cover-size: 8.2cqi;\n  --cover-tilt: -3deg;\n  --cover-radius: 6px;\n  --seal-room: 0.59em;\n  --chapter-icon: am-file(assets/themes/anime/ten-crowns-seal.svg);\n  --chapter-end: am-file(assets/themes/anime/ten-crowns-branch.svg);\n  --quote-symbol: var(--chapter-icon);\n  --scene-side: var(--am-art-3);\n  --selectionColor: #96e5da42;\n  --chapter-rule: linear-gradient(90deg, #bd9053, #bd905350 84%, transparent);\n}\n.theme-sidebar {\n  --ink: var(--sideBarColor);\n  --paper: var(--sideBarBgColor);\n  --accent: var(--themeColor);\n  --line: var(--folio-rule);\n  --secondary: var(--sideBarTextColor);\n  --wash: var(--sideBarItemHoverBgColor);\n  --gold: var(--folio-ink);\n}\n.theme-sidebar::before {\n  aspect-ratio: 1 / 1.6;\n  background-position: 79% bottom;\n  opacity: 0.47;\n}\n@media screen {\n  .editor-wrapper, #preview-tab {\n    background:\n      radial-gradient(ellipse at 94% 20%, #2d586726, transparent 51%),\n      radial-gradient(ellipse at 6% 90%, #223e652e, transparent 46%),\n      var(--editorBgColor);\n  }\n}\n.covers-list [data-cover=\"1\"] .thumbnail {\n  container-type: inline-size;\n  position: relative;\n}\n.covers-list [data-cover=\"1\"] .thumbnail::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  --am-panorama: var(--am-wide-1);\n}\n.covers-list [data-cover=\"1\"] .thumbnail::before,\n.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(:has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video))::before {\n  /* On the 2400 × 800 plate, 24 pixels make one cqi. Only the edges around the face should blend. */\n  background: var(--am-panorama, var(--am-wide-1)) right calc(4cqi / 24) top calc(14cqi / 24) / auto 100% no-repeat;\n  mask-image:\n    radial-gradient(ellipse 8.7% 36% at 67.7% 36%, black 65%, transparent 87%),\n    linear-gradient(90deg, transparent 60.5%, black 62.3%),\n    linear-gradient(transparent 12%, black 21% 56%, transparent 62%);\n  mask-composite: intersect;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-align: 0;\n    --am-width: 100%;\n    --am-extension:\n      linear-gradient(90deg, #050d19b3, #050d194f 34%, transparent 56%),\n      var(--am-picture, var(--cover-art)) center / 100% auto no-repeat;\n    --am-glow: none;\n    padding-inline: 6% 54%;\n    box-shadow: 0 8px 22px #0004, inset 0 0 0 1px #ecc88552;\n    outline: 1px solid #ffdfac31;\n    outline-offset: -0.95cqi;\n    background: var(--am-extension) var(--cover-sky);\n    line-height: 1.18;\n    letter-spacing: 0.025em;\n    text-shadow: var(--cover-shadow);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {\n    color: #f6d59b;\n    font: 600 clamp(9px, 1.42cqi, 18px) / 1.25 var(--story-font);\n    letter-spacing: 0.36em;\n    padding-left: 5.5cqi;\n    background: linear-gradient(90deg, var(--am-color, #f6d59b), #f8c468) left center / 4cqi 1px no-repeat;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {\n    color: #ffe6b0;\n    background: #902d20;\n    border-color: #f5c487;\n    border-radius: 2px;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    color: var(--am-color, #cde4ff);\n    font: 600 clamp(9px, 1.5cqi, 17px) / 1.35 var(--story-font);\n    letter-spacing: 0.27em;\n    margin-top: 1.7cqi;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    width: 4em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--folio-second);\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    background: linear-gradient(transparent 78%, #ffc56038 78%);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {\n    background:\n      var(--chapter-icon) left 1em center / 1.6em auto no-repeat,\n      linear-gradient(98deg, #213142, #12283bea 65%, #08121fb0),\n      var(--scene-side) right center / 42% auto no-repeat;\n    padding: 0.82em 1em 0.82em 3.6em;\n    border-left: 2px solid var(--themeColor);\n    border-radius: 0 5px 5px 0;\n  }\n  @container (width < 480px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 5% 51%;\n    }\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n      letter-spacing: 0.09em;\n    }\n  }\n  @container (width < 340px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {\n      padding-top: 0.24em;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n      padding-right: 0;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {\n      display: none;\n    }\n  }\n}\n",
+    ":root {\n  --am-scene-anchor: --am-original;\n}\n@property --am-glint {\n  syntax: '<color>';\n  inherits: false;\n  initial-value: transparent;\n}\n@keyframes am-cover-glow {\n  0%, 100% { --am-glint: transparent; }\n  50% { --am-glint: color-mix(in srgb, var(--am-color) 45%, transparent); }\n}\n@media screen {\n  [data-motion-theme] .mu-container > h1:is(:first-of-type, :hover, .mu-active)::before {\n    animation: var(--am-glow, none) 4s ease-in-out infinite;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    /* Beyond the 10:1 panorama, grow the whole scene at its native aspect ratio. */\n    --am-height: var(--cover-height, max(10cqi, min(100cqi / 3, 15.4cqi + 73px, 210px)));\n    --am-width: calc(3 * var(--am-height));\n    --am-wash: transparent;\n    --am-tint: color-mix(in srgb, var(--cover-sky) 60%, transparent);\n    --am-landscape:\n      linear-gradient(var(--am-tint), var(--am-tint)),\n      var(--am-panorama, none) right center / auto var(--am-height) no-repeat;\n    min-height: var(--am-height);\n    margin-block: 22px 18px;\n    background: var(--am-extension, var(--am-landscape)) var(--cover-sky);\n    overflow-wrap: anywhere;\n  }\n\n  /* The 3:1 frame is also the anchor for effects when the title needs extra lines. */\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: calc(50% - var(--am-height) / 2) auto auto var(--am-align);\n    width: var(--am-width);\n    height: var(--am-height);\n    border-radius: inherit;\n    mask-image: var(--am-feather);\n    background:\n      radial-gradient(circle at var(--am-light, center), var(--am-glint, transparent), transparent 11%),\n      linear-gradient(var(--am-wash), var(--am-wash)), var(--am-picture, var(--cover-art)) center / contain no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type::before {\n    anchor-name: var(--am-gallery-anchor, var(--am-frame-name, --am-original));\n  }\n  @container (width < 440px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-feather: none;\n      --am-wash: color-mix(in srgb, var(--cover-veil) 52%, transparent);\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-wash: var(--cover-veil);\n      background: var(--cover-sky);\n    }\n  }\n}\n",
+    ":root{--am-art-1:var(--cover-art);--am-art-2:am-file(themeCovers/art/ten-crowns-2.webp);--am-light-2:71% 50%;--am-color-2:#ffab48;--am-art-3:am-file(themeCovers/art/ten-crowns-3.webp);--am-light-3:72% 52%;--am-color-3:#86ffcd;--am-art-4:am-file(themeCovers/art/ten-crowns-4.webp);--am-light-4:71% 38%;--am-color-4:#ccaaff;--am-art-5:am-file(themeCovers/art/ten-crowns-5.webp);--am-light-5:72% 45%;--am-color-5:#ffce83}"
+  ],
+  "files": {
+    "assets/themes/anime/brush.woff2": {
+      "path": "src/assets/themes/anime/brush.woff2",
+      "bytes": 251420,
+      "sha256": "4e2d41836110edca85429f67e59bca326256db4d0ed1d8b4a7ccecf1e20eb968"
+    },
+    "assets/themes/anime/serif.woff2": {
+      "path": "src/assets/themes/anime/serif.woff2",
+      "bytes": 267284,
+      "sha256": "5954788dc0479c1696df5e22633069015910a069251e5675d0cdd96e34186d3e"
+    },
+    "assets/themes/anime/ten-crowns-branch.svg": {
+      "path": "src/assets/themes/anime/ten-crowns-branch.svg",
+      "bytes": 537,
+      "sha256": "c4cc43ad818d05f353c23cbb30bf38ecc630539b8108cb2af3750b7e8821195f"
+    },
+    "assets/themes/anime/ten-crowns-face.webp": {
+      "path": "collection/ten-crowns/2/ten-crowns-face.webp",
+      "bytes": 605658,
+      "sha256": "d1cf130da8c765a51fb253501ee3472c72bedb16e2fc4f154c22004fc470f41d"
+    },
+    "assets/themes/anime/ten-crowns-seal.svg": {
+      "path": "src/assets/themes/anime/ten-crowns-seal.svg",
+      "bytes": 782,
+      "sha256": "ab97b8b19c729cfd6d4c8abe3160a50620f3ff0cb8c8169f0b6619a84a4e062b"
+    },
+    "assets/themes/anime/ten-crowns.webp": {
+      "path": "collection/ten-crowns/2/ten-crowns.webp",
+      "bytes": 223466,
+      "sha256": "14593ca2cf19dda4af3ddf72271476f24e1b3d453567d2e75b118e8d9160e075"
+    },
+    "main.js": {
+      "path": "plugins/ten-crowns/2/main.js",
+      "bytes": 32807,
+      "sha256": "02fbc070c91c6557dd73f07758b98c1c3a89a1c226082783d2a60c05088bfd36"
+    },
+    "preview.png": {
+      "path": "collection/ten-crowns/2/preview.png",
+      "bytes": 315862,
+      "sha256": "15a0d01525c54d7dada3883bb302f5b0b1b248cb6977972ed8a44a9004ae3d29"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/space.ogg": {
+      "path": "src/themeAudio/sounds/space.ogg",
+      "bytes": 55741,
+      "sha256": "f6a291a57fb3b9774c98a74835d49581b34ee28d5960aa84ae359501a928cd73"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeCovers/art/ten-crowns-2.webp": {
+      "path": "src/themeCovers/art/ten-crowns-2.webp",
+      "bytes": 307290,
+      "sha256": "4450a62d016d4b8fd0eb8acd3feaab34bc5055b8ccd48984b26e5959b50f9e46"
+    },
+    "themeCovers/art/ten-crowns-3.webp": {
+      "path": "src/themeCovers/art/ten-crowns-3.webp",
+      "bytes": 199916,
+      "sha256": "b672b4a8945270ef4948700d29d0fba69aad3db852584d7738e9f1cb81889daa"
+    },
+    "themeCovers/art/ten-crowns-4.webp": {
+      "path": "collection/ten-crowns/2/ten-crowns-4.webp",
+      "bytes": 278632,
+      "sha256": "91eac85c9bf4c7207e2059d4eac5eeed4927ec2cb91536cf515039cc39f7d5c5"
+    },
+    "themeCovers/art/ten-crowns-5.webp": {
+      "path": "src/themeCovers/art/ten-crowns-5.webp",
+      "bytes": 269620,
+      "sha256": "5e64793c551c9c5280be852dc128276d772ff0c6ee3bb58468455a96a00d68c5"
+    },
+    "themeInteraction/ten-crowns/dragon.webp": {
+      "path": "src/themeInteraction/ten-crowns/dragon.webp",
+      "bytes": 173272,
+      "sha256": "e8228f8ddfd5b9f1c6476b4eaa493aaf13f4cb1aa67b7e26c97170ab77931701"
+    }
+  }
+}

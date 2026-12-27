@@ -2,7 +2,7 @@
 
 ## Tianzi returns
 
-Dust filled ten deep notches in the arena floor. When the gates opened and the keeper saw a pair of gilded horns on the horizon, he closed his register.
+Dust filled ten deep notches in the arena floor. When the gates opened and the keeper caught sight of that silver crown, he closed his register.
 
 > The challengers changed with every age. The champion gave the same name each time.
 

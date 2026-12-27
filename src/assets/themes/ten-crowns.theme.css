@@ -21,6 +21,7 @@
   --cover-veil: #060f1c8c;
   --cover-shadow: 0 2px 5px #020916, 0 0 16px #071020cc;
   --cover-art: url('./anime/ten-crowns.webp?inline');
+  --am-wide-1: url('./anime/ten-crowns-face.webp?inline');
   --cover-height: calc(100cqi / 3);
   --cover-series: '完美世界';
   --cover-seal: '天子';
@@ -63,28 +64,42 @@
       var(--editorBgColor);
   }
 }
+.covers-list [data-cover="1"] .thumbnail {
+  container-type: inline-size;
+  position: relative;
+}
+.covers-list [data-cover="1"] .thumbnail::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  --am-panorama: var(--am-wide-1);
+}
+.covers-list [data-cover="1"] .thumbnail::before,
+.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(:has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video))::before {
+  /* On the 2400 × 800 plate, 24 pixels make one cqi. Only the edges around the face should blend. */
+  background: var(--am-panorama, var(--am-wide-1)) right calc(4cqi / 24) top calc(14cqi / 24) / auto 100% no-repeat;
+  mask-image:
+    radial-gradient(ellipse 8.7% 36% at 67.7% 36%, black 65%, transparent 87%),
+    linear-gradient(90deg, transparent 60.5%, black 62.3%),
+    linear-gradient(transparent 12%, black 21% 56%, transparent 62%);
+  mask-composite: intersect;
+}
 @scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
   :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
     --am-align: 0;
     --am-width: 100%;
-    --am-extension: none;
-    --am-feather: none;
+    --am-extension:
+      linear-gradient(90deg, #050d19b3, #050d194f 34%, transparent 56%),
+      var(--am-picture, var(--cover-art)) center / 100% auto no-repeat;
     --am-glow: none;
     padding-inline: 6% 54%;
-    box-shadow: 0 8px 22px #0004, inset 0 0 0 1px #d5b27b45;
+    box-shadow: 0 8px 22px #0004, inset 0 0 0 1px #ecc88552;
+    outline: 1px solid #ffdfac31;
+    outline-offset: -0.95cqi;
+    background: var(--am-extension) var(--cover-sky);
     line-height: 1.18;
     letter-spacing: 0.025em;
     text-shadow: var(--cover-shadow);
-  }
-  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
-    inset: 0;
-    height: 100%;
-    background:
-      linear-gradient(90deg, #050d19b3, #050d194f 34%, transparent 56%),
-      var(--am-picture, var(--cover-art)) 67% center / cover no-repeat;
-    box-shadow: inset 0 0 0 1px #ecc88552;
-    outline: 1px solid #ffdfac31;
-    outline-offset: -0.95cqi;
   }
   :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
     color: #f6d59b;
