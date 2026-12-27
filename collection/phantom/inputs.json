@@ -1,0 +1,19 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/anime.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/phantom.theme.css",
+  "src/themeCovers/effectGallery.vue",
+  "src/themeInteraction/arcs/ink.ts",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/phantom/ambient.ts",
+  "src/themeInteraction/phantom/circles.ts",
+  "src/themeInteraction/phantom/gallery.ts",
+  "src/themeInteraction/phantom/interaction.ts",
+  "src/themeInteraction/phantom/plugin.ts",
+  "src/themeInteraction/phantom/stage.ts",
+  "src/themeInteraction/phantom/symbols.ts",
+  "src/themeInteraction/phantom/weapons.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

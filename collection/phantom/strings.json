@@ -1,0 +1,88 @@
+{
+  "zh": {
+    "experience": {
+      "phantomHint": "顺时针画圈唤出灵魂无限，逆时针引落雷姆雷斯的紫电。左键掷出火焰弹，右键碎镜，中键展开六角鳞盾。按住左键约半秒开始蓄力，松开发射幻影加农炮。点击五张封面的右半边可重现各章场景。",
+      "phantomEffects": {
+        "circle": "顺时针 · 灵魂无限",
+        "reverseCircle": "逆时针 · 雷姆雷斯",
+        "click": "左键 · 锁链火焰弹",
+        "context": "右键 · 幻影之镜",
+        "middle": "中键 · 六角鳞盾",
+        "release": "松开 · 幻影加农炮",
+        "arrival": "进入 · 骑士登场",
+        "departure": "离开 · 解咒之钥",
+        "double": "双击 · 僵尸刺青",
+        "combo": "连击 · 多重召唤",
+        "flick": "甩动 · 鳞片齐射",
+        "wheel": "滚轮 · 战争棋盘",
+        "dwell": "悬停 · 罗兰的玫瑰",
+        "save": "保存 · 永恒之锁",
+        "reward": "完成 · 翡翠刻印",
+        "type": "落笔 · 蝶羽",
+        "charge": "蓄力 · 红光汇聚",
+        "hover": "移动 · 红蝶追迹",
+        "stroke": "拖动 · 火焰弹锁链",
+        "selection": "选区 · 金线蝶印"
+      },
+      "playAll": "全部播放",
+      "stop": "停止播放"
+    },
+    "covers": {
+      "phantom": {
+        "1": "月下棋局",
+        "2": "幻影之镜",
+        "3": "锁链火焰弹",
+        "4": "双守护者",
+        "5": "最后的玫瑰"
+      },
+      "gallery": "特效画廊",
+      "replay": "播放或暂停"
+    },
+    "dialog": {
+      "close": "关闭"
+    }
+  },
+  "en": {
+    "experience": {
+      "phantomHint": "Circle clockwise for Soul Infinity or counterclockwise for the lightning of Lemures. Click for Allumage, right-click for Phantom Glass and middle-click for a scale shield. Hold still for half a second, then release to fire Phantom Cannon. Click the right half of each cover to play its scene.",
+      "phantomEffects": {
+        "circle": "Clockwise · Soul Infinity",
+        "reverseCircle": "Counterclockwise · Lemures",
+        "click": "Click · Allumage",
+        "context": "Right · Phantom Glass",
+        "middle": "Middle · Scale shield",
+        "release": "Release · Phantom Cannon",
+        "arrival": "Enter · First Knight",
+        "departure": "Leave · Holy key",
+        "double": "Double · Zombie Tattoo",
+        "combo": "Combo · Summoning",
+        "flick": "Flick · Scale volley",
+        "wheel": "Wheel · War Games",
+        "dwell": "Rest · Roland’s rose",
+        "save": "Save · Eternal lock",
+        "reward": "Task · Jade seal",
+        "type": "Type · Wingbeat",
+        "charge": "Hold · Crimson light",
+        "hover": "Move · Soul trail",
+        "stroke": "Drag · Chain",
+        "selection": "Select · Gold thread"
+      },
+      "playAll": "Play all",
+      "stop": "Stop playback"
+    },
+    "covers": {
+      "phantom": {
+        "1": "Moonlit gambit",
+        "2": "Phantom Glass",
+        "3": "Allumage",
+        "4": "Twin Guardians",
+        "5": "The last rose"
+      },
+      "gallery": "Effect gallery",
+      "replay": "Play or pause"
+    },
+    "dialog": {
+      "close": "Close"
+    }
+  }
+}

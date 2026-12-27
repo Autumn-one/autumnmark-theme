@@ -1,0 +1,154 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #100f20;
+  --editorColor: #e9e5f4;
+  --sideBarBgColor: #141329;
+  --themeColor: #ff86a6;
+  --folio-ink: #ffe3bf;
+  --folio-soft: #b8b6d3;
+  --folio-rule: #46405e;
+  --folio-print: #ff86a6;
+  --folio-second: #a89ee6;
+  --folio-tint: #25203e;
+  --folio-quote: #211b35;
+  --folio-inline: #d2c2ff;
+  --folio-literal: #ff93b4;
+  --folio-mark: #783053;
+  --folio-mark-ink: #ffefcf;
+  --quote-ink: #f4def1;
+  --selectionColor: #61436e;
+  --h1Color: #fff3db;
+  --h2Color: #ffddb1;
+  --h3Color: #c6b9ff;
+  --strongColor: #ff93b4;
+  --cover-art: url('./anime/phantom.webp?inline');
+  --chapter-icon: url('./anime/phantom-knight.svg?inline');
+  --chapter-end: url('./anime/phantom-soul.svg?inline');
+  --quote-symbol: url('./anime/phantom-lock.svg?inline');
+  --divider-icon: var(--chapter-end);
+  --cover-sky: #100f25;
+  --cover-veil: #100922a6;
+  --cover-shadow: 0 2px 2px #160e23, 0 0 0.26em #070314;
+  --cover-series: 'MÄR  /  PHANTOM';
+  --am-color-1: #ff9eb8;
+  --cover-caption-1: 'I   ·   SOUL INFINITY';
+  --cover-caption-2: 'II   ·   PHANTOM GLASS';
+  --cover-caption-3: 'III   ·   ALLUMAGE';
+  --cover-caption-4: 'IV   ·   GUARDIANS';
+  --cover-caption-5: 'V   ·   LAST ROSE';
+  --cover-caption: var(--cover-caption-1);
+  --cover-height: max(10cqi, min(100cqi / 3, 360px));
+  --cover-size: 7.3cqi;
+  --cover-font: var(--story-font);
+  --cover-weight: 850;
+  --cover-radius: 5px;
+  --seal-room: 0;
+  --chapter-rule: linear-gradient(90deg, #ac7997, #ffcd9666 65%, #ff476e55);
+}
+body.picker-preview {
+  --cover-height: max(10cqi, min(100cqi / 3, 220px));
+}
+.theme-picker .theme-sidebar {
+  --paper: var(--sideBarBgColor);
+  --ink: var(--sideBarColor);
+  --accent: var(--themeColor);
+  --line: var(--sideBarBorderColor);
+  --secondary: var(--sideBarTextColor);
+  --wash: var(--sideBarItemHoverBgColor);
+  --gold: #ffdba9;
+}
+.theme-sidebar, #preview-tab {
+  --sideBarColor: #dad5f4;
+  --sideBarTitleColor: #ffddbf;
+  --sideBarTextColor: #bab3db;
+  --sideBarIconColor: #b69ad4;
+  --sideBarItemHoverBgColor: #ffe6ec10;
+  --sideBarBorderColor: #333046;
+  --itemBgColor: #782b505e;
+  --editorColor: var(--sideBarColor);
+  color: var(--sideBarColor);
+}
+.theme-sidebar::before {
+  aspect-ratio: 4 / 5;
+  max-height: 49%;
+  background: var(--cover-art) 86% bottom / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 48%);
+  opacity: 0.72;
+}
+.theme-sidebar:has(:is(.side-bar-file, .opened-file, .virtual-outline-row):nth-child(n+10))::before {
+  opacity: 0.15;
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > .mu-paragraph {
+    font-family: var(--story-font);
+    line-height: 1.94;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-feather: linear-gradient(90deg, transparent, black 12%);
+    --am-extension:
+      linear-gradient(120deg, #28204086, #0f1026 50%) padding-box,
+      conic-gradient(#a37ab12a 25%, transparent 0 50%, #a37ab12a 0 75%, transparent 0) 0 0 / 52px 52px;
+    padding-inline: 2% min(60%, calc(var(--am-width) * 0.6));
+    box-shadow: 0 0 0 1px #ffdea554, 0 7px 22px #03020c4a;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)::before {
+    background:
+      linear-gradient(90deg, #09081a79 0%, #0c091d69 30%, transparent 49%),
+      var(--am-picture, var(--cover-art)) center / cover no-repeat;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {
+    padding-block: clamp(22px, 5.4cqi, 56px);
+    text-align: center;
+    justify-items: center;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    color: #ebc997;
+    bottom: calc(100% + min(1.65cqi, 16px));
+    left: 50%;
+    translate: -50% 0;
+    padding-inline: 4.8cqi;
+    font: 600 clamp(8px, 1.35cqi, 15px) / 1.1 Georgia, serif;
+    letter-spacing: 0.27em;
+    background:
+      linear-gradient(90deg, transparent, #f2cf9c) left center / 3.6cqi 1px no-repeat,
+      linear-gradient(90deg, #f2cf9c, transparent) right center / 3.6cqi 1px no-repeat;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {
+    display: none;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    color: var(--am-color, #ff9eb8);
+    font: bold clamp(8px, 1.3cqi, 14px) / 1.25 Georgia, serif;
+    letter-spacing: 0.22em;
+    text-shadow: var(--cover-shadow);
+  }
+  :scope > h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: 0.3em 3.8em 0.3em 1.95em;
+    background: var(--chapter-rule) right 3.45em center / calc(100% - 5.4em) 1px no-repeat;
+  }
+  :scope > h2:is(.mu-atx-heading, .mu-setext-heading)::before { width: 1.56em; }
+  :scope > h2:is(.mu-atx-heading, .mu-setext-heading)::after { width: 3.3em; }
+  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {
+    padding: 0.85em 1.4em 0.85em 3.6em;
+    background:
+      var(--quote-symbol) left 0.85em center / 1.95em auto no-repeat,
+      linear-gradient(98deg, #361b36, #221b35 62%, #241d3960),
+      conic-gradient(#3a2948 25%, #231c34 0 50%, #3a2948 0 75%, #231c34 0) right / 32px 32px;
+    border-left: none;
+    border-radius: 2px 12px 2px 12px;
+  }
+  @container (width < 400px) {
+    :scope > h2:is(.mu-atx-heading, .mu-setext-heading) {
+      font-size: 1.22em;
+      padding-right: 0;
+      background: none;
+    }
+    :scope > h2:is(.mu-atx-heading, .mu-setext-heading)::after { display: none; }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::before,
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      display: none;
+    }
+  }
+}

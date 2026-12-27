@@ -193,7 +193,10 @@ export async function compile(source, media) {
         if (id !== 'tempest') code = code.replace(/return tempestEffects\.map\([^]*?(?=\n\})/, 'return []')
         if (id !== 'xianni-danxin') code = code.replace(/\.\.\.timing, charge: timing.charge \+ timing.release, scene: 2120/, '')
         if (id !== 'youji') code = code.replace('comparing.value ? compareCircles', 'false ? compareCircles')
-        return {contents:`const sheet=document.createElement("style");sheet.textContent=${JSON.stringify(own.toString())};document.head.append(sheet);\n`+code,loader:'ts'}
+        const addSheet = `const sheet=document.createElement("style");sheet.textContent=${JSON.stringify(own.toString())};document.head.append(sheet);`
+        // Gallery canvas sizing would also shrink the editor's pointer and background layers.
+        const install = source.isolateGallery ? `if(window.themePlugin.layer==="gallery"){${addSheet}}` : addSheet
+        return {contents:install+'\n'+code,loader:'ts'}
       })
       b.onLoad({filter:/\.ts$/}, a => ({contents:specialize(a.path,source), loader:'ts'}))
     }}]

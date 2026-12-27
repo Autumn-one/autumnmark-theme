@@ -1,3 +1,4 @@
+import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
 import { createRequire } from 'node:module'
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
 import { join, resolve, dirname } from 'node:path'
@@ -29,7 +30,8 @@ for(const release of releases){
 }
 writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
 // Fit the whole fixture in one document window so its scrollbar won't resize the plugin mid-gesture.
-const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' + '\n\nA paragraph with **leaves**.'.repeat(20)
+const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
+  (manifests.has('phantom') ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') + '\n\nA paragraph with **leaves**.'.repeat(manifests.has('phantom') ? 11 : 20)
 const { app, page } = await launchWithMarkdown(markdown, {
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
@@ -244,11 +246,13 @@ try{
         const preview=await page.locator('.mu-container > h1').nth(1).evaluate(el=>getComputedStyle(el).getPropertyValue('--am-picture'))
         assert(preview.includes('data:image'), 'Missing illustration for second cover')
       }
+      if (name === 'phantom') await checkPhantom(page, frame, expect)
       if(manifest.options.gallery){
         await page.locator('.covers-trigger').first().click({timeout:1800})
         await page.locator('.covers-menu .effects-trigger').click({timeout:1800})
         const gallery=page.frameLocator(selector('gallery'))
         await expect(gallery.locator('dialog[open] canvas').first()).toBeVisible({timeout:2200})
+        if (name === 'phantom') await checkPhantomGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))
       }

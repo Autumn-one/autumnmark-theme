@@ -1,0 +1,49 @@
+{
+  "id": "phantom",
+  "name": "魅影 · 永恒棋局",
+  "dark": true,
+  "background": "#100f20",
+  "keywords": "魔兵传奇 魔兵傳奇 魔法世界 魅影 永恆棋局 象棋兵团 十三星座骑士 僵尸刺青 灵魂无限 幻影之镜 火焰弹 幻影加农炮 雷姆雷斯 死亡之龙 红蝶 MÄR Heaven MAR Heaven Phantom ファントム メルヘヴン Chess Pieces ÄRM Soul Infinity Allumage Lemures",
+  "revision": 1,
+  "author": "AutumnMark",
+  "runtime": "./themeInteraction/phantom/plugin",
+  "isolateGallery": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "phantom",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "spark",
+    "primary": "#ff779c",
+    "secondary": "#c1a7ff"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "phantom.theme"
+  ],
+  "media": [
+    "themeCovers/art/phantom-2.webp",
+    "themeCovers/art/phantom-3.webp",
+    "themeCovers/art/phantom-4.webp",
+    "themeCovers/art/phantom-5.webp"
+  ],
+  "audio": [
+    "midnight",
+    "rain",
+    "spark",
+    "wing",
+    "altar",
+    "shatter"
+  ],
+  "cues": {
+    "wheel": "wing",
+    "circle": "altar",
+    "middle": "shatter"
+  },
+  "sidebar": 78,
+  "writing": true,
+  "hint": "phantomHint",
+  "gallery": "replay"
+}

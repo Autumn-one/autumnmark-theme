@@ -44,7 +44,7 @@
         {{ t(compareCircles.label) }}
       </button>
       <button
-        v-if="base === 'gear-fourth' || base === 'youji' || base === 'six-paths' || base === 'madara' || base === 'seven-gods' || base === 'xianni-moon' || base === 'young-hao'"
+        v-if="base === 'gear-fourth' || base === 'youji' || base === 'six-paths' || base === 'madara' || base === 'seven-gods' || base === 'xianni-moon' || base === 'young-hao' || base === 'phantom'"
         type="button"
         class="play-all"
         :aria-pressed="sequence"
@@ -124,12 +124,13 @@ import { compareCircles, youjiPreviews } from '../themeInteraction/youji'
 import { prepareYouji } from '../themeInteraction/youji/sprites'
 import { appendSample, measureCircle, paintTrace, type CircleTrace } from '../themeInteraction/youji/trace'
 import type { Sample } from '../themeInteraction/pointerPath'
+import { phantomPreviews } from '../themeInteraction/phantom/gallery'
 import { sixPathPreviews } from '../themeInteraction/sixPaths'
 import { youngHaoPreviews } from '../themeInteraction/youngHao/techniques'
 import { chargeTime, durations, madaraEffects, prepareMadara, replayMadara } from '../themeInteraction/madara'
 import { sandEffects, paintSandEffect } from '../themeInteraction/sandBone/gallery'
 
-const props = defineProps<{ base: 'gear-fourth' | 'seven-gods' | 'dorothy' | 'monv' | 'youji' | 'six-paths' | 'madara' | 'sand-bone' | 'tempest' | 'shi-yi' | 'huo-linger' | 'twin-shi' | 'double-pupils' | 'huang-tiandi' | 'willow-god' | 'xianni-danxin' | 'xianni-moon' | 'berserk' | 'young-hao' }>()
+const props = defineProps<{ base: 'phantom' | 'gear-fourth' | 'seven-gods' | 'dorothy' | 'monv' | 'youji' | 'six-paths' | 'madara' | 'sand-bone' | 'tempest' | 'shi-yi' | 'huo-linger' | 'twin-shi' | 'double-pupils' | 'huang-tiandi' | 'willow-god' | 'xianni-danxin' | 'xianni-moon' | 'berserk' | 'young-hao' }>()
 type Preview = { label: string; duration?: number; paint: (c: CanvasRenderingContext2D, t: number) => void }
 const danxinDurations: Partial<Record<typeof duelEffects[number], number>> = {
   ...timing, charge: timing.charge + timing.release, scene: 2120
@@ -167,6 +168,7 @@ function previews(): Preview[] {
   if (base === 'youji') return youjiPreviews
   if (base === 'young-hao') return youngHaoPreviews
   if (base === 'six-paths') return sixPathPreviews
+  if (base === 'phantom') return phantomPreviews
   if (base === 'madara') {
     return madaraEffects.map(kind => ({
       label: 'experience.madaraEffects.' + kind,
@@ -504,6 +506,21 @@ onBeforeUnmount(stop)
 .huo-linger-gallery { background: radial-gradient(ellipse at top, #43202b, #151019); }
 .dorothy-gallery { background: radial-gradient(ellipse at top, #272344, #101228); }
 .dorothy-gallery canvas { mix-blend-mode: screen; }
+.phantom-gallery {
+  width: min(890px, 92vw);
+  border-color: #847095;
+  color: #f9e3c5;
+  background: radial-gradient(ellipse at top, #302041, #100f20 80%);
+}
+.phantom-gallery canvas {
+  width: min(100%, 81vh);
+  max-height: none;
+  margin: 12px auto;
+  background: radial-gradient(ellipse, #211835, #090918);
+}
+.phantom-gallery .effects { grid-template-columns: repeat(auto-fit, minmax(154px, 1fr)); }
+.phantom-gallery input { accent-color: #ff638e; }
+.phantom-gallery button:is(:hover, [aria-pressed=true]) { border-color: #fe739a; background: #61234476; }
 .effect-gallery::backdrop { background: #00101ad1; }
 header, .playback { display: flex; align-items: center; gap: 10px; }
 header { justify-content: space-between; font-size: 16px; }

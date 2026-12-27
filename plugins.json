@@ -1085,6 +1085,27 @@
       }
     },
     {
+      "id": "phantom",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "魅影 · 永恒棋局",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#100f20",
+      "keywords": "魔兵传奇 魔兵傳奇 魔法世界 魅影 永恆棋局 象棋兵团 十三星座骑士 僵尸刺青 灵魂无限 幻影之镜 火焰弹 幻影加农炮 雷姆雷斯 死亡之龙 红蝶 MÄR Heaven MAR Heaven Phantom ファントム メルヘヴン Chess Pieces ÄRM Soul Infinity Allumage Lemures",
+      "manifest": {
+        "path": "plugins/phantom/1/manifest.json",
+        "bytes": 45772,
+        "sha256": "cd62f491383df7d762837a2359551e188f8fe40759101e7fb30732e44bd7eff6"
+      },
+      "preview": {
+        "path": "collection/phantom/preview.png",
+        "bytes": 596623,
+        "sha256": "b7a66e2f385f323f88ac2789679930fec055b781afebbed0b26f39bbbe30ec04"
+      }
+    },
+    {
       "id": "parasyte",
       "revision": 2,
       "api": 1,
