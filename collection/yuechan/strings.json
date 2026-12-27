@@ -4,7 +4,7 @@
       "yuechanHint": "左键落月，右键唤出主次双身。按住左键聚月华，松手降下光柱。中键展神凰双翼。移动鼠标顺时针画圈御龙，逆时针画圈补天，无需按键。"
     },
     "covers": {
-      "yuechan": { "1": "轻纱望月", "2": "真龙衔珠", "3": "神凰展翼", "4": "一身两面", "5": "碎月补天" }
+      "yuechan": { "1": "月照山门", "2": "真龙衔珠", "3": "神凰展翼", "4": "一身两面", "5": "碎月补天" }
     }
   },
   "en": {
@@ -12,7 +12,7 @@
       "yuechanHint": "Click to drop a moon or right-click to split it in two. Hold and release for a pillar of moonlight. Middle-click for phoenix wings. Trace a circle without pressing a button, clockwise for the silver dragon or counterclockwise to mend the sky."
     },
     "covers": {
-      "yuechan": { "1": "The Veil", "2": "The Dragon’s Pearl", "3": "Phoenix Wings", "4": "Two Selves", "5": "Mending Heaven" }
+      "yuechan": { "1": "Moonrise at the Gate", "2": "The Dragon’s Pearl", "3": "Phoenix Wings", "4": "Two Selves", "5": "Mending Heaven" }
     }
   }
 }

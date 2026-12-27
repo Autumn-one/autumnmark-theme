@@ -69,8 +69,13 @@ async function publish(id) {
   const entry = { id, revision, api: 1, minAppVersion: '0.32.16', name, author, dark, background, keywords }
   const directory = 'plugins/' + id + '/' + revision
   const files = {}
+  // Keep the keys used by CSS stable while earlier manifests still point to the original artwork.
+  const asset = (key, fallback) => {
+    const override = source.assetOverrides?.[key]
+    return fileInfo(override ? home + '/' + override : fallback)
+  }
   const media = key => {
-    if (!files[key]) files[key] = fileInfo('src/' + key)
+    if (!files[key]) files[key] = asset(key, 'src/' + key)
     return 'am-file(' + key + ')'
   }
   const styles = []
@@ -87,7 +92,7 @@ async function publish(id) {
     styles.push(css)
   }
   if (existsSync(home + '/preview.svg')) files['preview.svg'] = fileInfo(home + '/preview.svg')
-  const preview = fileInfo(home + '/preview.png')
+  const preview = asset('preview.png', home + '/preview.png')
   files['preview.png'] = preview
   for (const key of source.media) media(key)
   const tracks = new Set([...source.audio, 'paper', 'chime', 'pines', 'spring', 'orbit', 'flight', 'midnight', 'theatre', 'rift', 'reunion'])

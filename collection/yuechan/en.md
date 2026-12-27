@@ -1,6 +1,6 @@
-# The Veil
+# Moonrise at the Gate
 
-Yue Chan stopped at the gate. The last bell of the evening fell into the lake, splintering the moon into a thousand pieces. Only the amethyst on her brow held a perfect circle.
+Yue Chan stopped at the gate. The last bell of the evening fell into the lake, splintering the moon into a thousand pieces. She looked up. Beneath the tiny crimson mark on her brow, each violet eye held a whole moon.
 
 > Someone was coming across the bridge tonight. She was waiting for her other self.
 

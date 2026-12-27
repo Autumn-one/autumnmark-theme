@@ -960,7 +960,7 @@
     },
     {
       "id": "yuechan",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "月婵 · 补天凝月",
@@ -969,14 +969,14 @@
       "background": "#0d1224",
       "keywords": "完美世界 完美世界动画 月婵仙子 月嬋 月嬋仙子 补天教 补天术 補天教 主身 次身 清漪 神凰 真龙 Yue Chan Yuechan Qing Yi Perfect World Heaven Mending",
       "manifest": {
-        "path": "plugins/yuechan/1/manifest.json",
-        "bytes": 31285,
-        "sha256": "275c976036b39c4e01a44fd1ef68bf9ab59797450447afc3d60bd9c6a3badec1"
+        "path": "plugins/yuechan/2/manifest.json",
+        "bytes": 31355,
+        "sha256": "7f803d077ce4e46f5a0adbfd843d36fbb7a7ce28ce67628d53cad77b5faa468d"
       },
       "preview": {
-        "path": "collection/yuechan/preview.png",
-        "bytes": 763154,
-        "sha256": "ac336de1ffc568348e1ca5257742a506f221aaccb6d8654587314bf5c37e0089"
+        "path": "collection/yuechan/2/preview.png",
+        "bytes": 651120,
+        "sha256": "ca654d8c1fbf353d272af4809d944505afd2d37ec8d04fee346c2f20bd75892d"
       }
     },
     {
