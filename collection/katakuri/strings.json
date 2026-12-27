@@ -1,0 +1,30 @@
+{
+  "zh": {
+    "experience": {
+      "katakuriHint": "移动鼠标预见落点，单击打出角糯团，右键刺出土龙，中键释放斩切糯团。按住左键凝聚武装色，松手轰出重拳。空手或按住左键画圈，顺时针发动无双甜甜圈，逆时针预见枪路、击碎镜面。停下片刻，享用下午茶。"
+    },
+    "covers": {
+      "katakuri": {
+        "1": "预见未来",
+        "2": "土龙·糯突",
+        "3": "无双甜甜圈",
+        "4": "午茶时刻",
+        "5": "将星的敬意"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "katakuriHint": "Move to see a step ahead. Click for Block Mochi, right-click for Mogura, middle-click for Buzz Cut Mochi. Hold and release for a hardened punch. Circle with or without the left button. Clockwise summons Peerless Donuts. Counterclockwise predicts a thrust and breaks the mirror. Rest for tea."
+    },
+    "covers": {
+      "katakuri": {
+        "1": "Future Sight",
+        "2": "Mogura",
+        "3": "Peerless Donuts",
+        "4": "Merienda",
+        "5": "Mutual Respect"
+      }
+    }
+  }
+}

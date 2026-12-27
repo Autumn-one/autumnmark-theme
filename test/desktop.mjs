@@ -30,8 +30,11 @@ for(const release of releases){
 }
 writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
 // Fit the whole fixture in one document window so its scrollbar won't resize the plugin mid-gesture.
-const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
+const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
   (manifests.has('phantom') ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') + '\n\nA paragraph with **leaves**.'.repeat(manifests.has('phantom') ? 11 : 20)
+const markdown = releases.length === 1 && releases[0].id === 'katakuri'
+  ? manifests.get('katakuri').options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
+  : sharedSample
 const { app, page } = await launchWithMarkdown(markdown, {
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
@@ -215,6 +218,12 @@ try{
       await page.mouse.move(box.x+30,box.y+8)
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
+      if (name === 'katakuri') {
+        // Let the caret finish scrolling before starting an unrelated crossing.
+        const click = frame.locator('canvas[data-response="click"]')
+        await expect(click).toBeAttached()
+        await expect(click).toHaveCount(0)
+      }
       await checkCrossing(frame, name)
       if (name === 'xianni-hongdie') await checkHongdie(frame, motion, background)
       if (name === 'zoro') {
@@ -253,6 +262,10 @@ try{
           el.dispatchEvent(event)
         })
         await expect(technique('context')).toBeAttached()
+      }
+      if (name === 'katakuri') {
+        const { checkKatakuri } = await import('./katakuri.mjs')
+        await checkKatakuri(page, frame, expect, releases.length === 1)
       }
       const editor = page.locator('.editor-component')
       await editor.hover()

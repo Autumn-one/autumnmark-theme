@@ -1295,6 +1295,27 @@
       }
     },
     {
+      "id": "katakuri",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "卡二 · 镜界将星",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#160f19",
+      "keywords": "海贼王 航海王 海賊王 卡二 夏洛特·卡塔库栗 卡塔库里 卡塔克栗 卡塔庫栗 糯糯果实 见闻色 预见未来 无双甜甜圈 斩切糯团 土龙 镜世界 甜点三将星 シャーロット・カタクリ One Piece Charlotte Katakuri Future Sight Mochi Mogura Mirror World",
+      "manifest": {
+        "path": "plugins/katakuri/1/manifest.json",
+        "bytes": 33335,
+        "sha256": "6f129afcb056eb4ef1f8d74f6de67aefb9ddbee3d9a978a89c69f4d24063b25c"
+      },
+      "preview": {
+        "path": "collection/katakuri/preview.png",
+        "bytes": 442068,
+        "sha256": "43e7c41dc9cfa748e411acb38ee910843d78874f8d50675c27d8f0be2e279d66"
+      }
+    },
+    {
       "id": "eight-gates",
       "revision": 2,
       "api": 1,

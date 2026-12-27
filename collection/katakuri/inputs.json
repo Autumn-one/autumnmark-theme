@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/katakuri.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/katakuri/art.ts",
+  "src/themeInteraction/katakuri/combat.ts",
+  "src/themeInteraction/katakuri/effects.ts",
+  "src/themeInteraction/katakuri/gallery.ts",
+  "src/themeInteraction/katakuri/input.ts",
+  "src/themeInteraction/katakuri/main.ts",
+  "src/themeInteraction/katakuri/scenery.ts",
+  "src/themeInteraction/katakuri/stage.ts",
+  "src/themeInteraction/pointerPath.ts"
+]
