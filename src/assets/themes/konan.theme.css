@@ -1,0 +1,153 @@
+@font-face {
+  font-family: 'Konan Brush';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0e1726;
+  --editorColor: #dce5f4;
+  --sideBarBgColor: #0a111e;
+  --themeColor: #b6caff;
+  --folio-ink: #fff0d7;
+  --folio-soft: #b3c6e0;
+  --folio-rule: #32435b;
+  --folio-print: #ef847b;
+  --folio-second: #ffad91;
+  --folio-tint: #1f2c44;
+  --folio-quote: #142136;
+  --folio-inline: #b3ecff;
+  --folio-literal: #88e4d8;
+  --folio-mark: #624152;
+  --folio-mark-ink: #fff3df;
+  --folio-prose-spacing: 0.025em;
+  --folio-heading-spacing: 0.055em;
+  --folio-code-radius: 4px;
+  --selectionColor: #44527b;
+  --codeBgColor: #21324a;
+  --h1Color: #fffaf2;
+  --h2Color: #d7e3ff;
+  --h3Color: #ffa38e;
+  --h4Color: #9ee8f6;
+  --h5Color: #fcd397;
+  --h6Color: #b2bfdf;
+  --proseHeadingFont: Georgia, 'Noto Serif SC', 'Songti SC', SimSun, serif;
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #09121f;
+  --cover-veil: transparent;
+  --cover-art: url('./konan/ame.webp?inline');
+  --cover-caption: 'KONAN';
+  --cover-caption-2: 'PAPER SCOUTS';
+  --cover-caption-3: 'SHIKIGAMI';
+  --cover-caption-4: 'PAPER ABYSS';
+  --cover-caption-5: 'AFTER RAIN';
+  --paper-rose: url('./konan/rose.svg?inline');
+  --paper-butterfly: url('./konan/butterfly.svg?inline');
+}
+
+.theme-sidebar::before {
+  aspect-ratio: 2 / 3;
+  max-height: 58%;
+  background: var(--am-art-2) 83% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 42%, #000a);
+  opacity: 0.46;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-width: 100%;
+    --am-align: 0;
+    --am-extension: none;
+    --am-feather: none;
+    --am-color-1: #b4e8ff;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    margin-block: 1.35rem 1.2rem;
+    padding: 6.4cqi 50% 6cqi 6.4%;
+    font: 400 var(--am-title-size, clamp(20px, 8.8cqi, 84px)) / 1.19 'Konan Brush', KaiTi, 'Kaiti SC', var(--proseHeadingFont);
+    letter-spacing: 0.045em;
+    text-shadow: 0 2px 7px #020812bd, 0 0 18px #01051ba0;
+    background: var(--cover-sky);
+    box-shadow: 0 8px 26px #02071a4d;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #050c1bc4 0, #090f2499 29%, transparent 56%),
+      var(--am-picture, var(--cover-art)) center / cover no-repeat;
+    box-shadow: inset 0 1px #e7eeff35, inset 0 -1px #c3d4f344;
+    animation: none;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    position: relative;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {
+    content: var(--am-caption, var(--cover-caption));
+    bottom: calc(100% + 1.2cqi);
+    left: 0;
+    padding-left: 4.6cqi;
+    color: var(--am-color);
+    font: 600 clamp(9px, 1.47cqi, 17px) / 2.25 Georgia, serif;
+    letter-spacing: 0.28em;
+    white-space: nowrap;
+    background: var(--paper-rose) left center / 3.35cqi auto no-repeat;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::after {
+    content: '';
+    left: 0;
+    top: calc(100% + 1cqi);
+    width: 25cqi;
+    height: 2.6cqi;
+    background:
+      linear-gradient(90deg, var(--am-color), transparent) right center / 82% 1px no-repeat,
+      var(--paper-butterfly) left center / 3.1cqi auto no-repeat;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    display: block;
+    padding-right: 40%;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.5em;
+    background: linear-gradient(90deg, #b3d7ff80, transparent) right bottom / calc(100% - 1.5em) 1px no-repeat;
+  }
+
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.1em auto auto 0;
+    width: 1.23em;
+    height: 1.23em;
+    background: var(--paper-rose) center / contain no-repeat;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    background:
+      var(--paper-butterfly) right 1.3em center / 1.9em auto no-repeat,
+      linear-gradient(106deg, #29263d, var(--folio-quote) 58%);
+    border-left: 2px solid var(--folio-print);
+    padding-right: 4em;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {
+    background: none;
+  }
+
+  @container (width < 430px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 4% 44%;
+      letter-spacing: 0;
+    }
+
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content:not(:empty)::before {
+      font-size: 8px;
+      letter-spacing: 0.11em;
+      bottom: 100%;
+    }
+  }
+}

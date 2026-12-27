@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "experience": {
+      "konanHint": "移动鼠标放飞纸蝶，无需按键，顺时针画圈展开天使纸翼，逆时针画圈发动神之纸者之术。左击投出纸手里剑，右击施展纸缚，中键降下纸枪。按住左键聚纸，等环刃成形后松开。试试双击、三连击、快划、滚轮和五幅章首画。进出正文或切换文档时，纸花聚散，红纸归家。"
+    },
+    "covers": {
+      "konan": { "1": "雨隐小南", "2": "纸蝶夜巡", "3": "式纸之舞", "4": "神之纸者", "5": "希望之桥" }
+    }
+  },
+  "en": {
+    "experience": {
+      "konanHint": "Move to release paper butterflies. Trace a circle without pressing. Clockwise unfolds the wings. Counterclockwise parts the paper sea. Click for a paper shuriken, right-click to bind, or middle-click for spears. Hold until the blade forms, then release. Try double and triple clicks, flicks, scrolling and all five covers. Cross the editor edge or switch documents to send the red sheet home."
+    },
+    "covers": {
+      "konan": { "1": "Konan of the Rain", "2": "Night Watch", "3": "Paper Angel", "4": "Paper Person of God", "5": "Bridge of Hope" }
+    }
+  }
+}

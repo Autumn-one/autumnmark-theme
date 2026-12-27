@@ -1,0 +1,35 @@
+{
+  "id": "konan",
+  "name": "小南 · 式纸之舞",
+  "dark": true,
+  "background": "#0e1726",
+  "keywords": "火影忍者 疾风传 疾風傳 小南 晓 曉 雨隐 雨隱 长门 弥彦 天使 纸花 纸蝶 纸翼 纸手里剑 式纸之舞 式紙の舞 神之纸者 神之紙者 六千亿起爆符 Naruto Shippuden Konan Akatsuki Amegakure Paper Angel",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "konan",
+    "music": "midnight",
+    "ambient": "rain",
+    "effects": "paper",
+    "primary": "#b6caff",
+    "secondary": "#ffa38e"
+  },
+  "styles": ["folio", "konan.theme"],
+  "media": [
+    "assets/themes/konan/ame.webp",
+    "themeCovers/art/konan-2.webp",
+    "themeCovers/art/konan-3.webp",
+    "themeCovers/art/konan-4.webp",
+    "themeCovers/art/konan-5.webp"
+  ],
+  "audio": ["rain", "drop", "wing", "shatter"],
+  "cues": { "wheel": "drop", "circle": "wing", "middle": "shatter" },
+  "sidebar": 77,
+  "writing": true,
+  "hint": "konanHint",
+  "gallery": "replay"
+}

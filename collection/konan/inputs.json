@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/konan.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/konan/effects.ts",
+  "src/themeInteraction/konan/gallery.ts",
+  "src/themeInteraction/konan/input.ts",
+  "src/themeInteraction/konan/main.ts",
+  "src/themeInteraction/konan/paper.ts",
+  "src/themeInteraction/konan/rituals.ts",
+  "src/themeInteraction/konan/stage.ts",
+  "src/themeInteraction/konan/weapons.ts",
+  "src/themeInteraction/pointerPath.ts"
+]
