@@ -35,3 +35,31 @@ Then she heard a petal touch the snow.
 # Thaw
 
 The first current carried the last flecks of crimson downstream. On a white rose by the shore, a butterfly folded its wings.
+
+# Needles in the Rain
+
+A raindrop clung to the butterfly’s wing. Through it Hong Die saw the broken bridge in the Rain Celestial Realm once more.
+
+The wind had been fierce that day. She pressed two fingers together. A few silver needles flew straight through the slanting rain.
+
+# Return Gate
+
+A snowy mountain lay inside the bangle. With half a turn of her wrist, the lights of home swept across the stars and into view.
+
+> From a world away she knew that one worn step at the palace gate.
+
+# Kunji Whip
+
+The sun sank past the pillars of the arena. Hong Die flicked her wrist. As the whip swept over the cliff, its golden links caught the sunset one by one.
+
+# Twin Spirits
+
+The ice mirror split down the middle. Two figures stood back to back. One faced the battlefield. The other glanced over her shoulder toward the Snow Domain.
+
+A single shadow fell at their feet.
+
+# Winter Visitor
+
+Outside the window, a plum branch shed its snow. The red butterfly slipped through the lattice and settled on the back of her hand.
+
+The lamp wick crackled. She held still until it flew away.

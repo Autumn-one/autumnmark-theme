@@ -4,10 +4,11 @@
   "dark": true,
   "background": "#0c1523",
   "keywords": "仙逆 红蝶 雪域国 绝情意境 本命玫瑰 冰神 分神变 昆极鞭 Xian Ni Hong Die Hongdie Renegade Immortal",
-  "revision": 2,
+  "revision": 3,
   "author": "AutumnMark",
   "standalone": true,
   "fullWidth": true,
+  "rotateAll": true,
   "fitTitles": true,
   "scene": {
     "effect": "hongdie",
@@ -27,7 +28,12 @@
     "themeCovers/art/xianni-hongdie-2.webp",
     "themeCovers/art/xianni-hongdie-3.webp",
     "themeCovers/art/xianni-hongdie-4.webp",
-    "themeCovers/art/xianni-hongdie-5.webp"
+    "themeCovers/art/xianni-hongdie-5.webp",
+    "themeCovers/art/xianni-hongdie-6.webp",
+    "themeCovers/art/xianni-hongdie-7.webp",
+    "themeCovers/art/xianni-hongdie-8.webp",
+    "themeCovers/art/xianni-hongdie-9.webp",
+    "themeCovers/art/xianni-hongdie-10.webp"
   ],
   "audio": [
     "space",

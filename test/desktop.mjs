@@ -127,6 +127,12 @@ async function checkHongdie(frame, motion, background) {
   for (const layer of [frame, motion, background]) {
     await expect(layer.locator('html')).toHaveCSS('color-scheme', 'dark')
   }
+  const coverCount = await page.locator('.mu-container > h1').first().evaluate(heading => {
+    const style = getComputedStyle(heading)
+    const images = Array.from({ length: 10 }, (_, i) => style.getPropertyValue('--am-art-' + (i + 1)))
+    return new Set(images.filter(image => image.includes('data:image'))).size
+  })
+  assert.equal(coverCount, 10)
   const host = page.locator('.editor-wrapper')
   const response = kind => frame.locator('canvas[data-response="' + kind + '"]')
   for (const [spin, name] of [[1, 'clockwise'], [-1, 'counterclockwise']]) {
@@ -387,6 +393,9 @@ try{
       }
       if(manifest.options.gallery){
         await page.locator('.covers-trigger').first().click({timeout:1800})
+        if (name === 'xianni-hongdie') {
+          await expect(page.locator('.covers-menu [data-cover][aria-pressed="true"]')).toHaveCount(10)
+        }
         await page.locator('.covers-menu .effects-trigger').click({timeout:1800})
         const gallery=page.frameLocator(selector('gallery'))
         await expect(gallery.locator('dialog[open] canvas').first()).toBeVisible({timeout:2200})

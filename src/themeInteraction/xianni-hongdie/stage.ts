@@ -158,21 +158,23 @@ export function silkTrail(host: HTMLElement, full: boolean) {
 }
 
 // Face ellipses use the original 2172 × 724 pixels. Long titles crop the art around the CSS 74% 40% anchor.
-const portraits: Partial<Record<number, { x: number, y: number, rx: number, ry: number }>> = {
-  1: { x: 1634, y: 308, rx: 154, ry: 182 },
-  4: { x: 1626, y: 284, rx: 90, ry: 106 }
+const portraits: Partial<Record<number, { x: number, y: number, rx: number, ry: number }[]>> = {
+  1: [{ x: 1634, y: 308, rx: 154, ry: 182 }],
+  4: [{ x: 1626, y: 284, rx: 90, ry: 106 }],
+  6: [{ x: 1682, y: 270, rx: 147, ry: 164 }],
+  8: [{ x: 1718, y: 176, rx: 77, ry: 91 }],
+  9: [{ x: 1361, y: 257, rx: 126, ry: 151 }, { x: 1882, y: 247, rx: 108, ry: 143 }],
+  10: [{ x: 1706, y: 326, rx: 166, ry: 182 }]
 }
 
 function portraitBounds(slot: number, width: number, height: number) {
-  const face = portraits[slot]
-  if (!face) return
   const scale = Math.max(width / 2172, height / 724)
-  return {
+  return portraits[slot]?.map(face => ({
     x: (width - 2172 * scale) * 0.74 + face.x * scale,
     y: (height - 724 * scale) * 0.4 + face.y * scale,
     rx: face.rx * scale + 8,
     ry: face.ry * scale + 8
-  }
+  })) ?? []
 }
 
 export function snow(api: Api) {
@@ -226,19 +228,20 @@ export function snow(api: Api) {
       c.beginPath()
       c.rect(0, 0, width, height)
       c.clip()
-      const face = portraitBounds(slot, width, height)
+      const faces = portraitBounds(slot, width, height)
+      const light = [1, 3, 6, 9].includes(slot) ? ice : gold
       for (let i = 0; i < (full ? 32 : 17); i++) {
         const u = (seed(i) + t * (0.052 + 0.06 * seed(i + 1))) % 1
         const px = width * (0.12 + 0.92 * u)
         const py = height * (seed(i + 5) + 0.12 * Math.sin(t * 0.9 + i))
         c.globalAlpha = Math.sin(Math.PI * u) * (full ? 0.85 : 0.57)
-        if (face) {
+        for (const face of faces) {
           const distance = Math.hypot((px - face.x) / face.rx, (py - face.y) / face.ry)
-          if (distance <= 1) continue
           c.globalAlpha *= clamp((distance - 1) * 3)
         }
+        if (c.globalAlpha === 0) continue
         if (i % 6 === 0) petal(c, px, py, 3 + 3 * seed(i + 12), t + i)
-        else flare(c, px, py, 1.4 + seed(i) * 2.6, slot === 1 || slot === 3 ? ice : gold)
+        else flare(c, px, py, 1.4 + seed(i) * 2.6, light)
       }
       c.restore()
     }

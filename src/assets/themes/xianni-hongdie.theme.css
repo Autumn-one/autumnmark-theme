@@ -35,6 +35,11 @@
   --cover-caption-3: '冰 神';
   --cover-caption-4: '绝 情';
   --cover-caption-5: '归 蝶';
+  --cover-caption-6: '冰 针';
+  --cover-caption-7: '开 泰';
+  --cover-caption-8: '昆 极';
+  --cover-caption-9: '分 神';
+  --cover-caption-10: '蝶 栖';
   --chapter-icon: url('./hongdie/wing.svg?inline');
   --chapter-end: url('./hongdie/ice.svg?inline');
   --chapter-rule: linear-gradient(90deg, #c67d6c, #d7b17633 55%, #6eacc3);
@@ -45,6 +50,10 @@
   background: var(--am-art-4) 75% bottom / cover no-repeat;
   mask-image: linear-gradient(transparent, black 42%);
   opacity: 0.6;
+}
+.covers-menu .covers-list .number {
+  left: 7px;
+  right: auto;
 }
 @media screen {
   .editor-wrapper::before {

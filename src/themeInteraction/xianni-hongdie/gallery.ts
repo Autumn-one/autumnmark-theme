@@ -69,7 +69,12 @@ export function gallery(api: Api) {
   let next = 0
   let release = 0
   let continuous = false
-  let current = [0, 5, 1, 2, 12][(api.slot ?? 1) - 1] ?? 0
+  const coverSpells: Spell[] = [
+    'clockwise', 'click', 'counterclockwise', 'charge', 'departure',
+    'flick', 'middle', 'context', 'clockwise', 'dwell'
+  ]
+  const initial = coverSpells[(api.slot ?? 1) - 1] ?? 'clockwise'
+  let current = entries.findIndex(([spell]) => spell === initial)
 
   function stop() {
     clearTimeout(next)
