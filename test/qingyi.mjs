@@ -53,10 +53,10 @@ try {
   await chooseSize(1160)
   await app.evaluate(({ BrowserWindow }) => {
     const win = BrowserWindow.getAllWindows()[0]
+    win.webContents.setBackgroundThrottling(false)
     win.setIgnoreMouseEvents(true)
     win.blur()
   })
-  await page.evaluate(() => globalThis.dispatchEvent(new globalThis.Event('focus')))
   const frames = layer => 'iframe[data-plugin-layer="' + layer + '"][src^="am-theme://effects/qingyi/"]'
   const response = page.frameLocator(frames('interaction')).locator('canvas.theme-response')
   await expect(response).toBeAttached()
@@ -68,7 +68,14 @@ try {
     console.log(kind, 'ok')
   }
   const headings = page.locator('.mu-container > h1')
-  await expect(headings).toHaveCount(6)
+  // The editor mounts only the first slice of a longer sample until the reader scrolls.
+  const editor = page.locator('.editor-component')
+  await editor.hover()
+  await page.mouse.wheel(0, 1400)
+  await expect(headings).toHaveCount(11)
+  await page.mouse.wheel(0, -3000)
+  await expect(editor).toHaveJSProperty('scrollTop', 0)
+  await page.evaluate(() => globalThis.dispatchEvent(new globalThis.Event('focus')))
   await expect(headings.last()).toHaveCSS('--am-slot', '1')
   const covers = await headings.evaluateAll(els => els.map(el => {
     const style = globalThis.getComputedStyle(el)
@@ -81,8 +88,8 @@ try {
       overflow: el.scrollWidth - el.clientWidth
     }
   }))
-  assert.deepEqual(covers.map(h => h.slot), [1, 2, 3, 4, 5, 1])
-  assert.equal(new Set(covers.map(h => h.picture)).size, 5)
+  assert.deepEqual(covers.map(h => h.slot), [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 1])
+  assert.equal(new Set(covers.map(h => h.picture)).size, 10)
   assert(covers.every(h => h.picture.includes('data:image/webp') && Math.abs(h.width - h.artwork) < 2 && h.overflow < 2))
   await page.waitForTimeout(1950)
   await shot('editor')
@@ -136,9 +143,22 @@ try {
   await mouse.wheel(0, 200)
   await expectCast('wheel')
   await mouse.wheel(0, -600)
-  await expect(page.locator('.editor-component')).toHaveJSProperty('scrollTop', 0)
+  await expect(editor).toHaveJSProperty('scrollTop', 0)
   await page.locator('.covers-trigger').first().evaluate(button => button.click())
   await expect(page.locator('.covers-menu .effects-trigger')).toBeVisible()
+  const picker = page.locator('.covers-menu')
+  await expect(picker.locator('[data-cover][aria-pressed="true"]')).toHaveCount(10)
+  if (process.env.QINGYI_REVIEW) {
+    await expect(response).not.toHaveAttribute('data-response', 'reverseCircle')
+    await page.waitForTimeout(2200)
+    await shot('covers')
+  }
+  await picker.locator('select').selectOption({ index: 1 })
+  await picker.locator('[data-cover="10"]').click()
+  await expect(headings.first()).toHaveCSS('--am-slot', '10')
+  await expect(headings.nth(1)).toHaveCSS('--am-slot', '2')
+  await picker.locator('footer button:not(.effects-trigger):not(.done)').click()
+  await expect(headings.first()).toHaveCSS('--am-slot', '1')
   await page.locator('.covers-menu .effects-trigger').click()
   const gallery = page.frameLocator(frames('gallery'))
   const menu = gallery.locator('nav button')
@@ -159,6 +179,17 @@ try {
   }
   await gallery.locator('header button').click()
   await expect(page.locator(frames('gallery'))).toHaveCount(0)
+  if (process.env.QINGYI_REVIEW) {
+    await mouse.move(5, 8)
+    await page.waitForTimeout(1600)
+    for (let slot = 6; slot <= 10; slot++) {
+      const heading = headings.nth(slot - 1)
+      await heading.evaluate(el => el.scrollIntoView({ block: 'center' }))
+      await page.waitForTimeout(320)
+      const clip = await heading.boundingBox()
+      await page.screenshot({ path: join(process.env.QINGYI_REVIEW, 'heading-' + slot + '.png'), clip, scale: 'css' })
+    }
+  }
   await chooseSize(720)
   await headings.last().scrollIntoViewIfNeeded()
   await page.waitForTimeout(350)

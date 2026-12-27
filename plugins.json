@@ -1002,7 +1002,7 @@
     },
     {
       "id": "qingyi",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "清漪 · 青月焰",
@@ -1011,9 +1011,9 @@
       "background": "#0c1726",
       "keywords": "完美世界 完美世界动画 清漪 清漪仙子 月婵 月嬋 青月焰 补天术 補天術 玉笛 神识 金色识海 Perfect World Qing Yi Qingyi Yuechan Azure Moon Flame",
       "manifest": {
-        "path": "plugins/qingyi/2/manifest.json",
-        "bytes": 35531,
-        "sha256": "65a2cd3cecd9d6454f9083075ce00c27426262fdaa02b8c752da184314bbbc38"
+        "path": "plugins/qingyi/3/manifest.json",
+        "bytes": 42966,
+        "sha256": "119c4e5e211bd8bae5179957b8d15cd5864be81a0ba617c0671ce84d35fa3156"
       },
       "preview": {
         "path": "collection/qingyi/2/preview.png",

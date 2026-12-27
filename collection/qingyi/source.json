@@ -4,10 +4,11 @@
   "dark": true,
   "background": "#0c1726",
   "keywords": "完美世界 完美世界动画 清漪 清漪仙子 月婵 月嬋 青月焰 补天术 補天術 玉笛 神识 金色识海 Perfect World Qing Yi Qingyi Yuechan Azure Moon Flame",
-  "revision": 2,
+  "revision": 3,
   "author": "AutumnMark",
   "standalone": true,
   "fullWidth": true,
+  "rotateAll": true,
   "scene": {
     "effect": "moonflame",
     "music": "pines",
@@ -26,7 +27,12 @@
     "assets/themes/qingyi/moon.webp": "2/moon.webp",
     "themeCovers/art/qingyi-2.webp": "2/flute.webp",
     "themeCovers/art/qingyi-3.webp": "2/sword.webp",
-    "themeCovers/art/qingyi-5.webp": "2/mirror.webp"
+    "themeCovers/art/qingyi-5.webp": "2/mirror.webp",
+    "themeCovers/art/qingyi-6.webp": "3/flameseed.webp",
+    "themeCovers/art/qingyi-7.webp": "3/qin.webp",
+    "themeCovers/art/qingyi-8.webp": "3/academy.webp",
+    "themeCovers/art/qingyi-9.webp": "3/cicada.webp",
+    "themeCovers/art/qingyi-10.webp": "3/mending.webp"
   },
   "media": [
     "assets/themes/qingyi/moon.webp",
@@ -35,7 +41,12 @@
     "themeCovers/art/qingyi-2.webp",
     "themeCovers/art/qingyi-3.webp",
     "themeCovers/art/qingyi-4.webp",
-    "themeCovers/art/qingyi-5.webp"
+    "themeCovers/art/qingyi-5.webp",
+    "themeCovers/art/qingyi-6.webp",
+    "themeCovers/art/qingyi-7.webp",
+    "themeCovers/art/qingyi-8.webp",
+    "themeCovers/art/qingyi-9.webp",
+    "themeCovers/art/qingyi-10.webp"
   ],
   "audio": [
     "brook",
