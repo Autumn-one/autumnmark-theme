@@ -38,11 +38,20 @@ function mirror(c: Pen, t: number) {
 function seal(c: Pen, t: number) {
   const swell = ease(t * 3.4)
   haze(c, 0, 0, 94, '#1383ad', 0.84)
-  const r = 38 * swell
-  crescent(c, 0, 1, r, 0.65 + t * 0.58)
-  fire(c, r, t * 2.25, 42 * (1 - t), 14)
-  flare(c, 1, -3, 13 * (1 - t), jade)
-  star(c, -4, 34 * swell, 5, gold)
+  const r = 30 * swell
+  fire(c, r * 1.3, t * 2.25, 42 * (1 - t), 14)
+  c.beginPath()
+  c.moveTo(0, -r * 1.2)
+  for (const side of [1, -1]) {
+    c.quadraticCurveTo(side * r * 0.19, -side * r * 0.36, side * r, 0)
+    c.quadraticCurveTo(side * r * 0.19, side * r * 0.36, 0, side * r * 1.2)
+  }
+  c.fillStyle = '#8be6ff'
+  c.fill()
+  c.strokeStyle = ice
+  c.lineWidth = 1.4
+  c.stroke()
+  flare(c, 0, 0, 13 * (1 - t), jade)
   ripples(c, 36, 101, t * 0.53, jade)
   embers(c, t, 115, gold, 27)
 }

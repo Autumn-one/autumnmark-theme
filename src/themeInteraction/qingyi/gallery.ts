@@ -7,7 +7,7 @@ const items: [Kind, string, string, string, string][] = [
   ['middle', '中键', '识海金门', 'Middle click', 'The Golden Gate'],
   ['charge', '长按左键', '月华蓄势', 'Hold left', 'Gather Moonlight'],
   ['release', '蓄力松手', '神识成刃', 'Release', 'Spirit Blade'],
-  ['click', '单击', '眉间月印', 'Click', 'Crescent Seal'],
+  ['click', '单击', '眉心仙印', 'Click', 'Azure Seal'],
   ['context', '右键', '天蝉衣', 'Right click', 'Cicada Mantle'],
   ['double', '双击', '元神镜像', 'Double click', 'Mirror Soul'],
   ['combo', '连击三次', '玉剑列阵', 'Triple click', 'Jade Blade Array'],

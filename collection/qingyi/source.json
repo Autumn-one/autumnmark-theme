@@ -4,7 +4,7 @@
   "dark": true,
   "background": "#0c1726",
   "keywords": "完美世界 完美世界动画 清漪 清漪仙子 月婵 月嬋 青月焰 补天术 補天術 玉笛 神识 金色识海 Perfect World Qing Yi Qingyi Yuechan Azure Moon Flame",
-  "revision": 1,
+  "revision": 2,
   "author": "AutumnMark",
   "standalone": true,
   "fullWidth": true,
@@ -21,6 +21,13 @@
     "after-school",
     "qingyi.theme"
   ],
+  "assetOverrides": {
+    "preview.png": "2/preview.png",
+    "assets/themes/qingyi/moon.webp": "2/moon.webp",
+    "themeCovers/art/qingyi-2.webp": "2/flute.webp",
+    "themeCovers/art/qingyi-3.webp": "2/sword.webp",
+    "themeCovers/art/qingyi-5.webp": "2/mirror.webp"
+  },
   "media": [
     "assets/themes/qingyi/moon.webp",
     "assets/themes/qingyi/crest.svg",
@@ -36,7 +43,7 @@
     "pines",
     "paper"
   ],
-  "sidebar": 76,
+  "sidebar": 87,
   "writing": true,
   "hint": "qingyiHint",
   "gallery": "replay",
