@@ -52,7 +52,7 @@ function planPurge() {
   for (const id of authors) {
     assert(idPattern.test(id))
     const dir = 'collection/' + id
-    if (!existsSync(join(root, dir, 'plugin.json'))) {
+    if (!existsSync(join(root, dir, 'plugin.json')) || !existsSync(join(root, dir, 'main.js'))) {
       for (const path of read(checkedPath(dir + '/inputs.json'))) record(id, path)
     }
     if (remove.has(id)) folders.push(dir)

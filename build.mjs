@@ -137,10 +137,26 @@ for (const id of ids) {
   assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id))
   const home = 'collection/' + id
   if (existsSync(home + '/plugin.json')) {
-    const { entry, styles, options, media } = json(home + '/plugin.json')
+    const { entry, styles, options, media, audio = [] } = json(home + '/plugin.json')
     assert.equal(entry.id, id)
     const directory = 'plugins/' + id + '/' + entry.revision
-    const files = Object.fromEntries(['main.js', 'preview.png', ...media].map(key => [key, fileInfo(home + '/' + key)]))
+    const typed = !existsSync(home + '/main.js') && existsSync(home + '/main.ts')
+    const local = typed ? ['preview.png', ...media] : ['main.js', 'preview.png', ...media]
+    const files = Object.fromEntries(local.map(key => [key, fileInfo(home + '/' + key)]))
+    if (typed) {
+      const result = await build({
+        entryPoints: [home + '/main.ts'], bundle: true, format: 'iife', target: 'chrome130',
+        minify: true, metafile: true, write: false
+      })
+      files['main.js'] = output(directory + '/main.js', result.outputFiles[0].text)
+      const inputs = Object.keys(result.metafile.inputs).filter(path => path.startsWith('src/'))
+      output(home + '/inputs.json', inputs.sort())
+    }
+    if (!styles.length && existsSync(home + '/theme.css')) styles.push(read(home + '/theme.css'))
+    for (const track of audio) {
+      const key = 'themeAudio/sounds/' + track + '.ogg'
+      files[key] = fileInfo('src/' + key)
+    }
     const manifest = output(directory + '/manifest.json', { id, api: 1, revision: entry.revision, options, styles, files })
     plugins.push({ ...entry, api: 1, manifest, preview: files['preview.png'] })
   } else plugins.push(await publish(id))

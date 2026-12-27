@@ -413,6 +413,27 @@
       }
     },
     {
+      "id": "xianni-zhou-yi",
+      "name": "周佚 · 雨之剑魂",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": true,
+      "background": "#0b1820",
+      "keywords": "仙逆 周佚 周毅 周逸 周易 雨之仙界 五行宗 青霜 仙君 婷儿 痴情意境 雨之仙剑 远古剑意 剑魂 Xian Ni Renegade Immortal Zhou Yi Qing Shuang Ting Er Rain Sword",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-zhou-yi/1/manifest.json",
+        "bytes": 17884,
+        "sha256": "6589e1efd70455348e6ccc4f927d0bb0c18bcca225c4fcf9fd190f920f939f35"
+      },
+      "preview": {
+        "path": "collection/xianni-zhou-yi/preview.png",
+        "bytes": 312616,
+        "sha256": "ff3ddbac835517ae5b6db8cb59abe1241dbfdcf0a4c5a48d34d9642895ed4e37"
+      }
+    },
+    {
       "id": "xianni-sun-tai",
       "revision": 1,
       "api": 1,

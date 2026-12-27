@@ -41,6 +41,8 @@ pnpm test
 }
 ```
 
+也可以像 `collection/xianni-zhou-yi/` 一样用 `main.ts` 代替 `main.js`。构建时会将它及其依赖打包为发布目录里的 `main.js`，并把引用的共用源码记入 `inputs.json` 供下架时检查。将 `styles` 设为空数组后，可在同一目录放置 `theme.css`。`plugin.json` 顶层的可选 `audio` 数组按不含扩展名的文件名引用 `src/themeAudio/sounds/` 下的 Ogg 文件。
+
 `main.js` 在与编辑器隔离的页面运行。每个图层有自己的 `window.themePlugin`。例如在用户单击处显示一个实心圆。
 
 ```js
