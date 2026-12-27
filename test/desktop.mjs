@@ -336,6 +336,10 @@ try{
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))
       }
+      if (name === 'xianni-yao-xixue') {
+        const { checkXixue } = await import('./yao-xixue.mjs')
+        await checkXixue(page, frame, manifest, expect)
+      }
       console.log(name,'ok')
     }catch(error){
       errors.push([name,error.message.slice(0,420)])

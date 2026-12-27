@@ -350,6 +350,27 @@
       }
     },
     {
+      "id": "xianni-yao-xixue",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "姚惜雪 · 血蝶凝魂",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#170f19",
+      "keywords": "仙逆 動畫 动漫 仙逆动画 姚惜雪 血蝶 血祖之女 血魂丹 血色玉符 血色罗盘 仙府 禁制 弑仙之战 Xian Ni Xianni Renegade Immortal Yao Xixue Yao Xi Xue Blood Butterfly",
+      "manifest": {
+        "path": "plugins/xianni-yao-xixue/1/manifest.json",
+        "bytes": 31100,
+        "sha256": "16ad07cd693d0607bafc5defdc044811882b783d4eecd4ae697898487fb76841"
+      },
+      "preview": {
+        "path": "collection/xianni-yao-xixue/preview.png",
+        "bytes": 801670,
+        "sha256": "7a30d9ed14d7c2599e59e18e43f3cbd35dd806d8a5e789fecc2ace1260d27480"
+      }
+    },
+    {
       "id": "xianni-teng",
       "revision": 2,
       "api": 1,

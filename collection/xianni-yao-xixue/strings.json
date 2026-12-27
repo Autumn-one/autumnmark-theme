@@ -1,0 +1,30 @@
+{
+  "zh": {
+    "experience": {
+      "bloodButterflyHint": "单击放出血蝶，右键立玉符。长按左键聚力，松手破禁，中键引爆血晶。移动鼠标画圈，顺时针转动血色罗盘，逆时针以血魂丹重聚元神。"
+    },
+    "covers": {
+      "xianni-yao-xixue": {
+        "1": "血晶殿",
+        "2": "月引妖灵",
+        "3": "玉符破禁",
+        "4": "镜湖辨丹",
+        "5": "破茧还魂"
+      }
+    }
+  },
+  "en": {
+    "experience": {
+      "bloodButterflyHint": "Click for a blood butterfly or right-click for a jade ward. Hold and release to break the seal. Middle-click to shatter the crystal. Trace a circle without pressing a button. Clockwise summons the blood compass, counterclockwise restores the soul."
+    },
+    "covers": {
+      "xianni-yao-xixue": {
+        "1": "Crystal Throne",
+        "2": "Moonlit Compass",
+        "3": "Jade Wards",
+        "4": "Twin Elixirs",
+        "5": "Rebirth"
+      }
+    }
+  }
+}
