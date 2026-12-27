@@ -28,7 +28,8 @@ for(const release of releases){
   manifests.set(release.id,manifest)
 }
 writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
-const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' + '\n\nA paragraph with **leaves**.'.repeat(40)
+// Fit the whole fixture in one document window so its scrollbar won't resize the plugin mid-gesture.
+const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' + '\n\nA paragraph with **leaves**.'.repeat(20)
 const { app, page } = await launchWithMarkdown(markdown, {
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
@@ -37,14 +38,62 @@ const errors = []
 let name = ''
 page.on('pageerror', error=>{ errors.push([name,error.message,error.stack?.slice(0,280)]) })
 page.on('console', msg=>{if(msg.type()==='error'&&/am-theme:|Content Security Policy/.test(msg.text()))errors.push([name,msg.text().slice(0,250)])})
+
+async function checkCrossing(frame, id) {
+  const host = page.locator('.editor-wrapper')
+  const arrival = frame.locator('canvas[data-response="arrival"]')
+  const departure = frame.locator('canvas[data-response="departure"]')
+  const flick = frame.locator('canvas[data-response="flick"]')
+  // Deliver both move samples inside the recognition window, even on a busy renderer.
+  function cross(el, entering) {
+    const box = el.getBoundingClientRect()
+    const mouse = { pointerType: 'mouse', isPrimary: true, clientY: box.top + box.height / 2 }
+    function send(type, dx) {
+      el.dispatchEvent(new PointerEvent(type, { ...mouse, clientX: box.left + dx }))
+    }
+    if (entering) send('pointerenter', 0)
+    send('pointermove', entering ? 8 : 240)
+    send('pointermove', entering ? 210 : 10)
+    if (!entering) send('pointerleave', -1)
+  }
+  await host.evaluate(cross, true)
+  if (['seven-gods', 'dorothy', 'tianya-dance'].includes(id)) {
+    // These themes reserve the entrance for a single effect.
+    await expect(arrival).toBeAttached()
+    await page.waitForTimeout(150)
+    await expect(flick).toHaveCount(0)
+  } else {
+    await expect(flick).toBeAttached({timeout: 1200})
+  }
+  assert.equal(await arrival.count(), 1, id + ' lost its entrance during a fast crossing')
+  if (id === 'shanks') {
+    await expect.poll(() => flick.count(), { intervals: [60] }).toBe(0)
+    assert.equal(await arrival.count(), 1, 'The entrance should outlast the dash')
+    await expect(arrival).toHaveCount(0)
+  }
+  await host.evaluate(cross, false)
+  await expect(departure).toBeAttached({timeout: 3000})
+  await page.waitForTimeout(150)
+  assert.equal(await departure.count(), 1, id + ' lost its exit to a pending flick')
+  assert.equal(await flick.count(), 0)
+}
+
 try{
   await page.bringToFront()
+  // Isolate Playwright's mouse from the system cursor. Simulate focus without taking over the desktop.
+  await app.evaluate(({ BrowserWindow }) => {
+    const win = BrowserWindow.getAllWindows()[0]
+    win.setIgnoreMouseEvents(true)
+    win.blur()
+  })
+  await expect(page.locator('.document-body:not(.large-file-document) .mu-paragraph').first()).toBeAttached()
   const result = await page.evaluate(()=>window.electron.ipcRenderer.sendSync('mt::theme::plugins').installed.map(i=>i.id))
   assert.deepEqual(result,releases.map(i=>i.id))
   for(const release of releases){
     name = release.id
     const manifest = manifests.get(name)
     await page.evaluate(async theme => {
+      window.dispatchEvent(new Event('focus'))
       const result=await window.electron.ipcRenderer.invoke('mt::preferences::update',{theme})
       if(result.status!=='persisted')throw new Error('Failed to select ' + theme)
     },name)
@@ -64,6 +113,7 @@ try{
       await page.mouse.move(box.x+30,box.y+8)
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
+      await checkCrossing(frame, name)
       const editor = page.locator('.editor-component')
       await editor.hover()
       await page.mouse.wheel(0, 120)

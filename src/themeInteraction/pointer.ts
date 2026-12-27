@@ -55,8 +55,8 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
   const art = pointerArt(host, design, scene, options.level === 'full', play)
   const youji = scene.effect === 'youji'
   const tracker = youji && options.circle ? circleTracker(host, options.level === 'full') : undefined
-  // A fast crossing can also be a flick. The wings need an independent lifetime.
-  const edges = youji && (options.arrival || options.departure)
+  // A fast crossing can also land a flick. Only another boundary transition should replace this canvas.
+  const edges = options.arrival || options.departure
     ? pointerArt(host, design, scene, options.level === 'full') : undefined
   let arrivalEnd = 0
   let departureTimer = 0
@@ -418,7 +418,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
     const casting = (bijuu || lions || danxin || moon) && (art.current() === 'middle' || art.current() === 'release')
     if (!casting && !triggeredCircle && added && latest && options.flick && framePrevious &&
       framePrevious !== latest && art.current() !== 'circle' &&
-      !((seven || wind || tianya) && (art.current() === 'arrival' || art.current() === 'middle' || art.current() === 'wheel'))) {
+      !((seven || wind || tianya) && (edges?.current() === 'arrival' || art.current() === 'middle' || art.current() === 'wheel'))) {
       trackFlick(latest, framePrevious)
     }
   }
@@ -438,16 +438,16 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
 
   function edge(event: PointerEvent) {
     const kind = event.type === 'pointerenter' ? 'arrival' : 'departure'
-    if (edges) window.clearTimeout(departureTimer)
+    if (youji) window.clearTimeout(departureTimer)
     // Preserve an active middle-click burst when native autoscroll emits boundary pointer events.
     if ((paneTimings || gear || bijuu || shanks || lions || shisui) && (art.current() === 'release' || art.current() === 'circle')) return
     if (art.current() === 'middle' || ((madara || seven || namek || sharingan || pupils || id === 'huang-tiandi') && art.current() === 'circle')) return
     if (kind === 'departure') resetGesture()
-    if (!options[kind] || !activePane() || event.pointerType !== 'mouse' || event.buttons ||
+    if (!edges || !options[kind] || !activePane() || event.pointerType !== 'mouse' || event.buttons ||
       modified(event) || !available()) return
     const point = sample(event)
-    if (!edges) {
-      art.edge(kind, point)
+    if (!youji) {
+      edges.edge(kind, point)
       return
     }
     if (kind === 'arrival') {
