@@ -58,7 +58,8 @@ if (api.layer === 'interaction') {
 ```
 
 - `layer` 为 `background`（正文下层）、`motion`（封面）、`interaction` 或 `gallery`。`id`、`settings` 和 `media` 分别提供主题 ID、动效选项和本地媒体数据地址。画廊还可读取 `locale`、`slot` 和 `compare`。
-- `listen` 接收 `{type, value}`。`layout` 传递可见标题的矩形和封面序号，`selection` 传递选区矩形，`event` 传递指针、滚轮、任务和输入事件类型。坐标单位为相对于编辑器区域左上角的 CSS 像素。`active`、`document`、`scroll`、`focus`、`progress`、`celebrate` 和 `blur` 用于控制生命周期。输入事件不包含输入文本。
+- `listen` 接收 `{type, value}`。`layout` 传递可见标题的矩形和封面序号，`selection` 传递选区矩形，`event` 传递指针、滚轮、任务和输入事件类型。输入事件不包含输入文本。`active`、`document`、`scroll`、`focus`、`celebrate` 和 `blur` 用于控制生命周期。
+- 交互层以编辑区可视范围的左上角为原点，坐标和滚轮事件的 `dx`、`dy` 均使用 CSS 像素。`pointerenter` 和 `pointerleave` 只表示进入和离开编辑区。若特效跟随文档位置，可记录相邻两次 `progress` 的差值。进度从 0 到 1，分页文档使用全文进度。
 - `send('cue', 'tap')` 请求宿主按用户设置播放声音。画廊通过 `send('close')` 退出。声明 `options.link` 的配套主题可以通过 `send('link', true)` 和 `linked` 共享本次窗口会话的一个布尔值。
 - 在 `media` 中列出相对文件名，在样式中使用 `am-file(filename.webp)` 引用图片或字体。禁止外部链接、任意 URL 和导入。脚本只能访问自己的页面。应用不会提供文件路径、文档内容或 Electron 接口。
 - 可选字段见桌面端 `shared/themePlugin.ts`。索引上限为 1 MiB，每个插件最多 512 个文件、32 MiB，单文件最多 8 MiB。预览 PNG 最多 2 MiB。单段样式最多 64 KiB。

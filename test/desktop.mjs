@@ -28,7 +28,8 @@ for(const release of releases){
   manifests.set(release.id,manifest)
 }
 writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
-const { app, page } = await launchWithMarkdown('# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2\n\nParagraph.', {
+const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' + '\n\nA paragraph with **leaves**.'.repeat(40)
+const { app, page } = await launchWithMarkdown(markdown, {
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
 })
@@ -63,10 +64,18 @@ try{
       await page.mouse.move(box.x+30,box.y+8)
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
+      const editor = page.locator('.editor-component')
+      await editor.hover()
+      await page.mouse.wheel(0, 120)
+      await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBeGreaterThan(0)
+      const wheel = frame.locator('canvas[data-response="wheel"]')
+      await expect(wheel).toBeAttached({timeout:1500})
+      await page.mouse.wheel(0, -120)
+      await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBe(0)
+      await expect(wheel).toBeAttached({timeout:1500})
       await line.evaluate(el=>{
         const bounds = el.getBoundingClientRect()
         const point = {clientX:bounds.left+25,clientY:bounds.top+6,bubbles:true, pointerId:1, isPrimary:true, pointerType:'mouse'}
-        el.dispatchEvent(new WheelEvent('wheel',{...point,deltaY:30}))
         el.dispatchEvent(new MouseEvent('dblclick',{...point,detail:2}))
         el.dispatchEvent(new PointerEvent('pointerdown',{...point,buttons:4,button:1}))
         el.dispatchEvent(new PointerEvent('pointerup',{...point,button:1}))
