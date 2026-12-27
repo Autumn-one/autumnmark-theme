@@ -4,7 +4,7 @@
   "dark": true,
   "background": "#170f19",
   "keywords": "仙逆 動畫 动漫 仙逆动画 姚惜雪 血蝶 血祖之女 血魂丹 血色玉符 血色罗盘 仙府 禁制 弑仙之战 Xian Ni Xianni Renegade Immortal Yao Xixue Yao Xi Xue Blood Butterfly",
-  "revision": 1,
+  "revision": 2,
   "author": "AutumnMark",
   "scene": {
     "effect": "bloodButterfly",
@@ -18,6 +18,14 @@
     "folio",
     "yao-xixue.theme"
   ],
+  "assetOverrides": {
+    "preview.png": "2/preview.png",
+    "assets/themes/yao-xixue/throne.webp": "2/throne.webp",
+    "themeCovers/art/xianni-yao-xixue-2.webp": "2/compass.webp",
+    "themeCovers/art/xianni-yao-xixue-3.webp": "2/seals.webp",
+    "themeCovers/art/xianni-yao-xixue-4.webp": "2/lake.webp",
+    "themeCovers/art/xianni-yao-xixue-5.webp": "2/rebirth.webp"
+  },
   "media": [
     "assets/themes/yao-xixue/throne.webp",
     "assets/themes/yao-xixue/butterfly.svg",
