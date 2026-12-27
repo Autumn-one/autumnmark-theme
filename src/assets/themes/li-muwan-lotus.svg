@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 56" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="jade" x2="0" y2="1">
+      <stop stop-color="#edfffd" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#4acec8" stop-opacity=".15"/>
+    </linearGradient>
+    <path id="petal" d="M36 44Q21 29 36 7Q51 29 36 44Z"/>
+  </defs>
+  <path stroke="#f9dba3" stroke-width="1.6" d="M2 30Q23 24 36 44Q15 49 2 30ZM70 30Q49 24 36 44Q57 49 70 30Z"/>
+  <g stroke="#afeee9" fill="url(#jade)" stroke-width="1.5">
+    <use href="#petal" transform="rotate(-37 36 44)"/>
+    <use href="#petal" transform="rotate(37 36 44)"/>
+    <use href="#petal"/>
+  </g>
+  <path fill="#ffdb9b" d="m36 25 3 8-3 10-3-10ZM36 46l4 4-4 4-4-4Z"/>
+</svg>

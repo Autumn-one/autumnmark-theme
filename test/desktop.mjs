@@ -387,6 +387,10 @@ try{
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))
       }
+      if (name === 'li-muwan') {
+        const { checkMuwan } = await import('./li-muwan.mjs')
+        await checkMuwan(page, frame, expect)
+      }
       if (name === 'xianni-yao-xixue') {
         const { checkXixue } = await import('./yao-xixue.mjs')
         await checkXixue(page, frame, manifest, expect)

@@ -1,0 +1,53 @@
+{
+  "zh": {
+    "experience": {
+      "muwanHint": "在正文顺时针画圈，丹火绕炉，天离丹破焰而出。逆时针画圈，玉简解封，青龙盘阵。长按左键聚火，松开时丹霞随蓄力绽放。右键布阵，中键燃灯。打开「封面」里的特效画廊可逐一重放。"
+    },
+    "covers": {
+      "li-muwan": {
+        "1": "雾海青简",
+        "2": "天离丹火",
+        "3": "云天春信",
+        "4": "竹庭辨草",
+        "5": "雪夜长灯"
+      }
+    },
+    "scores": {
+      "reunion": "重逢"
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "muwanHint": "在內文順時針畫圈，丹火繞爐，天離丹破焰而出。逆時針畫圈，玉簡解封，青龍盤陣。長按左鍵聚火，鬆開時丹霞隨蓄力綻放。右鍵佈陣，中鍵燃燈。從封面選單開啟特效畫廊，可逐一重播。"
+    },
+    "covers": {
+      "li-muwan": {
+        "1": "霧海青簡",
+        "2": "天離丹火",
+        "3": "雲天春信",
+        "4": "竹庭辨草",
+        "5": "雪夜長燈"
+      }
+    },
+    "scores": {
+      "reunion": "重逢"
+    }
+  },
+  "en": {
+    "experience": {
+      "muwanHint": "Circle clockwise to fire the furnace and raise the Tianli Pill. Circle counterclockwise to release the Azure Dragon from its jade slip. Hold and release to cast a flare, right-click to set a ward or middle-click to light a lotus lamp. Replay each effect in the cover gallery."
+    },
+    "covers": {
+      "li-muwan": {
+        "1": "The Jade Slip",
+        "2": "Tianli Fire",
+        "3": "Cloud Heaven",
+        "4": "Bamboo Garden",
+        "5": "Winter Lamp"
+      }
+    },
+    "scores": {
+      "reunion": "Reunion"
+    }
+  }
+}

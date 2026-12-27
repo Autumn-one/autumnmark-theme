@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/li-muwan.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/li-muwan/atmosphere.ts",
+  "src/themeInteraction/li-muwan/drawing.ts",
+  "src/themeInteraction/li-muwan/effects.ts",
+  "src/themeInteraction/li-muwan/gallery.ts",
+  "src/themeInteraction/li-muwan/host.ts",
+  "src/themeInteraction/li-muwan/interaction.ts",
+  "src/themeInteraction/li-muwan/main.ts",
+  "src/themeInteraction/li-muwan/ritual.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

@@ -1,0 +1,135 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0a1928;
+  --editorColor: #dbe8f2;
+  --themeColor: #93e7e0;
+  --sideBarBgColor: #091422;
+  --folio-ink: #f5d39b;
+  --folio-soft: #a9c5d3;
+  --folio-rule: #305062;
+  --folio-print: #68c9c5;
+  --folio-second: #ffb8ab;
+  --folio-tint: #163245;
+  --folio-quote: #10283a;
+  --folio-inline: #a4e8fe;
+  --folio-literal: #beebbf;
+  --folio-mark: #624021;
+  --folio-mark-ink: #ffe4b6;
+  --folio-code-radius: 6px;
+  --h1Color: #fff3d4;
+  --h2Color: #f6daaa;
+  --h3Color: #a8ebe6;
+  --h4Color: #bcd7ff;
+  --h5Color: #f6c6bb;
+  --h6Color: #c2d2e2;
+  --proseHeadingFont: 'Songti SC', 'Noto Serif CJK SC', SimSun, Georgia, serif;
+  --folio-heading-spacing: 0.045em;
+  --folio-prose-spacing: 0.018em;
+  --cover-art: url('./li-muwan.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #0b1c2c;
+  --cover-veil: transparent;
+  --cover-caption-1: '仙逆 · 青龙玉简';
+  --cover-caption-2: '仙逆 · 修魔海';
+  --cover-caption-3: '仙逆 · 云天宗';
+  --cover-caption-4: '仙逆 · 洛河门';
+  --cover-caption-5: '仙逆 · 一简长明';
+  --muwan-lotus: url('./li-muwan-lotus.svg?inline');
+}
+.theme-sidebar::before {
+  opacity: 0.7;
+  mask-image: linear-gradient(transparent, #000 40%, #000 85%, #0007);
+}
+.editor-wrapper,
+.split-preview-pane,
+#preview-tab {
+  background-image:
+    radial-gradient(ellipse at 100% 98%, #2a617438, transparent 45%),
+    radial-gradient(ellipse at 0 15%, #22505f29, transparent 36%);
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0;
+    --am-feather: none;
+    --am-extension: none;
+    align-content: center;
+    padding: 3cqi 54% 3cqi 6%;
+    font-family: 'Kaiti SC', KaiTi, STKaiti, var(--proseHeadingFont);
+    font-size: var(--am-title-size, clamp(20px, 8cqi, 84px));
+    font-weight: 500;
+    line-height: 1.25;
+    text-shadow:
+      0 2px 6px #041625,
+      0 0 18px #081624;
+    border-radius: 5px;
+    box-shadow: 0 8px 26px #020e1957;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    width: 100%;
+    background:
+      linear-gradient(90deg, #061325ed, #091d31a6 29%, transparent 58%),
+      var(--am-picture, var(--cover-art)) center / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #c7f7ff38;
+    animation: none;
+  }
+  :scope.mu-container
+    > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)
+    > .mu-content:not(:empty)::before {
+    content: var(--am-caption);
+    display: block;
+    position: static;
+    margin: 0 0 1.15cqi 0.2em;
+    color: #a6eee7;
+    font: 500 clamp(10px, 1.75cqi, 21px) / 1.4 var(--proseHeadingFont);
+    letter-spacing: 0.27em;
+    text-transform: uppercase;
+  }
+  :scope.mu-container
+    > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)
+    > .mu-content:not(:empty)::after {
+    content: '';
+    display: block;
+    position: static;
+    height: 3.6cqi;
+    width: 28cqi;
+    margin-top: 1.3cqi;
+    background:
+      var(--muwan-lotus) left center / auto 95% no-repeat,
+      linear-gradient(90deg, transparent 21%, #ead4a7 21%, #ead4a700) left center / 100% 1px
+        no-repeat;
+  }
+  @container (width < 420px) {
+    :scope.mu-container
+      > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)
+      > .mu-content:not(:empty)::before {
+      display: none;
+    }
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-inline-start: 1.55em;
+    background: var(--muwan-lotus) left center / 1.2em auto no-repeat;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    background: linear-gradient(96deg, #1a4656ad, #14374e4d 62%, transparent);
+    border-radius: 3px;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: #bdeae8;
+    line-height: 1.9;
+    letter-spacing: 0.055em;
+  }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 26px;
+    background:
+      var(--muwan-lotus) center / auto 100% no-repeat,
+      linear-gradient(
+          90deg,
+          transparent,
+          #7fb7b7 calc(50% - 24px),
+          transparent calc(50% - 24px) calc(50% + 24px),
+          #7fb7b7 calc(50% + 24px),
+          transparent
+        )
+        center / 80% 1px no-repeat !important;
+  }
+}

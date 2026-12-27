@@ -1,0 +1,51 @@
+{
+  "id": "li-muwan",
+  "name": "李慕婉 · 一简长明",
+  "dark": true,
+  "background": "#0a1928",
+  "keywords": "仙逆 仙逆动画 李慕婉 婉儿 婉兒 一簡長明 云天宗 雲天宗 天离丹 天離丹 青龙玉简 青龍玉簡 修魔海 洛河门 丹道 王林 Xian Ni Renegade Immortal Li Muwan Jade Slip",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "muwan",
+    "music": "reunion",
+    "ambient": "brook",
+    "effects": "drop",
+    "primary": "#93e7e0",
+    "secondary": "#f5d39b"
+  },
+  "cues": {
+    "wheel": "rustle",
+    "circle": "altar",
+    "middle": "bell"
+  },
+  "styles": [
+    "folio",
+    "li-muwan.theme"
+  ],
+  "media": [
+    "assets/themes/li-muwan.webp",
+    "assets/themes/li-muwan-lotus.svg",
+    "assets/themes/li-muwan-furnace.webp",
+    "assets/themes/li-muwan-dragon.webp",
+    "themeCovers/art/li-muwan-2.webp",
+    "themeCovers/art/li-muwan-3.webp",
+    "themeCovers/art/li-muwan-4.webp",
+    "themeCovers/art/li-muwan-5.webp"
+  ],
+  "audio": [
+    "reunion",
+    "brook",
+    "drop",
+    "rustle",
+    "altar",
+    "bell"
+  ],
+  "sidebar": 75,
+  "writing": true,
+  "hint": "muwanHint",
+  "gallery": "replay"
+}

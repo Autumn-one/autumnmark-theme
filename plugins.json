@@ -329,6 +329,27 @@
       }
     },
     {
+      "id": "li-muwan",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "李慕婉 · 一简长明",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#0a1928",
+      "keywords": "仙逆 仙逆动画 李慕婉 婉儿 婉兒 一簡長明 云天宗 雲天宗 天离丹 天離丹 青龙玉简 青龍玉簡 修魔海 洛河门 丹道 王林 Xian Ni Renegade Immortal Li Muwan Jade Slip",
+      "manifest": {
+        "path": "plugins/li-muwan/1/manifest.json",
+        "bytes": 33565,
+        "sha256": "e4d9b3dc1c65369af5232ca9818e6ed2de55064a0bfb481284c2f464fdc18d8b"
+      },
+      "preview": {
+        "path": "collection/li-muwan/preview.png",
+        "bytes": 530124,
+        "sha256": "415437036244d513155edf93eaba387b3772eb471e8391a598faa8ef5b99fce5"
+      }
+    },
+    {
       "id": "xianni-liumei",
       "revision": 1,
       "api": 1,
