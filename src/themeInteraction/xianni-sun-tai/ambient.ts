@@ -39,12 +39,13 @@ function chapter(p: Pen, heading: Heading, t: number, full: boolean) {
       glow(p, x, y, 54 + 12 * Math.sin(t * 2 + i), jade, 0.4)
     }
   } else if (slot === 4) {
-    star(p, 503, 123, 15 + pulse * 33, violet)
+    const palm = { x: 472, y: 145 }
+    star(p, palm.x, palm.y, 9 + pulse * 23, violet)
     if (pulse > 0.64) {
       p.save()
       p.globalAlpha *= (pulse - 0.64) * 1.45
-      bolt(p, { x: 442, y: -8 }, { x: 503, y: 123 }, Math.floor(t * 5), violet, 1.3)
-      bolt(p, { x: 503, y: 123 }, { x: 355, y: 315 }, Math.floor(t * 5) + 5, violet)
+      bolt(p, { x: 350, y: -8 }, palm, Math.floor(t * 5), violet, 1.3)
+      bolt(p, palm, { x: 340, y: 315 }, Math.floor(t * 5) + 5, violet)
       p.restore()
     }
   } else if (slot === 5) {
@@ -58,10 +59,10 @@ function chapter(p: Pen, heading: Heading, t: number, full: boolean) {
     }
   } else {
     p.save()
-    p.translate(645, 139)
+    p.translate(656, 88)
     for (let i = 0; i < 5; i++) {
       const a = t * 0.28 + (turn * i) / 5
-      star(p, Math.cos(a) * 192, Math.sin(a) * 153, 4 + pulse * 4, gold)
+      star(p, Math.cos(a) * 196, Math.sin(a) * 148, 4 + pulse * 4, gold)
     }
     p.restore()
     glow(p, 486, 68, 92, jade, 0.21 * pulse)
@@ -70,7 +71,7 @@ function chapter(p: Pen, heading: Heading, t: number, full: boolean) {
     const f = (noise(i * 47) + t * (0.069 + noise(i + 6) * 0.1)) % 1
     const x = 26 + 855 * noise(i) + 20 * Math.sin(i + f * 5)
     const y = 300 * (1 - f)
-    if (x > 555 && x < 765 && y < 195 && (slot === 1 || slot === 4)) continue
+    if (x > 590 && x < 790 && y < 195 && (slot === 1 || slot === 4 || slot === 5)) continue
     star(p, x, y, (0.8 + noise(i * 7) * 3.2) * Math.sin(Math.PI * f), i % 3 === 1 ? gold : color)
   }
   p.restore()

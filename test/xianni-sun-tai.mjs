@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { join, resolve } from 'node:path'
@@ -14,6 +15,20 @@ const entry = JSON.parse(readFileSync(join(root, 'plugins.json'))).plugins.find(
   (plugin) => plugin.id === 'xianni-sun-tai'
 )
 const manifest = JSON.parse(readFileSync(join(root, entry.manifest.path)))
+const originalFiles = JSON.parse(
+  readFileSync(join(root, 'plugins', entry.id, '1/manifest.json'))
+).files
+for (const key of [
+  'preview.png',
+  'assets/themes/xianni-sun-tai.webp',
+  'themeCovers/art/xianni-sun-tai-4.webp',
+  'themeCovers/art/xianni-sun-tai-5.webp'
+]) {
+  const original = originalFiles[key]
+  const bytes = readFileSync(join(root, original.path))
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), original.sha256, original.path)
+  assert.notEqual(manifest.files[key].sha256, original.sha256, key)
+}
 const files = { 'theme-plugins/installed.json': JSON.stringify([entry]) }
 for (const { path, sha256 } of [entry.manifest, ...Object.values(manifest.files)]) {
   files['theme-plugins/files/' + sha256] = readFileSync(join(root, path))
@@ -160,6 +175,10 @@ try {
   await page.locator('.covers-menu .effects-trigger').click()
   const gallery = layer('gallery')
   await expect(gallery.locator('dialog[open] nav button')).toHaveCount(19)
+  await expect(gallery.locator('button[data-effect="clockwise"]')).toHaveAttribute(
+    'aria-pressed',
+    'true'
+  )
   await gallery.locator('button[data-effect="counterclockwise"]').click()
   await expect(gallery.locator('button[aria-pressed="true"]')).toHaveAttribute(
     'data-effect',

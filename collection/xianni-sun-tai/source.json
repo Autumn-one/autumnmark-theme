@@ -4,7 +4,7 @@
   "dark": true,
   "background": "#0e131d",
   "keywords": "仙逆 尸阴宗 婴变 大长老 孙爷爷 本命魂血 元神锁链 雷之意境 第四魂 落月村 王平 孙泰 Sun Tai Xian Ni Renegade Immortal",
-  "revision": 1,
+  "revision": 2,
   "author": "AutumnMark",
   "standalone": true,
   "fullWidth": true,
@@ -23,6 +23,12 @@
     "xianni",
     "xianni-sun-tai.theme"
   ],
+  "assetOverrides": {
+    "preview.png": "2/preview.png",
+    "assets/themes/xianni-sun-tai.webp": "2/elder.webp",
+    "themeCovers/art/xianni-sun-tai-4.webp": "2/thunder.webp",
+    "themeCovers/art/xianni-sun-tai-5.webp": "2/village.webp"
+  },
   "media": [
     "assets/themes/xianni-sun-tai.webp",
     "themeCovers/art/xianni-sun-tai-2.webp",
