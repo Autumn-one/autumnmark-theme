@@ -434,6 +434,27 @@
       }
     },
     {
+      "id": "xianni-hongdie",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "红蝶 · 雪域绝情",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#0c1523",
+      "keywords": "仙逆 红蝶 雪域国 绝情意境 本命玫瑰 冰神 分神变 昆极鞭 Xian Ni Hong Die Hongdie Renegade Immortal",
+      "manifest": {
+        "path": "plugins/xianni-hongdie/1/manifest.json",
+        "bytes": 38122,
+        "sha256": "a34d2435e11770fc4a16b6c37a6bb87d39cf12eea45da74d8fc58cbc7afef479"
+      },
+      "preview": {
+        "path": "collection/xianni-hongdie/preview.png",
+        "bytes": 326665,
+        "sha256": "4ad4d0358d983177da6ca32653c65f45d7fd03bdfbf3db38fb84efac6178e2cd"
+      }
+    },
+    {
       "id": "jujutsu",
       "revision": 2,
       "api": 1,

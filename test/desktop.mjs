@@ -111,6 +111,35 @@ async function checkSasuke(frame) {
   await expect(frame.locator('canvas[data-response="charge"],canvas[data-response="click"]')).toHaveCount(0)
 }
 
+async function checkHongdie(frame, motion, background) {
+  for (const layer of [frame, motion, background]) {
+    await expect(layer.locator('html')).toHaveCSS('color-scheme', 'dark')
+  }
+  const host = page.locator('.editor-wrapper')
+  const response = kind => frame.locator('canvas[data-response="' + kind + '"]')
+  for (const [spin, name] of [[1, 'clockwise'], [-1, 'counterclockwise']]) {
+    await host.evaluate((el, spin) => {
+      const box = el.getBoundingClientRect()
+      for (let i = 0; i <= 36; i++) {
+        const angle = spin * Math.PI * i / 18
+        el.dispatchEvent(new PointerEvent('pointermove', {
+          pointerType: 'mouse', isPrimary: true,
+          clientX: box.left + box.width / 2 + Math.cos(angle) * 82,
+          clientY: box.top + box.height / 2 + Math.sin(angle) * 82
+        }))
+      }
+    }, spin)
+    await expect(response(name)).toBeAttached()
+  }
+  await host.dispatchEvent('pointerdown', { pointerType: 'mouse', buttons: 1, button: 0, clientX: 290, clientY: 240 })
+  await expect(response('charge')).toBeAttached()
+  await host.dispatchEvent('pointerup', { pointerType: 'mouse', button: 0, clientX: 290, clientY: 240 })
+  await expect(response('release')).toBeAttached()
+  await expect(response('charge')).toHaveCount(0)
+  await host.dispatchEvent('contextmenu', { button: 2, clientX: 290, clientY: 240 })
+  await expect(response('context')).toBeAttached()
+}
+
 async function checkCrossing(frame, id) {
   const host = page.locator('.editor-wrapper')
   const arrival = frame.locator('canvas[data-response="arrival"]')
@@ -187,6 +216,7 @@ try{
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
       await checkCrossing(frame, name)
+      if (name === 'xianni-hongdie') await checkHongdie(frame, motion, background)
       if (name === 'zoro') {
         for (const layer of [frame, motion, background]) {
           await expect(layer.locator('html')).toHaveCSS('color-scheme', 'dark')

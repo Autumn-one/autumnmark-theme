@@ -1,0 +1,44 @@
+{
+  "en": {
+    "experience": {
+      "hongdieHint": "Click to bloom a rose. Right-click to crack the whip, hold and release to sever the threads, or middle-click to open the return gate. Trace a clockwise circle without pressing to split the rose, counterclockwise to summon the Ice God."
+    },
+    "covers": {
+      "xianni-hongdie": {
+        "1": "Snowborn",
+        "2": "Soulbound Rose",
+        "3": "The Ice God",
+        "4": "Severed Ties",
+        "5": "Thaw"
+      }
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "hongdieHint": "单击绽放本命玫瑰，右键挥出昆极鞭，中键开启一元开泰镯。按住左键蓄力，松开斩断情丝。松开鼠标按键画圈，顺时针使出分神变，逆时针召来冰神。"
+    },
+    "covers": {
+      "xianni-hongdie": {
+        "1": "雪域天骄",
+        "2": "本命玫瑰",
+        "3": "冰神降临",
+        "4": "绝情意境",
+        "5": "雪尽归蝶"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "hongdieHint": "按一下綻放本命玫瑰，右鍵揮出崑極鞭，中鍵開啟一元開泰鐲。按住左鍵蓄力，放開斬斷情絲。放開滑鼠按鍵畫圈，順時針使出分神變，逆時針召來冰神。"
+    },
+    "covers": {
+      "xianni-hongdie": {
+        "1": "雪域天驕",
+        "2": "本命玫瑰",
+        "3": "冰神降臨",
+        "4": "絕情意境",
+        "5": "雪盡歸蝶"
+      }
+    }
+  }
+}

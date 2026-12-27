@@ -1,0 +1,137 @@
+@font-face {
+  font-family: 'Hongdie Brush';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0c1523;
+  --editorColor: #d6e5f3;
+  --sideBarBgColor: #0a101d;
+  --themeColor: #ff8f9d;
+  --folio-ink: #f9ebdc;
+  --folio-soft: #aabed6;
+  --folio-rule: #35455c;
+  --folio-print: #dfa976;
+  --folio-second: #9addee;
+  --folio-tint: #1c2a40;
+  --folio-quote: #162236;
+  --folio-inline: #ffc7af;
+  --folio-literal: #a5e6f6;
+  --folio-mark: #603345;
+  --folio-mark-ink: #fff2dd;
+  --h1Color: #fff2d9;
+  --h3Color: #ffa2a6;
+  --selectionColor: #854759a8;
+  --story-font: 'Source Han Serif SC', 'Songti SC', 'STSong', SimSun, Georgia, serif;
+  --cover-art: url('./hongdie/snow.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-font: 'Hongdie Brush', 'Kaiti SC', KaiTi, var(--story-font);
+  --cover-sky: #091525;
+  --cover-shadow: 0 2px 6px #080712, 0 0 28px #301124;
+  --cover-caption: '雪域';
+  --cover-caption-1: '雪 域';
+  --cover-caption-2: '玫 瑰';
+  --cover-caption-3: '冰 神';
+  --cover-caption-4: '绝 情';
+  --cover-caption-5: '归 蝶';
+  --chapter-icon: url('./hongdie/wing.svg?inline');
+  --chapter-end: url('./hongdie/ice.svg?inline');
+  --chapter-rule: linear-gradient(90deg, #c67d6c, #d7b17633 55%, #6eacc3);
+  --subheading-mark: var(--chapter-icon) center / contain no-repeat;
+  --divider-icon: var(--chapter-icon);
+}
+.theme-sidebar::before {
+  background: var(--am-art-4) 75% bottom / cover no-repeat;
+  mask-image: linear-gradient(transparent, black 42%);
+  opacity: 0.6;
+}
+@media screen {
+  .editor-wrapper::before {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: min(47%, 37vw);
+    background: var(--am-art-3) 72% bottom / cover no-repeat;
+    mask-image: linear-gradient(transparent, #000 100%);
+    opacity: 0.095;
+    pointer-events: none;
+  }
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-extension: none;
+    --am-feather: none;
+    --am-align: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.55cqi;
+    padding: 3cqi 53% 3cqi 6.3%;
+    font: 400 min(clamp(22px, 6.8cqi, 78px), var(--am-title-size, 78px)) / 1.14 var(--cover-font);
+    letter-spacing: 0.05em;
+    border-radius: 5px;
+    text-align: left;
+    text-wrap: balance;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    animation: none;
+    background:
+      linear-gradient(90deg, #03091794 0%, #08152751 36%, transparent 57%),
+      var(--am-picture, var(--cover-art)) 74% 40% / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #b8d7f432;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    content: '仙逆　' var(--am-caption, var(--cover-caption));
+    position: static;
+    grid-row: 1;
+    margin: 0;
+    padding: 0 4.2em 0 0.39em;
+    font: 500 clamp(10px, 1.65cqi, 18px) / 1.72 var(--story-font);
+    color: #fff3d5;
+    letter-spacing: 0.16em;
+    background:
+      linear-gradient(#aa233cf0, #931a34ef) left / 2.95em 100% no-repeat,
+      var(--chapter-end) right center / 3.6em auto no-repeat;
+    text-shadow: 0 1px 3px #0b0e25;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):is(.mu-active, :has(.mu-content:empty)) {
+    display: block;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):has(.mu-content:not(:empty)) > .mu-content {
+    overflow-wrap: anywhere;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    font-size: clamp(1.22em, 3.65cqi, 1.65em);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    background-size: calc(100% - 5.2em) 1px;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    width: 1.52em;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {
+    padding: 0.85em 1.4em;
+    border-inline-start: 2px solid #d95b72;
+    background:
+      linear-gradient(93deg, #291c2c 0%, #1a2337 65%, #0b142475),
+      var(--am-art-2) right 44% / 40% auto no-repeat #1a2337;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child {
+    margin: 0;
+    font: 1.12em / 1.85 KaiTi, 'Kaiti SC', var(--story-font);
+    color: #f4e1d6;
+  }
+  @container (width < 480px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 49%;
+      font-size: min(clamp(18px, 6cqi, 26px), var(--am-title-size, 26px));
+    }
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      padding-right: 0;
+      background-size: 2.95em 100%, 0;
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-30 -25 60 52">
+  <defs>
+    <linearGradient id="silk" x2=".9" y2=".6">
+      <stop stop-color="#641233"/><stop offset=".52" stop-color="#f03855"/><stop offset="1" stop-color="#ffa697"/>
+    </linearGradient>
+    <g id="wing" stroke="#ffce94" stroke-width=".85" stroke-linejoin="round" fill="url(#silk)">
+      <path d="M2 3Q5-13 27-20Q26-4 18-3Q26 3 9 4Q20 1 19 8Q13 9 18 20Q11 14 10 14Q1 15 2 3Z"/>
+      <path fill="none" d="M1 4Q19-9 27-20M13-6Q18-3 22-9M2 4Q9 8 18 8M1 4Q10 10 14 15M2 0Q3-9 10-13"/>
+      <circle cx="10" cy="9" r="1.7" fill="#581729"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+  <path fill="#ffe9ae" d="M0-7Q4-4 0 11Q-4-4 0-7Z"/>
+</svg>

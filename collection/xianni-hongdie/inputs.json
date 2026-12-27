@@ -1,0 +1,13 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/xianni-hongdie.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/xianni-hongdie/art.ts",
+  "src/themeInteraction/xianni-hongdie/gallery.ts",
+  "src/themeInteraction/xianni-hongdie/main.ts",
+  "src/themeInteraction/xianni-hongdie/spells.ts",
+  "src/themeInteraction/xianni-hongdie/stage.ts"
+]

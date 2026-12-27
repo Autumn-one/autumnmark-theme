@@ -1,0 +1,48 @@
+{
+  "id": "xianni-hongdie",
+  "name": "红蝶 · 雪域绝情",
+  "dark": true,
+  "background": "#0c1523",
+  "keywords": "仙逆 红蝶 雪域国 绝情意境 本命玫瑰 冰神 分神变 昆极鞭 Xian Ni Hong Die Hongdie Renegade Immortal",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "hongdie",
+    "music": "midnight",
+    "ambient": "space",
+    "effects": "bell",
+    "primary": "#ff8796",
+    "secondary": "#91dffa"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "xianni-hongdie.theme"
+  ],
+  "media": [
+    "assets/themes/hongdie/snow.webp",
+    "themeCovers/art/xianni-hongdie-2.webp",
+    "themeCovers/art/xianni-hongdie-3.webp",
+    "themeCovers/art/xianni-hongdie-4.webp",
+    "themeCovers/art/xianni-hongdie-5.webp"
+  ],
+  "audio": [
+    "space",
+    "bell",
+    "wing",
+    "altar",
+    "shatter"
+  ],
+  "cues": {
+    "wheel": "wing",
+    "circle": "shatter",
+    "middle": "altar"
+  },
+  "sidebar": 74,
+  "writing": true,
+  "hint": "hongdieHint",
+  "gallery": "replay"
+}
