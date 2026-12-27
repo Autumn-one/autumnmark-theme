@@ -1,0 +1,14 @@
+{
+  "zh": {
+    "covers": { "zoro": { "1": "和道一文字", "2": "霜月之约", "3": "炼狱鬼斩", "4": "阎魔出鞘", "5": "向着黎明" } },
+    "experience": {
+      "zoroHint": "单击三刀交错，双击二刀居合，右键一刀狮子歌歌，中键三千世界。按住左键等待三道刀焰亮起，松开使出飞龙侍极。在正文空手顺时针画圈唤起黑绳大龙卷，逆时针画圈发动九刀流·阿修罗。五张封面各有一招。移入、移出、悬停、甩动、拖划、滚轮、连点、选字、勾选和保存也有回应。可在封面菜单的特效画廊中重放。"
+    }
+  },
+  "en": {
+    "covers": { "zoro": { "1": "Wado Ichimonji", "2": "A Promise in Snow", "3": "Purgatory Onigiri", "4": "Enma Unbound", "5": "Sailing at Dawn" } },
+    "experience": {
+      "zoroHint": "Click for three cuts, double-click for a twin draw, right-click for Lion's Song or middle-click for Three Thousand Worlds. Hold until three blades ignite and release for Dragon Damnation. Circle clockwise for Black Rope Dragon Twister or counterclockwise for Nine-Sword Style Asura, with no button held. Click each of the five covers for its own technique. Try entering, leaving, hovering, flicking, dragging, scrolling, chaining clicks, selecting text, ticking tasks and saving. Replay the techniques in the cover menu."
+    }
+  }
+}

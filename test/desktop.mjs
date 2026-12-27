@@ -143,6 +143,43 @@ try{
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
       await checkCrossing(frame, name)
+      if (name === 'zoro') {
+        for (const layer of [frame, motion, background]) {
+          await expect(layer.locator('html')).toHaveCSS('color-scheme', 'dark')
+        }
+        assert.equal(manifest.options.cover.slots.length, 5)
+        const art = manifest.files
+        const keys = ['assets/themes/zoro/oath.webp', ...[2, 3, 4, 5].map(i => 'themeCovers/art/zoro-' + i + '.webp')]
+        assert.equal(new Set(keys.map(key => art[key].sha256)).size, 5)
+        const technique = name => frame.locator('canvas[data-technique="' + name + '"]')
+        for (const spin of [1, -1]) {
+          await line.evaluate((el, direction) => {
+            const box = el.getBoundingClientRect()
+            for (let i = 0; i <= 32; i++) {
+              const angle = direction * i * Math.PI / 16
+              el.dispatchEvent(new PointerEvent('pointermove', {
+                isPrimary: true, pointerType: 'mouse', clientX: box.x + 140 + 72 * Math.cos(angle),
+                clientY: box.y + 72 * Math.sin(angle)
+              }))
+            }
+          }, spin)
+          await expect(technique(spin === 1 ? 'tornado' : 'asura')).toBeAttached()
+        }
+        await page.mouse.down()
+        await expect(technique('charge')).toBeAttached()
+        await page.mouse.up()
+        await expect(technique('release')).toBeAttached()
+        // The native menu can keep Windows in a modal loop after the test window has lost focus.
+        await line.evaluate(el => {
+          const box = el.getBoundingClientRect()
+          const event = new MouseEvent('contextmenu', {
+            cancelable: true, button: 2, clientX: box.x + 24, clientY: box.y + 8
+          })
+          event.preventDefault()
+          el.dispatchEvent(event)
+        })
+        await expect(technique('context')).toBeAttached()
+      }
       const editor = page.locator('.editor-component')
       await editor.hover()
       await page.mouse.wheel(0, 120)
@@ -165,6 +202,7 @@ try{
         el.dispatchEvent(new PointerEvent('pointerup',{...point,button:1}))
         document.getSelection().selectAllChildren(el)
       })
+      if (name === 'zoro') await expect(frame.locator('canvas[data-technique="middle"]')).toBeAttached()
       await page.waitForTimeout(100)
       await line.evaluate(()=>document.getSelection().removeAllRanges())
       if (name === 'yun-xi') {

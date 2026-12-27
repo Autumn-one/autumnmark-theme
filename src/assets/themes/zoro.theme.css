@@ -1,0 +1,155 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0b1716;
+  --editorColor: #d6e5dc;
+  --sideBarBgColor: #091310;
+  --sideBarColor: #c4d9cb;
+  --itemBgColor: #193a31;
+  --themeColor: #76ebbc;
+  --selectionColor: #267256bd;
+  --deleteColor: #ff967d;
+  --folio-ink: #fff1cd;
+  --folio-soft: #acc7b9;
+  --folio-rule: #35564b;
+  --folio-print: #e7bc74;
+  --folio-second: #edc888;
+  --folio-tint: #182e28;
+  --folio-quote: #112521;
+  --folio-inline: #9df5cf;
+  --folio-literal: #debafa;
+  --folio-mark: #64471e;
+  --folio-mark-ink: #ffecbb;
+  --folio-code-radius: 6px;
+  --codeBgColor: #18362f;
+  --footnoteBgColor: #18362f;
+  --h1Color: #fff7db;
+  --h2Color: #f9d692;
+  --h3Color: #8febc5;
+  --h4Color: #dbb5ff;
+  --h5Color: #f1c598;
+  --h6Color: #b8cfbd;
+  --zoro-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, Georgia, serif;
+  --zoro-guard: url('./zoro/guard.svg?inline');
+  --zoro-katana: url('./zoro/katana.svg?inline');
+  --cover-art: url('./zoro/oath.webp?inline');
+  --cover-caption: 'I   /   WADO ICHIMONJI';
+  --cover-caption-2: 'II   /   SHIMOTSUKI';
+  --cover-caption-3: 'III   /   RENGOKU ONIGIRI';
+  --cover-caption-4: 'IV   /   ENMA';
+  --cover-caption-5: 'V   /   ROMANCE DAWN';
+  --cover-sky: #041211;
+  --cover-height: calc(100cqi / 3);
+  --am-color-1: #e9c378;
+  --am-light-1: 44% 66%;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    display: grid;
+    align-content: center;
+    margin-block: 1em 0.6em;
+    padding: 6cqi 53% 5cqi 5%;
+    font-family: 'STKaiti', KaiTi, 'Kaiti SC', var(--zoro-serif);
+    font-size: var(--am-title-size, clamp(22px, 7.6cqi, 92px));
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 0.035em;
+    color: #fff7db;
+    background: var(--cover-sky);
+    text-shadow: 0 2px 5px #000, 0 0 18px #062017;
+    box-shadow: 0 1px #c49b5366, 0 -1px #eecf8340;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background:
+      linear-gradient(90deg, #03181266 0%, #02100d3b 36%, transparent 57%),
+      var(--am-picture, var(--cover-art)) right center / 100% auto no-repeat;
+    animation: none;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: var(--am-caption, var(--cover-caption));
+    top: 12%;
+    left: 5%;
+    color: var(--am-color, var(--folio-print));
+    background: var(--zoro-guard) left center / contain no-repeat;
+    padding-left: 3.8cqi;
+    font: 600 clamp(8px, 1.25cqi, 17px) / 2 Georgia, serif;
+    letter-spacing: 0.22em;
+    white-space: pre;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    padding-right: 7%;
+    font-size: clamp(19px, 4.2cqi, 52px);
+    text-shadow: 0 1px 4px #000, 0 0 7px #000;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active::before {
+    background-image: linear-gradient(90deg, #02120dc4, #02120d55), var(--am-picture, var(--cover-art));
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    font-family: var(--zoro-serif);
+    font-size: 1.48em;
+    padding: 0.1em 0 0.24em 1.54em;
+    background: linear-gradient(90deg, #ddbd7477, #5ead8b55 45%, transparent) left bottom / 100% 1px no-repeat;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    inset: 0.24em auto auto 0;
+    width: 1.1em;
+    height: 1.1em;
+    background: var(--zoro-guard) center / contain no-repeat;
+  }
+  :scope h3.mu-atx-heading {
+    padding-left: 1.22em;
+    font-size: 1.24em;
+  }
+  :scope h3.mu-atx-heading::before {
+    content: '';
+    width: 0.08em;
+    height: 0.82em;
+    inset: 0.32em auto auto 0.19em;
+    transform: skew(-24deg);
+    background: #ebcf8c;
+    box-shadow: 0.24em 0 #ebcf8c, 0.48em 0 #ebcf8c;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    position: relative;
+    background:
+      linear-gradient(110deg, #e6c4750d, transparent 55%),
+      repeating-linear-gradient(135deg, #92f5cd06 0 1px, transparent 1px 9px),
+      var(--folio-quote);
+    border-left: 2px solid var(--folio-print);
+    box-shadow: inset 3px 0 #112521, inset 4px 0 #d3a85866;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    content: none;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: #e4debe;
+    font-family: var(--zoro-serif);
+  }
+  :scope .mu-thematic-break:not(.mu-active) {
+    position: relative;
+    height: 2.8em;
+  }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    inset: 0;
+    height: 100%;
+    background:
+      var(--zoro-katana) center / min(31%, 11em) auto no-repeat,
+      linear-gradient(90deg, transparent, #b39a56 29%, transparent 34% 66%, #b39a56 71%, transparent) center / 100% 1px no-repeat !important;
+  }
+  @container (width < 520px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      letter-spacing: 0.1em;
+      font-size: 1.68cqi;
+      padding-left: 4.4cqi;
+    }
+  }
+}

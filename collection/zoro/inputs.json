@@ -1,0 +1,16 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/zoro.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/zoro/api.ts",
+  "src/themeInteraction/zoro/blade.ts",
+  "src/themeInteraction/zoro/effects.ts",
+  "src/themeInteraction/zoro/gallery.ts",
+  "src/themeInteraction/zoro/interaction.ts",
+  "src/themeInteraction/zoro/main.ts",
+  "src/themeInteraction/zoro/motion.ts",
+  "src/themeInteraction/zoro/stage.ts",
+  "src/themeInteraction/zoro/techniques.ts"
+]
