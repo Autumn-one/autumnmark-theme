@@ -1,0 +1,96 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #0d1224;
+  --editorColor: #dce4f5;
+  --sideBarBgColor: #0a1020;
+  --themeColor: #bbccff;
+  --folio-ink: #ffe2ac;
+  --folio-soft: #b4bfdc;
+  --folio-rule: #364260;
+  --folio-print: #cbb6ff;
+  --folio-second: #84e6eb;
+  --folio-tint: #1b2643;
+  --folio-quote: #151d35;
+  --folio-inline: #9eedec;
+  --folio-literal: #f4d4a0;
+  --folio-mark: #55417c;
+  --folio-mark-ink: #fff8df;
+  --folio-prose-spacing: 0.036em;
+  --folio-heading-spacing: 0.065em;
+  --folio-code-radius: 6px;
+  --selectionColor: #384876;
+  --h1Color: #fff4dc;
+  --h2Color: #c6d6ff;
+  --h3Color: #d5bcff;
+  --h4Color: #a1e0ed;
+  --h5Color: #ffdca9;
+  --h6Color: #acbcdf;
+  --proseHeadingFont: 'Noto Serif SC', 'Songti SC', SimSun, Georgia, serif;
+  --cover-art: url('./yuechan/veil.webp?inline');
+  --cover-height: 40cqi;
+  --cover-veil: transparent;
+  --cover-sky: transparent;
+  --moon-seal: url('./yuechan/seal.svg?inline');
+}
+.theme-sidebar::before {
+  aspect-ratio: 1 / 2;
+  max-height: 66%;
+  background: var(--cover-art) left bottom / auto 100% no-repeat;
+  mask-image: linear-gradient(transparent, black 50%, black 80%, #0006);
+  opacity: 0.7;
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0;
+    --am-width: 100%;
+    --am-feather: none;
+    --am-extension: none;
+    padding: 31.5cqi 4cqi 2.5cqi;
+    border-radius: 6px;
+    font-size: clamp(21px, 5cqi, 52px);
+    line-height: 1.3;
+    letter-spacing: 0.1em;
+    color: var(--h1Color);
+    text-shadow: 0 2px 6px #070e22, 0 0 18px #0d1224;
+    background: linear-gradient(#0c1222, #131c33);
+    box-shadow: inset 0 0 0 1px #cedcff26;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    inset: 0 auto auto 0;
+    background:
+      linear-gradient(transparent 54%, #0b102437 67%, #10182edd 94%, #121b31),
+      var(--am-picture, var(--cover-art)) center / 100% 100% no-repeat;
+    box-shadow: inset 0 1px 0 #fff4;
+    animation: none;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)::after {
+    content: '';
+    inset: auto 4% -0.55em 4%;
+    height: 1.1em;
+    background:
+      var(--moon-seal) center / 1.2em auto no-repeat,
+      linear-gradient(90deg, transparent, #ebd1a4 45%, transparent 45% 55%, #ebd1a4 55%, transparent) center / 100% 1px no-repeat;
+  }
+  :scope.mu-container > h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {
+    padding-left: 1.52em;
+  }
+  :scope.mu-container > h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)::before {
+    content: '';
+    inset: 0.14em auto auto 0;
+    width: 1.28em;
+    height: 1.12em;
+    background: var(--moon-seal) center / contain no-repeat;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    background: linear-gradient(105deg, #30295288, #19284977 60%, transparent);
+    border-left: 2px solid var(--folio-print);
+    padding: 0.68em 1.4em;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: #d1d8fa;
+    letter-spacing: 0.065em;
+  }
+  :scope .mu-paragraph {
+    line-height: max(1.92, var(--mu-line-height, 1.92));
+  }
+}

@@ -129,7 +129,8 @@ export async function compile(source, media) {
     absWorkingDir: import.meta.dirname,
     stdin: {
       resolveDir: resolve('src'), loader: 'ts',
-      contents: `import './run'
+      contents: source.standalone ? `import { mount } from './themeInteraction/${id}/main'
+        mount(window.themePlugin)` : `import './run'
       ${gallery ? `import { createApp } from 'vue'
       import Gallery from './themeCovers/${entry}.vue'
       if (window.themePlugin.layer === 'gallery') {

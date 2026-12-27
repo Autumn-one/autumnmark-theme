@@ -1,0 +1,33 @@
+{
+  "id": "yuechan",
+  "name": "月婵 · 补天凝月",
+  "dark": true,
+  "background": "#0d1224",
+  "keywords": "完美世界 完美世界动画 月婵仙子 月嬋 月嬋仙子 补天教 补天术 補天教 主身 次身 清漪 神凰 真龙 Yue Chan Yuechan Qing Yi Perfect World Heaven Mending",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "scene": {
+    "effect": "yuechan",
+    "music": "midnight",
+    "ambient": "brook",
+    "effects": "chime",
+    "primary": "#bbccff",
+    "secondary": "#ffdea2"
+  },
+  "styles": ["folio", "yuechan.theme"],
+  "media": [
+    "assets/themes/yuechan/veil.webp",
+    "themeCovers/art/yuechan-2.webp",
+    "themeCovers/art/yuechan-3.webp",
+    "themeCovers/art/yuechan-4.webp",
+    "themeCovers/art/yuechan-5.webp",
+    "themeInteraction/yuechan/light.webp"
+  ],
+  "audio": ["brook", "chime", "midnight"],
+  "sidebar": 72,
+  "writing": true,
+  "hint": "yuechanHint",
+  "gallery": "replay"
+}

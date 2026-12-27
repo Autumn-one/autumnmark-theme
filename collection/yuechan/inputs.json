@@ -1,0 +1,15 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/yuechan.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/sprite.ts",
+  "src/themeInteraction/yuechan/circles.ts",
+  "src/themeInteraction/yuechan/gallery.ts",
+  "src/themeInteraction/yuechan/input.ts",
+  "src/themeInteraction/yuechan/light.ts",
+  "src/themeInteraction/yuechan/main.ts",
+  "src/themeInteraction/yuechan/sky.ts",
+  "src/themeInteraction/yuechan/techniques.ts"
+]
