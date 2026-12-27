@@ -1,0 +1,72 @@
+{
+  "en": {
+    "experience": {
+      "narutoHint": "Click for a Rasengan. Hold still for 0.42 s, then release to unleash a Giant Rasengan. Right-click to open the Eight Signs Seal or middle-click for a Tailed Beast Bomb. Trace a circle without pressing a button. Clockwise casts a Wind Style Rasen Shuriken, counterclockwise releases nine chakra flames. Replay the effects in the cover menu."
+    },
+    "covers": {
+      "naruto": {
+        "1": "Leaf Village",
+        "2": "Rasengan",
+        "3": "Sage Mode",
+        "4": "Kurama Link",
+        "5": "Seventh Hokage"
+      }
+    }
+  },
+  "zh-CN": {
+    "experience": {
+      "narutoHint": "单击凝出螺旋丸，按住左键 0.42 秒开始蓄力，松开释放大玉螺旋丸。右键展开八卦封印，中键引爆尾兽玉。鼠标不按键画圈，顺时针施展风遁·螺旋手里剑，逆时针释放九道查克拉焰。可在封面菜单的特效画廊中逐个回放。"
+    },
+    "covers": {
+      "naruto": {
+        "1": "木叶少年",
+        "2": "螺旋丸",
+        "3": "仙人模式",
+        "4": "九喇嘛模式",
+        "5": "七代目火影"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "narutoHint": "點擊凝出螺旋丸，按住左鍵 0.42 秒開始蓄力，放開釋放大玉螺旋丸。右鍵展開八卦封印，中鍵引爆尾獸玉。滑鼠不按鍵畫圈，順時針施展風遁·螺旋手裏劍，逆時針釋放九道查克拉焰。可在封面選單的特效藝廊中逐一重播。"
+    },
+    "covers": {
+      "naruto": {
+        "1": "木葉少年",
+        "2": "螺旋丸",
+        "3": "仙人模式",
+        "4": "九喇嘛模式",
+        "5": "第七代火影"
+      }
+    }
+  },
+  "ja": {
+    "experience": {
+      "narutoHint": "クリックで螺旋丸、左ボタンを長押しして離すと大玉螺旋丸。右クリックで八卦封印、中クリックで尾獣玉。ボタンを押さずに時計回りに円を描くと風遁・螺旋手裏剣、反時計回りなら九つのチャクラの炎が広がります。"
+    },
+    "covers": {
+      "naruto": {
+        "1": "木ノ葉の少年",
+        "2": "螺旋丸",
+        "3": "仙人モード",
+        "4": "九喇嘛モード",
+        "5": "七代目火影"
+      }
+    }
+  },
+  "zh": {
+    "experience": {
+      "narutoHint": "单击凝出螺旋丸，按住左键 0.42 秒开始蓄力，松开释放大玉螺旋丸。右键展开八卦封印，中键引爆尾兽玉。鼠标不按键画圈，顺时针施展风遁·螺旋手里剑，逆时针释放九道查克拉焰。可在封面菜单的特效画廊中逐个回放。"
+    },
+    "covers": {
+      "naruto": {
+        "1": "木叶少年",
+        "2": "螺旋丸",
+        "3": "仙人模式",
+        "4": "九喇嘛模式",
+        "5": "七代目火影"
+      }
+    }
+  }
+}

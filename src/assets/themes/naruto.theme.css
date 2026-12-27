@@ -1,0 +1,122 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #101929;
+  --editorColor: #e0e7ef;
+  --sideBarBgColor: #0c1321;
+  --themeColor: #ffac56;
+  --folio-ink: #fff1d5;
+  --folio-soft: #adc1d7;
+  --folio-rule: #34475e;
+  --folio-print: #ff8437;
+  --folio-second: #ffc076;
+  --folio-tint: #1d2c43;
+  --folio-quote: #19273b;
+  --folio-inline: #91e6ff;
+  --folio-literal: #ffbf82;
+  --folio-mark: #ffcc7b;
+  --folio-mark-ink: #311707;
+  --h1Color: #fff9eb;
+  --h3Color: var(--folio-inline);
+  --linkColor: #82dfff;
+  --selectionColor: #269fe259;
+  --cover-art: url('./naruto/dawn.webp?inline');
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #0a1628;
+  --cover-veil: transparent;
+  --cover-font: Georgia, 'STKaiti', 'KaiTi', 'Songti SC', serif;
+  --cover-caption-1: '01   /   KONOHA';
+  --cover-caption-2: '02   /   RASENGAN';
+  --cover-caption-3: '03   /   SENJUTSU';
+  --cover-caption-4: '04   /   KURAMA';
+  --cover-caption-5: '05   /   HOKAGE';
+  --cover-caption: var(--cover-caption-1);
+  --am-color-1: #ffae5b;
+  --chapter-icon: url('./naruto/leaf.svg?inline');
+  --chapter-end: linear-gradient(110deg, transparent 30%, #ff8035 30% 40%, transparent 40% 50%, #ffac56 50% 60%, transparent 60% 70%, #ffde9c 70% 80%, transparent 80%);
+  --chapter-rule: linear-gradient(90deg, #fb934078, #ffa96025);
+  --divider-icon: url('./naruto/wind.svg?inline');
+  --subheading-mark: var(--divider-icon) center / contain no-repeat;
+  --quote-icon: url('./naruto/seal.svg?inline');
+  --quote-symbol: var(--chapter-icon);
+}
+
+.theme-sidebar::before {
+  aspect-ratio: 1;
+  mask-image: linear-gradient(transparent, black 43%);
+  opacity: 0.55;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-align: 0;
+    --am-feather: none;
+    --am-extension: none;
+    padding: 3cqi 55% 3cqi 5.5%;
+    margin: 1em 0 0.55em;
+    color: var(--h1Color);
+    font: 900 min(var(--am-title-size, 7.2cqi), 7.2cqi, 82px) / 1.22 var(--cover-font);
+    text-shadow: 0 2px 6px #030b18cc, 0 0 18px #0a1628;
+    letter-spacing: 0.045em;
+    border-radius: 4px;
+    box-shadow: 0 6px 22px #0003;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #08152930 20%, #09132680 36%, transparent 54%),
+      var(--am-picture, var(--cover-art)) center / 100% 100% no-repeat;
+    box-shadow: inset 0 0 0 1px #ffdcaf24;
+    animation: none;
+  }
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    content: var(--am-caption, var(--cover-caption));
+    margin-top: 1.9cqi;
+    padding-left: 5.5cqi;
+    color: var(--am-color, var(--themeColor));
+    background: linear-gradient(currentColor, currentColor) left center / 4cqi 2px no-repeat;
+    font: 700 clamp(10px, 1.42cqi, 18px) / 1.3 'Segoe UI', sans-serif;
+    letter-spacing: 0.22em;
+    white-space: pre;
+  }
+  :scope.mu-container h2:is(.mu-atx-heading, .mu-setext-heading)::after {
+    width: 1.45em;
+    height: 0.68em;
+  }
+  :scope.mu-container h5:is(.mu-atx-heading, .mu-setext-heading) {
+    background: linear-gradient(transparent 73%, #67c8f333 73%);
+  }
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert) {
+    border-left: 2px solid var(--folio-print);
+    background: linear-gradient(105deg, #ec7f2314, #58caff08);
+  }
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {
+    background: none;
+  }
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {
+    padding: 1em 14% 1em 1.3em;
+    background:
+      linear-gradient(100deg, #202839, #16243aeb),
+      var(--quote-icon) right 2.8% center / min(11%, 4.5em) auto no-repeat;
+  }
+  :scope .mu-paragraph {
+    --link-color: var(--linkColor);
+    line-height: max(1.92, var(--mu-line-height, 1.92));
+  }
+  @container (width < 520px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      font-size: clamp(16px, var(--am-title-size, 7cqi), 7cqi);
+      padding-inline: 4% 54%;
+    }
+  }
+  @container (width < 360px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      display: none;
+    }
+  }
+}
+
+@media print {
+  .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    break-inside: avoid;
+    print-color-adjust: exact;
+  }
+}

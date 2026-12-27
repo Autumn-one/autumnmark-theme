@@ -1,0 +1,13 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/naruto.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/naruto/atmosphere.ts",
+  "src/themeInteraction/naruto/chakra.ts",
+  "src/themeInteraction/naruto/effects.ts",
+  "src/themeInteraction/naruto/gallery.ts",
+  "src/themeInteraction/naruto/main.ts",
+  "src/themeInteraction/pointerPath.ts"
+]

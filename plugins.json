@@ -1398,6 +1398,27 @@
         "bytes": 39478,
         "sha256": "2f126b61251e1b41c3f43ff50d7b33f7341e55af51640c0641f714ba0c00a9d8"
       }
+    },
+    {
+      "id": "naruto",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "漩涡鸣人 · 忍道",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#101929",
+      "keywords": "火影忍者 疾风传 鸣人 漩渦鳴人 忍道 木叶 螺旋丸 大玉螺旋丸 风遁 螺旋手里剑 多重影分身 仙人模式 九尾 九喇嘛 七代目 火之意志 うずまきナルト NARUTO Uzumaki Shippuden Konoha Rasengan Rasenshuriken Kurama Hokage Sage Mode Nindo",
+      "manifest": {
+        "path": "plugins/naruto/1/manifest.json",
+        "bytes": 41061,
+        "sha256": "e487eacff1aee5f309155e9a84478193cfe11d3329c7995094e317b9adfd3465"
+      },
+      "preview": {
+        "path": "collection/naruto/preview.png",
+        "bytes": 227465,
+        "sha256": "4d61eb346d4e54a79d754961abb1fa1f19a9a7b891cc9e228af7b9bb8d9fd81d"
+      }
     }
   ]
 }

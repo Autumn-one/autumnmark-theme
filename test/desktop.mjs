@@ -30,8 +30,11 @@ for(const release of releases){
 }
 writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
 // Fit the whole fixture in one document window so its scrollbar won't resize the plugin mid-gesture.
+const extraChapters = manifests.has('phantom') || manifests.has('naruto')
 const markdown = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
-  (manifests.has('phantom') ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') + '\n\nA paragraph with **leaves**.'.repeat(manifests.has('phantom') ? 11 : 20)
+  (extraChapters ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') +
+  (manifests.has('naruto') ? '\n\nChapter 6\n=========' : '') +
+  '\n\nA paragraph with **leaves**.'.repeat(manifests.has('naruto') ? 12 : manifests.has('phantom') ? 11 : 20)
 const { app, page } = await launchWithMarkdown(markdown, {
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
@@ -320,6 +323,10 @@ try{
         assert(preview.includes('data:image'), 'Missing illustration for second cover')
       }
       if (name === 'phantom') await checkPhantom(page, frame, expect)
+      if (name === 'naruto') {
+        const { checkNaruto } = await import('./naruto.mjs')
+        await checkNaruto(page, frame, expect)
+      }
       if(manifest.options.gallery){
         await page.locator('.covers-trigger').first().click({timeout:1800})
         await page.locator('.covers-menu .effects-trigger').click({timeout:1800})
