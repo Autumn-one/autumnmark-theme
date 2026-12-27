@@ -133,6 +133,40 @@ try{
       })
       await page.waitForTimeout(100)
       await line.evaluate(()=>document.getSelection().removeAllRanges())
+      if (name === 'yun-xi') {
+        const covers = await page.locator('.mu-container > h1').first().evaluate(heading => {
+          const style = getComputedStyle(heading)
+          const images = [1, 2, 3, 4, 5].map(slot => style.getPropertyValue('--am-art-' + slot))
+          return new Set(images.filter(image => image.includes('data:image'))).size
+        })
+        assert.equal(covers, 5)
+        const host = page.locator('.editor-wrapper')
+        for (const spin of [1, -1]) {
+          await host.evaluate((el, direction) => {
+            const box = el.getBoundingClientRect()
+            for (let step = 0; step <= 32; step++) {
+              const angle = direction * step * Math.PI / 16
+              el.dispatchEvent(new PointerEvent('pointermove', {
+                clientX: box.x + box.width / 2 + 92 * Math.cos(angle),
+                clientY: box.y + box.height / 2 + 92 * Math.sin(angle),
+                pointerType: 'mouse', isPrimary: true
+              }))
+            }
+          }, spin)
+          const loop = frame.locator('[data-response="circle"]')
+          await expect(loop).toHaveAttribute('data-spin', spin > 0 ? 'clockwise' : 'counterclockwise')
+          await expect.poll(() => loop.evaluate(canvas => {
+            const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height)
+            return pixels.data.some((v, i) => i % 4 === 3 && v > 50)
+          })).toBe(true)
+          if (spin === 1) await page.waitForTimeout(650)
+        }
+        await host.dispatchEvent('pointerdown', { button: 0, buttons: 1, clientX: 250, clientY: 245 })
+        await expect(frame.locator('[data-response="charge"]')).toBeAttached()
+        await host.dispatchEvent('pointerup', { button: 0, clientX: 250, clientY: 245 })
+        await expect(frame.locator('[data-response="release"]')).toBeAttached()
+        await expect(frame.locator('[data-response="charge"]')).toHaveCount(0)
+      }
       if(manifest.options.cover){
         await expect(page.locator('.mu-container > h1').nth(1)).toHaveCSS('--am-slot','2',{timeout:1400})
         const preview=await page.locator('.mu-container > h1').nth(1).evaluate(el=>getComputedStyle(el).getPropertyValue('--am-picture'))

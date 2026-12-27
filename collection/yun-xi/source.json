@@ -1,0 +1,44 @@
+{
+  "id": "yun-xi",
+  "name": "云曦 · 灵犀天命",
+  "dark": true,
+  "background": "#151321",
+  "keywords": "完美世界 雲曦 云曦 天神山 天人族 灵犀坠 白莲 天命石 血色平原 石村 Perfect World Yun Xi Yunxi Lingxi Destiny Stone",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "scene": {
+    "effect": "yunXi",
+    "music": "pines",
+    "ambient": "brook",
+    "effects": "chime",
+    "primary": "#d3b7ff",
+    "secondary": "#ffd598"
+  },
+  "styles": [
+    "folio",
+    "after-school",
+    "anime",
+    "yun-xi.theme"
+  ],
+  "media": [
+    "assets/themes/anime/brush.woff2",
+    "assets/themes/anime/serif.woff2",
+    "assets/themes/anime/yun-xi-pendant.svg",
+    "assets/themes/anime/yun-xi-lotus.svg",
+    "assets/themes/anime/yun-xi.webp",
+    "themeCovers/art/yun-xi-2.webp",
+    "themeCovers/art/yun-xi-3.webp",
+    "themeCovers/art/yun-xi-4.webp",
+    "themeCovers/art/yun-xi-5.webp"
+  ],
+  "audio": [
+    "brook",
+    "chime",
+    "pines"
+  ],
+  "sidebar": 70,
+  "writing": true,
+  "hint": "yunXiHint",
+  "gallery": "replay"
+}

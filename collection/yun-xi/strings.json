@@ -1,0 +1,44 @@
+{
+  "en": {
+    "experience": {
+      "yunXiHint": "Click to call the Lingxi drop, right-click for the mirror or middle-click to break the seal. Hold and release to unleash the mark. Trace a circle without pressing a button. Clockwise raises the Destiny Stone. Counterclockwise opens the white lotus."
+    },
+    "covers": {
+      "yun-xi": {
+        "1": "A glance at dawn",
+        "2": "Destiny Stone",
+        "3": "Crimson Plain",
+        "4": "White lotus",
+        "5": "Village lights"
+      }
+    }
+  },
+  "zh": {
+    "experience": {
+      "yunXiHint": "轻点唤起灵犀坠，右键照出宝镜，中键破禁。长按左键聚光，松开释放不灭印记。无需按键，顺时针画圈升起天命神环，逆时针画圈绽放白莲。"
+    },
+    "covers": {
+      "yun-xi": {
+        "1": "天神山回眸",
+        "2": "天命入心",
+        "3": "十万里暮色",
+        "4": "白莲映虚",
+        "5": "石村灯火"
+      }
+    }
+  },
+  "zh-TW": {
+    "experience": {
+      "yunXiHint": "輕點喚起靈犀墜，右鍵照出寶鏡，中鍵破禁。長按左鍵聚光，鬆開釋放不滅印記。無需按鍵，順時針畫圈升起天命神環，逆時針畫圈綻放白蓮。"
+    },
+    "covers": {
+      "yun-xi": {
+        "1": "天神山回眸",
+        "2": "天命入心",
+        "3": "十萬里暮色",
+        "4": "白蓮映虛",
+        "5": "石村燈火"
+      }
+    }
+  }
+}

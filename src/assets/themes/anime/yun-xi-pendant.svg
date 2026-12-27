@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 88" fill="none">
+  <defs>
+    <linearGradient id="g" x2="0.8" y2="1">
+      <stop stop-color="#fff4cc"/><stop offset=".48" stop-color="#e8ac6d"/><stop offset=".66" stop-color="#fff6ca"/><stop offset="1" stop-color="#bc8257"/>
+    </linearGradient>
+    <linearGradient id="p" x2=".4" y2="1">
+      <stop stop-color="#a8e0ff"/><stop offset=".45" stop-color="#8053ca"/><stop offset=".8" stop-color="#e9a6ff"/><stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <g id="wing" stroke="url(#g)" stroke-width="2" stroke-linejoin="round">
+      <path d="M39 37Q31 13 4 10Q11 17 12 26Q16 39 39 37ZM34 41Q22 44 19 58Q31 57 36 44" fill="url(#p)"/>
+      <path d="M10 15Q27 32 39 37M18 69Q17 60 25 60Q30 60 34 53"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(80) scale(-1 1)"/>
+  <path d="M40 4L46 17L40 29L34 17ZM40 27L48 38L40 49L32 38ZM40 46L49 65L40 84L31 65Z" stroke="url(#g)" stroke-width="2.6" fill="url(#p)"/>
+  <path d="M40 50V80L36 65Z" fill="#fffc"/><circle cx="40" cy="37" r="3" fill="#fffcdd"/>
+</svg>

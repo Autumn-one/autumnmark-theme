@@ -51,7 +51,7 @@ function covers(id, fullWidth = id === 'monv') {
   const names = id === 'gear-fourth' ? ['四档', '大猿王枪', '坦克人', '蛇人', '王蛇'] :
     id === 'shanks' ? [lettering, '神避'] : lettering ? [lettering] : []
   const limit = Array.from({ length: 12 }, (_, i) => i).find(i => title('a'.repeat(i)))
-  const fit = ['gear-fourth', 'double-pupils', 'bijuu'].includes(id)
+  const fit = ['gear-fourth', 'double-pupils', 'bijuu', 'yun-xi'].includes(id)
   return {
     slots, lettering, all: id === 'bijuu', fullWidth,
     matches: names.map(name => ({ name, rule: title(name) })),

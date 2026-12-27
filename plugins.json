@@ -602,6 +602,27 @@
       }
     },
     {
+      "id": "yun-xi",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "云曦 · 灵犀天命",
+      "author": "AutumnMark",
+      "dark": true,
+      "background": "#151321",
+      "keywords": "完美世界 雲曦 云曦 天神山 天人族 灵犀坠 白莲 天命石 血色平原 石村 Perfect World Yun Xi Yunxi Lingxi Destiny Stone",
+      "manifest": {
+        "path": "plugins/yun-xi/1/manifest.json",
+        "bytes": 43785,
+        "sha256": "f384cca2083dbac65abafc85bf59190a979e2ed15a3291df0922c163e2a7615e"
+      },
+      "preview": {
+        "path": "collection/yun-xi/preview.png",
+        "bytes": 765367,
+        "sha256": "1cbec27ec8f28ac2c225923aff3ff26fecf9d5e4294d13e03c558945b928c406"
+      }
+    },
+    {
       "id": "seven-gods",
       "revision": 2,
       "api": 1,

@@ -1,0 +1,119 @@
+:root {
+  color-scheme: dark;
+  --editorBgColor: #151321;
+  --editorColor: #e4deed;
+  --themeColor: #d4b9ff;
+  --sideBarBgColor: #110f1d;
+  --folio-ink: #f8ecff;
+  --folio-soft: #bbb1d0;
+  --folio-rule: #504164;
+  --folio-print: #d5a775;
+  --folio-second: #ffdbab;
+  --folio-tint: #231e36;
+  --folio-quote: #2b2340;
+  --folio-inline: #bde9ff;
+  --folio-literal: #ffdbad;
+  --folio-mark: #efcda4;
+  --folio-mark-ink: #322237;
+  --quote-ink: #f0defd;
+  --h1Color: #fff5df;
+  --cover-sky: #161024;
+  --cover-veil: #100b23bc;
+  --cover-shadow: 0 2px 8px #140927, 0 0 18px #7b498969;
+  --cover-art: url('./anime/yun-xi.webp?inline');
+  --cover-series: '完美世界';
+  --cover-caption: 'YUN XI';
+  --cover-caption-1: 'YUN XI  ·  LINGXI';
+  --cover-caption-2: 'DESTINY STONE';
+  --cover-caption-3: 'CRIMSON PLAIN';
+  --cover-caption-4: 'WHITE LOTUS';
+  --cover-caption-5: 'VILLAGE LIGHTS';
+  --cover-seal: '云曦';
+  --cover-height: max(10cqi, min(100cqi / 3, 350px));
+  --cover-size: 8cqi;
+  --cover-tilt: -3deg;
+  --cover-radius: 8px;
+  --caption-color: #edd1a8;
+  --chapter-icon: url('./anime/yun-xi-pendant.svg?inline');
+  --chapter-end: url('./anime/yun-xi-lotus.svg?inline');
+  --quote-symbol: var(--chapter-end);
+  --scene-side: var(--am-art-3);
+}
+.theme-sidebar::before {
+  background-position: 76% bottom;
+  mask-image: linear-gradient(transparent 5%, #000 70%);
+  opacity: 0.52;
+}
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-extension: linear-gradient(100deg, #130f22, #211831 40%, #2c2141);
+    padding-inline: 4% calc(var(--am-width) * 0.565);
+    font-size: var(--am-title-size, clamp(20px, var(--cover-size), 84px));
+    box-shadow: inset 0 0 0 1px #f7d69f33, 0 8px 26px #0b071644;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #140d2390, #120c2655 31%, transparent 48%),
+      var(--am-picture, var(--cover-art)) center / contain no-repeat;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {
+    justify-items: center;
+    padding-block: 3.5cqi 1.4cqi;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    left: 50%;
+    translate: -50% 0;
+    rotate: 3deg;
+    color: #ebd6ff;
+    padding-inline: 6cqi;
+    font: 500 clamp(9px, 1.43cqi, 15px) / 1.2 var(--story-font);
+    background:
+      linear-gradient(90deg, transparent, #e9be94) left center / 4.8cqi 1px no-repeat,
+      linear-gradient(90deg, #e9be94, transparent) right center / 4.8cqi 1px no-repeat;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {
+    background: #5c386d;
+    color: #ffe4af;
+    box-shadow: inset 0 0 0 1px #633969, inset 0 0 0 2px #eec18c77;
+    border-color: #efc99a;
+    rotate: 3deg;
+  }
+  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+    font: 500 clamp(9px, 1.32cqi, 14px) / 1.25 Georgia, serif;
+    letter-spacing: 0.28em;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-inline: 1.85em 11%;
+    background-size: calc(89% - 2em) 1px;
+    background-position: center right 10%;
+    font-weight: 600;
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {
+    width: min(9%, 2.4em);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {
+    background:
+      var(--quote-symbol) left 1em center / 1.8em auto no-repeat,
+      linear-gradient(90deg, #2d2442 4%, #27213c 63%, #241d37a1),
+      var(--am-art-4) right 55% / 52% auto no-repeat var(--folio-quote);
+  }
+  @container (width < 480px) {
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 2% 54%;
+    }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {
+      letter-spacing: 0.09em;
+    }
+    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-right: 0;
+    }
+  }
+  @container (width < 640px) {
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {
+      display: none;
+    }
+    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {
+      padding-right: 0;
+    }
+  }
+}

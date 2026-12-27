@@ -1,0 +1,18 @@
+[
+  "src/assets/themes/after-school.css",
+  "src/assets/themes/anime.css",
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/yun-xi.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/yun-xi/api.ts",
+  "src/themeInteraction/yun-xi/brush.ts",
+  "src/themeInteraction/yun-xi/effects.ts",
+  "src/themeInteraction/yun-xi/gallery.ts",
+  "src/themeInteraction/yun-xi/interaction.ts",
+  "src/themeInteraction/yun-xi/main.ts",
+  "src/themeInteraction/yun-xi/motion.ts",
+  "src/themeInteraction/yun-xi/rites.ts",
+  "src/themeInteraction/yun-xi/stage.ts"
+]
