@@ -16,7 +16,7 @@ function cover(c: Pen, heading: Heading, time: number) {
   if (slot === 1) {
     for (let i = 0; i < 6; i++) {
       const f = frac(time * 0.27 + i * 0.37)
-      const dx = 182 + i * 52
+      const dx = 298 + i * 36
       c.save()
       c.translate(dx, 216 + Math.sin(i * 45) * 10)
       if (f < 0.64) pearl(c, 0, -218 * (1 - (f / 0.64) ** 2), 2.9)
@@ -28,6 +28,7 @@ function cover(c: Pen, heading: Heading, time: number) {
       c.restore()
     }
   } else if (slot === 2 || slot === 3) {
+    c.save()
     c.translate(slot === 2 ? 436 : 452, slot === 2 ? 106 : 156)
     const warm = slot === 2
     c.globalAlpha *= 0.51 + 0.26 * Math.sin(time * 2.2)
@@ -40,10 +41,12 @@ function cover(c: Pen, heading: Heading, time: number) {
       arc(c, r, '#ffffe9', 1.6, a, 0.89)
       glint(c, Math.cos(a) * r, Math.sin(a) * r, 6, warm ? amber : teal)
     }
+    c.restore()
   }
+  // Keep the right third clear for the portrait, including the tighter crop in a split pane.
   for (let i = 0; i < 20; i++) {
     const f = frac(i * 0.618 + time * (0.075 + 0.021 * Math.sin(i)))
-    const u = 418 + Math.sin(i * 33) * 177 + 82 * Math.sin(4 * f + i)
+    const u = 444 + Math.sin(i * 33) * 88 + 44 * Math.sin(4 * f + i)
     const v = 320 * f - 10
     c.save()
     c.globalAlpha *= Math.sin(f * Math.PI) * 0.85

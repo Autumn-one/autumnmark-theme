@@ -206,12 +206,32 @@ try {
       await capture(spin === 1 ? 'pill' : 'dragon')
     }
   }
+  const motion = host.frameLocator('iframe[data-plugin-layer="motion"]').locator('canvas')
   const scenes = ['grove', 'elixir', 'promise', 'curtain', 'spring']
   for (const [i, kind] of scenes.entries()) {
     const h = headings.filter({ hasText: manifest.options.labels.zh.names[i + 1] }).first()
     await h.evaluate((el) => el.scrollIntoView({ block: 'center' }))
     await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r))))
     await expect(h).toHaveCSS('--am-slot', String(i + 1))
+    const rect = await h.boundingBox()
+    const pane = await host.boundingBox()
+    await expect
+      .poll(() =>
+        motion.evaluate(
+          (c, box) => {
+            const sx = c.width / innerWidth
+            const sy = c.height / innerHeight
+            const ctx = c.getContext('2d')
+            const band = (left, width) =>
+              ctx
+                .getImageData((box.x + left * box.width) * sx, box.y * sy, box.width * width * sx, box.height * sy)
+                .data.some((value, index) => index % 4 === 3 && value > 10)
+            return [band(0.33, 0.33), band(0.67, 0.32)]
+          },
+          { x: rect.x - pane.x, y: rect.y - pane.y, width: rect.width, height: rect.height }
+        )
+      )
+      .toEqual([true, false])
     await h.evaluate((el) => {
       const b = el.getBoundingClientRect()
       const opts = {
