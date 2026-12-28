@@ -1,0 +1,212 @@
+:root {
+  color-scheme: light;
+  --editorBgColor: #fffcf6;
+  --editorColor: #362937;
+  --themeColor: #a9274c;
+  --proseAccent: #096962;
+  --deleteColor: #b23039;
+  --focusColor: var(--themeColor);
+  --selectionColor: #ee68984d;
+  --highlightColor: #f8d77087;
+  --sideBarBgColor: #faf0e8;
+  --sideBarBorderColor: #e9d4c6;
+  --sideBarColor: #48303b;
+  --sideBarTextColor: #70555b;
+  --sideBarTitleColor: #862241;
+  --sideBarIconColor: #92465b;
+  --sideBarItemHoverBgColor: #f4e1d8;
+  --itemBgColor: #fffaf6;
+  --floatBgColor: #fffcf9;
+  --floatBorderColor: #e6cdbc;
+  --floatHoverColor: #f9e5dc;
+  --floatFontColor: var(--editorColor);
+  --inputBgColor: #fffefd;
+  --iconColor: #7f4458;
+  --buttonBgColor: #f9e9df;
+  --buttonBgColorHover: #f4dacc;
+  --buttonBgColorActive: #e9c1b4;
+  --buttonPrimaryBgColor: var(--themeColor);
+  --buttonPrimaryFontColor: white;
+  --buttonPrimaryFontColorHover: white;
+  --buttonPrimaryFontColorActive: white;
+  --buttonPrimaryBgColorHover: #be3156;
+  --buttonPrimaryBgColorActive: #821333;
+  --strongColor: #931e42;
+  --emColor: #86521c;
+  --blockquoteTextColor: #5f3240;
+  --blockquoteBorderColor: #ca8032;
+  --codeBgColor: #fae5e4;
+  --codeBlockBgColor: #f7f0e9;
+  --codeBlockColor: #392a38;
+  --footnoteBgColor: #f3ede4;
+  --hrColor: #d7a56a;
+  --tableBorderColor: #e5ccba;
+  --linkColor: #086961;
+  --listMarkerColor: #a42546;
+  --headingColor: #731936;
+  --h1Color: #751633;
+  --h2Color: #8c1e3e;
+  --h3Color: #146962;
+  --h4Color: #834715;
+  --h5Color: #813049;
+  --h6Color: #555973;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+  --lily-serif: 'Georgia', 'STKaiti', 'Kaiti SC', KaiTi, 'Songti SC', 'Noto Serif CJK SC', serif;
+  --lily-crest: am-file(crest.svg);
+  --am-art-1: am-file(cape.webp);
+  --am-art-2: am-file(mellow.webp);
+  --am-art-3: am-file(stone.webp);
+  --am-art-4: am-file(arrows.webp);
+  --am-art-5: am-file(salome.webp);
+  --am-art-6: am-file(letter.webp);
+  --cover-art: var(--am-art-1);
+  --scene-side: var(--am-art-5);
+}
+
+.theme-sidebar::before {
+  background: var(--scene-side) 71% 50% / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 66%, #0009);
+  opacity: .21;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: clamp(112px, 33.333cqi, 500px);
+    position: relative;
+    isolation: isolate;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    row-gap: clamp(5px, 1.4cqi, 21px);
+    min-height: var(--am-height);
+    margin: 19px 0 26px;
+    padding: .55em 54% .65em 6.2%;
+    border: 0;
+    border-radius: 6px;
+    font: 600 clamp(16px, var(--am-title-size, 8cqi), 80px)/1.18 var(--lily-serif);
+    letter-spacing: .025em;
+    color: var(--lily-ink, var(--h1Color));
+    text-shadow: 0 2px 2px #fffdf8, 0 0 14px #fffbeb;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, #fffaf379, #fffcf6a3 30%, transparent 56%),
+      var(--am-picture, var(--cover-art)) 72% 34% / cover no-repeat #fff2df;
+    box-shadow: inset 0 0 0 1px #b4692e44, inset 0 -1.5em 2em -1.2em #ffebce4a;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: 'AMAZON LILY  /  ' var(--lily-no, '01');
+    grid-row: 1;
+    justify-self: start;
+    font: 600 clamp(10px, 1.48cqi, 18px)/2.25 Georgia, serif;
+    letter-spacing: .19em;
+    white-space: pre;
+    color: #834719;
+    background: var(--lily-crest) left center / auto 100% no-repeat;
+    padding-left: 2.65em;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    text-wrap: balance;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  :scope :is(h2,h3,h4,h5,h6):is(.mu-atx-heading, .mu-setext-heading) {
+    font-family: var(--lily-serif);
+    letter-spacing: .045em;
+    line-height: 1.45;
+    border: 0;
+    box-shadow: none;
+    text-shadow: none;
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    color: var(--h2Color);
+    padding: .12em 0 .24em 1.56em;
+    margin: 1.3em 0 .58em;
+    background: var(--lily-crest) left .18em / 1.23em no-repeat,
+      linear-gradient(90deg, #c97d22, #c85b70 19%, #eac9a6 57%, transparent) left bottom / 100% 1px no-repeat;
+  }
+
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    color: var(--h3Color);
+    padding: 0 0 0 .95em;
+    background: radial-gradient(ellipse, #b42e51 37%, #fff5dc 40% 47%, #c68a32 52% 64%, transparent 67%) left center / .59em .78em no-repeat;
+  }
+
+  :scope .mu-paragraph { line-height: max(1.76, var(--mu-line-height, 1.7)); }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    color: var(--blockquoteTextColor);
+    margin: 1.4em 0;
+    border: 0;
+    border-left: 3px solid var(--blockquoteBorderColor);
+    padding: .65em 1.28em;
+    background: linear-gradient(100deg, #fce9df, #fff3e4b3 60%, transparent);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before { content: none; }
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: inherit;
+    margin: .2em 0;
+    font: 1.1em/1.65 var(--lily-serif);
+  }
+  :scope code.mu-inline-rule { color: #87203f; background: var(--codeBgColor); }
+  :scope mark { color: #742838; background: #ffe0a5; }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 1.7em;
+    border: 0 !important;
+    background:
+      var(--lily-crest) center / auto 100% no-repeat,
+      linear-gradient(90deg, transparent, #d58483 30%, #dea047 46%, transparent 48% 52%, #dea047 54%, #d58483 70%, transparent)
+      center / 100% 1px no-repeat !important;
+  }
+
+  @container (width < 440px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 4% 51%;
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      content: 'KUJA  /  ' var(--lily-no, '01');
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background-size: 100% 100%, auto 100%;
+      background-position: center, 74% 40%;
+    }
+  }
+
+  @container (width < 275px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after { display: none; }
+  }
+}

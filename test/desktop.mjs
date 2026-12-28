@@ -14,6 +14,7 @@ const themes = resolve(import.meta.dirname, '..')
 const require = createRequire(join(desktop, 'package.json'))
 require('tsx/cjs')
 const { launchWithMarkdown } = require('./test/e2e/helpers.ts')
+const { mockStargazer, stargazerEnv } = require('./test/e2e/stargazer.ts')
 const { expect } = require('@playwright/test')
 const dir = mkdtempSync(join(tmpdir(), 'am-plugin-test-'))
 const folder = join(dir, 'theme-plugins')
@@ -48,6 +49,7 @@ const markdown = releases.length === 1 && circles.has(releases[0].id)
   ? manifests.get(releases[0].id).options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
   : sharedSample
 const { app, page } = await launchWithMarkdown(markdown, {
+  env: stargazerEnv,
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
 })
@@ -242,6 +244,7 @@ async function checkCrossing(frame, id) {
 }
 
 try{
+  await mockStargazer(app, page)
   await page.bringToFront()
   // Isolate Playwright's mouse from the system cursor. Simulate focus without taking over the desktop.
   await app.evaluate(({ BrowserWindow }) => {
@@ -403,7 +406,7 @@ try{
         assert(preview.includes('data:image'), 'Missing illustration for second cover')
       }
       if (name === 'phantom') await checkPhantom(page, frame, expect)
-      if (name === 'huo-linger' || name === 'seven-gods') await checkAnchors(page, frame, expect)
+      if (['huo-linger', 'seven-gods', 'hancock-sunlit'].includes(name)) await checkAnchors(page, frame, expect)
       if (name === 'naruto') {
         const { checkNaruto } = await import('./naruto.mjs')
         await checkNaruto(page, frame, expect)

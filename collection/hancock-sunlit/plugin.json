@@ -1,0 +1,119 @@
+{
+  "entry": {
+    "id": "hancock-sunlit",
+    "name": "汉库克 · 晴海芳心",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffcf6",
+    "keywords": "海贼王 航海王 波雅·汉库克 波雅汉库克 波雅·漢考克 海贼女帝 蛇姬 甜甜果实 甜甜甘风 手枪之吻 芳香脚 俘虏之箭 石化 解封 九蛇海贼团 女儿岛 萨罗梅 霸王色霸气 亮色 浅色 One Piece Boa Hancock Sunlit Heart Kuja Amazon Lily Mero Mero Salome ワンピース ボア・ハンコック"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--lily-no:'01';--lily-ink:#9c353b}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--lily-no:'02';--lily-ink:#ab2251}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--lily-no:'03';--lily-ink:#3c527d}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--lily-no:'04';--lily-ink:#8b372a}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--lily-no:'05';--lily-ink:#12645e}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--lily-no:'06';--lily-ink:#923d4c}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true,
+      "all": true
+    },
+    "sidebar": 71,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "flight",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#a9274c",
+      "secondary": "#12736c"
+    },
+    "cues": {
+      "wheel": "drop",
+      "middle": "shatter",
+      "circle": "bell"
+    },
+    "labels": {
+      "zh": {
+        "hint": "左键发射手枪之吻，右键踢碎岩石，中键释放霸王色。按住左键拉开心弓，蓄满后松开射出俘虏之箭。不按键顺时针画圈让甜甜甘风凝成石心，逆时针画圈以飞吻解封。移入、离开正文和切换文档时能看到潮起潮落。点击六张题图右半边或打开特效画廊回放招式。",
+        "names": {
+          "1": "九蛇朝阳",
+          "2": "甜甜甘风",
+          "3": "芳香碎石",
+          "4": "俘虏之箭",
+          "5": "萨罗梅",
+          "6": "见字如面"
+        }
+      },
+      "en": {
+        "hint": "Click for Pistol Kiss, right-click for Perfume Femur, or middle-click for Conqueror’s Haki. Hold the left button to draw the bow, then release for Slave Arrow. Circle without pressing, clockwise to petrify a heart or counterclockwise to free it with a kiss. Watch the tide as you enter, leave or switch documents. Click the right half of any cover or open the gallery to replay the effects.",
+        "names": {
+          "1": "Dawn on Amazon Lily",
+          "2": "Love-Love Mellow",
+          "3": "Perfume Femur",
+          "4": "Slave Arrow",
+          "5": "Salome",
+          "6": "Yours, Always"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 九蛇朝阳\n\n海上没有风。九蛇船头的两条游蛇一齐昂首，朝阳沿着金耳环绕了一圈，落在女帝肩头。\n\n## 无风带的早晨\n\n> “蛇姬大人，您看得见下面那艘船吗？”\n>\n> 汉库克又把下巴抬高了一寸。门外的侍卫只好跟着望天。\n\n### 今日航向\n\n- **卯时**　离开女儿岛，沿白色礁盘向东。\n- **辰时**　瞭望台报告，前方有军舰。\n\n# 甜甜甘风\n\n她用双手比出一颗心。粉红的光一层层掠过去，水兵脸上的笑意就此定格。只有一顶被风卷走的帽子，轻轻落进海里。\n\n---\n\n# 芳香碎石\n\n最近的一把长刀已经碰到了披风的边。她旋身抬腿，刀刃骤然发白，碎成一地石屑。\n\n| 甲板上的痕迹 | 方才那一招 |\n| --- | --- |\n| 桅杆上一个小小的心形缺口 | 手枪之吻 |\n| 沿弧线裂开的青石 | 芳香脚 |\n\n# 俘虏之箭\n\n炮声响了。她送出一个飞吻，捏住心尖，像拉弓那样向后一扯。\n\n弦一松，漫天的箭迎上炮弹。海里下了一场石头雨。\n\n# 萨罗梅\n\n午后，白百合浮在浅水里。萨罗梅游了回来，衔着一封信。信封角上画了一顶歪歪扭扭的草帽。\n\n# 见字如面\n\n“路飞说了什么？”\n\n“国事，别打听。”\n\n女帝把信藏进衣袖。过了一会儿，她悄悄叫住了厨娘。\n\n- [x] 明早备好出航的船\n- [ ] 多带三大筐肉\n",
+      "en": "# Dawn on Amazon Lily\n\nNot a breath of wind. Both serpents at the bow raised their heads. A thread of sunlight curled around a gold earring and settled on the Empress’s shoulder.\n\n## Morning in the Calm Belt\n\n> “Snake Princess, can you see the ship down there?”\n>\n> Hancock raised her chin another inch. The guards looked up at the sky.\n\n### Course for today\n\n- **Dawn**　Leave Amazon Lily and sail east along the white reef.\n- **Morning**　The lookout sights a warship.\n\n# Love-Love Mellow\n\nShe shaped a heart with her hands. Wave after pink wave crossed the deck. Every sailor’s smile froze in place. A single cap drifted gently into the sea.\n\n---\n\n# Perfume Femur\n\nThe nearest blade brushed her cape. She spun and kicked. The steel went pale and fell in pieces at her feet.\n\n| Left on deck | Technique |\n| --- | --- |\n| A tiny heart-shaped hole in the mast | Pistol Kiss |\n| A crescent of cracked stone | Perfume Femur |\n\n# Slave Arrow\n\nThe cannons roared. She blew a kiss, caught the point of the heart and drew it back like a bowstring.\n\nHer arrows met the cannonballs in midair. For a moment it rained stones.\n\n# Salome\n\nWhite lilies drifted in the shallows. Salome swam back with a letter. Someone had drawn a lopsided straw hat on the envelope.\n\n# Yours, Always\n\n“What did Luffy say?”\n\n“Matters of state. Don’t pry.”\n\nShe slipped the letter up her sleeve. A moment later she called the cook aside.\n\n- [x] Have the ship ready by morning\n- [ ] Bring three extra baskets of meat\n"
+    }
+  },
+  "media": [
+    "cape.webp",
+    "mellow.webp",
+    "stone.webp",
+    "arrows.webp",
+    "salome.webp",
+    "letter.webp",
+    "crest.svg"
+  ],
+  "audio": [
+    "flight",
+    "waves",
+    "spark",
+    "paper",
+    "chime",
+    "bell",
+    "shatter",
+    "drop",
+    "pines",
+    "spring",
+    "orbit",
+    "midnight",
+    "theatre"
+  ]
+}

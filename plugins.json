@@ -728,6 +728,27 @@
       }
     },
     {
+      "id": "hancock-sunlit",
+      "name": "汉库克 · 晴海芳心",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffcf6",
+      "keywords": "海贼王 航海王 波雅·汉库克 波雅汉库克 波雅·漢考克 海贼女帝 蛇姬 甜甜果实 甜甜甘风 手枪之吻 芳香脚 俘虏之箭 石化 解封 九蛇海贼团 女儿岛 萨罗梅 霸王色霸气 亮色 浅色 One Piece Boa Hancock Sunlit Heart Kuja Amazon Lily Mero Mero Salome ワンピース ボア・ハンコック",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/hancock-sunlit/1/manifest.json",
+        "bytes": 19794,
+        "sha256": "eaed3adb549286bb9210a3287cd6571a4e762d2a5c649a326179bdae0e0ea899"
+      },
+      "preview": {
+        "path": "collection/hancock-sunlit/preview.png",
+        "bytes": 175469,
+        "sha256": "d4aa755e0b4c0983d78615bf659065769fc0e8df5f1fb7200a95b7b73a060cda"
+      }
+    },
+    {
       "id": "berserk",
       "revision": 3,
       "api": 1,
