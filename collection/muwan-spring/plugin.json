@@ -1,0 +1,109 @@
+{
+  "entry": {
+    "id": "muwan-spring",
+    "name": "李慕婉 · 丹成花开",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fafcf9",
+    "keywords": "仙逆 李慕婉 婉儿 王林 丹成花开 洛河门 云天宗 修魔海 天离丹 青龙玉简 炼丹 阵法 白花 亮色 浅色 Xian Ni Renegade Immortal Li Muwan Li Mu Wan Wang Lin Spring Alchemy light"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--mw-ink:#135b59;--mw-chapter:'壹';--mw-focus:82%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--mw-ink:#7b3c20;--mw-chapter:'贰';--mw-focus:82%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--mw-ink:#204f7f;--mw-chapter:'叁';--mw-focus:84%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--mw-ink:#843952;--mw-chapter:'肆';--mw-focus:76%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--mw-ink:#314468;--mw-chapter:'伍';--mw-focus:77%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 77,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#147874",
+      "secondary": "#b34e52"
+    },
+    "cues": {
+      "wheel": "leaf",
+      "circle": "altar",
+      "middle": "bell"
+    },
+    "labels": {
+      "zh": {
+        "hint": "移动鼠标采露，左键点燃丹火，长按聚药，松手开炉。右键展开青龙玉简，中键唤起九离阵。直接画圈或按住左键画圈，顺时针炼天离丹，逆时针唤青龙护阵。点击五幅题图的右半边，分别重温五段故事。",
+        "names": {
+          "1": "洛河采露",
+          "2": "天离丹成",
+          "3": "青龙寄简",
+          "4": "云天花雨",
+          "5": "一世白花"
+        }
+      },
+      "en": {
+        "hint": "Move to collect dew. Click for a flame, hold to gather herbs and release to open the furnace. Right-click for the jade slip or middle-click for the Ninefold Array. Trace a circle with or without the left button. Clockwise brews the Tianli Pill, counterclockwise summons the azure dragon. Click the right half of each cover for its story.",
+        "names": {
+          "1": "Dew at Luohe",
+          "2": "The Tianli Pill",
+          "3": "A Jade Farewell",
+          "4": "At Yuntian",
+          "5": "A Mortal Spring"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 洛河采露\n\n> 竹叶尖的露珠颤了两下，落进李慕婉手里的白瓷瓶。\n\n## 药圃晨记\n\n她迎着日光辨过叶脉，又把那一枝留在原处。再等一日，它就开花了。\n\n- [x] 采竹上清露\n- [ ] 等白花初绽\n\n# 天离丹成\n\n修魔海的风撞在洞府外，案上的火苗却稳得很。她守着最后一炉**天离丹**，也守着身后正在结丹的人。\n\n# 青龙寄简\n\n守在前，攻在后。她在阵眼旁补上最后一道刻痕。说好只送一程，偏又把往后那么远的路都想了一遍。\n\n# 云天花雨\n\n风挑起云天宗的纱帘。那人换了模样，她却认出了他在门前的那一瞬迟疑。花落了一桌，李慕婉斟了第二盏茶。\n\n# 一世白花\n\n若能做一回凡人，她想在溪边住下。屋后种药，窗下栽梅，春来两个人一同去看第一朵花。\n",
+      "en": "# Dew at Luohe\n\n> A drop trembled on the bamboo and fell into Li Muwan’s porcelain vial.\n\n## The herb garden\n\nShe held a leaf to the sun to study its veins, then let the stem spring back. One more day and it would bloom.\n\n- [x] Collect the dew\n- [ ] Wait for the first white flower\n\n# The Tianli Pill\n\nWind shook the cave. The flame on her table held steady. She kept watch over the **Tianli Pill** and the man meditating behind her.\n\n# A Jade Farewell\n\nGuard first. Strike second. She carved a final line in the jade. She had promised to walk him only a little way. Her thoughts had travelled much further.\n\n# At Yuntian\n\nA breeze lifted the curtain. The face below the steps was unfamiliar. The way he hesitated at the threshold gave him away. She poured a second cup.\n\n# A Mortal Spring\n\nA cottage by the stream, herbs behind it, a plum tree by the window. When spring came, they would walk out together to find the first flower.\n"
+    }
+  },
+  "media": [
+    "luohe.webp",
+    "tianli.webp",
+    "longjian.webp",
+    "yuntian.webp",
+    "baimei.webp",
+    "blossom.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "paper",
+    "leaf",
+    "altar",
+    "bell",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

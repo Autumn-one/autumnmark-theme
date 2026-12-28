@@ -413,6 +413,27 @@
       }
     },
     {
+      "id": "muwan-spring",
+      "name": "李慕婉 · 丹成花开",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fafcf9",
+      "keywords": "仙逆 李慕婉 婉儿 王林 丹成花开 洛河门 云天宗 修魔海 天离丹 青龙玉简 炼丹 阵法 白花 亮色 浅色 Xian Ni Renegade Immortal Li Muwan Li Mu Wan Wang Lin Spring Alchemy light",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/muwan-spring/1/manifest.json",
+        "bytes": 17152,
+        "sha256": "86e3ad1b260a29bc68c04dcc66756a1905e42a69f1914a0d9c84dd4de6af0c76"
+      },
+      "preview": {
+        "path": "collection/muwan-spring/preview.png",
+        "bytes": 938779,
+        "sha256": "f58f9a1a451aa57efacac8cdb5f205e2c3314b11cf51adedde70c2d1cafc3f64"
+      }
+    },
+    {
       "id": "xianni-yao-xixue",
       "revision": 3,
       "api": 1,

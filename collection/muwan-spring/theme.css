@@ -1,0 +1,240 @@
+:root {
+  color-scheme: light;
+  --editorBgColor: #fafcf9;
+  --editorColor: #293f46;
+  --themeColor: #116c6c;
+  --selectionColor: #53c6b959;
+  --highlightColor: #f7da91a6;
+  --themeColor10: #116c6c1a;
+  --themeColor20: #116c6c33;
+  --themeColor30: #116c6c4d;
+  --themeColor40: #116c6c66;
+  --themeColor50: #116c6c80;
+  --themeColor60: #116c6c99;
+  --themeColor70: #116c6cb3;
+  --themeColor80: #116c6ccc;
+  --themeColor90: #116c6ce6;
+  --editorColor10: #293f461a;
+  --editorColor30: #293f464d;
+  --editorColor50: #293f4680;
+  --editorColor80: #293f46cc;
+  --itemBgColor: #ffffff;
+  --sideBarBgColor: #edf5f2;
+  --sideBarBorderColor: #d1e3dc;
+  --sideBarColor: #2e5252;
+  --sideBarTextColor: #476964;
+  --sideBarTitleColor: #184b4d;
+  --sideBarIconColor: #527670;
+  --sideBarItemHoverBgColor: #daeae3;
+  --floatBgColor: #fffefa;
+  --floatBorderColor: #cbdfda;
+  --floatHoverColor: #e2f1ea;
+  --floatFontColor: #234342;
+  --inputBgColor: #f4f8f5;
+  --iconColor: #506d6b;
+  --buttonBgColor: #e0eee7;
+  --buttonPrimaryBgColor: #116c6c;
+  --buttonPrimaryBgColorHover: #0d5657;
+  --buttonPrimaryBgColorActive: #093e44;
+  --buttonPrimaryFontColor: #fff;
+  --buttonPrimaryFontColorHover: #fff;
+  --buttonPrimaryFontColorActive: #fff;
+  --strongColor: #0c625e;
+  --emColor: #954052;
+  --blockquoteTextColor: #36595c;
+  --blockquoteBorderColor: #c1904e;
+  --codeBgColor: #e9f2ef;
+  --codeBlockBgColor: #eff5f2;
+  --codeBlockColor: #273e4a;
+  --footnoteBgColor: #fff5dc;
+  --hrColor: #bdcfc8;
+  --tableBorderColor: #ccdfd9;
+  --linkColor: #166473;
+  --listMarkerColor: #ae692e;
+  --headingColor: #164d52;
+  --h1Color: #135b59;
+  --h2Color: #145a59;
+  --h3Color: #864334;
+  --h4Color: #325267;
+  --h5Color: #665376;
+  --h6Color: #546768;
+  --mw-brush: 'Kaiti SC', 'STKaiti', 'KaiTi', 'LXGW WenKai', 'FangSong', 'Noto Serif CJK SC', serif;
+  --mw-flower: am-file(blossom.svg);
+  --am-art-1: am-file(luohe.webp);
+  --am-art-2: am-file(tianli.webp);
+  --am-art-3: am-file(longjian.webp);
+  --am-art-4: am-file(yuntian.webp);
+  --am-art-5: am-file(baimei.webp);
+  --cover-art: var(--am-art-1);
+}
+
+.theme-sidebar::before {
+  background: var(--am-art-5) 84% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 56%, #0009);
+  opacity: 0.38;
+}
+
+.side-bar .side-bar-file.active,
+.side-bar .side-bar-toc .el-tree-node.is-current > .el-tree-node__content {
+  background-color: #fefffbea;
+  box-shadow: inset 2px 0 var(--themeColor);
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: max(115px, 33.3333cqi);
+    isolation: isolate;
+    position: relative;
+    display: grid;
+    align-content: center;
+    grid-template-columns: minmax(0, 1fr);
+    box-sizing: border-box;
+    min-height: var(--am-height);
+    margin-block: 1.3rem 1.6rem;
+    padding: 0.45em 52% 0.5em 6%;
+    gap: 1.5cqi;
+    border: none;
+    border-radius: 5px;
+    color: var(--mw-ink, var(--h1Color));
+    font: 700 clamp(18px, var(--am-title-size, 8.6cqi), 80px) / 1.2 var(--mw-brush);
+    letter-spacing: 0.04em;
+    text-align: start;
+    text-shadow:
+      0 1px 2px #fff,
+      0 0 0.28em #fff;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background:
+      linear-gradient(90deg, #fffffb61, #fffffb57 30%, transparent 48%),
+      var(--am-picture, var(--cover-art)) var(--mw-focus, 82%) 42% / cover no-repeat #edf6f1;
+    box-shadow:
+      inset 0 0 0 1px #82734821,
+      0 5px 16px #183e4612;
+    pointer-events: none;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: '仙逆　李慕婉　·　卷' var(--mw-chapter, '壹');
+    pointer-events: none;
+    user-select: none;
+    grid-row: 1;
+    color: var(--mw-ink, var(--h1Color));
+    font: 600 clamp(10px, 1.88cqi, 20px) / 1.85 var(--mw-brush);
+    width: max-content;
+    max-width: 100%;
+    padding: 0 3.5em 0 0.32em;
+    letter-spacing: 0.09em;
+    white-space: nowrap;
+    text-shadow: none;
+    background:
+      linear-gradient(90deg, #fffdf8 2.78em, currentColor 2.78em) text,
+      linear-gradient(120deg, #bf574c, #a23b40) left / 2.78em 100% no-repeat,
+      var(--mw-flower) right center / 1.36em no-repeat,
+      linear-gradient(90deg, transparent, #b48143) right 1.46em center / 1.8em 1px no-repeat;
+    -webkit-text-fill-color: transparent;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    text-wrap: balance;
+  }
+
+  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading) {
+    font-family: var(--mw-brush);
+    letter-spacing: 0.045em;
+    text-shadow: none;
+    box-shadow: none;
+    border-radius: 0;
+    border: none;
+    line-height: 1.55;
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    margin: 1.35em 0 0.5em;
+    padding: 0 0 0.25em 1.7em;
+    color: var(--h2Color);
+    background:
+      var(--mw-flower) left 0.08em / 1.35em no-repeat,
+      linear-gradient(to right, #b08448, #69b1ac 22%, transparent 90%) left bottom / 100% 1px no-repeat;
+  }
+
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-inline-start: 0.95em;
+    color: var(--h3Color);
+    background: radial-gradient(circle, #fff3cd 14%, #ce852e 36%, #9d3734 62%, transparent 68%) 0.1em center /
+      0.52em 0.52em no-repeat;
+  }
+
+  :scope .mu-paragraph {
+    line-height: max(1.82, var(--mu-line-height, 1.7));
+    color: var(--editorColor);
+    --strong-color: var(--strongColor);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    margin: 1.2em 0;
+    border: 0;
+    padding: 0.78em 1.65em;
+    border-left: 2px solid var(--blockquoteBorderColor);
+    color: var(--blockquoteTextColor);
+    background:
+      linear-gradient(105deg, #e4f3ed, #f0f6ef 50%, transparent 94%),
+      linear-gradient(to right, transparent 68%, #d7ede396);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    content: none;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: var(--blockquoteTextColor);
+    margin-block: 0.08em;
+    font: 500 1.16em / 1.75 var(--mw-brush);
+  }
+
+  :scope code.mu-inline-rule {
+    color: #833d2c;
+    background: #f5ebda;
+  }
+  :scope mark {
+    color: #603d29;
+    background: #ffe8ae;
+  }
+
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    border: none !important;
+    height: 1.55em;
+    background:
+      var(--mw-flower) center / 1.5em no-repeat,
+      linear-gradient(90deg, transparent 10%, #b28749 46%, transparent 48% 52%, #59a39e 54%, transparent 90%)
+        center / 100% 1px no-repeat !important;
+  }
+
+  @container (width < 450px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 48%;
+      font-size: clamp(15px, var(--am-title-size, 8cqi), 36px);
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      padding-right: 0;
+      background-size:
+        100%,
+        2.78em 100%,
+        0,
+        0;
+    }
+  }
+  @container (width < 265px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      display: none;
+    }
+  }
+}

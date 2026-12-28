@@ -1,0 +1,184 @@
+{
+  "id": "muwan-spring",
+  "api": 1,
+  "revision": 1,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--mw-ink:#135b59;--mw-chapter:'壹';--mw-focus:82%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--mw-ink:#7b3c20;--mw-chapter:'贰';--mw-focus:82%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--mw-ink:#204f7f;--mw-chapter:'叁';--mw-focus:84%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--mw-ink:#843952;--mw-chapter:'肆';--mw-focus:76%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--mw-ink:#314468;--mw-chapter:'伍';--mw-focus:77%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 77,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#147874",
+      "secondary": "#b34e52"
+    },
+    "cues": {
+      "wheel": "leaf",
+      "circle": "altar",
+      "middle": "bell"
+    },
+    "labels": {
+      "zh": {
+        "hint": "移动鼠标采露，左键点燃丹火，长按聚药，松手开炉。右键展开青龙玉简，中键唤起九离阵。直接画圈或按住左键画圈，顺时针炼天离丹，逆时针唤青龙护阵。点击五幅题图的右半边，分别重温五段故事。",
+        "names": {
+          "1": "洛河采露",
+          "2": "天离丹成",
+          "3": "青龙寄简",
+          "4": "云天花雨",
+          "5": "一世白花"
+        }
+      },
+      "en": {
+        "hint": "Move to collect dew. Click for a flame, hold to gather herbs and release to open the furnace. Right-click for the jade slip or middle-click for the Ninefold Array. Trace a circle with or without the left button. Clockwise brews the Tianli Pill, counterclockwise summons the azure dragon. Click the right half of each cover for its story.",
+        "names": {
+          "1": "Dew at Luohe",
+          "2": "The Tianli Pill",
+          "3": "A Jade Farewell",
+          "4": "At Yuntian",
+          "5": "A Mortal Spring"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 洛河采露\n\n> 竹叶尖的露珠颤了两下，落进李慕婉手里的白瓷瓶。\n\n## 药圃晨记\n\n她迎着日光辨过叶脉，又把那一枝留在原处。再等一日，它就开花了。\n\n- [x] 采竹上清露\n- [ ] 等白花初绽\n\n# 天离丹成\n\n修魔海的风撞在洞府外，案上的火苗却稳得很。她守着最后一炉**天离丹**，也守着身后正在结丹的人。\n\n# 青龙寄简\n\n守在前，攻在后。她在阵眼旁补上最后一道刻痕。说好只送一程，偏又把往后那么远的路都想了一遍。\n\n# 云天花雨\n\n风挑起云天宗的纱帘。那人换了模样，她却认出了他在门前的那一瞬迟疑。花落了一桌，李慕婉斟了第二盏茶。\n\n# 一世白花\n\n若能做一回凡人，她想在溪边住下。屋后种药，窗下栽梅，春来两个人一同去看第一朵花。\n",
+      "en": "# Dew at Luohe\n\n> A drop trembled on the bamboo and fell into Li Muwan’s porcelain vial.\n\n## The herb garden\n\nShe held a leaf to the sun to study its veins, then let the stem spring back. One more day and it would bloom.\n\n- [x] Collect the dew\n- [ ] Wait for the first white flower\n\n# The Tianli Pill\n\nWind shook the cave. The flame on her table held steady. She kept watch over the **Tianli Pill** and the man meditating behind her.\n\n# A Jade Farewell\n\nGuard first. Strike second. She carved a final line in the jade. She had promised to walk him only a little way. Her thoughts had travelled much further.\n\n# At Yuntian\n\nA breeze lifted the curtain. The face below the steps was unfamiliar. The way he hesitated at the threshold gave him away. She poured a second cup.\n\n# A Mortal Spring\n\nA cottage by the stream, herbs behind it, a plum tree by the window. When spring came, they would walk out together to find the first flower.\n"
+    }
+  },
+  "styles": [
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fafcf9;\n  --editorColor: #293f46;\n  --themeColor: #116c6c;\n  --selectionColor: #53c6b959;\n  --highlightColor: #f7da91a6;\n  --themeColor10: #116c6c1a;\n  --themeColor20: #116c6c33;\n  --themeColor30: #116c6c4d;\n  --themeColor40: #116c6c66;\n  --themeColor50: #116c6c80;\n  --themeColor60: #116c6c99;\n  --themeColor70: #116c6cb3;\n  --themeColor80: #116c6ccc;\n  --themeColor90: #116c6ce6;\n  --editorColor10: #293f461a;\n  --editorColor30: #293f464d;\n  --editorColor50: #293f4680;\n  --editorColor80: #293f46cc;\n  --itemBgColor: #ffffff;\n  --sideBarBgColor: #edf5f2;\n  --sideBarBorderColor: #d1e3dc;\n  --sideBarColor: #2e5252;\n  --sideBarTextColor: #476964;\n  --sideBarTitleColor: #184b4d;\n  --sideBarIconColor: #527670;\n  --sideBarItemHoverBgColor: #daeae3;\n  --floatBgColor: #fffefa;\n  --floatBorderColor: #cbdfda;\n  --floatHoverColor: #e2f1ea;\n  --floatFontColor: #234342;\n  --inputBgColor: #f4f8f5;\n  --iconColor: #506d6b;\n  --buttonBgColor: #e0eee7;\n  --buttonPrimaryBgColor: #116c6c;\n  --buttonPrimaryBgColorHover: #0d5657;\n  --buttonPrimaryBgColorActive: #093e44;\n  --buttonPrimaryFontColor: #fff;\n  --buttonPrimaryFontColorHover: #fff;\n  --buttonPrimaryFontColorActive: #fff;\n  --strongColor: #0c625e;\n  --emColor: #954052;\n  --blockquoteTextColor: #36595c;\n  --blockquoteBorderColor: #c1904e;\n  --codeBgColor: #e9f2ef;\n  --codeBlockBgColor: #eff5f2;\n  --codeBlockColor: #273e4a;\n  --footnoteBgColor: #fff5dc;\n  --hrColor: #bdcfc8;\n  --tableBorderColor: #ccdfd9;\n  --linkColor: #166473;\n  --listMarkerColor: #ae692e;\n  --headingColor: #164d52;\n  --h1Color: #135b59;\n  --h2Color: #145a59;\n  --h3Color: #864334;\n  --h4Color: #325267;\n  --h5Color: #665376;\n  --h6Color: #546768;\n  --mw-brush: 'Kaiti SC', 'STKaiti', 'KaiTi', 'LXGW WenKai', 'FangSong', 'Noto Serif CJK SC', serif;\n  --mw-flower: am-file(blossom.svg);\n  --am-art-1: am-file(luohe.webp);\n  --am-art-2: am-file(tianli.webp);\n  --am-art-3: am-file(longjian.webp);\n  --am-art-4: am-file(yuntian.webp);\n  --am-art-5: am-file(baimei.webp);\n  --cover-art: var(--am-art-1);\n}\n\n.theme-sidebar::before {\n  background: var(--am-art-5) 84% center / cover no-repeat;\n  mask-image: linear-gradient(transparent, #000 56%, #0009);\n  opacity: 0.38;\n}\n\n.side-bar .side-bar-file.active,\n.side-bar .side-bar-toc .el-tree-node.is-current > .el-tree-node__content {\n  background-color: #fefffbea;\n  box-shadow: inset 2px 0 var(--themeColor);\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: max(115px, 33.3333cqi);\n    isolation: isolate;\n    position: relative;\n    display: grid;\n    align-content: center;\n    grid-template-columns: minmax(0, 1fr);\n    box-sizing: border-box;\n    min-height: var(--am-height);\n    margin-block: 1.3rem 1.6rem;\n    padding: 0.45em 52% 0.5em 6%;\n    gap: 1.5cqi;\n    border: none;\n    border-radius: 5px;\n    color: var(--mw-ink, var(--h1Color));\n    font: 700 clamp(18px, var(--am-title-size, 8.6cqi), 80px) / 1.2 var(--mw-brush);\n    letter-spacing: 0.04em;\n    text-align: start;\n    text-shadow:\n      0 1px 2px #fff,\n      0 0 0.28em #fff;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    border-radius: inherit;\n    background:\n      linear-gradient(90deg, #fffffb61, #fffffb57 30%, transparent 48%),\n      var(--am-picture, var(--cover-art)) var(--mw-focus, 82%) 42% / cover no-repeat #edf6f1;\n    box-shadow:\n      inset 0 0 0 1px #82734821,\n      0 5px 16px #183e4612;\n    pointer-events: none;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: '仙逆　李慕婉　·　卷' var(--mw-chapter, '壹');\n    pointer-events: none;\n    user-select: none;\n    grid-row: 1;\n    color: var(--mw-ink, var(--h1Color));\n    font: 600 clamp(10px, 1.88cqi, 20px) / 1.85 var(--mw-brush);\n    width: max-content;\n    max-width: 100%;\n    padding: 0 3.5em 0 0.32em;\n    letter-spacing: 0.09em;\n    white-space: nowrap;\n    text-shadow: none;\n    background:\n      linear-gradient(90deg, #fffdf8 2.78em, currentColor 2.78em) text,\n      linear-gradient(120deg, #bf574c, #a23b40) left / 2.78em 100% no-repeat,\n      var(--mw-flower) right center / 1.36em no-repeat,\n      linear-gradient(90deg, transparent, #b48143) right 1.46em center / 1.8em 1px no-repeat;\n    -webkit-text-fill-color: transparent;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    min-width: 0;\n    overflow-wrap: anywhere;\n    white-space: pre-wrap;\n    text-wrap: balance;\n  }\n\n  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading) {\n    font-family: var(--mw-brush);\n    letter-spacing: 0.045em;\n    text-shadow: none;\n    box-shadow: none;\n    border-radius: 0;\n    border: none;\n    line-height: 1.55;\n  }\n\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    margin: 1.35em 0 0.5em;\n    padding: 0 0 0.25em 1.7em;\n    color: var(--h2Color);\n    background:\n      var(--mw-flower) left 0.08em / 1.35em no-repeat,\n      linear-gradient(to right, #b08448, #69b1ac 22%, transparent 90%) left bottom / 100% 1px no-repeat;\n  }\n\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 0.95em;\n    color: var(--h3Color);\n    background: radial-gradient(circle, #fff3cd 14%, #ce852e 36%, #9d3734 62%, transparent 68%) 0.1em center /\n      0.52em 0.52em no-repeat;\n  }\n\n  :scope .mu-paragraph {\n    line-height: max(1.82, var(--mu-line-height, 1.7));\n    color: var(--editorColor);\n    --strong-color: var(--strongColor);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin: 1.2em 0;\n    border: 0;\n    padding: 0.78em 1.65em;\n    border-left: 2px solid var(--blockquoteBorderColor);\n    color: var(--blockquoteTextColor);\n    background:\n      linear-gradient(105deg, #e4f3ed, #f0f6ef 50%, transparent 94%),\n      linear-gradient(to right, transparent 68%, #d7ede396);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    content: none;\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--blockquoteTextColor);\n    margin-block: 0.08em;\n    font: 500 1.16em / 1.75 var(--mw-brush);\n  }\n\n  :scope code.mu-inline-rule {\n    color: #833d2c;\n    background: #f5ebda;\n  }\n  :scope mark {\n    color: #603d29;\n    background: #ffe8ae;\n  }\n\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    border: none !important;\n    height: 1.55em;\n    background:\n      var(--mw-flower) center / 1.5em no-repeat,\n      linear-gradient(90deg, transparent 10%, #b28749 46%, transparent 48% 52%, #59a39e 54%, transparent 90%)\n        center / 100% 1px no-repeat !important;\n  }\n\n  @container (width < 450px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 5% 48%;\n      font-size: clamp(15px, var(--am-title-size, 8cqi), 36px);\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      padding-right: 0;\n      background-size:\n        100%,\n        2.78em 100%,\n        0,\n        0;\n    }\n  }\n  @container (width < 265px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      display: none;\n    }\n  }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/muwan-spring/preview.png",
+      "bytes": 938779,
+      "sha256": "f58f9a1a451aa57efacac8cdb5f205e2c3314b11cf51adedde70c2d1cafc3f64"
+    },
+    "luohe.webp": {
+      "path": "collection/muwan-spring/luohe.webp",
+      "bytes": 377138,
+      "sha256": "01626b4f41375db5522bb86a83c90edc6cc15aaf97882bdf07ba7d6390d7ff5c"
+    },
+    "tianli.webp": {
+      "path": "collection/muwan-spring/tianli.webp",
+      "bytes": 397576,
+      "sha256": "663651329755f363780419397d41bac5046d99641b7ba64e6ccd62d15b3de1fc"
+    },
+    "longjian.webp": {
+      "path": "collection/muwan-spring/longjian.webp",
+      "bytes": 335252,
+      "sha256": "4e8b945919c99a5b1a083ca3dc61279bdd2ee2d09b83d52f3668f1806f8df489"
+    },
+    "yuntian.webp": {
+      "path": "collection/muwan-spring/yuntian.webp",
+      "bytes": 216386,
+      "sha256": "9d064c03e47774b2692f5959cc4ece2404cf77534da401f1311e57a94f778b08"
+    },
+    "baimei.webp": {
+      "path": "collection/muwan-spring/baimei.webp",
+      "bytes": 375094,
+      "sha256": "329c467025dc1928290bf267a320fde632d376430d3669aab5fe031cc9936acf"
+    },
+    "blossom.svg": {
+      "path": "collection/muwan-spring/blossom.svg",
+      "bytes": 981,
+      "sha256": "6843fa2866f11747fbae4d4f0ed1ac38647a5fab93539658203d1f4883da50d4"
+    },
+    "main.js": {
+      "path": "plugins/muwan-spring/1/main.js",
+      "bytes": 36028,
+      "sha256": "606441636a4649e9268582e835f42dd2167e4fd9da202a16dcbead85d99ff3ba"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/brook.ogg": {
+      "path": "src/themeAudio/sounds/brook.ogg",
+      "bytes": 57298,
+      "sha256": "521b437260e4174076b76e28d314aeb17a81107547468d4c6da649ca2b1ee625"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/leaf.ogg": {
+      "path": "src/themeAudio/sounds/leaf.ogg",
+      "bytes": 17898,
+      "sha256": "374b4485662b2d03d6a470266c6beadd7881ef2f41ab65e504cb00ff5cb8d2c4"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/bell.ogg": {
+      "path": "src/themeAudio/sounds/bell.ogg",
+      "bytes": 15647,
+      "sha256": "1d038b7ffcb73b0ae3464b0e4178e349b57f66534ab067b939bfbe76173df45a"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}

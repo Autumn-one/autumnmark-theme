@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="glaze" x2=".3" y2="1">
+      <stop stop-color="#b2ede1"/><stop offset=".6" stop-color="#329696"/><stop offset="1" stop-color="#115369"/>
+    </linearGradient>
+    <g id="petal">
+      <path d="M50 49C44 41 26 23 50 4C74 23 56 41 50 49Z" fill="url(#glaze)" stroke="#19696f" stroke-width="1.5"/>
+      <path d="M50 45Q44 34 50 14Q56 34 50 45Z" fill="#eeffff"/>
+      <path d="M65 29L68 21L72 28L66 33Z" fill="#c59243"/>
+    </g>
+  </defs>
+  <circle cx="50" cy="50" r="34" stroke="#bc883d" fill="none" stroke-width="2"/>
+  <use href="#petal"/><use href="#petal" transform="rotate(72 50 50)"/>
+  <use href="#petal" transform="rotate(144 50 50)"/><use href="#petal" transform="rotate(216 50 50)"/>
+  <use href="#petal" transform="rotate(288 50 50)"/>
+  <circle cx="50" cy="50" r="9" fill="#f7cd7a" stroke="#ac732e" stroke-width="2"/>
+  <circle cx="48" cy="48" r="4" fill="#fffaf0"/>
+</svg>
