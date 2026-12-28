@@ -1,0 +1,220 @@
+:root {
+  color-scheme: light;
+  --editorBgColor: #f8fbff;
+  --editorColor: #263954;
+  --themeColor: #a62644;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+  --selectionColor: #80c8ff70;
+  --highlightColor: #ffdf9b;
+  --sideBarBgColor: #edf5fc;
+  --sideBarColor: #3c516e;
+  --sideBarTextColor: #4a6080;
+  --sideBarTitleColor: #79223e;
+  --sideBarBorderColor: #d7e3f0;
+  --sideBarIconColor: #4c6e8d;
+  --sideBarItemHoverBgColor: #daeaf9;
+  --itemBgColor: #fff;
+  --floatBgColor: #fff;
+  --floatBorderColor: #cbdaeb;
+  --floatHoverColor: #eaf3fd;
+  --floatFontColor: var(--editorColor);
+  --iconColor: #566d88;
+  --inputBgColor: #f8fcff;
+  --buttonBgColor: #e4effa;
+  --buttonPrimaryBgColor: #a62644;
+  --buttonPrimaryBgColorHover: #871836;
+  --buttonPrimaryBgColorActive: #6e132c;
+  --buttonPrimaryFontColor: #fff;
+  --buttonPrimaryFontColorHover: #fff;
+  --buttonPrimaryFontColorActive: #fff;
+  --strongColor: #a22341;
+  --emColor: #644686;
+  --blockquoteTextColor: #345982;
+  --blockquoteBorderColor: #c59550;
+  --codeBgColor: #e4f1fa;
+  --codeBlockBgColor: #edf5fc;
+  --codeBlockColor: #213f5f;
+  --footnoteBgColor: #e5f1ff;
+  --hrColor: #c1d8e9;
+  --tableBorderColor: #cddfed;
+  --linkColor: #15588f;
+  --listMarkerColor: #ad3450;
+  --headingColor: #233e69;
+  --h1Color: #123d68;
+  --h2Color: #1d4876;
+  --h3Color: #992943;
+  --h4Color: #415b89;
+  --h5Color: #155c70;
+  --h6Color: #555473;
+  --fr-serif: 'STKaiti', 'Kaiti SC', KaiTi, 'Noto Serif CJK SC', 'Songti SC', serif;
+  --fr-crown: am-file(crown.svg);
+  --am-art-1: am-file(snow.webp);
+  --am-art-2: am-file(spirits.webp);
+  --am-art-3: am-file(rose.webp);
+  --am-art-4: am-file(blade.webp);
+  --am-art-5: am-file(lake.webp);
+  --cover-art: var(--am-art-1);
+}
+
+.theme-sidebar::before {
+  background: var(--am-art-5) 76% 50% / cover no-repeat;
+  mask-image: linear-gradient(transparent, #0006 32%, black 82%, #0009);
+  opacity: .28;
+}
+
+.side-bar .side-bar-file.active,
+.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content {
+  background: #ffffffd9;
+  color: #8d2141;
+  box-shadow: inset 2px 0 #b43253;
+}
+
+.source-code .cm-s-default :is(.cm-link, .cm-header, .cm-quote) { color: #9c254a; }
+.source-code .cm-s-default :is(.cm-variable-2, .cm-attribute) { color: #174f86; }
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: clamp(126px, 33.333cqi, 470px);
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    row-gap: clamp(4px, 1.4cqi, 18px);
+    box-sizing: border-box;
+    min-height: var(--am-height);
+    margin-block: 1em 0.56em;
+    padding: .55em 52% .55em 6.4%;
+    border: 0;
+    border-radius: 5px;
+    text-align: start;
+    color: var(--fr-ink, var(--h1Color));
+    font: 600 min(var(--am-title-size, 8.4cqi), 80px) / 1.18 var(--fr-serif);
+    letter-spacing: .055em;
+    overflow-wrap: anywhere;
+    text-shadow: 0 1px 3px #fff, 0 0 18px #fffe;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-child {
+    margin-top: 10px;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    z-index: -1;
+    background:
+      linear-gradient(96deg, #fcfdffb8, #fcfdff67 33%, transparent 56%),
+      var(--am-picture, var(--cover-art)) 74% 43% / cover no-repeat #eaf3fe;
+    box-shadow: inset 0 0 0 1px #82a0bd40, 0 8px 19px -12px #274b7a55;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    grid-row: 1;
+    content: '红蝶　 雪域 · ' var(--fr-number, '壹');
+    width: max-content;
+    padding: 0 4.1em 0 .39em;
+    font: 600 clamp(10px, 1.75cqi, 19px) / 1.82 var(--fr-serif);
+    letter-spacing: .13em;
+    border-radius: 2px;
+    color: transparent;
+    text-shadow: none;
+    user-select: none;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, #fff 2.98em, var(--fr-ink, #163957) 2.98em) text,
+      linear-gradient(#b7354e, #901a3a) left / 2.98em 100% no-repeat,
+      radial-gradient(closest-side, #bc8849 74%, transparent 80%) right .07em center / .51em .51em no-repeat,
+      linear-gradient(90deg, #b67a37, #ddb879) right .34em center / 3em 1px no-repeat;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading) {
+    font-family: var(--fr-serif);
+    line-height: 1.46;
+    letter-spacing: .055em;
+    border: none;
+    text-shadow: none;
+    box-shadow: none;
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: 0 0 .21em 1.72em;
+    margin: 1.4em 0 .6em;
+    color: var(--h2Color);
+    background:
+      var(--fr-crown) left .17em / 1.44em auto no-repeat,
+      linear-gradient(90deg, #c69b60, #b4cde1 32%, transparent 96%) left bottom / 100% 1px no-repeat;
+  }
+
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: .94em;
+    color: var(--h3Color);
+    background: conic-gradient(from 45deg, #be3751, #f7bdb8, #99233b, #d77e60, #be3751)
+      left center / .49em .49em no-repeat;
+  }
+
+  :scope .mu-paragraph {
+    color: var(--editorColor);
+    --strong-color: var(--strongColor);
+    --link-color: var(--linkColor);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    background: linear-gradient(101deg, #e1effb, #f0f6ff 55%, #fff7f960);
+    padding: .68em 1.35em;
+    border: 0;
+    border-left: 2px solid var(--blockquoteBorderColor);
+    border-radius: 0 4px 4px 0;
+    margin: 1.28em 0;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {
+    color: var(--blockquoteTextColor);
+    font-family: var(--fr-serif);
+    font-size: 1.12em;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert)::before { content: none; }
+
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 25px;
+    border: 0;
+    background:
+      var(--fr-crown) center / 33px no-repeat,
+      linear-gradient(90deg, transparent, #b7894e) left center / calc(50% - 26px) 1px no-repeat,
+      linear-gradient(90deg, #b7894e, transparent) right center / calc(50% - 26px) 1px no-repeat;
+  }
+
+  :scope li::marker { color: var(--listMarkerColor); }
+}
+
+.mu-container table th { background-color: #e3f0fc; color: #1e466e; }
+.mu-container table tr:nth-child(even) td { background-color: #edf5fcaa; }

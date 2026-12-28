@@ -1734,6 +1734,27 @@
         "bytes": 158593,
         "sha256": "3abf62f8b59528c863fb96d3d2903785c3c0d711d0c1b1f743bb40c6e5572e68"
       }
+    },
+    {
+      "id": "xianni-frost-rose",
+      "name": "红蝶 · 雪域绝情",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#f8fbff",
+      "keywords": "仙逆 红蝶 雪域国 红蝶仙子 雪域天骄 五行之灵 四灵杀阵 绝情意境 绝情之境 玫瑰花 蓝玫瑰 慧剑 分神变 朱雀星 冰雪 亮色 浅色 Xian Ni Renegade Immortal Hong Die Hongdie Snow Realm Blue Rose Light",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-frost-rose/1/manifest.json",
+        "bytes": 18550,
+        "sha256": "4f2f55485d76d9d9521911381131d9bea58cba62ca98db160ea69f7307f21a09"
+      },
+      "preview": {
+        "path": "collection/xianni-frost-rose/preview.png",
+        "bytes": 1319703,
+        "sha256": "61228b693d5be7a95af6df883be40ee9f44c8748364dac7156bb4f1b83346060"
+      }
     }
   ]
 }

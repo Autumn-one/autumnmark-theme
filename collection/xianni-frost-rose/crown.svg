@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 76 56" fill="none">
+  <defs>
+    <linearGradient id="gold" x2="0.35" y2="1">
+      <stop stop-color="#94602a"/><stop offset=".43" stop-color="#ebbf69"/><stop offset=".76" stop-color="#a36020"/><stop offset="1" stop-color="#db9e4a"/>
+    </linearGradient>
+    <linearGradient id="gem" x2="0.55" y2="1">
+      <stop stop-color="#d8ffff"/><stop offset=".42" stop-color="#3dced6"/><stop offset="1" stop-color="#144989"/>
+    </linearGradient>
+    <g id="wing" stroke="url(#gold)" stroke-linejoin="round">
+      <path d="M36 37C26 25 6 34 3 6c6 13 17 3 20 14-1-8 2-13 5-15-2 9 4 12 7 18" fill="#fff8df" stroke-width="2.3"/>
+      <path d="M37 37C24 25 12 28 10 18c5 6 13 0 17 7-3-5-2-8-1-11 1 7 10 9 11 23Z" fill="url(#gold)"/>
+      <path d="M4 30c6 8 19-3 29 7C19 32 13 46 4 30Z" fill="url(#gold)"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(76 0) scale(-1 1)"/>
+  <path d="M38 2C35 14 26 15 27 24q1 9 11 14 10-5 11-14C50 15 41 14 38 2Z" fill="url(#gold)"/>
+  <path d="M38 32Q24 24 38 14q14 10 0 18Z" fill="url(#gem)" stroke="#fff4d3" stroke-width="1.5"/>
+  <path d="M38 39l4 7-4 8-4-8Z" fill="#b11b3b"/>
+</svg>
