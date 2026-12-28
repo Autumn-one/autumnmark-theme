@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "id": "xianni-bingyun-dawn",
+    "name": "姚冰云 · 寒凤照雪",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#f9fcfd",
+    "keywords": "仙逆 动画 姚冰云 姚梦云 罗天 寒冰星 寒凤照雪 闭神仙术 冰破 混元印 缩地成寸 道念 亮色 浅色 Xian Ni Renegade Immortal Yao Bingyun Yao Bing Yun Frost Phoenix Dawn"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--by-volume:'卷一';--by-ink:#10475b}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--by-volume:'卷二';--by-ink:#393e76}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--by-volume:'卷三';--by-ink:#12535a}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--by-volume:'卷四';--by-ink:#133d65}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--by-volume:'卷五';--by-ink:#73364c}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 68,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#116379",
+      "secondary": "#ad455c"
+    },
+    "cues": {
+      "wheel": "wing",
+      "middle": "altar",
+      "circle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击凝霜，右键踏出缩地成寸，中键升起混元镜阵。按住左键聚拢寒气，松手展翼。移动鼠标画圈，顺时针冰破罗天，逆时针闭神七封。点击五幅题图右侧，分别施展本卷术法。",
+        "names": {
+          "1": "寒星破晓",
+          "2": "闭神七封",
+          "3": "缩地成寸",
+          "4": "冰破罗天",
+          "5": "梦云之约"
+        }
+      },
+      "en": {
+        "hint": "Click for frost, right-click to fold space and middle-click for a mirror prison. Hold and release to spread the phoenix wings. Circle clockwise to shatter the sky or counterclockwise to seal the senses. Click the art on each cover to cast its spell.",
+        "names": {
+          "1": "First Light",
+          "2": "Seven Seals",
+          "3": "A Single Step",
+          "4": "Shattered Sky",
+          "5": "The Promise"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 寒星破晓\n\n> 寒冰星的天亮得很慢。第一缕日光落在肩头时，金羽上的雪还未化。\n\n## 寒凤出关\n\n五百年间，姚冰云很少开口。来传天穹令的人原以为，还要在雪里等上很久。\n\n她却只问了一句。若是办成了，族里许下的**那个心愿**，还算数么？\n\n# 闭神七封\n\n冰从指尖往上结，最后合在眉心。风声、足音、远处冰川开裂的轰鸣，一样一样远去。\n\n> 那年祠堂里，她往后退了一步。从此每次闭眼，都能看见妹妹伸过来的手。\n\n# 缩地成寸\n\n一道涟漪留在身后，下一道已在星河彼岸亮起。她追着许木的气息，穿过了整片星域。\n\n# 冰破罗天\n\n她抬起手。那颗星辰的倒影先是一顿，接着，整片虚空从她指下裂开。\n\n漫天的碎冰里，有两点微光始终挨在一起。\n\n# 梦云之约\n\n她记得妹妹的名字，也记得那一步的距离。若能回到那扇门前，这次，她要往前走。\n",
+      "en": "# First Light\n\n> Daybreak comes slowly to the ice planet. The sun reaches her shoulder while snow still clings to the gold feathers.\n\n## The Frost Phoenix\n\nFor five hundred years Yao Bingyun has barely spoken. The messenger expects a long wait in the snow.\n\nShe has only one question. Will the clan still grant her **one wish** if she succeeds?\n\n# Seven Seals\n\nThe ice starts at her fingertips and closes over her brow. First the wind falls silent, then the footsteps, then the distant roar of the glacier.\n\n> Once, in the ancestral hall, she took one step back. Every time she closes her eyes she sees her sister reaching for her.\n\n# A Single Step\n\nOne ripple lingers behind her. Another opens on the far shore of the stars. She follows the faint trace of Xu Mu across the realm.\n\n# Shattered Sky\n\nShe raises her hand. The reflection of a star stands still. Then the sky cracks beneath her fingers.\n\nTwo lights stay together in the storm of ice.\n\n# The Promise\n\nShe remembers her sister's name and the length of that one step. If she ever stands at that door again, she will step forward.\n"
+    }
+  },
+  "media": [
+    "dawn.webp",
+    "seal.webp",
+    "step.webp",
+    "break.webp",
+    "vow.webp",
+    "crest.svg",
+    "lake.webp"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "chime",
+    "paper",
+    "wing",
+    "altar",
+    "shatter",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

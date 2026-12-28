@@ -1755,6 +1755,27 @@
         "bytes": 1319703,
         "sha256": "61228b693d5be7a95af6df883be40ee9f44c8748364dac7156bb4f1b83346060"
       }
+    },
+    {
+      "id": "xianni-bingyun-dawn",
+      "name": "姚冰云 · 寒凤照雪",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#f9fcfd",
+      "keywords": "仙逆 动画 姚冰云 姚梦云 罗天 寒冰星 寒凤照雪 闭神仙术 冰破 混元印 缩地成寸 道念 亮色 浅色 Xian Ni Renegade Immortal Yao Bingyun Yao Bing Yun Frost Phoenix Dawn",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-bingyun-dawn/1/manifest.json",
+        "bytes": 18989,
+        "sha256": "79ceb472c33020936479527b03d70798c7b352c135b5777f6114b66c43d64d1f"
+      },
+      "preview": {
+        "path": "collection/xianni-bingyun-dawn/preview.png",
+        "bytes": 1078117,
+        "sha256": "720224d3b40010761dff63a344652f4f4391d0ac723033807be0b499916a9ada"
+      }
     }
   ]
 }
