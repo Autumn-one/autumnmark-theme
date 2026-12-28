@@ -666,18 +666,18 @@
     },
     {
       "id": "sand-bone",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "砂海骨林",
       "author": "AutumnMark",
       "dark": false,
       "background": "#fbf8ef",
-      "keywords": "火影忍者 砂隐 砂隱 我爱罗 我愛羅 君麻吕 君麻呂 尸骨脉 屍骨脈 砂瀑大葬 沙瀑大葬 守鹤之盾 守鶴之盾 早蕨之舞 Naruto Gaara Kimimaro Sand and Bone",
+      "keywords": "沙海骨林 火影忍者 砂隐 砂隱 我爱罗 我愛羅 君麻吕 君麻呂 尸骨脉 屍骨脈 砂瀑大葬 沙瀑大葬 守鹤之盾 守鶴之盾 早蕨之舞 Naruto Gaara Kimimaro Sand and Bone",
       "manifest": {
-        "path": "plugins/sand-bone/3/manifest.json",
-        "bytes": 81229,
-        "sha256": "64adbb3d33a1522d016f3a3b4e7c50dfd7739e993f8029786a359ec0970a45e8"
+        "path": "plugins/sand-bone/4/manifest.json",
+        "bytes": 82583,
+        "sha256": "1fb6e92b4d73674c19aa935e8924b73082680861e321cdb7fdec442430cd8024"
       },
       "preview": {
         "path": "collection/sand-bone/preview.png",

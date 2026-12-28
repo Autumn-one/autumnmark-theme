@@ -35,7 +35,20 @@ function specialize(file, { id, scene }) {
   const replace = (n, text) => edits.push([n.getStart(root), n.end, text])
   const key = pathOf(file)
   const shared = /^(?:themeInteraction\/[^/]+\.ts|themeMotion\/(?:index|scene|coverMotion)\.ts)$/.test(key)
+  // Even dead branches change esbuild's identifier frequencies and invalidate other published bundles.
+  const foreignEffect = test => ts.isBinaryExpression(test) &&
+    test.operatorToken.kind === ts.SyntaxKind.EqualsEqualsEqualsToken &&
+    test.left.getText(root) === 'scene.effect' && ts.isStringLiteral(test.right) && test.right.text !== scene.effect
   const visit = n => {
+    if (shared && ts.isIfStatement(n) && ts.isBlock(n.parent) && !n.elseStatement && foreignEffect(n.expression)) {
+      replace(n, '')
+      return
+    }
+    if (shared && ts.isBinaryExpression(n) && n.operatorToken.kind === ts.SyntaxKind.BarBarToken &&
+      ts.isIdentifier(n.right) && foreignEffect(n.left)) {
+      replace(n, n.right.getText(root))
+      return
+    }
     if (ts.isVariableStatement(n) && /^themeInteraction\/designs\/(?:legends|winter|blades|valley|summer)\.ts$/.test(key) &&
       n.modifiers?.some(m => m.kind === ts.SyntaxKind.ExportKeyword)) {
       const first = n.declarationList.declarations[0].name.getText(root)

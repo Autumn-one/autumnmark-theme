@@ -1,11 +1,15 @@
 import type { Pen } from '../arcs/ink'
 import { sandBone, sandTrail } from './gestures'
 import { coffin, place, seal, strike } from './ink'
+import { sandTiming } from './stage'
 
 export const sandEffects = [
-  'click', 'context', 'charge', 'release', 'middle', 'circle', 'hover', 'arrival',
-  'departure', 'flick', 'stroke', 'combo', 'wheel', 'dwell', 'selection', 'writing'
+  'circle', 'reverseCircle', 'arrival', 'departure',
+  'click', 'context', 'charge', 'release', 'middle', 'hover',
+  'flick', 'stroke', 'combo', 'wheel', 'dwell', 'selection', 'writing'
 ] as const
+
+export const sandDurations: Partial<Record<typeof sandEffects[number], number>> = sandTiming
 
 export function paintSandEffect(c: Pen, kind: typeof sandEffects[number], t: number) {
   const phase = { t, a: t * 6, power: 1, i: 0, accent: '#b44326' }
@@ -14,8 +18,11 @@ export function paintSandEffect(c: Pen, kind: typeof sandEffects[number], t: num
   else if (kind === 'writing') {
     c.scale(2.2, 2.2)
     seal(c, t)
+  } else if (kind === 'circle' || kind === 'reverseCircle') {
+    sandBone.circle(c, { ...phase, a: -Math.PI / 2, i: kind === 'circle' ? 1 : -1 })
   } else if (kind === 'arrival' || kind === 'departure') {
-    c.translate(0, 194)
+    c.translate(0, 230)
+    c.scale(1.2, 1.2)
     sandBone[kind](c, phase)
   } else if (kind === 'hover' || kind === 'stroke') {
     const path = Array.from({ length: 2 + Math.round(66 * t) }, (_, i) => ({

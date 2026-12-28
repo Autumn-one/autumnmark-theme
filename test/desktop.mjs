@@ -1,5 +1,6 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
 import { checkAnchors, checkDirections } from './pointer-anchors.mjs'
+import { checkSandBone, checkSandPages } from './sand-bone.mjs'
 import { checkBibiDong, checkBibiDongGallery } from './bibi-dong.mjs'
 import { checkEsdeath, checkIceGallery } from './esdeath.mjs'
 import { checkSiming, checkSimingGallery } from './shao-siming.mjs'
@@ -15,7 +16,7 @@ const desktop = resolve(process.argv[2] ?? '../autumnmark', 'packages/desktop')
 const themes = resolve(import.meta.dirname, '..')
 const require = createRequire(join(desktop, 'package.json'))
 require('tsx/cjs')
-const { launchWithMarkdown } = require('./test/e2e/helpers.ts')
+const { launchWithMarkdown, sendIpcToRenderer } = require('./test/e2e/helpers.ts')
 const { mockStargazer, stargazerEnv } = require('./test/e2e/stargazer.ts')
 const { expect } = require('@playwright/test')
 const dir = mkdtempSync(join(tmpdir(), 'am-plugin-test-'))
@@ -52,7 +53,9 @@ const circles = new Map([
 const markdown = releases.length === 1 && circles.has(releases[0].id)
   ? manifests.get(releases[0].id).options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
   : sharedSample
+const sandOnly = releases.length === 1 && manifests.has('sand-bone')
 const { app, page } = await launchWithMarkdown(markdown, {
+  windowLayout: sandOnly ? { showSideBar: true } : undefined,
   env: stargazerEnv,
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
@@ -293,6 +296,7 @@ try{
         await expect(click).toHaveCount(0)
       }
       await checkCrossing(frame, name)
+      if (name === 'sand-bone') await checkSandBone(page, frame, expect, sandOnly)
       if (name === 'xianni-hongdie') await checkHongdie(frame, motion, background)
       if (name === 'zoro') {
         for (const layer of [frame, motion, background]) {
@@ -431,7 +435,7 @@ try{
           await expect(gallery.locator('[data-effect="scene"]')).toHaveCount(5)
         }
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
-        if (name === 'huo-linger' || name === 'seven-gods') await checkDirections(gallery, expect)
+        if (name === 'sand-bone' || name === 'huo-linger' || name === 'seven-gods') await checkDirections(gallery, expect)
         if (name === 'bibi-dong') await checkBibiDongGallery(gallery, expect)
         if (name === 'esdeath') await checkIceGallery(gallery, expect)
         if (name === 'shao-siming') await checkSimingGallery(gallery, expect)
@@ -447,6 +451,7 @@ try{
         const { checkXixue } = await import('./yao-xixue.mjs')
         await checkXixue(page, frame, manifest, expect)
       }
+      if (sandOnly) await checkSandPages(app, frame, expect, sendIpcToRenderer)
       console.log(name,'ok')
     }catch(error){
       errors.push([name,error.message.slice(0,420)])

@@ -128,7 +128,7 @@ import { phantomPreviews } from '../themeInteraction/phantom/gallery'
 import { sixPathPreviews } from '../themeInteraction/sixPaths'
 import { youngHaoPreviews } from '../themeInteraction/youngHao/techniques'
 import { chargeTime, durations, madaraEffects, prepareMadara, replayMadara } from '../themeInteraction/madara'
-import { sandEffects, paintSandEffect } from '../themeInteraction/sandBone/gallery'
+import { sandEffects, paintSandEffect, sandDurations } from '../themeInteraction/sandBone/gallery'
 
 const props = defineProps<{ base: 'phantom' | 'gear-fourth' | 'seven-gods' | 'dorothy' | 'monv' | 'youji' | 'six-paths' | 'madara' | 'sand-bone' | 'tempest' | 'shi-yi' | 'huo-linger' | 'twin-shi' | 'double-pupils' | 'huang-tiandi' | 'willow-god' | 'xianni-danxin' | 'xianni-moon' | 'berserk' | 'young-hao' }>()
 type Preview = { label: string; duration?: number; paint: (c: CanvasRenderingContext2D, t: number) => void }
@@ -192,6 +192,7 @@ function previews(): Preview[] {
   if (props.base === 'sand-bone') {
     return sandEffects.map(kind => ({
       label: 'experience.sandBoneEffects.' + kind,
+      duration: sandDurations[kind],
       paint: (c, t) => paintSandEffect(c, kind, t)
     }))
   }
@@ -395,6 +396,28 @@ onBeforeUnmount(stop)
   font-size: 13px;
 }
 .monv-gallery { background: #101320; border-color: #a57253; }
+.sand-bone-gallery {
+  width: min(850px, 92vw);
+  color-scheme: light;
+  background: #fbf8ef;
+  color: #263a38;
+  border-color: #c9b68f;
+}
+.sand-bone-gallery canvas {
+  width: min(100%, 81vh);
+  max-height: none;
+  margin: 12px auto;
+  background: radial-gradient(ellipse, #fffdf5, #f1e7d3);
+  border-radius: 4px;
+}
+.sand-bone-gallery .effects { grid-template-columns: repeat(auto-fit, minmax(min(100%, 192px), 1fr)); }
+.sand-bone-gallery input { accent-color: #ad3624; }
+.sand-bone-gallery button { border-color: #ded2bb; }
+.sand-bone-gallery button:is(:hover, [aria-pressed=true]) {
+  color: #852b18;
+  background: #f6dfb7;
+  border-color: #bd7344;
+}
 .monv-gallery canvas { background: linear-gradient(#0d0c1922, #0d0c1955), var(--monv-lake) center / cover; }
 .seven-gods-gallery { background: radial-gradient(ellipse at top, #163539, #061114); }
 .seven-gods-gallery input { accent-color: #edbc79; }

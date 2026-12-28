@@ -8,7 +8,16 @@
   --editorBgColor: #fbf8ef;
   --editorColor: #263a38;
   --themeColor: #ad3624;
-  --sideBarBgColor: #0c2b30;
+  --sideBarBgColor: #f6efdf;
+  --sideBarColor: #293f3d;
+  --sideBarTextColor: #465b55;
+  --sideBarIconColor: #85502e;
+  --sideBarBorderColor: #ded2bb;
+  --sideBarItemHoverBgColor: #eee0c7;
+  --itemBgColor: #f6dba9;
+  --floatBgColor: #fffbf1;
+  --floatHoverColor: var(--sideBarItemHoverBgColor);
+  --floatBorderColor: var(--sideBarBorderColor);
   --folio-ink: #142f2e;
   --folio-soft: #64726c;
   --folio-rule: #c9c1ac;
@@ -53,33 +62,32 @@ body.picker-preview {
   --line: var(--sideBarBorderColor);
   --secondary: var(--sideBarTextColor);
   --wash: var(--sideBarItemHoverBgColor);
-  --gold: #f1cb82;
+  --gold: var(--folio-second);
 }
 .theme-sidebar,
 #preview-tab {
-  --sideBarColor: #dae6df;
-  --sideBarTitleColor: #fff2d4;
-  --sideBarTextColor: #c8dad4;
-  --sideBarIconColor: #e5ae6c;
-  --sideBarItemHoverBgColor: #ffffff14;
-  --sideBarBorderColor: #234347;
-  --itemBgColor: #d9dbb221;
-  --themeColor: #ebb15b;
-  --editorColor: var(--sideBarColor);
-  --editorColor80: #ffdf9d;
-  --editorColor70: #d0dcd5;
-  --editorColor60: #b7cec6;
-  --themeColor10: #f2c88024;
-  --focusColor: #fff2d4;
-  --highlightThemeColor: #ffd693;
   color: var(--sideBarColor);
+}
+.title-bar-editor-bg .title-bar:is(.has-menubar, .native-menubar) {
+  background: var(--sideBarBgColor);
+  color: var(--sideBarColor);
+}
+.title-bar .application-menubar__item:not(:disabled):hover {
+  background: var(--sideBarItemHoverBgColor);
+}
+.title-bar .application-menubar__item:not(:disabled):is(:active, .is-open) {
+  background: var(--itemBgColor);
+  color: var(--folio-ink);
 }
 .theme-sidebar::before {
   aspect-ratio: 1 / 2;
   background-size: 100% auto;
   background-repeat: no-repeat;
-  mask-image: linear-gradient(transparent, black 38%);
-  opacity: 0.92;
+  mask-image: linear-gradient(transparent, black 74%);
+  opacity: 0.14;
+}
+.theme-picker .theme-sidebar::before {
+  opacity: 0.12;
 }
 body.picker-preview .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
   --am-width: min(100cqi, 850px);

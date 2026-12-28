@@ -27,6 +27,7 @@ import { youjiTimes } from './youji'
 import { sixPathTimes } from './sixPaths'
 import { gateDurations, type GateGesture } from './eightGates'
 import { flightDuration, SwordFlight, swordTrail, tianyaCast } from './tianya/gestures'
+import * as sandStage from './sandBone/stage'
 
 type Effect = Exclude<keyof Design, 'selection'>
 const crowRadius: Partial<Record<keyof typeof crowDuration, number>> = { charge: 274, dwell: 100, combo: 385, wheel: 250, flick: 325 }
@@ -172,6 +173,12 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
       } else {
         pen.globalAlpha =
           (full ? 1 : 0.8) * Math.min(1, age / 55, remaining / Math.min(300, duration * 0.48))
+      }
+      if (scene.effect === 'sandBone') {
+        if (kind === 'circle' || kind === 'arrival' || kind === 'departure') {
+          pen.canvas.style.opacity = String(pen.globalAlpha)
+          pen.globalAlpha = 1
+        }
       }
       paint(pen, age, remaining, box)
       pen.restore()
@@ -624,6 +631,17 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
   }
 
   function circle(point: Loop) {
+    if (scene.effect === 'sandBone') {
+      const box = host.getBoundingClientRect()
+      const radius = Math.min(box.width / 2, box.height / 2, 345, Math.max(182, point.radius * 2.36)) * scale
+      const duration = point.spin > 0 ? sandStage.sandTiming.circle : sandStage.sandTiming.reverseCircle
+      animate('circle', point, radius * 1.15, duration, (c, age) => {
+        c.scale(radius / 230, radius / 230)
+        design.circle(c, { t: age / duration, a: point.origin, i: point.spin, power: 1, accent: scene.primary })
+      })
+      if (active) active.canvas.dataset.direction = point.spin > 0 ? 'clockwise' : 'counterclockwise'
+      return
+    }
     if (shanks) {
       shanksStage('circle', point, point.radius / 140, point.spin)
       return

@@ -5,6 +5,7 @@ import { animeGestures } from './anime/gestures'
 import { sceneFor, type Cue } from '../themeExperience/registry'
 import { startGust } from '../themeMotion/haku/weather'
 import { painter } from './paint'
+import * as sandStage from './sandBone/stage'
 import { prepareHuang } from './huang/art'
 import { prepareMoon } from './moon/textures'
 import { prepareDanxin } from './danxin/brush'
@@ -104,7 +105,7 @@ export function attachInteraction(host: HTMLElement, id: string, options: Intera
   const shisui = effect === 'shisui'
   if (shisui) void prepareShisui()
   const crow = effect === 'crowMoon'
-  const wideGate = willow || danxin
+  const wideGate = scene.effect === 'sandBone' || willow || danxin
   const caretEffects = chapterTimes || gear || bijuu || shisui || shanks || lions || wind || crow || madara || fujihana || parasyte || eren || tempest || geass || duel || willow || danxin || sandBone
   const full = options.level === 'full'
   if (kimimaro) {
@@ -555,13 +556,28 @@ export function attachInteraction(host: HTMLElement, id: string, options: Intera
       if (id === 'youji') pointer?.reset()
       if ((!chapterTimes && !gear && !bijuu && !shisui && !shanks && !lions && !gates && !wind && !madara && !crow && !eren && !tempest && !mar && !geass && !duel && !wideGate && !sandBone) || !(options.arrival || options.departure)) return
       cancelAnimationFrame(pageFrame)
-      if (chapterTimes || gear || bijuu || shisui || shanks || lions) {
+      if (scene.effect === 'sandBone' || chapterTimes || gear || bijuu || shisui || shanks || lions) {
         window.clearTimeout(gateTimer)
         brush.reset()
       }
       pageFrame = requestAnimationFrame(() => {
         if (!activePane() || !allowed()) return
         const box = host.getBoundingClientRect()
+        if (scene.effect === 'sandBone') {
+          pointer?.reset()
+          const show = (kind: 'open' | 'leave') => {
+            const area = sandStage.horizonBounds(host.getBoundingClientRect(), full)
+            brush.draw({ x: area.left, y: area.top }, kind, area)
+          }
+          const leaving = previous && options.departure
+          if (leaving) show('leave')
+          if (options.arrival) {
+            gateTimer = window.setTimeout(() => {
+              if (!signal.aborted && activePane() && allowed()) show('open')
+            }, leaving ? 910 : 0)
+          }
+          return
+        }
         if (shanks) {
           const top = Math.max(0, box.top)
           const left = Math.max(0, box.left)

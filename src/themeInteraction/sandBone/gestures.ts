@@ -1,6 +1,8 @@
 import type { Pen } from '../arcs/ink'
 import type { Point } from '../canvas'
 import type { Design } from '../designs/motion'
+import { boneLotus, sandEclipse } from './circles'
+import { moonfall, sunrise } from './horizon'
 import {
   bone,
   burial,
@@ -11,19 +13,23 @@ import {
   grove,
   ink,
   light,
-  margin,
   mint,
   orange,
   pine,
   place,
   poly,
-  ring,
   rnd,
   sandEye,
   shape,
   spine,
   strike
 } from './ink'
+
+function fitHorizon(c: Pen) {
+  // On a wide, short editor the pointer canvas can span the entire pane.
+  const depth = 272 * c.getTransform().d
+  c.scale(1, Math.min(1, c.canvas.height * 0.6 / depth))
+}
 
 export const sandBone: Design = {
   charge(c, { t, a }) {
@@ -42,19 +48,21 @@ export const sandBone: Design = {
     c.scale(0.135, 0.135)
     grove(c, t)
   },
-  circle(c, { t, a }) {
-    c.scale(0.248, 0.248)
-    ring(c, t, Math.sign(a))
+  circle(c, { t, a, i }) {
+    if (i < 0) boneLotus(c, t, a)
+    else sandEclipse(c, t, a)
   },
   dwell(c, { t, a }) {
     c.scale(0.29, 0.29)
     sandEye(c, t, a * 0.35)
   },
   arrival(c, { t }) {
-    margin(c, t, true)
+    fitHorizon(c)
+    sunrise(c, t)
   },
   departure(c, { t }) {
-    margin(c, t, false)
+    fitHorizon(c)
+    moonfall(c, t)
   },
   stroke(c, { t, a, i }) {
     c.scale(1, 0.55 + t * 0.3)

@@ -1,4 +1,5 @@
 import type { Frame, Pen } from '../arcs/ink'
+import { moonfall, sunrise } from './horizon'
 import {
   burial,
   coffin,
@@ -6,7 +7,6 @@ import {
   gold,
   grove,
   light,
-  margin,
   place,
   ring,
   rnd,
@@ -15,8 +15,11 @@ import {
 } from './ink'
 
 export function sandPage(c: Pen, opening: boolean, width: number, height: number, t: number) {
-  place(c, width / 2, opening ? 0 : height, 0, width / 800, (opening ? -height : height) / 272)
-  margin(c, t, opening)
+  place(c, width / 2, height, 0, width / 800, height / 272)
+  c.canvas.style.opacity = String(c.globalAlpha)
+  c.globalAlpha = 1
+  if (opening) sunrise(c, t)
+  else moonfall(c, t)
   c.restore()
 }
 

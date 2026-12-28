@@ -1,6 +1,6 @@
 import { ease as out, unit, turn as TAU, type Pen } from '../arcs/ink'
-const { PI, sin, cos, min, abs } = Math
-const rise = (x: number, a: number, b: number) => unit((x - a) / (b - a))
+const { PI, sin, cos, abs } = Math
+export const rise = (x: number, a: number, b: number) => unit((x - a) / (b - a))
 const mix = (a: number, b: number, t: number) => a + (b - a) * t
 export const rnd = (i: number) => {
   const v = sin(i * 37.19 + 0.412) * 35741.135
@@ -22,11 +22,11 @@ export function place(ctx: Pen, x: number, y: number, a = 0, s = 1, r = s) {
   ctx.scale(s, r)
 }
 
-function alpha(ctx: Pen, x: number) {
+export function alpha(ctx: Pen, x: number) {
   ctx.globalAlpha *= unit(x)
 }
 
-export function shape(ctx: Pen, d: string | Path2D, c: string | null, edge?: string, w = 1) {
+export function shape(ctx: Pen, d: string | Path2D, c: string | CanvasGradient | null, edge?: string, w = 1) {
   const obj = typeof d === 'string' ? new Path2D(d) : d
   if (c) {
     ctx.fillStyle = c
@@ -67,6 +67,14 @@ export function glow(ctx: Pen, x: number, y: number, r: number, color = '#f9a73b
   ctx.restore()
 }
 
+const contour = new Path2D('M-14 0Q-9 -88 15 -154Q7 -81 14 0Q-3 6 -14 0Z')
+const shadow = new Path2D('M-14 0Q-9 -90 15 -154Q3 -75 1 -41L4 -46L1 -18L9 -26L6 -7L14 -10L14 0Z')
+const root = new Path2D('M-13 -3L-6 -54L-9 -26L-3 -32L-7 -14L0 -20L-4 -3Z')
+const rim = new Path2D('M12 -8Q7 -83 14 -137L7 -78L10 -24L7 -31Z')
+const split = new Path2D('M-5 -65L-1 -71L-3 -80L4 -89L-1 -79L0 -70Z')
+const hatching = new Path2D()
+for (let j = 0; j < 5; j++) hatching.addPath(new Path2D('M-9 ' + (-9 - j * 4) + 'l8 -8l-6 8'))
+
 export function spine(
   ctx: Pen,
   x: number,
@@ -78,21 +86,16 @@ export function spine(
 ) {
   if (len < 2 || w <= 0) return
   place(ctx, x, y, angle, w / 28, len / 154)
-  const contour = 'M-14 0Q-9 -88 15 -154Q7 -81 14 0Q-3 6 -14 0Z'
   shape(ctx, contour, shade ? mint : bone, ink, 1.35)
-  shape(
-    ctx,
-    'M-14 0Q-9 -90 15 -154Q3 -75 1 -41L4 -46L1 -18L9 -26L6 -7L14 -10L14 0Z',
-    shade ? pine : '#88a8a2'
-  )
-  shape(ctx, 'M-13 -3L-6 -54L-9 -26L-3 -32L-7 -14L0 -20L-4 -3Z', shade ? '#294c4b' : '#477673')
-  shape(ctx, 'M12 -8Q7 -83 14 -137L7 -78L10 -24L7 -31Z', '#f8cd85')
-  for (let j = 0; j < 5; j++) shape(ctx, 'M-9 ' + (-9 - j * 4) + 'l8 -8l-6 8', ink)
-  shape(ctx, 'M-5 -65L-1 -71L-3 -80L4 -89L-1 -79L0 -70Z', pine)
+  shape(ctx, shadow, shade ? pine : '#88a8a2')
+  shape(ctx, root, shade ? '#294c4b' : '#477673')
+  shape(ctx, rim, '#f8cd85')
+  shape(ctx, hatching, ink)
+  shape(ctx, split, pine)
   ctx.restore()
 }
 
-function chips(
+export function chips(
   ctx: Pen,
   t: number,
   r = 200,
@@ -423,49 +426,6 @@ export function ring(ctx: Pen, t: number, sign: number) {
     sandArc(ctx, 0, 0, r + j * 6, r + j * 6, a, a + 4.75, 15, j * 10)
   }
   chips(ctx, t, 307, 164, 9, false, 45)
-  ctx.restore()
-}
-
-export function margin(ctx: Pen, t: number, arriving: boolean) {
-  const z = arriving ? out(t * 1.1) : 1 - rise(t, 0.06, 0.82) ** 1.3
-  place(ctx, -400, 0)
-  for (let j = 0; j < 28; j++) {
-    const x = (j + 0.6) * 28
-    const k = 1 - min(1, abs(x - 400) / 450)
-    const l = (81 + (0.5 + rnd(j + 225) * 0.87) * (arriving ? 179 * (1 - k) : 164)) * z
-    spine(ctx, x, 17, (x - 400) * 0.00028, l, 15 + 20 * rnd(j + 31))
-  }
-  if (arriving) {
-    place(ctx, 86, 0, 0, 0.77 * z, 0.92 * z)
-    breakingWave(ctx, 0.38)
-    ctx.restore()
-    place(ctx, 730, 0, 0, -0.71 * z, 0.66 * z)
-    breakingWave(ctx, 0.43)
-    ctx.restore()
-    for (let j = 0; j < 3; j++) sandArc(ctx, 400, 0, 510, 34 + j * 26, 3.05, 6.41, 17 * z, j)
-  } else {
-    for (let j = 0; j < 110; j++) {
-      const a = rnd(j * 19),
-        u = rise(t, 0.02 + 0.4 * a, 1)
-      const scale = 0.6 + rnd(j + 121) * 2.8
-      place(ctx, rnd(8 + j) * 840 + u * 295, -u * 287 - 235 * rnd(j + 77) * z, u * 7 + j, scale)
-      poly(ctx, [0, -4, 1, 0, 6, 2, 0, 3, -3, 0], j % 5 ? bone : gold, ink, 0.42)
-      poly(ctx, [0, -4, 0, 2, -3, 0], pine)
-      ctx.restore()
-    }
-    sandArc(ctx, 245, 12, 386, 43, 3.14, 6.28, 8 * z)
-  }
-  for (let j = 0; j < 320; j++) {
-    const x = rnd(j) * 810,
-      y = rnd(j + 33) * 125
-    dot(
-      ctx,
-      x + t * 90,
-      -(!arriving ? t * t * 308 : z * 33) - y,
-      1 + 2 * rnd(48 + j),
-      [light, gold, orange][j % 3]
-    )
-  }
   ctx.restore()
 }
 
