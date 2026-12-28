@@ -8,12 +8,18 @@ const root = resolve(import.meta.dirname, '../..')
 const desktop = resolve(process.argv[2] ?? '../autumnmark', 'packages/desktop')
 const require = createRequire(join(desktop, 'package.json'))
 require('tsx/cjs')
-const { launchWithMarkdown, getRendererErrors } = require('./test/e2e/helpers.ts')
+const { launchWithMarkdown, getRendererErrors, isolateGestureInput } = require('./test/e2e/helpers.ts')
+const { mockStargazer, stargazerEnv } = require('./test/e2e/stargazer.ts')
 const { expect } = require('@playwright/test')
 const id = 'xianni-zhou-yi'
 const read = file => readFileSync(join(root, file))
 const entry = JSON.parse(read('plugins.json')).plugins.find(item => item.id === id)
 const manifest = JSON.parse(read(entry.manifest.path))
+const source = JSON.parse(read('collection/' + id + '/plugin.json'))
+for (const [key, path] of Object.entries(source.assetOverrides)) {
+  assert.equal(manifest.files[key].path, 'collection/' + id + '/' + path)
+}
+assert.deepEqual(entry.preview, manifest.files['preview.png'])
 const userDataFiles = { 'theme-plugins/installed.json': JSON.stringify([entry]) }
 for (const file of [entry.manifest, ...Object.values(manifest.files)]) {
   const data = read(file.path)
@@ -21,22 +27,19 @@ for (const file of [entry.manifest, ...Object.values(manifest.files)]) {
   userDataFiles['theme-plugins/files/' + file.sha256] = data
 }
 const { app, page } = await launchWithMarkdown(manifest.options.samples.zh, {
-  suppressErrorDialog: true, userDataFiles,
+  suppressErrorDialog: true, userDataFiles, env: stargazerEnv,
   preferences: {
-    language: 'zh-CN', theme: id, followSystemTheme: false, themeMotion: 'full',
+    language: 'zh-CN', theme: 'light', followSystemTheme: false, themeMotion: 'full',
     themeMotionReduce: false, themeMotionPauseTyping: false, themeExperiences: [{ id, level: 'full' }]
   }
 })
 try {
   const errors = []
   page.on('pageerror', error => errors.push(error.message))
-  const win = await app.browserWindow(page)
-  await win.evaluate(window => {
-    window.setIgnoreMouseEvents(true)
-    window.webContents.setBackgroundThrottling(false)
-    window.blur()
-  })
-  await page.evaluate(() => window.dispatchEvent(new Event('focus')))
+  await mockStargazer(app, page)
+  const update = await page.evaluate(theme => window.electron.ipcRenderer.invoke('mt::preferences::update', { theme }), id)
+  assert.equal(update.status, 'persisted')
+  await isolateGestureInput(app, page)
   const host = page.locator('.editor-wrapper').first()
   const interaction = host.frameLocator('iframe[data-plugin-layer="interaction"]')
   await expect(interaction.locator('#pane')).toBeAttached({ timeout: 30000 })
@@ -84,6 +87,8 @@ try {
     await expect(canvas(name)).toBeAttached({ timeout: 3000 })
     console.log(name, 'ok')
   }
+  // The native blur can arrive after the simulated focus while the editor processes undo.
+  await page.evaluate(() => window.dispatchEvent(new Event('focus')))
   await send('pointerenter')
   await check('arrival')
   await send('pointermove')

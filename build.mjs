@@ -142,12 +142,12 @@ for (const id of ids) {
   assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id))
   const home = 'collection/' + id
   if (existsSync(home + '/plugin.json')) {
-    const { entry, styles, options, media, audio = [] } = json(home + '/plugin.json')
+    const { entry, styles, options, media, audio = [], assetOverrides } = json(home + '/plugin.json')
     assert.equal(entry.id, id)
     const directory = 'plugins/' + id + '/' + entry.revision
     const typed = !existsSync(home + '/main.js') && existsSync(home + '/main.ts')
     const local = typed ? ['preview.png', ...media] : ['main.js', 'preview.png', ...media]
-    const files = Object.fromEntries(local.map(key => [key, fileInfo(home + '/' + key)]))
+    const files = Object.fromEntries(local.map(key => [key, fileInfo(home + '/' + (assetOverrides?.[key] ?? key))]))
     if (typed) {
       const result = await build({
         entryPoints: [home + '/main.ts'], bundle: true, format: 'iife', target: 'chrome130',

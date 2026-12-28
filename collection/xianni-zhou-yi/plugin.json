@@ -3,7 +3,7 @@
     "id": "xianni-zhou-yi",
     "name": "周佚 · 雨之剑魂",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": true,
     "background": "#0b1820",
@@ -83,6 +83,13 @@
       "zh": "# 雨界孤影\n\n> 周佚踏进雨之仙界时，袖里藏着一座塔。\n\n## 五行宗旧事\n\n同门记得他年少时的锋芒。如今再见，黑发披肩，衣襟上落满了雨。他抬手拂去塔檐的一滴水，动作轻得像怕惊醒谁。\n\n### 仙界残简\n\n- 一方雨鼎，叩开仙界的门。\n- 一缕仙气，送到**婷儿**身边。\n\n# 一念守塔\n\n有人问他，值得么？\n\n塔底透出一点微光。周佚低下头，掌心托得更稳了。\n\n---\n\n# 燃魂问鼎\n\n孙泰夺走婷儿的那一刻，周佚燃起元神。火光把冷雨染成了赤金，他才看清自己这一生的意境。\n\n> 原来，痴之一字，也可问鼎。\n\n# 雨之仙剑\n\n这一次，是她醒来寻他。\n\n| 旧物 | 所托 |\n| --- | --- |\n| 问鼎之晶 | 赠王林 |\n| 雨之仙剑 | 寄残魂 |\n\n四剑回应着青霜的召唤。碎裂的光里，一缕将散的魂有了归处。\n\n# 剑狂逐天\n\n青霜的声音沉寂下去。天边，一道剑光追着凌天侯，越过了最后一片仙界碎陆。\n\n- [x] 记下雨声\n- [ ] 等故人归来\n",
       "en": "# The Rain Realm\n\n> Zhou Yi stepped into the Rain Realm with a tower hidden in his sleeve.\n\n## An old disciple\n\nHis sect remembered the proud young man. Now rain ran down his loose hair and gathered on the dark folds of his robe. He brushed one drop from the eaves, careful not to wake her.\n\n### Relics\n\n- A cauldron to open the gate.\n- A breath of celestial light for **Ting’er**.\n\n# A Tower Kept\n\nSomeone asked if it was worth it. A light came on beneath the lowest eave. He steadied his palm.\n\n---\n\n# Soulfire\n\nWhen Sun Tai took her away, Zhou Yi set his soul alight. In the rain, now the colour of molten gold, he understood the nature of his own devotion.\n\n# The Rain Sword\n\nThis time she woke to find him.\n\n| Relic | Keeper |\n| --- | --- |\n| Crystal of Ascension | Wang Lin |\n| The Rain Sword | A fragment of his soul |\n\nFour swords answered Qing Shuang. A dying spark found shelter in the first.\n\n# The Pursuit\n\nHer voice faded. A blade of light pursued Ling Tianhou beyond the last floating island.\n\n- [x] Remember the rain\n- [ ] Wait for her return\n"
     }
+  },
+  "assetOverrides": {
+    "preview.png": "2/preview.png",
+    "rain.webp": "2/rain.webp",
+    "vow.webp": "2/vow.webp",
+    "ascension.webp": "2/ascension.webp",
+    "pursuit.webp": "2/pursuit.webp"
   },
   "media": [
     "rain.webp",
