@@ -4,6 +4,7 @@ import type { Scene } from '@/themeExperience/registry'
 // Percent coordinates in the uncropped artwork. The original (slot 1) already has its own scene.
 type Accent = [x: number, y: number, color: string, effect?: Scene['effect']]
 const accents = {
+  esdeath: [[51, 60, '#963950'], [48, 61, '#006e77'], [53, 48, '#4c489d'], [51, 54, '#a54151']],
   chrollo: [[49, 63, '#70ffe7'], [50, 49, '#ff9852'], [43, 59, '#ff5770'], [55, 26, '#ffcd73']],
   naruto: [[52, 51, '#75e7ff'], [38, 63, '#ff9670'], [44, 75, '#ffd25b'], [49, 55, '#ffcc96']],
   haku: [[66, 43, '#efd4a0'], [72, 50, '#a4f0ff'], [45, 58, '#a7deff'], [77, 26, '#ffdcac'], [88, 56, '#9ee4fa']],

@@ -1400,6 +1400,27 @@
       }
     },
     {
+      "id": "esdeath",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "艾斯德斯 · 摩珂钵特摩",
+      "author": "AutumnMark",
+      "dark": false,
+      "background": "#f7fbff",
+      "keywords": "斩！赤红之瞳 斩赤红之瞳 斩赤瞳 斬！赤紅之瞳 艾斯德斯 艾斯德絲 艾斯德丝 冰之女王 狩人 帝国最强将军 魔神显现 恶魔之粹 摩诃钵特摩 时空冻结 亮色 アカメが斬る！ エスデス マカハドマ Akame ga Kill! Esdeath Mahapadma Demon's Extract Jaegers",
+      "manifest": {
+        "path": "plugins/esdeath/1/manifest.json",
+        "bytes": 34125,
+        "sha256": "027554b8c07c42e5f9e62656990a366846fbe9f6f4324d4dc17a9747ddce6104"
+      },
+      "preview": {
+        "path": "collection/esdeath/preview.png",
+        "bytes": 746338,
+        "sha256": "1960d1d9af1f53e46b4825de19abaab40a488de0ed5f8e7fc116bcde5cfed83b"
+      }
+    },
+    {
       "id": "parasyte",
       "revision": 3,
       "api": 1,

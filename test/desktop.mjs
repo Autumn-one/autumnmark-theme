@@ -1,6 +1,7 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
 import { checkAnchors, checkDirections } from './pointer-anchors.mjs'
 import { checkBibiDong, checkBibiDongGallery } from './bibi-dong.mjs'
+import { checkEsdeath, checkIceGallery } from './esdeath.mjs'
 import { checkSiming, checkSimingGallery } from './shao-siming.mjs'
 import { checkEmpress, checkEmpressGallery } from './zhetian-empress.mjs'
 import { createRequire } from 'node:module'
@@ -44,6 +45,7 @@ const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
 const circles = new Map([
   ['katakuri', ['circle', 'reverseCircle']],
   ['bibi-dong', ['circle', 'reverseCircle']],
+  ['esdeath', ['circle', 'reverseCircle']],
   ['shao-siming', ['circle', 'reverseCircle']],
   ['chrollo', ['clockwise', 'counterclockwise']]
 ])
@@ -284,7 +286,7 @@ try{
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
       await expect(frame.locator('canvas.theme-response').first()).toHaveCSS('max-height', 'none')
-      if (name === 'katakuri') {
+      if (name === 'katakuri' || name === 'esdeath') {
         // Let the caret finish scrolling before starting an unrelated crossing.
         const click = frame.locator('canvas[data-response="click"]')
         await expect(click).toBeAttached()
@@ -402,6 +404,7 @@ try{
       }
       if (name === 'boa-hancock') await checkHancock(frame, manifest)
       if (name === 'bibi-dong') await checkBibiDong(page, frame, expect, releases.length === 1)
+      if (name === 'esdeath') await checkEsdeath(page, frame, expect, releases.length === 1)
       if (name === 'shao-siming') await checkSiming(app, page, frame, expect, releases.length === 1)
       if (name === 'zhetian-empress') await checkEmpress(page, frame, expect)
       if(manifest.options.cover){
@@ -430,6 +433,7 @@ try{
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
         if (name === 'huo-linger' || name === 'seven-gods') await checkDirections(gallery, expect)
         if (name === 'bibi-dong') await checkBibiDongGallery(gallery, expect)
+        if (name === 'esdeath') await checkIceGallery(gallery, expect)
         if (name === 'shao-siming') await checkSimingGallery(gallery, expect)
         if (name === 'zhetian-empress') await checkEmpressGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})

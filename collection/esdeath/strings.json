@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "experience": {
+      "esdeathHint": "在正文里直接画圈，顺时针发动「摩珂钵特摩」，逆时针让冰枪列阵齐射。左击碎冰，右击立起冰墙，中键唤出巨角。按住左键聚冰，松开砸下冰陨。移动、停留、拖动、快划、滚轮、连击、选字和进出文档都有回应。点击五幅章首画，或在特效画廊逐招回放。"
+    },
+    "covers": {
+      "esdeath": { "1": "北境凯旋", "2": "狩人集结", "3": "白冰穿刺", "4": "摩珂钵特摩", "5": "孤岛晨光" }
+    }
+  },
+  "en": {
+    "experience": {
+      "esdeathHint": "Draw a circle on the page. Clockwise freezes time with Mahapadma. Counterclockwise fires a volley of ice lances. Click to splinter ice, right-click to raise a wall or middle-click for a giant horn. Hold to gather ice and release to drop a meteor. Move, linger, drag, flick, scroll, select, click in succession or cross the page boundary. Try each chapter cover or replay a technique in the gallery."
+    },
+    "covers": {
+      "esdeath": { "1": "Northern Front", "2": "The Jaegers", "3": "Ice Lance", "4": "Mahapadma", "5": "Island Dawn" }
+    }
+  }
+}

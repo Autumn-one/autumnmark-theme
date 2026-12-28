@@ -1,0 +1,35 @@
+{
+  "id": "esdeath",
+  "name": "艾斯德斯 · 摩珂钵特摩",
+  "dark": false,
+  "background": "#f7fbff",
+  "keywords": "斩！赤红之瞳 斩赤红之瞳 斩赤瞳 斬！赤紅之瞳 艾斯德斯 艾斯德絲 艾斯德丝 冰之女王 狩人 帝国最强将军 魔神显现 恶魔之粹 摩诃钵特摩 时空冻结 亮色 アカメが斬る！ エスデス マカハドマ Akame ga Kill! Esdeath Mahapadma Demon's Extract Jaegers",
+  "revision": 1,
+  "author": "AutumnMark",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "esdeath",
+    "music": "orbit",
+    "ambient": "space",
+    "effects": "chime",
+    "primary": "#1367a2",
+    "secondary": "#a43952"
+  },
+  "styles": ["folio", "esdeath.theme"],
+  "media": [
+    "assets/themes/esdeath/frontier.webp",
+    "themeCovers/art/esdeath-2.webp",
+    "themeCovers/art/esdeath-3.webp",
+    "themeCovers/art/esdeath-4.webp",
+    "themeCovers/art/esdeath-5.webp"
+  ],
+  "audio": ["space", "wing", "shatter", "altar"],
+  "cues": { "wheel": "wing", "circle": "altar", "middle": "shatter" },
+  "sidebar": 74,
+  "writing": true,
+  "hint": "esdeathHint",
+  "gallery": "replay"
+}

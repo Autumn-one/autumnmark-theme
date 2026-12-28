@@ -1,0 +1,17 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/esdeath.theme.css",
+  "src/assets/themes/folio.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/esdeath/api.ts",
+  "src/themeInteraction/esdeath/arsenal.ts",
+  "src/themeInteraction/esdeath/chapters.ts",
+  "src/themeInteraction/esdeath/domains.ts",
+  "src/themeInteraction/esdeath/effects.ts",
+  "src/themeInteraction/esdeath/gallery.ts",
+  "src/themeInteraction/esdeath/ice.ts",
+  "src/themeInteraction/esdeath/input.ts",
+  "src/themeInteraction/esdeath/main.ts",
+  "src/themeInteraction/esdeath/stage.ts",
+  "src/themeInteraction/pointerPath.ts"
+]
