@@ -85,9 +85,9 @@ export function tianyaCast(host: HTMLElement, kind: Cast, point: Point | Loop, s
   }
   // The strike lands at the guard, 115 art units below the storm's centre.
   if (kind === 'middle') anchor.y -= 115 * size
-  const marginX = { circle: 251, middle: 340, arrival: 303, departure: 252 }
-  const marginY = { circle: 253, middle: 243, arrival: 185, departure: 248 }
-  const center = inset(pane, anchor, marginX[kind] * size, marginY[kind] * size)
+  const center = edge
+    ? inset(pane, anchor, (kind === 'arrival' ? 303 : 252) * size, (kind === 'arrival' ? 185 : 248) * size)
+    : anchor
   const radius = (kind === 'arrival' ? 790 : kind === 'middle' ? 500 : 420) * size
   const paint = (c: Pen, age: number) => {
     c.scale(mirror ? -size : size, size)

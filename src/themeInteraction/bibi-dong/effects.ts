@@ -19,16 +19,15 @@ export function paint(c: Pen, effect: Effect, cast: Cast, age: number, width: nu
   } else if (effect === 'selection') {
     seal(c, cast.rows ?? [], t)
   } else {
-    // Let a large seal spring from the gesture, then move it clear of the pane edges.
+    // Cover scenes can move in from the document edge. A traced circle owns its centre.
     const settle = (value: number, limit: number) => {
       const margin = Math.min(limit / 2, radius * 1.12)
       const target = Math.max(margin, Math.min(limit - margin, value))
       return value + (target - value) * ease(t * 5)
     }
-    if (large) {
-      c.translate(settle(cast.x, width), settle(cast.y, height))
-      c.globalAlpha *= ease(t * 8)
-    } else c.translate(cast.x, cast.y)
+    if (chapters.includes(effect)) c.translate(settle(cast.x, width), settle(cast.y, height))
+    else c.translate(cast.x, cast.y)
+    if (large) c.globalAlpha *= ease(t * 8)
 
     switch (effect) {
       case 'circle':

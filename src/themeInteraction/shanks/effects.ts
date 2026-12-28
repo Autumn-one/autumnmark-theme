@@ -300,10 +300,8 @@ export function conquer(ctx: Pen, x: number, y: number, t: number) {
   sparks(ctx, x, y, t, 670, 168, 43, 0, T, 125, true)
 }
 
-function cleave(ctx: Pen, x: number, y: number, t: number) {
-  const ax = between(x, 600, 0.54),
-    ay = between(y, 337, 0.58),
-    f = fade(t, 0.44)
+function cleave(ctx: Pen, ax: number, ay: number, t: number) {
+  const f = fade(t, 0.44)
   veil(ctx, 0.62 * f)
   const tr = ease((t - 0.04) * 4),
     gap = (0.05 + 0.95 * tr) * f
@@ -365,12 +363,10 @@ function cleave(ctx: Pen, x: number, y: number, t: number) {
   sparks(ctx, ax, ay, t, 920, 191, 89, 0, T, 110, true)
 }
 
-function banner(ctx: Pen, x: number, y: number, p: number, radius: number, spin: number) {
+function banner(ctx: Pen, ax: number, ay: number, p: number, radius: number, spin: number) {
   const r = max(135, min(230, radius * 1.33)),
     scale = ease(p * 4.6),
     f = fade(p, 0.57)
-  const ax = clamp(x, r * 0.92, W - r * 0.92),
-    ay = clamp(y, r * 0.93, H - r * 0.95)
   veil(ctx, f * 0.53)
   burst(ctx, ax, ay, r * 2.4, red, 0.8)
   const rand = rng(54)

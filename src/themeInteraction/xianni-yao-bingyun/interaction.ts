@@ -291,11 +291,7 @@ export function interact(api: API) {
       lastStep = step
       if (settings.middle && !continuation) {
         interrupt()
-        const pad = Math.min(innerWidth * 0.37, innerHeight * 0.43, 330)
-        cast('middle', {
-          x: Math.max(pad, Math.min(innerWidth - pad, point.x)),
-          y: Math.max(pad / 2, Math.min(innerHeight - pad / 2, point.y))
-        })
+        cast('middle', point)
         api.send('cue', 'middle')
       }
       return

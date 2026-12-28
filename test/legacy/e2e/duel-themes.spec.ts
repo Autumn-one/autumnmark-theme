@@ -142,7 +142,7 @@ for (const { theme, arc, covers, story } of [
         await menu.locator('.effects-trigger').click()
         const dialog = page.locator(`dialog.${theme}-gallery`)
         const effects = dialog.locator('.effects button')
-        await expect(effects).toHaveCount(theme === 'double-pupils' ? 24 : 18)
+        await expect(effects).toHaveCount(theme === 'double-pupils' ? 24 : theme === 'huo-linger' ? 19 : 18)
         for (const button of await effects.all()) {
           await button.click()
           await dialog.locator('input').evaluate((slider: HTMLInputElement) => {

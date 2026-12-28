@@ -1,4 +1,5 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
+import { checkAnchors, checkDirections } from './pointer-anchors.mjs'
 import { checkBibiDong, checkBibiDongGallery } from './bibi-dong.mjs'
 import { checkEmpress, checkEmpressGallery } from './zhetian-empress.mjs'
 import { createRequire } from 'node:module'
@@ -276,6 +277,7 @@ try{
       await page.mouse.move(box.x+30,box.y+8)
       await page.mouse.click(box.x+24,box.y+8)
       await expect(frame.locator('canvas.theme-response').first()).toBeAttached({timeout:1200})
+      await expect(frame.locator('canvas.theme-response').first()).toHaveCSS('max-height', 'none')
       if (name === 'katakuri') {
         // Let the caret finish scrolling before starting an unrelated crossing.
         const click = frame.locator('canvas[data-response="click"]')
@@ -331,6 +333,9 @@ try{
       }
       const editor = page.locator('.editor-component')
       await editor.hover()
+      // Placing the caret under a tall cover can scroll the editor before the first wheel tick.
+      await editor.evaluate(el => el.scrollTo({ top: 0, behavior: 'instant' }))
+      await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBe(0)
       await page.mouse.wheel(0, 120)
       await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBeGreaterThan(0)
       const wheel = frame.locator('canvas[data-response="wheel"]')
@@ -398,6 +403,7 @@ try{
         assert(preview.includes('data:image'), 'Missing illustration for second cover')
       }
       if (name === 'phantom') await checkPhantom(page, frame, expect)
+      if (name === 'huo-linger' || name === 'seven-gods') await checkAnchors(page, frame, expect)
       if (name === 'naruto') {
         const { checkNaruto } = await import('./naruto.mjs')
         await checkNaruto(page, frame, expect)
@@ -415,6 +421,7 @@ try{
           await expect(gallery.locator('[data-effect="scene"]')).toHaveCount(5)
         }
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
+        if (name === 'huo-linger' || name === 'seven-gods') await checkDirections(gallery, expect)
         if (name === 'bibi-dong') await checkBibiDongGallery(gallery, expect)
         if (name === 'zhetian-empress') await checkEmpressGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})

@@ -197,7 +197,7 @@ function fortress(c: Pen, viewport: Viewport, X: number, t: number) {
     })
   )
 }
-export function ultimate(c: Pen, viewport: Viewport, x: number, y: number, k: number, t: number) {
+export function ultimate(c: Pen, viewport: Viewport, X: number, Y: number, k: number, t: number) {
   const pre = envelope(t, 0.02, 0.28, 3.08, 3.74),
     bind = envelope(t, 0.36, 0.93, 1.37, 1.5),
     dt = t - 1.445,
@@ -205,8 +205,6 @@ export function ultimate(c: Pen, viewport: Viewport, x: number, y: number, k: nu
   const coming = ease(t / 0.47),
     rage = ramp(t, 0.46, 1.39),
     shock = 1 - ramp(dt, 0.016, 0.43)
-  const X = x + (0.5 * viewport.width - x) * 0.37,
-    Y = y + (0.5 * viewport.height - y) * 0.67
   const tilt = 0.36 - 0.23 * coming + 0.06 * rage
   alpha(c, pre, () => {
     rect(c, 0, 0, viewport.width, viewport.height, '#100a10ba')

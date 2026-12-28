@@ -3,7 +3,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Scrollen · Sieben Himmelsfeuer",
-        "circle": "Kreis · Altar von Xiling",
+        "circle": "Im Uhrzeigersinn · Altar von Xiling",
+        "reverseCircle": "Gegen den Uhrzeigersinn · Sieben Donnerklingen",
         "middle": "Mittelklick · Knochenbruch"
       },
       "stop": "Stopp",
@@ -35,7 +36,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Scroll · Seven skyfires",
-        "circle": "Circle · Xiling altar",
+        "circle": "Clockwise · Xiling altar",
+        "reverseCircle": "Counterclockwise · Seven thunder blades",
         "middle": "Middle click · Shattered bone"
       },
       "stop": "Stop preview",
@@ -67,7 +69,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Rueda · Siete fuegos celestes",
-        "circle": "Círculo · Altar de Xiling",
+        "circle": "Sentido horario · Altar de Xiling",
+        "reverseCircle": "Sentido antihorario · Siete espadas del trueno",
         "middle": "Clic central · Hueso roto"
       },
       "stop": "Detener",
@@ -99,7 +102,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Molette · Sept feux célestes",
-        "circle": "Cercle · Autel de Xiling",
+        "circle": "Sens horaire · Autel de Xiling",
+        "reverseCircle": "Sens antihoraire · Sept lames du tonnerre",
         "middle": "Clic central · Os brisé"
       },
       "stop": "Arrêter",
@@ -131,7 +135,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Rotella · Sette fuochi celesti",
-        "circle": "Cerchio · Altare di Xiling",
+        "circle": "Senso orario · Altare di Xiling",
+        "reverseCircle": "Senso antiorario · Sette spade del tuono",
         "middle": "Clic centrale · Osso infranto"
       },
       "stop": "Interrompi",
@@ -163,7 +168,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "スクロール · 七つの天火",
-        "circle": "円を描く · 西陵の陣",
+        "circle": "時計回り · 西陵の陣",
+        "reverseCircle": "反時計回り · 七剣招雷",
         "middle": "中クリック · 砕骨の一撃"
       },
       "stop": "停止",
@@ -195,7 +201,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "스크롤 · 일곱 천화",
-        "circle": "원 그리기 · 서릉의 결계",
+        "circle": "시계 방향 · 서릉의 결계",
+        "reverseCircle": "반시계 방향 · 일곱 번개 검",
         "middle": "가운데 클릭 · 뼈를 부수는 일격"
       },
       "stop": "중지",
@@ -227,7 +234,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Scrollen · Zeven hemelvuren",
-        "circle": "Cirkel · Altaar van Xiling",
+        "circle": "Met de klok mee · Altaar van Xiling",
+        "reverseCircle": "Tegen de klok in · Zeven donderzwaarden",
         "middle": "Middelklik · Versplinterd bot"
       },
       "stop": "Stoppen",
@@ -259,7 +267,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Roda · Sete fogos celestes",
-        "circle": "Círculo · Altar de Xiling",
+        "circle": "Sentido horário · Altar de Xiling",
+        "reverseCircle": "Sentido anti-horário · Sete espadas do trovão",
         "middle": "Clique do meio · Osso partido"
       },
       "stop": "Parar",
@@ -291,7 +300,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Прокрутка · Семь небесных огней",
-        "circle": "Круг · Алтарь Силина",
+        "circle": "По часовой стрелке · Алтарь Силина",
+        "reverseCircle": "Против часовой стрелки · Семь громовых клинков",
         "middle": "Средняя кнопка · Раскол кости"
       },
       "stop": "Остановить",
@@ -323,7 +333,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "Kaydırma · Yedi gök ateşi",
-        "circle": "Daire · Xiling sunağı",
+        "circle": "Saat yönünde · Xiling sunağı",
+        "reverseCircle": "Saat yönünün tersine · Yedi yıldırım kılıcı",
         "middle": "Orta tık · Kemik kırılması"
       },
       "stop": "Durdur",
@@ -355,7 +366,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "滚轮 · 七火临城",
-        "circle": "画圈 · 西陵绝阵",
+        "circle": "顺时针 · 西陵绝阵",
+        "reverseCircle": "逆时针 · 七剑引雷",
         "middle": "中键 · 碎骨一击"
       },
       "stop": "停止试听",
@@ -387,7 +399,8 @@
     "experience": {
       "sevenGodsEffects": {
         "wheel": "滾輪 · 七火臨城",
-        "circle": "畫圈 · 西陵絕陣",
+        "circle": "順時針 · 西陵絕陣",
+        "reverseCircle": "逆時針 · 七劍引雷",
         "middle": "中鍵 · 碎骨一擊"
       },
       "stop": "停止試聽",

@@ -228,14 +228,11 @@ export function draw(c: Pen, cast: Cast, now: number, w: number, h: number, full
     const large = circle || kind === 'middle'
     const size = Math.min(w, h, 850) * (full ? 1 : 0.81)
     const unit = large ? size / 555 : Math.min(1.35, size / 480)
-    const radius = large ? 223 * unit : 0
     const move = ease(t * 4.7)
-    const x = cast.x + (clamp(cast.x, radius, w - radius) - cast.x) * move
-    const y = cast.y + (clamp(cast.y, radius, h - radius) - cast.y) * move
     const initial = loop ? clamp(loop.radius / 152, 0.17, unit) : unit * 0.57
     const scale = large ? initial + (unit - initial) * move : unit
     if (loop) traceLoop(c, loop, t)
-    c.translate(x, y)
+    c.translate(cast.x, cast.y)
     c.scale(scale, scale)
     switch (kind) {
       case 'circle':

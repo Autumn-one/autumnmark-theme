@@ -69,8 +69,6 @@ export function draw(c: Pen, kind: Technique, t: number, stage: Stage) {
   const { x, y, width, height, full, angle = -0.35 } = stage
   const size = Math.min(height, width * 0.74, 850) * (full ? 1 : 0.74)
   const r = Math.min(size * 0.37, width * 0.26)
-  const large = kind === 'circle' || kind === 'reverseCircle' || kind === 'middle' || kind === 'combo'
-  const offset = large ? out(t * 4) : 0
   c.save()
   c.lineCap = c.lineJoin = 'round'
   c.globalCompositeOperation = 'screen'
@@ -98,10 +96,7 @@ export function draw(c: Pen, kind: Technique, t: number, stage: Stage) {
     flare(c, width * out(t), 10, 62, cream)
     for (let i = 0; i < 18 * out(t); i++) leaf(c, width * (i / 18), 10, 18, 0.74, jade)
   } else {
-    const margin = r * (kind === 'circle' ? 1.76 : 1.29)
-    const cx = Math.max(margin, Math.min(width - margin, x))
-    const cy = Math.max(1.18 * r, Math.min(height - 1.18 * r, y))
-    c.translate(x + (cx - x) * offset, y + (cy - y) * offset)
+    c.translate(x, y)
     switch (kind) {
       case 'circle':
       case 'reverseCircle': {

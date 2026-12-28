@@ -79,25 +79,15 @@ function cast(c: Pen, kind: Gesture, phase: Phase) {
       release(c, t, reach, power)
       break
     }
-    case 'middle': {
-      const r = size * 0.398
-      c.translate(
-        max(r * 1.2, min(width - r * 1.2, x)) - x,
-        (height / 2 - y) * 0.91 - height * 0.03
-      )
-      vermilionBird(c, t, r)
+    case 'middle':
+      vermilionBird(c, t, size * 0.398)
       break
-    }
     case 'circle':
     case 'reverseCircle': {
       const limit = min(width * 0.41, height * 0.404, 460) * scale
       const radius = loopRadius ?? limit
       const target = min(limit, max(limit * 0.78, radius * 1.61))
       const growth = smoothstep(t, 0, 0.268)
-      // Start at the traced center. Leave the rim enough room when the seal expands near a pane edge.
-      const dx = max(target * 1.145, min(width - target * 1.145, x)) - x
-      const dy = max(target * 1.11, min(height - target * 1.11, y)) - y
-      c.translate(dx * growth, dy * growth)
       const r = min(radius, target) + max(0, target - radius) * growth
       if (kind === 'reverseCircle' || i < 0) moonCircle(c, r, t, a)
       else fireCircle(c, r, t, a)

@@ -163,10 +163,6 @@ export function circle(c: Pen, loop: Loop, width: number, height: number, t: num
   const limit = Math.min(width, height) * 0.376 * scale
   const radius = Math.min(limit, Math.max(limit * 0.84, loop.radius * 1.53))
   const expand = smooth(t, 0, 0.232)
-  const margin = radius * 1.24
-  const x = clamp(loop.x, margin, width - margin)
-  const y = clamp(loop.y, margin, height - margin)
-  c.translate((x - loop.x) * expand, (y - loop.y) * expand)
   const r = loop.radius + (radius - loop.radius) * expand
   const points: Point[] = loop.trace ?? []
   if (points.length && expand < 1) {

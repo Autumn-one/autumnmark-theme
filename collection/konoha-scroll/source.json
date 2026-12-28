@@ -3,7 +3,7 @@
   "name": "木叶忍卷",
   "dark": false,
   "background": "#fdf8ee",
-  "revision": 2,
+  "revision": 3,
   "author": "AutumnMark",
   "scene": {
     "effect": "unroll",

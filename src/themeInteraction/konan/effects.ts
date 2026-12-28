@@ -1,6 +1,6 @@
 import type { Point } from '../canvas'
 import {
-  butterfly, clamp, ease, fade, glint, glow, gold, ice, line, mix, pulse, ripple, rose,
+  butterfly, clamp, ease, fade, glint, glow, gold, ice, line, pulse, ripple, rose,
   seed, sheet, tau, violet, white, type Pen
 } from './paper'
 import { abyss, angel, detonate } from './rituals'
@@ -130,10 +130,9 @@ export function paint(c: Pen, kind: Effect, data: Cast, elapsed: number, w: numb
     c.globalAlpha *= pulse(t)
     curtain(c, w, h, t, power)
   } else if (kind === 'circle' || kind === 'reverseCircle') {
-    const join = ease(t * 4)
     const size = Math.min(w * 0.446, h * 0.619) * scale
     const span = Math.min(size, (data.radius ?? size * 0.29) + size * 0.76)
-    c.translate(mix(x, w / 2, join), mix(y, h * (kind === 'circle' ? 0.53 : 0.46), join))
+    c.translate(x, y)
     if (kind === 'circle') angel(c, span, t, data.origin ?? 0)
     else abyss(c, w * scale, h * scale, t, data.origin ?? 0)
   } else {

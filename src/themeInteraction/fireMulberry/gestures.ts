@@ -10,9 +10,9 @@ import {
   gather,
   ribbon,
   star,
-  summon,
   wind
 } from './paint'
+import { fireBloom, plumeBurst, vermilionBird } from './casts'
 import { sprite } from './sprites'
 
 export const duration = {
@@ -40,17 +40,18 @@ export const fireMulberry: Design = {
     erupt(c, t, power)
   },
   middle(c, { t }) {
-    arrow(c, t, -0.49)
+    plumeBurst(c, t)
   },
-  circle(c, { t, i, power }) {
-    summon(c, t, i || 1, 186 + 88 * power)
+  circle(c, { t, i, a, loopRadius = 130 }) {
+    if (i < 0) fireBloom(c, t, loopRadius, a)
+    else vermilionBird(c, t, loopRadius, a)
   },
   combo(c, { t, power }) {
     combo(c, t, power === 1 ? 5 : 3)
   },
   flick(c, { t, a }) {
     c.translate(-300 * Math.cos(a), -300 * Math.sin(a))
-    arrow(c, t, a, true)
+    arrow(c, t, a)
   },
   stroke(c, { t, a, path, power }) {
     if (path) ribbon(c, path, a, true, power, 1 - t)

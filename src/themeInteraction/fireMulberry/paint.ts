@@ -5,7 +5,7 @@ import { aura, sprite } from './sprites'
 type Position = [number, number]
 const { sin, cos, min, max, atan2, pow, PI } = Math
 const smooth = (v: number) => clamp(v) ** 2 * (3 - 2 * clamp(v))
-const fade = (t: number, a = 0.08, b = 0.55) => smooth(t / a) * smooth((1 - t) / (1 - b))
+export const fade = (t: number, a = 0.08, b = 0.55) => smooth(t / a) * smooth((1 - t) / (1 - b))
 export function rnd(i: number) {
   const n = sin(i * 198.177 + 32.34) * 16789.93
   return n - Math.floor(n)
@@ -39,7 +39,7 @@ export function fireline(c: Pen, v: Position[], w = 1, a = 1) {
   path(c, v, hot, w * 4, a * 0.48)
   path(c, v, cream, w, a)
 }
-function arc(c: Pen, r: number, start: number, end: number, w = 1, col = gold, alpha = 0.8) {
+export function arc(c: Pen, r: number, start: number, end: number, w = 1, col = gold, alpha = 0.8) {
   if (r <= 0 || alpha <= 0) return
   c.save()
   c.strokeStyle = col
@@ -63,7 +63,7 @@ export function spark(c: Pen, x: number, y: number, r: number, t: number, a = 1,
   if (r > 1) aura(c, 0, 0, r * 6, hot, 0.8, r * 3)
   c.restore()
 }
-function drift(
+export function drift(
   c: Pen,
   t: number,
   n: number,
@@ -86,7 +86,7 @@ function drift(
     else spark(c, x, y, 0.55 + 1.45 * rnd(j + 5), a + swirl * p, f, 1.5 + 7 * (1 - p) ** 3)
   }
 }
-function seal(c: Pen, r: number, t: number, n = 12, brightness = 1) {
+export function seal(c: Pen, r: number, t: number, n = 12, brightness = 1) {
   c.save()
   c.rotate(t)
   c.globalAlpha *= clamp(brightness)
@@ -278,7 +278,7 @@ export function erupt(c: Pen, t: number, strength: number) {
   drift(c, t, 285, 474, 105, 0.3, 9, 0.34)
   c.restore()
 }
-export function arrow(c: Pen, t: number, angle: number, quick = false) {
+export function arrow(c: Pen, t: number, angle: number) {
   c.save()
   c.rotate(angle)
   const head = -405 + 743 * ease(t * 1.35),
@@ -307,68 +307,9 @@ export function arrow(c: Pen, t: number, angle: number, quick = false) {
       y = (rnd(j + 455) - 0.5) * 168
     spark(c, x, y, 0.7 + rnd(j + 293), 0, f, 6 * rnd(j + 90) + 1.1)
   }
-  if (!quick) sprite(c, 'feather', head - 92, 0, 264, 0.81, f)
-  else
-    for (let j = -1; j < 2; j++)
-      sprite(c, 'petal', head - 44 - j * j * 70, j * 35, 57, 0.6 + j * 0.32, f)
+  for (let j = -1; j < 2; j++)
+    sprite(c, 'petal', head - 44 - j * j * 70, j * 35, 57, 0.6 + j * 0.32, f)
   star(c, head, 0, 102, f)
-  c.restore()
-  if (!quick) {
-    c.save()
-    c.scale(1, 0.34)
-    arc(c, ease(t * 1.74) * 323, 0, tau, 2.6, gold, f * 0.7)
-    c.restore()
-    drift(c, t, 73, 267, 82, 0, 47)
-  }
-}
-export function summon(c: Pen, t: number, spin: number, radius: number) {
-  const f = fade(t, 0.21, 0.63),
-    open = ease(t * 3.6),
-    r = (radius || 220) * open
-  c.save()
-  c.rotate(0.07 * spin * sin(t * 6))
-  aura(c, 0, 0, 460, red, 0.53 * f)
-  seal(c, r, t * spin * 0.81, 12, fade(t, 0.125, 0.52))
-  c.save()
-  c.globalAlpha *= fade(t, 0.08, 0.45) * 0.81
-  for (let j = 0; j < 6; j++)
-    stream(c, (tau * j) / 6 - spin * 2.7 * t, open, r * 0.89, r * 0.43, -spin * 0.77, gold)
-  c.restore()
-  c.restore()
-  const phase = clamp((t - 0.12) / 0.88),
-    fadeBird = fade(phase, 0.24, 0.63)
-  c.save()
-  c.translate(0, 35 - 99 * ease(phase * 0.99))
-  const width = 937
-  c.save()
-  const reveal = ease(phase * 3.13) * width * 0.52
-  c.beginPath()
-  c.rect(-reveal, -360, 2 * reveal, 720)
-  c.clip()
-  sprite(c, 'bird', 0, 0, width, 0, fadeBird)
-  c.restore()
-  for (const s of [-1, 1]) {
-    star(c, s * reveal, -width * 0.19 * ((reveal / width) * 2), 85, fade(phase * 3, 0.04, 0.3))
-    for (let j = 0; j < 7; j++) {
-      const line: Position[] = []
-      for (let i = 0; i <= 38; i++) {
-        const v = i / 38,
-          x = (0.04 + v * 0.48) * width,
-          y = width * (0.053 + 0.017 * j - 0.173 * v + 0.067 * sin(v * 5.7 + phase * 4 + j * 0.22))
-        line.push([s * x, y])
-        if ((i + j) % 3 === 0)
-          spark(c, s * x, y + 14 * sin(i * 3 + phase * 11), 1.8 * rnd(i + j), -0.35 * s, fadeBird)
-      }
-      path(c, line, j % 3 ? hot : gold, j % 3 ? 1 : 1.5, fadeBird * 0.25)
-    }
-  }
-  star(c, 0, -width * 0.036, 75, fadeBird)
-  c.restore()
-  drift(c, phase, 268, 512, -136, 0, 19, spin * 0.44)
-  c.save()
-  c.translate(0, 186)
-  c.scale(1, 0.19)
-  seal(c, 353 * open, -spin * t * 1.25, 18, f * 0.85)
   c.restore()
 }
 export function arrival(c: Pen, t: number, width: number, height: number) {

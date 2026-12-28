@@ -195,7 +195,7 @@ export async function compile(source, media) {
         if (id !== 'youji') code = code.replace('comparing.value ? compareCircles', 'false ? compareCircles')
         const addSheet = `const sheet=document.createElement("style");sheet.textContent=${JSON.stringify(own.toString())};document.head.append(sheet);`
         // Gallery canvas sizing would also shrink the editor's pointer and background layers.
-        const install = source.isolateGallery ? `if(window.themePlugin.layer==="gallery"){${addSheet}}` : addSheet
+        const install = `if(window.themePlugin.layer==="gallery"){${addSheet}}`
         return {contents:install+'\n'+code,loader:'ts'}
       })
       b.onLoad({filter:/\.ts$/}, a => ({contents:specialize(a.path,source), loader:'ts'}))

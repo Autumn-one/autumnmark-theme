@@ -62,8 +62,8 @@ function plates(art: HTMLCanvasElement) {
   const altar = cut(0, 0, 1024, 464, (g) =>
     fadeY(g, 1024, 464, [
       [0, 0],
-      [0.025, 1],
-      [0.97, 1],
+      [0.14, 1],
+      [0.86, 1],
       [1, 0]
     ])
   )
@@ -113,8 +113,8 @@ function plates(art: HTMLCanvasElement) {
   const wings = cut(0, 963, 1024, 573, (g) => {
     fadeY(g, 1024, 573, [
       [0, 0],
-      [0.022, 1],
-      [0.925, 1],
+      [0.12, 1],
+      [0.86, 1],
       [1, 0]
     ])
   })

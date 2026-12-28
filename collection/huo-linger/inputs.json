@@ -14,6 +14,7 @@
   "src/themeInteraction/designs/index.ts",
   "src/themeInteraction/designs/motion.ts",
   "src/themeInteraction/duelGallery.ts",
+  "src/themeInteraction/fireMulberry/casts.ts",
   "src/themeInteraction/fireMulberry/gallery.ts",
   "src/themeInteraction/fireMulberry/gestures.ts",
   "src/themeInteraction/fireMulberry/paint.ts",

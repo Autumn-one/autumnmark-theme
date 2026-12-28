@@ -279,11 +279,7 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
     const radius = { middle: 400, release: 455, charge: 208, circle: 308, combo: 244, dwell: 95, flick: 232,
       arrival: 0, departure: 0, wheel: 0 }[kind]
     const size = Math.min(radius * scale, width * 0.5, height * 0.5)
-    const inset = kind === 'circle' || kind === 'middle' || kind === 'combo' ? size * 0.88 : 0
-    const center = acrossPane ? { x: left + width / 2, y: top + height / 2 } : {
-      x: Math.max(left + inset, Math.min(left + width - inset, point.x)),
-      y: Math.max(top + inset, Math.min(top + height - inset, point.y))
-    }
+    const center = acrossPane ? { x: left + width / 2, y: top + height / 2 } : point
     const lifetime = kind === 'charge' ? Infinity : duration
     animate(kind, center, acrossPane ? Infinity : size * 1.24, lifetime, (c, age) => {
       if (!acrossPane) {
@@ -336,7 +332,7 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
     }
   }
 
-  function mulberryStage(kind: keyof typeof mulberryDuration, point: Point, strength = 1, angle = 0, direction = 1) {
+  function mulberryStage(kind: keyof typeof mulberryDuration, point: Point | Loop, strength = 1, angle = 0, direction = 1) {
     const duration = mulberryDuration[kind]
     const lifetime = kind === 'charge' ? Infinity : duration
     const box = host.getBoundingClientRect()
@@ -347,33 +343,22 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
     if (width <= 0 || height <= 0) return
     const pane = kind === 'wheel' || kind === 'arrival' || kind === 'departure'
     const size = Math.min(width / 1080, height / 770, 1.25) * scale
-    const zoom = pane || kind === 'circle' ? size : Math.min(1, Math.max(0.54, size))
-    let center = point
-    if (pane) {
-      center = { x: left + width / 2, y: top + height / 2 }
-    } else if (kind === 'circle') {
-      // Leave room for both wingtips when the loop grazes the edge of a split pane.
-      center = {
-        x: Math.min(left + width - 475 * zoom, Math.max(left + 475 * zoom, point.x)),
-        y: Math.min(top + height - 320 * zoom, Math.max(top + 365 * zoom, point.y))
-      }
-    }
+    const zoom = pane ? size : Math.min(1, Math.max(0.54, size))
+    const center = pane ? { x: left + width / 2, y: top + height / 2 } : point
     const radius = kind === 'charge' ? 280 * zoom : kind === 'dwell' ? 255 * zoom
       : kind === 'combo' ? 320 * zoom : Infinity
     animate(kind, center, radius, lifetime, (c, age) => {
       const t = unit(age / duration)
-      if (kind === 'circle') {
-        c.fillStyle = full ? '#10081699' : '#10081652'
-        c.fillRect(left - center.x, top - center.y, width, height)
-      }
       c.scale(zoom, zoom)
       c.globalCompositeOperation = 'lighter'
       design[kind](c, {
         viewport: { width: width / zoom, height: height / zoom, x: (center.x - left) / zoom, y: (center.y - top) / zoom, scale: zoom },
         t, a: kind === 'charge' ? age / 1000 : angle, i: direction,
+        loopRadius: 'radius' in point ? point.radius / zoom : undefined,
         power: kind === 'charge' ? t : strength, accent: scene.primary
       })
     })
+    if (kind === 'circle' && active) active.canvas.dataset.direction = direction < 0 ? 'counterclockwise' : 'clockwise'
   }
 
   function drawInPane(kind: GateGesture | 'bazooka', point: Point | Loop, power = 1, angle = 0, spin = 1) {
@@ -424,11 +409,7 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
     const bottom = Math.min(window.innerHeight, box.bottom)
     const radius = Math.min(320, (right - left) / 2.35, (bottom - top) / 2.35) * scale
     if (radius <= 0) return
-    const center = {
-      x: Math.max(left + radius, Math.min(right - radius, point.x)),
-      y: Math.max(top + radius, Math.min(bottom - radius, point.y))
-    }
-    stage(kind, center, radius, timing[kind], scene, power, 0, spin)
+    stage(kind, point, radius, timing[kind], scene, power, 0, spin)
   }
 
   function moonStage(kind: Parameters<typeof moonCast>[1], point: Point, strength = 1, direction = 1) {
@@ -517,6 +498,7 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
     })
     if (active) {
       volley = nextVolley
+      if (kind === 'circle') active.canvas.dataset.direction = direction < 0 ? 'counterclockwise' : 'clockwise'
       play?.(kind)
     }
   }
@@ -547,8 +529,7 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
         }
       } else if (kind === 'middle') {
         const reach = 302 * scale
-        const anchor = { x: point.x + Math.cos(angle) * reach * 0.68, y: point.y + Math.sin(angle) * reach * 0.68 }
-        stage(kind, anchor, reach, 540, art, 1, angle)
+        stage(kind, point, reach, 540, art, 1, angle)
       } else {
         stage(kind, point, (kind === 'combo' ? 136 : 240 + 208 * strength) * scale, 680, art, strength)
       }
@@ -679,7 +660,7 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
       return
     }
     if (mulberry) {
-      mulberryStage('circle', point, unit(point.radius / 150), point.origin, point.spin)
+      mulberryStage('circle', point, 1, point.origin, point.spin)
       return
     }
     if (pupils) {
@@ -716,7 +697,6 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
       return
     }
     if (kimimaro) {
-      // Fit the tilted forest in the visible pane while keeping the traced direction and starting angle.
       const box = host.getBoundingClientRect()
       const left = Math.max(0, box.left)
       const top = Math.max(0, box.top)
@@ -725,12 +705,8 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
       const size = Math.min((right - left) / 506, (bottom - top) / 506, Math.max(0.56, point.radius / 145)) * scale
       if (size <= 0) return
       const radius = 245 * size
-      const center = {
-        x: Math.max(left + radius, Math.min(right - radius, point.x)),
-        y: Math.max(top + radius, Math.min(bottom - radius, point.y))
-      }
       const duration = 2610
-      animate('circle', center, radius, duration, (c, age) => {
+      animate('circle', point, radius, duration, (c, age) => {
         c.scale(size, size)
         design.circle(c, { t: age / duration, a: point.origin, i: point.spin, power: 1, accent: scene.primary })
       })

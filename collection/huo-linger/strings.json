@@ -1,13 +1,14 @@
 {
   "de": {
     "experience": {
-      "huoLingerHint": "Ein Klick öffnet die Blüte, ein Rechtsklick ruft zwei Falter. Gedrückt halten und loslassen entfacht die Flamme. Mittelklick wirft eine Feder. Ein Kreis ruft den zinnoberroten Vogel.",
+      "huoLingerHint": "Ein Klick öffnet die Blüte, ein Rechtsklick ruft zwei Falter. Gedrückt halten und loslassen entfacht die Flamme. Ein Mittelklick verschießt acht Federn. Ein Kreis im Uhrzeigersinn ruft den zinnoberroten Vogel, gegen den Uhrzeigersinn öffnet sich eine Blüte mit Faltern.",
       "huoLingerEffects": {
         "click": "Blüte in der Hand",
         "context": "Zwei Falter",
         "charge": "Heilige Flamme",
-        "middle": "Rote Feder",
-        "circle": "Zinnoberroter Vogel",
+        "middle": "Mittelklick · Acht rote Federn",
+        "circle": "Im Uhrzeigersinn · Zinnoberroter Vogel",
+        "reverseCircle": "Gegen den Uhrzeigersinn · Schmetterlingsblüte",
         "hover": "Glutspur",
         "combo": "Blüten und Federn",
         "stroke": "Seidenband",
@@ -44,13 +45,14 @@
   },
   "en": {
     "experience": {
-      "huoLingerHint": "Click to bloom or right-click for twin butterflies. Hold and release to unleash the sacred flame. Middle-click for a scarlet plume or draw a circle to summon the Vermilion Bird.",
+      "huoLingerHint": "Click to bloom or right-click for twin butterflies. Hold and release to unleash the sacred flame. Middle-click to fire eight plumes. Circle clockwise to summon the Vermilion Bird or counterclockwise to bloom among butterflies.",
       "huoLingerEffects": {
         "click": "Click · Palm blossom",
         "context": "Right click · Twin butterflies",
         "charge": "Hold · Sacred flame",
-        "middle": "Middle click · Scarlet plume",
-        "circle": "Circle · Vermilion Bird",
+        "middle": "Middle click · Eight scarlet plumes",
+        "circle": "Clockwise · Vermilion Bird",
+        "reverseCircle": "Counterclockwise · Butterfly bloom",
         "hover": "Move · Ember trail",
         "combo": "Combo · Flowers and plumes",
         "stroke": "Drag · Silk ribbon",
@@ -87,13 +89,14 @@
   },
   "es": {
     "experience": {
-      "huoLingerHint": "Haz clic para abrir la flor o clic derecho para soltar dos mariposas. Mantén pulsado y suelta para encender la llama. El clic central lanza una pluma. Dibuja un círculo para invocar al ave bermellón.",
+      "huoLingerHint": "Haz clic para abrir la flor o clic derecho para soltar dos mariposas. Mantén pulsado y suelta para encender la llama. El clic central lanza ocho plumas. Dibuja un círculo en sentido horario para invocar al ave bermellón o en sentido antihorario para abrir una flor entre mariposas.",
       "huoLingerEffects": {
         "click": "Flor en la palma",
         "context": "Dos mariposas",
         "charge": "Llama sagrada",
-        "middle": "Pluma roja",
-        "circle": "Ave bermellón",
+        "middle": "Clic central · Ocho plumas",
+        "circle": "Sentido horario · Ave bermellón",
+        "reverseCircle": "Sentido antihorario · Flor y mariposas",
         "hover": "Estela de brasas",
         "combo": "Flores y plumas",
         "stroke": "Cinta de seda",
@@ -130,13 +133,14 @@
   },
   "fr": {
     "experience": {
-      "huoLingerHint": "Cliquez pour ouvrir la fleur, faites un clic droit pour libérer deux papillons. Maintenez puis relâchez pour allumer la flamme. Le clic du milieu lance une plume. Tracez un cercle pour invoquer l’oiseau vermillon.",
+      "huoLingerHint": "Cliquez pour ouvrir la fleur, faites un clic droit pour libérer deux papillons. Maintenez puis relâchez pour allumer la flamme. Le clic du milieu lance huit plumes. Tracez un cercle dans le sens horaire pour invoquer l’oiseau vermillon ou en sens inverse pour faire éclore une fleur entourée de papillons.",
       "huoLingerEffects": {
         "click": "Fleur en main",
         "context": "Deux papillons",
         "charge": "Flamme sacrée",
-        "middle": "Plume écarlate",
-        "circle": "Oiseau vermillon",
+        "middle": "Clic du milieu · Huit plumes",
+        "circle": "Sens horaire · Oiseau vermillon",
+        "reverseCircle": "Sens antihoraire · Fleur et papillons",
         "hover": "Traînée de braises",
         "combo": "Fleurs et plumes",
         "stroke": "Ruban de soie",
@@ -173,13 +177,14 @@
   },
   "it": {
     "experience": {
-      "huoLingerHint": "Fai clic per aprire il fiore o clic destro per liberare due farfalle. Tieni premuto e rilascia per la fiamma. Il clic centrale lancia una piuma. Disegna un cerchio per evocare l’uccello vermiglio.",
+      "huoLingerHint": "Fai clic per aprire il fiore o clic destro per liberare due farfalle. Tieni premuto e rilascia per la fiamma. Il clic centrale lancia otto piume. Disegna un cerchio in senso orario per evocare l’uccello vermiglio o in senso antiorario per far sbocciare un fiore tra le farfalle.",
       "huoLingerEffects": {
         "click": "Fiore sul palmo",
         "context": "Due farfalle",
         "charge": "Fiamma sacra",
-        "middle": "Piuma scarlatta",
-        "circle": "Uccello vermiglio",
+        "middle": "Clic centrale · Otto piume",
+        "circle": "Senso orario · Uccello vermiglio",
+        "reverseCircle": "Senso antiorario · Fiore e farfalle",
         "hover": "Scia di brace",
         "combo": "Fiori e piume",
         "stroke": "Nastro di seta",
@@ -216,13 +221,14 @@
   },
   "ja": {
     "experience": {
-      "huoLingerHint": "クリックで火桑の花、右クリックで二匹の蝶。長押しして離すと朱雀の炎、中クリックで赤い羽が現れます。円を描くと朱雀が舞い降ります。",
+      "huoLingerHint": "クリックで火桑の花、右クリックで二匹の蝶。長押しで朱雀の炎。中クリックで八枚の赤い羽が飛びます。時計回りに円を描くと朱雀が現れ、反時計回りに描くと火桑の花が咲き、蝶が舞います。",
       "huoLingerEffects": {
         "click": "掌に咲く花",
         "context": "二匹の蝶",
         "charge": "朱雀の炎",
-        "middle": "空を裂く赤い羽",
-        "circle": "朱雀降臨",
+        "middle": "中クリック · 八枚の赤い羽",
+        "circle": "時計回り · 朱雀降臨",
+        "reverseCircle": "反時計回り · 火桑と蝶の舞",
         "hover": "炎の軌跡",
         "combo": "三花五羽",
         "stroke": "炎の絹帯",
@@ -259,13 +265,14 @@
   },
   "ko": {
     "experience": {
-      "huoLingerHint": "클릭하면 꽃이 피고 우클릭하면 나비 한 쌍이 날아오릅니다. 길게 눌렀다 떼면 불꽃이 퍼지고 휠을 누르면 붉은 깃털이 날아갑니다. 원을 그려 주작을 불러내세요.",
+      "huoLingerHint": "클릭하면 꽃이 피고 우클릭하면 나비 한 쌍이 날아오릅니다. 길게 눌렀다 떼면 불꽃이 퍼집니다. 가운데 버튼을 누르면 붉은 깃털 여덟 개가 날아갑니다. 시계 방향으로 원을 그리면 주작이 나타나고 반시계 방향으로 그리면 꽃이 피고 나비가 춤춥니다.",
       "huoLingerEffects": {
         "click": "손바닥에 핀 꽃",
         "context": "나비 한 쌍",
         "charge": "주작의 불꽃",
-        "middle": "붉은 깃털",
-        "circle": "주작 강림",
+        "middle": "가운데 클릭 · 붉은 깃털 여덟 개",
+        "circle": "시계 방향 · 주작 강림",
+        "reverseCircle": "반시계 방향 · 꽃과 나비의 춤",
         "hover": "불꽃의 자취",
         "combo": "꽃과 깃털",
         "stroke": "비단 불꽃",
@@ -302,13 +309,14 @@
   },
   "nl": {
     "experience": {
-      "huoLingerHint": "Klik voor een bloem of rechtsklik voor twee vlinders. Houd ingedrukt en laat los voor de vlam. Een middelklik werpt een veer. Teken een cirkel om de vermiljoenrode vogel te roepen.",
+      "huoLingerHint": "Klik voor een bloem of rechtsklik voor twee vlinders. Houd ingedrukt en laat los voor de vlam. Een middelklik lanceert acht veren. Teken een cirkel met de klok mee voor de vermiljoenrode vogel of tegen de klok in voor een bloem met vlinders.",
       "huoLingerEffects": {
         "click": "Bloem in de hand",
         "context": "Twee vlinders",
         "charge": "Heilige vlam",
-        "middle": "Rode veer",
-        "circle": "Vermiljoenrode vogel",
+        "middle": "Middelklik · Acht rode veren",
+        "circle": "Met de klok mee · Vermiljoenrode vogel",
+        "reverseCircle": "Tegen de klok in · Bloem en vlinders",
         "hover": "Vuurspoor",
         "combo": "Bloemen en veren",
         "stroke": "Zijden lint",
@@ -345,13 +353,14 @@
   },
   "pt": {
     "experience": {
-      "huoLingerHint": "Clique para abrir a flor ou use o botão direito para soltar duas borboletas. Segure e solte para criar a chama. O botão do meio lança uma pena. Desenhe um círculo para invocar a ave vermelha.",
+      "huoLingerHint": "Clique para abrir a flor ou use o botão direito para soltar duas borboletas. Segure e solte para criar a chama. O botão do meio lança oito penas. Desenhe um círculo no sentido horário para invocar a ave vermelha ou no sentido anti-horário para abrir uma flor entre borboletas.",
       "huoLingerEffects": {
         "click": "Flor na palma",
         "context": "Duas borboletas",
         "charge": "Chama sagrada",
-        "middle": "Pena escarlate",
-        "circle": "Ave vermelha",
+        "middle": "Clique do meio · Oito penas",
+        "circle": "Sentido horário · Ave vermelha",
+        "reverseCircle": "Sentido anti-horário · Flor e borboletas",
         "hover": "Rastro de brasas",
         "combo": "Flores e penas",
         "stroke": "Fita de seda",
@@ -388,13 +397,14 @@
   },
   "ru": {
     "experience": {
-      "huoLingerHint": "Щелчок раскрывает цветок, правая кнопка выпускает двух бабочек. Зажмите и отпустите кнопку для вспышки огня. Средняя кнопка бросает перо. Нарисуйте круг, чтобы призвать алую птицу.",
+      "huoLingerHint": "Щелчок раскрывает цветок, правая кнопка выпускает двух бабочек. Зажмите и отпустите кнопку для вспышки огня. Средняя кнопка выпускает восемь перьев. Нарисуйте круг по часовой стрелке, чтобы призвать алую птицу, или против часовой стрелки, чтобы распустить цветок с бабочками.",
       "huoLingerEffects": {
         "click": "Цветок на ладони",
         "context": "Две бабочки",
         "charge": "Священное пламя",
-        "middle": "Алое перо",
-        "circle": "Алая птица",
+        "middle": "Средняя кнопка · Восемь перьев",
+        "circle": "По часовой стрелке · Алая птица",
+        "reverseCircle": "Против часовой стрелки · Цветок и бабочки",
         "hover": "Огненный след",
         "combo": "Цветы и перья",
         "stroke": "Шёлковая лента",
@@ -431,13 +441,14 @@
   },
   "tr": {
     "experience": {
-      "huoLingerHint": "Çiçek için tıklayın, iki kelebek için sağ tıklayın. Alev için basılı tutup bırakın. Orta tuşla bir tüy fırlatın. Kızıl kuşu çağırmak için daire çizin.",
+      "huoLingerHint": "Çiçek için tıklayın, iki kelebek için sağ tıklayın. Alev için basılı tutup bırakın. Orta tuş sekiz tüy fırlatır. Kızıl kuşu çağırmak için saat yönünde, kelebekler arasında bir çiçek açtırmak için ters yönde daire çizin.",
       "huoLingerEffects": {
         "click": "Avuçta çiçek",
         "context": "İki kelebek",
         "charge": "Kutsal alev",
-        "middle": "Kızıl tüy",
-        "circle": "Kızıl kuş",
+        "middle": "Orta tuş · Sekiz tüy",
+        "circle": "Saat yönünde · Kızıl kuş",
+        "reverseCircle": "Saat yönünün tersine · Çiçek ve kelebekler",
         "hover": "Kor izi",
         "combo": "Çiçekler ve tüyler",
         "stroke": "İpek kurdele",
@@ -474,13 +485,14 @@
   },
   "zh-CN": {
     "experience": {
-      "huoLingerHint": "轻点绽开火桑花，右键放飞双蝶。按住左键蓄力，松手释放朱雀真火。中键掷出赤羽，画圈召唤朱雀。",
+      "huoLingerHint": "轻点绽开火桑花，右键放飞双蝶。按住左键蓄力，松手释放朱雀真火。中键让八枚赤羽从落点齐射。顺时针画圈召唤朱雀，逆时针画圈绽开火桑、引来灵蝶。",
       "huoLingerEffects": {
         "click": "左键 · 掌上花开",
         "context": "右键 · 双蝶赴约",
         "charge": "蓄力 · 朱雀真火",
-        "middle": "中键 · 赤羽破空",
-        "circle": "画圈 · 朱雀降世",
+        "middle": "中键 · 八羽破空",
+        "circle": "顺时针 · 朱雀降世",
+        "reverseCircle": "逆时针 · 火桑蝶舞",
         "hover": "移动 · 流焰引路",
         "combo": "连击 · 三花五羽",
         "stroke": "拖划 · 绫罗成焰",
@@ -517,13 +529,14 @@
   },
   "zh-TW": {
     "experience": {
-      "huoLingerHint": "輕點綻開火桑花，右鍵放飛雙蝶。按住左鍵蓄力，鬆手釋放朱雀真火。中鍵擲出赤羽，畫圈召喚朱雀。",
+      "huoLingerHint": "輕點綻開火桑花，右鍵放飛雙蝶。按住左鍵蓄力，鬆手釋放朱雀真火。中鍵讓八枚赤羽從落點齊射。順時針畫圈召喚朱雀，逆時針畫圈綻開火桑、引來靈蝶。",
       "huoLingerEffects": {
         "click": "左鍵 · 掌上花開",
         "context": "右鍵 · 雙蝶赴約",
         "charge": "蓄力 · 朱雀真火",
-        "middle": "中鍵 · 赤羽破空",
-        "circle": "畫圈 · 朱雀降世",
+        "middle": "中鍵 · 八羽破空",
+        "circle": "順時針 · 朱雀降世",
+        "reverseCircle": "逆時針 · 火桑蝶舞",
         "hover": "移動 · 流焰引路",
         "combo": "連擊 · 三花五羽",
         "stroke": "拖曳 · 綾羅成焰",

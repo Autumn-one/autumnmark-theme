@@ -1,19 +1,19 @@
 import type { Pen } from '../arcs/ink'
 import type { Point } from '../canvas'
 import type { Shape } from '../designs/motion'
-import { altar } from './altar'
+import { altar, thunderSwords } from './altar'
 import { descent } from './descent'
 import { clamp, flareDust, gate, glow, gold, ice, scope } from './particles'
 import { wings } from './wings'
 
-export const battles = ['wheel', 'circle', 'middle'] as const
-export type Battle = (typeof battles)[number]
+export const battles = ['wheel', 'circle', 'reverseCircle', 'middle'] as const
+export type Battle = Exclude<(typeof battles)[number], 'reverseCircle'>
 
 // Gallery timings are in milliseconds. The editor compresses each beat to match its sound clip.
 export const replayTime = { wheel: 3800, circle: 3600, middle: 4600 }
 export const castTime = { wheel: 1792, circle: 2384, middle: 3594 }
 const impactSeconds = { wheel: 1.627, circle: 1.68, middle: 1.94 }
-const range = { wheel: 0.61, circle: 0.73, middle: 0.92 }
+const range = { wheel: 0.61, circle: 0.73, middle: 0.64 }
 
 export function battleLayout(box: DOMRect, kind: Battle, full: boolean, radius = 0) {
   const left = Math.max(box.left, 0)
@@ -26,16 +26,10 @@ export function battleLayout(box: DOMRect, kind: Battle, full: boolean, radius =
     kind === 'circle' ? clamp(0.76 + (4 * radius) / (Math.min(width, height) * 2.7), 0.8, 1.15) : 1
   const scale = size * range[kind] * loop * (full ? 1 : 0.81)
   const center = { x: left + width / 2, y: top + height / 2 }
-  // Keep the core on screen even for a cast next to a divider. Sparks may leave the pane.
-  const edgeX = width / 2 - scale * (kind === 'circle' ? 230 : 405)
-  const edgeY = height / 2 - scale * 248
   return {
     center,
     place(c: Pen, point: Point) {
-      c.translate(
-        clamp(point.x - center.x, -edgeX, edgeX),
-        clamp(point.y - center.y, -edgeY, edgeY)
-      )
+      c.translate(point.x - center.x, point.y - center.y)
       c.scale(scale, scale)
     }
   }
@@ -86,12 +80,14 @@ function technique(kind: Battle): Shape {
         ? 0
         : Math.exp(-9 * after) * (kind === 'middle' ? 12 : 6)
     scope(c, opacity * 2, () => {
-      glow(c, 0, 0, 1110, 875, '#02090c', (kind === 'wheel' ? 0.64 : 0.94) * opacity)
+      if (kind === 'wheel') glow(c, 0, 0, 1110, 875, '#02090c', 0.64 * opacity)
+      else glow(c, 0, 0, 548, 374, '#02090c', 0.72 * opacity)
       c.translate(shake * Math.sin(164 * t), shake * Math.cos(142 * t))
       c.globalCompositeOperation = 'lighter'
       flareDust(c, t, color, 1040, opacity * 0.58)
       if (kind === 'wheel') descent(c, t, phase.i)
-      else if (kind === 'circle') altar(c, t, phase.i || 1)
+      else if (kind === 'circle' && phase.i < 0) thunderSwords(c, t)
+      else if (kind === 'circle') altar(c, t, 1)
       else wings(c, t)
     })
   }

@@ -16,7 +16,7 @@ function litPixels(layer: Locator) {
   }, undefined, { timeout: 1200 })
 }
 
-test('seven gods replays the three battles and keeps gestures outside the Markdown', async() => {
+test('seven gods replays the four battles and keeps gestures outside the Markdown', async() => {
   test.setTimeout(60000)
   const theme = 'seven-gods'
   const source = '# 独战七神\n\n' + '城门外，天火落下。\n\n'.repeat(48)
@@ -37,10 +37,10 @@ test('seven gods replays the three battles and keeps gestures outside the Markdo
     await page.locator('.covers-menu:popover-open .effects-trigger').click()
     const dialog = page.locator('dialog.seven-gods-gallery')
     const buttons = dialog.locator('.effects button')
-    await expect(buttons).toHaveText([/七火临城/, /西陵绝阵/, /碎骨一击/])
+    await expect(buttons).toHaveText([/七火临城/, /西陵绝阵/, /七剑引雷/, /碎骨一击/])
     await dialog.locator('.play-all').click()
     await expect(dialog.locator('.play-all')).toHaveAttribute('aria-pressed', 'true')
-    for (const [i, position] of ['0.38', '0.37', '0.485'].entries()) {
+    for (const [i, position] of ['0.38', '0.37', '0.35', '0.485'].entries()) {
       await buttons.nth(i).click()
       await dialog.locator('input').fill(position)
       await expect.poll(() => litPixels(dialog.locator('canvas'))).toBeGreaterThan(2500)

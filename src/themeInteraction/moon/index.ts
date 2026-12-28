@@ -41,8 +41,7 @@ export function moonPreview(kind: Technique) {
   }
 }
 
-// The 1440 × 600 frame includes the long outgoing trails. Keep the weapon and impact in the pane,
-// allowing only the surrounding spray to run off the edges.
+// The 1440 × 600 frame includes the outgoing trails. Only off-centre weapons need an inset.
 export function moonCast(
   host: HTMLElement,
   kind: Cast,
@@ -62,7 +61,7 @@ export function moonCast(
   const yInset = 300 * size
   const dx = kind === 'flick' ? 87 * direction : kind === 'release' || kind === 'charge' ? 49 : 0
   const dy = kind === 'flick' ? 191 : kind === 'release' || kind === 'charge' ? 164 : 0
-  const center = {
+  const center = kind === 'middle' || kind === 'circle' ? point : {
     x: max(left + xInset, min(right - xInset, point.x + dx * size)),
     y: max(top + yInset, min(bottom - yInset, point.y - dy * size))
   }

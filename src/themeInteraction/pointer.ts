@@ -377,7 +377,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
       scheduleRest(point)
     }
     if ((shanks || moon || paneTimings) && art.current() === 'combo') return
-    if ((paneTimings || shanks || seven || teng || sharingan || gear || gates) && (art.current() === 'middle' || art.current() === 'release')) return
+    if ((paneTimings || shanks || teng || sharingan || gear || gates) && (art.current() === 'middle' || art.current() === 'release')) return
     if (tracker && (art.current() === 'circle' || !options.flick)) return
     if (!options.flick && !options.circle) return
     const samples = stroke ?? motionSamples(event, point)
@@ -405,6 +405,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
           cancelPath()
           // Continuous fast spinning would otherwise restart the animation from frame zero on every loop.
           const playingSameCircle = art.current() === 'circle' && !!lastCircle &&
+            (!(mulberry || seven) || lastCircle.spin === loop.spin) &&
             (paneTimings || madara || seven || moon || fire || sharingan || pupils || mulberry || namek || gear || gates || jietian || next.time - lastCircle.time < circleRetriggerMs) &&
             distance(loop, lastCircle) < Math.max(loop.radius, lastCircle.radius) * 1.6
           if (!playingSameCircle) {
@@ -415,7 +416,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
       }
     }
     const latest = path.at(-1)
-    const casting = (bijuu || lions || danxin || moon) && (art.current() === 'middle' || art.current() === 'release')
+    const casting = (bijuu || lions || danxin || moon || mulberry) && (art.current() === 'middle' || art.current() === 'release')
     if (!casting && !triggeredCircle && added && latest && options.flick && framePrevious &&
       framePrevious !== latest && art.current() !== 'circle' &&
       !((seven || wind || tianya) && (edges?.current() === 'arrival' || art.current() === 'middle' || art.current() === 'wheel'))) {

@@ -4,10 +4,9 @@
   "dark": true,
   "background": "#100f20",
   "keywords": "魔兵传奇 魔兵傳奇 魔法世界 魅影 永恆棋局 象棋兵团 十三星座骑士 僵尸刺青 灵魂无限 幻影之镜 火焰弹 幻影加农炮 雷姆雷斯 死亡之龙 红蝶 MÄR Heaven MAR Heaven Phantom ファントム メルヘヴン Chess Pieces ÄRM Soul Infinity Allumage Lemures",
-  "revision": 1,
+  "revision": 2,
   "author": "AutumnMark",
   "runtime": "./themeInteraction/phantom/plugin",
-  "isolateGallery": true,
   "fitTitles": true,
   "scene": {
     "effect": "phantom",

@@ -1,10 +1,21 @@
 import type { Pen } from '../arcs/ink'
-import type { duelEffects } from '../duelGallery'
-import { fireMulberry } from './gestures'
+import { duelEffects } from '../duelGallery'
+import { duration, fireMulberry } from './gestures'
 import { ribbon } from './paint'
 import { mulberryPage, mulberryResponse, mulberryWriting } from './scenes'
 
-export function paintMulberryEffect(c: Pen, kind: (typeof duelEffects)[number], t: number) {
+type Effect = (typeof duelEffects)[number] | 'reverseCircle'
+
+export function mulberryPreviews() {
+  const effects = duelEffects.flatMap<Effect>(kind => kind === 'circle' ? [kind, 'reverseCircle'] : [kind])
+  return effects.map(kind => ({
+    label: 'experience.huoLingerEffects.' + kind,
+    duration: kind === 'circle' || kind === 'reverseCircle' ? duration.circle : undefined,
+    paint: (c: Pen, t: number) => paintMulberryEffect(c, kind, t)
+  }))
+}
+
+function paintMulberryEffect(c: Pen, kind: Effect, t: number) {
   const phase = { t, a: t * 3, power: 1, i: 1, accent: '#ff985f' }
   c.globalCompositeOperation = 'lighter'
   if (kind === 'arrival' || kind === 'departure') {
@@ -51,10 +62,12 @@ export function paintMulberryEffect(c: Pen, kind: (typeof duelEffects)[number], 
     c.scale(0.74, 0.74)
     if (t < 0.38) fireMulberry.charge(c, { ...phase, power: t / 0.38 })
     else fireMulberry.release(c, { ...phase, t: (t - 0.38) / 0.62 })
+  } else if (kind === 'circle' || kind === 'reverseCircle') {
+    c.scale(0.67, 0.67)
+    fireMulberry.circle(c, { ...phase, a: 0, i: kind === 'circle' ? 1 : -1 })
   } else {
     if (kind === 'flick') c.translate(300, 0)
-    if (kind === 'circle') c.translate(0, 25)
-    const scale = kind === 'circle' ? 0.63 : kind === 'combo' ? 0.75 : 1
+    const scale = kind === 'middle' || kind === 'combo' ? 0.75 : 1
     c.scale(scale, scale)
     fireMulberry[kind](c, { ...phase, a: kind === 'flick' ? -0.18 : phase.a })
   }

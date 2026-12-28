@@ -195,10 +195,8 @@ export function techniques(ctx: Pen, w: number, h: number, unit: number) {
     sparks(sx, sy, unit * 0.88, 137, range(p, 0.23, 1), ice, 7, 0.03)
     lettering(1, range(p, 0.13, 1), w * 0.067, h * 0.815, unit * 0.31, '惊', '#25658a')
   }
-  function peacock(x: number, y: number, p: number) {
+  function peacock(ox: number, oy: number, p: number) {
     const k = windowed(p, 0, 0.18, 0.57, 1)
-    const ox = mix(x, clamp(x, w * 0.32, w * 0.68), rise(p, 0, 0.19))
-    const oy = mix(y, clamp(y, h * 0.62, h * 0.8), rise(p, 0, 0.19))
     shade(0.85 * k)
     glow(ox, oy, unit * 0.7, '#c22b05', 0.5 * k)
     for (let j = 0; j < 3; j++) {
@@ -206,7 +204,7 @@ export function techniques(ctx: Pen, w: number, h: number, unit: number) {
       for (let i = 0; i < count; i++) {
         const n = i + j * 116,
           r = (i / (count - 1) - 0.5) * 2
-        const a = r * (1.45 - j * 0.09) - pi / 2
+        const a = r * (1.45 - j * 0.09) + (oy < h / 2 ? pi / 2 : -pi / 2)
         const u = range(p, 0.028 + j * 0.083 + abs(r) * 0.15, 0.78 + j * 0.088 + abs(r) * 0.046)
         if (u <= 0 || u >= 1) continue
         const power = windowed(u, 0, 0.13, 0.55, 1)
@@ -353,10 +351,8 @@ export function techniques(ctx: Pen, w: number, h: number, unit: number) {
       brokenRing(x, y, s * (0.08 + 0.247 * ease(z)), 0.8, 0.3 * z, hi, (1 - z) * dim, 1.2, a)
     }
   }
-  function unseal(x: number, y: number, p: number, wind: number) {
+  function unseal(cx: number, cy: number, p: number, wind: number) {
     const k = windowed(p, 0, 0.18, 0.67, 0.995)
-    const cx = mix(x, clamp(x, w * 0.32, w * 0.68), rise(p, 0, 0.32))
-    const cy = mix(y, clamp(y, h * 0.388, h * 0.615), rise(p, 0, 0.32))
     const radius = unit * (0.081 + 0.212 * rise(p, 0, 0.43) + 0.089 * range(p, 0.58, 1) ** 3)
     const surge = range(p, 0.45, 1)
     shade(0.89 * k)

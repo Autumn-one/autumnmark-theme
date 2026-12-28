@@ -61,7 +61,7 @@ export function stage(host: HTMLElement, full: boolean) {
       (kind === 'selection' ? 1 : size * (full ? 1.08 : 0.86)) *
       (main ? Math.min(1.4, width / 505, height / 400) : 1)
     const r = Math.ceil(((effect.span ?? 0) / 2 + (reach[kind] ?? 290)) * scale)
-    const pad = main ? (kind === 'middle' ? 140 : 178) * scale : 0
+    const pad = main && kind !== 'middle' && kind !== 'circle' ? 178 * scale : 0
     const x = bounded(at.x, width, pad)
     const y = bounded(at.y, height, pad * 0.7)
     const left = Math.max(0, x - r)

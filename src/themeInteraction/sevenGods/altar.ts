@@ -23,6 +23,53 @@ import {
 
 const { cos, sin } = Math
 
+export function thunderSwords(g: Pen, t: number) {
+  const violet = '#9963ff'
+  const impact = t - 1.68
+  const spread = rise(t, 0, 0.64)
+  const strike = smooth(t, 1.28, 1.68)
+  const radius = (94 + 182 * spread) * (1 - strike)
+  const spin = -2.2 * spread - t * 0.95 - 1.2 * strike
+  const phase = Math.floor(t * 16)
+  scope(g, gate(t, 0, 0.24, 1.66, 2.13), () => {
+    glow(g, 0, 0, 476, 476, violet, 0.78)
+    ring(g, spin, radius, 1, 0, violet, 19)
+    ring(g, spin * 1.4, radius * 0.54, 1, 0, gold, 12)
+    star(g, 0, 0, 46 + 83 * strike, cream, 1)
+    for (let i = 0; i < 7; i++) {
+      const angle = spin + (i * TAU) / 7
+      const next = angle + (3 * TAU) / 7
+      const x = radius * cos(angle)
+      const y = radius * sin(angle)
+      scope(g, gate(t, 0.04 * i, 0.23 + 0.06 * i, 1.48, 1.7), () => {
+        polygon(g, [x, y, radius * cos(next), radius * sin(next)], null, '#dabfffcc', 1.6)
+        if (t > 0.8) bolt(g, x, y, 0, 0, 31, i * 87 + phase, violet, 1.3)
+      })
+      scope(g, gate(t, i * 0.04, 0.34 + i * 0.04, 1.62, 1.82), () => {
+        g.translate(x, y)
+        g.rotate(angle)
+        g.scale(spread, spread)
+        glow(g, 0, 0, 179, 68, violet, 0.85)
+        polygon(g, [-136, 0, 18, -14, 49, 0, 18, 14], '#6c38df', cream, 2)
+        polygon(g, [-136, 0, 18, 0, 32, 10], '#fff5fe')
+        polygon(g, [23, -48, 50, -14, 116, 0, 50, 14, 23, 48, 32, 0], gold, cream, 2)
+        star(g, 41, 0, 24, cream, 0.84)
+      })
+    }
+  })
+  if (impact < 0) return
+  scope(g, 1 - smooth(impact, 0.1, 0.81), () => {
+    glow(g, 0, 0, 192, 793, violet)
+    star(g, 0, 0, 211, cream, 1)
+    for (let i = 0; i < 7; i++) {
+      const a = i * TAU / 7 - 0.42
+      bolt(g, 0, 0, 570 * cos(a), 570 * sin(a), 64, phase + 12 * i, violet, 2)
+    }
+  })
+  washRing(g, impact / 1.22, 648, 0, 0.63, violet)
+  burst(g, impact / 1.49, 0, 0, gold, 218, 566, 71, 1, 95)
+}
+
 function orbiters(g: Pen, t: number, spin: number) {
   const frame = Math.floor(t * 26),
     rot = spin * (0.66 * t + 0.87 * smooth(t, 1.11, 1.8))

@@ -1,7 +1,6 @@
 import type { Pen } from '../arcs/ink'
 import type { Phase, Shape } from '../designs/motion'
 import { charge } from './charge'
-import { clamp } from './brush'
 import { ultimate } from './fortress'
 import { crossing, dwell, wheel } from './motion'
 
@@ -85,8 +84,8 @@ export const tengGestures = {
     ultimate(
       c,
       pane,
-      clamp(x, width * 0.28, width * 0.72),
-      clamp(y, height * 0.4, height * 0.6),
+      x,
+      y,
       Math.min(height / 495, width / 567),
       (t * lifetime.middle) / 1000
     )

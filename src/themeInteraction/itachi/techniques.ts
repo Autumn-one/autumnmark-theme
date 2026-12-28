@@ -293,10 +293,8 @@ export function techniques(c: Pen, W: number, H: number) {
     flare(x, y, W * 0.84, a, '#ff6729', gate(t, 0.13, 0.38))
   }
   function moonFX(o: Cast, t: number) {
-    const { x, y } = o
+    const { x: X, y: Y } = o
     const phase = smooth((t - 0.16) / 0.19)
-    const X = x + (W * 0.5 - x) * phase,
-      Y = y + (H * 0.425 - y) * phase
     const r = min(W * 0.33, H * 0.34)
     const v = gate(t, 0.12, 0.69)
     const a = o.dir * (0.4 + out(t * 2.3) * 5.73 + t * 1.34)

@@ -84,12 +84,10 @@ function release(c: Pen, f: Phase) {
 }
 
 function circle(c: Pen, f: Phase) {
-  const { x, y, width, height, scale } = view(f)
+  const { width, height, scale } = view(f)
   const radius = Math.min(width * 0.4, height * 0.4, 300, Math.max(160, f.power * 2.45)) * scale
-  const inset = radius * 1.1
   const r = radius * (0.14 + 0.86 * ease(f.t * 4)) * (1 - 0.7 * ease((f.t - 0.86) * 7))
   const angle = (f.i || 1) * (ease(f.t * 2.4) * 3.1 + f.t * 1.65)
-  c.translate(Math.max(inset, Math.min(width - inset, x)) - x, Math.max(inset, Math.min(height - inset, y)) - y)
   wash(c, 0, 0, r * 1.9, '#210109d9')
   vortex(c, r * 1.12, angle * 1.4, false)
   iris(c, 0, 0, r, angle, false, true)
@@ -129,13 +127,11 @@ function needles(c: Pen, t: number, w: number, h: number) {
 }
 
 function middle(c: Pen, f: Phase) {
-  const { x, y, width, height, scale } = view(f)
+  const { width, height, scale } = view(f)
   if (f.i < 0) {
-    c.translate(width / 2 - x, height / 2 - y)
     needles(c, f.t, width * scale, height * scale)
     return
   }
-  c.translate(width / 2 - x, Math.max(height * 0.35, Math.min(height * 0.65, y)) - y)
   c.rotate(-0.122)
   const w = Math.min(width * 0.93, height * 2.1) * scale
   for (let i = 0; i < 3; i++) {

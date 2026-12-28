@@ -3,7 +3,7 @@
   "plugins": [
     {
       "id": "konoha-dawn",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "木叶初晴",
@@ -11,9 +11,9 @@
       "dark": false,
       "background": "#fffcf4",
       "manifest": {
-        "path": "plugins/konoha-dawn/2/manifest.json",
+        "path": "plugins/konoha-dawn/3/manifest.json",
         "bytes": 76270,
-        "sha256": "abae9c9e5635dcdb3e95d0663f2eaffdf91bdf0542dedbe8619d86a92de9e339"
+        "sha256": "b95520a2794c58e693d6ffb637f9a1ff4d2fad40cf6a576f028b8d6b6f255ab4"
       },
       "preview": {
         "path": "collection/konoha-dawn/preview.png",
@@ -23,7 +23,7 @@
     },
     {
       "id": "konoha-scroll",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "木叶忍卷",
@@ -31,9 +31,9 @@
       "dark": false,
       "background": "#fdf8ee",
       "manifest": {
-        "path": "plugins/konoha-scroll/2/manifest.json",
+        "path": "plugins/konoha-scroll/3/manifest.json",
         "bytes": 64152,
-        "sha256": "7518359d6ecf8dd022188474bf9b098df5ed384aa7c34d9763a9e3600809d8df"
+        "sha256": "f85769261fe2200c758409c7c6c4e12ce63b88b885eb0d8a9fd98ddc15b25632"
       },
       "preview": {
         "path": "collection/konoha-scroll/preview.png",
@@ -43,7 +43,7 @@
     },
     {
       "id": "akatsuki-night",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "晓夜鸦影",
@@ -51,9 +51,9 @@
       "dark": true,
       "background": "#15151e",
       "manifest": {
-        "path": "plugins/akatsuki-night/2/manifest.json",
+        "path": "plugins/akatsuki-night/3/manifest.json",
         "bytes": 76746,
-        "sha256": "46c3f2965581597cfcd5f26cfc7edca134cd8f810964416bdc678b51d1f5a5a4"
+        "sha256": "ade6d72f17f5fbac05ac5a6bd9e2c5c2e0a63338b5af72af31d9264af9ae92ec"
       },
       "preview": {
         "path": "collection/akatsuki-night/preview.png",
@@ -63,7 +63,7 @@
     },
     {
       "id": "akatsuki-moon",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "晓月写轮",
@@ -71,9 +71,9 @@
       "dark": true,
       "background": "#0d0f16",
       "manifest": {
-        "path": "plugins/akatsuki-moon/2/manifest.json",
+        "path": "plugins/akatsuki-moon/3/manifest.json",
         "bytes": 64494,
-        "sha256": "f80d2c1d9f82149f5002659b05ddb65a2b5a73baacb70b3d882ef60981c81d9c"
+        "sha256": "53f4226d4889ccbc7290cffc5fda78bcd6b32f6f64e0c03bb3e9f392b820f872"
       },
       "preview": {
         "path": "collection/akatsuki-moon/preview.png",
@@ -83,7 +83,7 @@
     },
     {
       "id": "itachi",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "月下鸦影",
@@ -92,9 +92,9 @@
       "background": "#0d0c10",
       "keywords": "火影忍者 宇智波鼬 月下鴉影 写轮眼 寫輪眼 万花筒 月读 月讀 天照 十拳剑 鸦分身 Naruto Itachi Uchiha Sharingan Tsukuyomi Amaterasu",
       "manifest": {
-        "path": "plugins/itachi/2/manifest.json",
+        "path": "plugins/itachi/3/manifest.json",
         "bytes": 49937,
-        "sha256": "ba0e25d826d631a0597b971c76d0a5e55b4a9be39c0ac96dfdd3f6690471b9b1"
+        "sha256": "2ca0b327b3b9400ce0c66043c89b59842fc96dd7cc5ce27d00fbf190c2cddd8a"
       },
       "preview": {
         "path": "collection/itachi/preview.png",
@@ -125,7 +125,7 @@
     },
     {
       "id": "madara",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "血月降临",
@@ -134,9 +134,9 @@
       "background": "#151315",
       "keywords": "血月降臨 火影忍者 宇智波斑 うちはマダラ 写轮眼 寫輪眼 轮回眼 輪迴眼 须佐能乎 須佐能乎 天碍震星 无限月读 無限月讀 Naruto Uchiha Madara Blood Moon",
       "manifest": {
-        "path": "plugins/madara/2/manifest.json",
+        "path": "plugins/madara/3/manifest.json",
         "bytes": 74115,
-        "sha256": "d8da2d48515d47acc817b5a14249459d8a90b15453cee2fdf8230cf2b1fd9d0a"
+        "sha256": "fb44049ffdb314f0014d83264cd846dd7103c02719ff9caaf0838798c909983d"
       },
       "preview": {
         "path": "collection/madara/preview.png",
@@ -167,7 +167,7 @@
     },
     {
       "id": "konan",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "小南 · 式纸之舞",
@@ -176,9 +176,9 @@
       "background": "#0e1726",
       "keywords": "火影忍者 疾风传 疾風傳 小南 晓 曉 雨隐 雨隱 长门 弥彦 天使 纸花 纸蝶 纸翼 纸手里剑 式纸之舞 式紙の舞 神之纸者 神之紙者 六千亿起爆符 Naruto Shippuden Konan Akatsuki Amegakure Paper Angel",
       "manifest": {
-        "path": "plugins/konan/1/manifest.json",
+        "path": "plugins/konan/2/manifest.json",
         "bytes": 33823,
-        "sha256": "bba4ae32582c6c7a3546e73576441bc0dd96f5b656deffab5f950b2560fd3110"
+        "sha256": "e3be9866e719697f5d083cdef77dc9ee9561201f3eff8325d65dfeee120e1e9c"
       },
       "preview": {
         "path": "collection/konan/preview.png",
@@ -188,7 +188,7 @@
     },
     {
       "id": "six-paths",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "佩恩六道 · 雨隐天罚",
@@ -197,9 +197,9 @@
       "background": "#100e1c",
       "keywords": "火影忍者 長門 长门 弥彦 晓 雨隱天罰 雨隐村 轮回眼 輪迴眼 神罗天征 神羅天征 地爆天星 万象天引 ペイン六道 Naruto Pain Nagato Yahiko Rinnegan Six Paths",
       "manifest": {
-        "path": "plugins/six-paths/2/manifest.json",
+        "path": "plugins/six-paths/3/manifest.json",
         "bytes": 58050,
-        "sha256": "04f0b23ccb6d573385d466ef9be2b7eb00095c144e7b19a15e3e3dcee57678be"
+        "sha256": "91f826d808d822830a2a85e936e94d8af14ad2df4e71dd841f69c4d0acaf49a0"
       },
       "preview": {
         "path": "collection/six-paths/preview.png",
@@ -230,7 +230,7 @@
     },
     {
       "id": "valley-rift",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "山河两断",
@@ -238,9 +238,9 @@
       "dark": false,
       "background": "#fcf4e2",
       "manifest": {
-        "path": "plugins/valley-rift/2/manifest.json",
+        "path": "plugins/valley-rift/3/manifest.json",
         "bytes": 82277,
-        "sha256": "691f2c2d5decde6344fed62e241cd781dc7924855b64dad9f86a0e7443f9dd04"
+        "sha256": "1e0fee8e8d7422b30d231cfaa5e4098675bfca8df967ee6ffcae8a88420b6b55"
       },
       "preview": {
         "path": "collection/valley-rift/preview.png",
@@ -250,7 +250,7 @@
     },
     {
       "id": "valley-reunion",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "和解之印",
@@ -258,9 +258,9 @@
       "dark": true,
       "background": "#071328",
       "manifest": {
-        "path": "plugins/valley-reunion/2/manifest.json",
+        "path": "plugins/valley-reunion/3/manifest.json",
         "bytes": 81863,
-        "sha256": "4c748d69126237e2bbae649227d21bafeeb872f794c6aadebeef87fcc84f0604"
+        "sha256": "c8287da29c5a39e13855128369f595701c107382b18054c6093b453e3acad7bc"
       },
       "preview": {
         "path": "collection/valley-reunion/preview.png",
@@ -270,7 +270,7 @@
     },
     {
       "id": "valley-scar",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "终谷之痕",
@@ -279,9 +279,9 @@
       "background": "#0c1921",
       "keywords": "终结谷 火影忍者 鸣人 佐助 一尾 Naruto Sasuke Valley of the End",
       "manifest": {
-        "path": "plugins/valley-scar/2/manifest.json",
+        "path": "plugins/valley-scar/3/manifest.json",
         "bytes": 71675,
-        "sha256": "f94e734369514e2de24f4d742383106f1e3c7dacf9d2ddfe51c3993c1ac9a12c"
+        "sha256": "b938d5759756144a74a93a54a39c27ac5e113986f804fba228295054ceae5ea1"
       },
       "preview": {
         "path": "collection/valley-scar/preview.png",
@@ -291,7 +291,7 @@
     },
     {
       "id": "shonan-summer",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "湘南夏日",
@@ -299,9 +299,9 @@
       "dark": false,
       "background": "#fffdf8",
       "manifest": {
-        "path": "plugins/shonan-summer/2/manifest.json",
+        "path": "plugins/shonan-summer/3/manifest.json",
         "bytes": 71509,
-        "sha256": "881f09d99d6046113017b1798786f01fcbb7c59c5222b6d759bc81ef8f4f7360"
+        "sha256": "5a94a46219ace13d506883209183a7cf82a986f43bdea649919fb2c1fb8e3275"
       },
       "preview": {
         "path": "collection/shonan-summer/preview.png",
@@ -311,7 +311,7 @@
     },
     {
       "id": "august-story",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "八月物语",
@@ -319,9 +319,9 @@
       "dark": false,
       "background": "#f8fcff",
       "manifest": {
-        "path": "plugins/august-story/2/manifest.json",
+        "path": "plugins/august-story/3/manifest.json",
         "bytes": 71972,
-        "sha256": "806eacf42215e15ae2cb367866a7f1a4d1447c1bfabbca78bf324bac22ef602c"
+        "sha256": "910d27b72c6b9010cb3ee480feb1d1761aec862035dcd7e1258fbaa8b2054981"
       },
       "preview": {
         "path": "collection/august-story/preview.png",
@@ -331,7 +331,7 @@
     },
     {
       "id": "merry-voyage",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "梅利远航",
@@ -339,9 +339,9 @@
       "dark": false,
       "background": "#fdf7e8",
       "manifest": {
-        "path": "plugins/merry-voyage/2/manifest.json",
+        "path": "plugins/merry-voyage/3/manifest.json",
         "bytes": 70702,
-        "sha256": "17cc2a2f9d575eb9e8edc3c57301cbf0fb14685cabb5d8a4e2cdea66692015a5"
+        "sha256": "cf224a6a53230f9f3f3ab1993ac80d4041d60af374ae407ff1418fe7e3d0f324"
       },
       "preview": {
         "path": "collection/merry-voyage/preview.png",
@@ -351,7 +351,7 @@
     },
     {
       "id": "xianni-danxin",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "雾海丹心",
@@ -360,9 +360,9 @@
       "background": "#071a24",
       "keywords": "仙逆 Xian Ni Renegade Immortal 霧海丹心 修魔海 王林 马良 馬良 李慕婉 结丹 結丹 青龙玉简 Wang Lin Li Muwan Sea of Devils",
       "manifest": {
-        "path": "plugins/xianni-danxin/2/manifest.json",
+        "path": "plugins/xianni-danxin/3/manifest.json",
         "bytes": 75501,
-        "sha256": "4eb4bdae6d696c7182ff2f822f063a807eb7c4d6efe2cc032f46037faf734ce5"
+        "sha256": "fe4170ba9b8bb3cee182e0739f740b27aebab1a2358cf11f3345769c9b1c8843"
       },
       "preview": {
         "path": "collection/xianni-danxin/preview.png",
@@ -435,7 +435,7 @@
     },
     {
       "id": "xianni-teng",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "藤家人头堡",
@@ -444,9 +444,9 @@
       "background": "#171416",
       "keywords": "仙逆 Xian Ni Renegade Immortal",
       "manifest": {
-        "path": "plugins/xianni-teng/2/manifest.json",
+        "path": "plugins/xianni-teng/3/manifest.json",
         "bytes": 68402,
-        "sha256": "9528c86f0b108edb06c437f47bb6e27e8220203a33faa6bf366b6dcc50ec448c"
+        "sha256": "6bfb8aa04641a19b23b486564eec637333c3980a01d22a9efcfbe34343a1ccaa"
       },
       "preview": {
         "path": "collection/xianni-teng/preview.png",
@@ -456,7 +456,7 @@
     },
     {
       "id": "xianni-heaven",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "一战天道",
@@ -465,9 +465,9 @@
       "background": "#fcfaf5",
       "keywords": "仙逆 Xian Ni Renegade Immortal",
       "manifest": {
-        "path": "plugins/xianni-heaven/2/manifest.json",
+        "path": "plugins/xianni-heaven/3/manifest.json",
         "bytes": 68309,
-        "sha256": "fbe504e9f90972b2433d8e7311688330829c81b585b976384cd84d5bcd2061fb"
+        "sha256": "a5b1c274b3068f107d93be66a40182209069b19adb7a57445c6ce2b32dd1d3d1"
       },
       "preview": {
         "path": "collection/xianni-heaven/preview.png",
@@ -477,7 +477,7 @@
     },
     {
       "id": "xianni-yao-bingyun",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "姚冰云 · 寒凤",
@@ -486,9 +486,9 @@
       "background": "#0c1426",
       "keywords": "仙逆 仙逆动画 姚家 姚冰云 姚冰雲 寒凤 寒鳳 罗天 寒冰星 冰破 闭神仙术 缩地成寸 姚梦云 Renegade Immortal Xian Ni Yao Bingyun Yao Bing Yun Frost Phoenix",
       "manifest": {
-        "path": "plugins/xianni-yao-bingyun/1/manifest.json",
+        "path": "plugins/xianni-yao-bingyun/2/manifest.json",
         "bytes": 36905,
-        "sha256": "ac4c8a79d7147d220aecbf409cf9754d44b3d75061c359f879da90e750b2a60e"
+        "sha256": "0ca82f5179ea55ab83b40bf5642940944af69a9b5b3e02a5300eb36a2f0842f0"
       },
       "preview": {
         "path": "collection/xianni-yao-bingyun/preview.png",
@@ -498,7 +498,7 @@
     },
     {
       "id": "xianni-moon",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "二战天道",
@@ -507,9 +507,9 @@
       "background": "#101628",
       "keywords": "仙逆 Xian Ni Renegade Immortal",
       "manifest": {
-        "path": "plugins/xianni-moon/2/manifest.json",
+        "path": "plugins/xianni-moon/3/manifest.json",
         "bytes": 72851,
-        "sha256": "ca56946c039759bd3c4fb168a0e8aee81c787f583c10d0302829ea548bb1ada2"
+        "sha256": "b582dc367e882020fb03504a918de28074b8dd32410243cac0b08785de856a69"
       },
       "preview": {
         "path": "collection/xianni-moon/preview.png",
@@ -603,7 +603,7 @@
     },
     {
       "id": "jujutsu",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "无量空处",
@@ -612,9 +612,9 @@
       "background": "#0b101c",
       "keywords": "無量空處 咒术回战 咒術迴戰 呪術廻戦 五条悟 五條悟 虎杖悠仁 伏黑惠 伏黒恵 钉崎野蔷薇 釘崎野薔薇 两面宿傩 兩面宿儺 黑闪 領域展開 领域展开 Jujutsu Kaisen JJK Gojo Itadori Fushiguro Kugisaki Sukuna Unlimited Void",
       "manifest": {
-        "path": "plugins/jujutsu/2/manifest.json",
+        "path": "plugins/jujutsu/3/manifest.json",
         "bytes": 74153,
-        "sha256": "d917bb5985aa9f75b8703cd9f912695c3e83494d0d2651f6cbe4cbc8d4b793e4"
+        "sha256": "fdedf814754829d10715f4f4ce2394b37da776884a1c17238d74227b6eb35511"
       },
       "preview": {
         "path": "collection/jujutsu/preview.png",
@@ -624,7 +624,7 @@
     },
     {
       "id": "sand-bone",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "砂海骨林",
@@ -633,9 +633,9 @@
       "background": "#fbf8ef",
       "keywords": "火影忍者 砂隐 砂隱 我爱罗 我愛羅 君麻吕 君麻呂 尸骨脉 屍骨脈 砂瀑大葬 沙瀑大葬 守鹤之盾 守鶴之盾 早蕨之舞 Naruto Gaara Kimimaro Sand and Bone",
       "manifest": {
-        "path": "plugins/sand-bone/2/manifest.json",
+        "path": "plugins/sand-bone/3/manifest.json",
         "bytes": 81229,
-        "sha256": "040f5cab5576ee79e4adb0d2cad1f0b197767daa8ed700295112ca4714e53c55"
+        "sha256": "64adbb3d33a1522d016f3a3b4e7c50dfd7739e993f8029786a359ec0970a45e8"
       },
       "preview": {
         "path": "collection/sand-bone/preview.png",
@@ -645,7 +645,7 @@
     },
     {
       "id": "kimimaro",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "骨上生花",
@@ -654,9 +654,9 @@
       "background": "#fcfaf4",
       "keywords": "火影忍者 君麻吕 君麻呂 辉夜一族 尸骨脉 屍骨脈 Naruto Kimimaro Kaguya Shikotsumyaku",
       "manifest": {
-        "path": "plugins/kimimaro/2/manifest.json",
+        "path": "plugins/kimimaro/3/manifest.json",
         "bytes": 82505,
-        "sha256": "54d120a94fc45606d33aaae4f3847e619546319dd2f52c750d5bb15d9c6fbe12"
+        "sha256": "e623537c6667c1071e02cda10a0c6529b49f9df9c096464d0b0743aca33f08ab"
       },
       "preview": {
         "path": "collection/kimimaro/preview.png",
@@ -666,7 +666,7 @@
     },
     {
       "id": "hinata",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "向阳而立",
@@ -675,9 +675,9 @@
       "background": "#fffdfa",
       "keywords": "向陽而立 火影忍者 日向雏田 日向雛田 日向ヒナタ 鸣人 鳴人 佩恩 告白 Naruto Hinata Hyuga Pain Facing the Sun",
       "manifest": {
-        "path": "plugins/hinata/2/manifest.json",
+        "path": "plugins/hinata/3/manifest.json",
         "bytes": 72101,
-        "sha256": "4527886629baee3b1d192c8643d5a0163b525a9b5d751c3b3dc4c1831c4e6153"
+        "sha256": "af88dcab1bd1539d4f16c9327fead07b40864c59d3a8b2360ed20eb454d816e7"
       },
       "preview": {
         "path": "collection/hinata/preview.png",
@@ -687,7 +687,7 @@
     },
     {
       "id": "marineford-embers",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "顶上余烬",
@@ -696,9 +696,9 @@
       "background": "#fdfaf2",
       "keywords": "海贼王 海賊王 航海王 顶上战争 马林梵多 路飞 艾斯 One Piece Marineford Luffy Ace",
       "manifest": {
-        "path": "plugins/marineford-embers/2/manifest.json",
+        "path": "plugins/marineford-embers/3/manifest.json",
         "bytes": 64883,
-        "sha256": "2f8f63676760c1460f831fd6a22c4e172444d99d5fa5296be390e437d75c51fa"
+        "sha256": "31690696f6012b86b025e3d1ab9c96acc6e84a98cf56fac9a709238390207277"
       },
       "preview": {
         "path": "collection/marineford-embers/preview.png",
@@ -729,7 +729,7 @@
     },
     {
       "id": "berserk",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "剑风传奇",
@@ -738,9 +738,9 @@
       "background": "#151314",
       "keywords": "剑锋传奇 劍風傳奇 剣風伝奇 ベルセルク 烙印勇士 格斯 格里菲斯 卡思嘉 卡斯嘉 捷度 屠龙剑 屠龍劍 黑色剑士 鹰之团 蚀 Berserk Guts Griffith Casca Judeau Dragonslayer Eclipse",
       "manifest": {
-        "path": "plugins/berserk/2/manifest.json",
+        "path": "plugins/berserk/3/manifest.json",
         "bytes": 74043,
-        "sha256": "0757b1aded7688087a03c6c5d8039dc774dd6979ff8f7ac758dc7c28b2ded886"
+        "sha256": "71d53e5a420be8a20756cf34585fe02073cd706e75576b14f8c16ff34cf0c0d2"
       },
       "preview": {
         "path": "collection/berserk/preview.png",
@@ -750,7 +750,7 @@
     },
     {
       "id": "bibi-dong",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "比比东 · 双生蛛皇",
@@ -759,9 +759,9 @@
       "background": "#14111f",
       "keywords": "斗罗大陆 鬥羅大陸 比比东 比比東 武魂殿 教皇 武魂帝国 双生武魂 死亡蛛皇 噬魂蛛皇 死亡领域 永恒之创 罗刹神 罗刹魔镰 Soul Land Douluo Dalu Bibi Dong Bibidong Twin Spider Empress",
       "manifest": {
-        "path": "plugins/bibi-dong/1/manifest.json",
+        "path": "plugins/bibi-dong/2/manifest.json",
         "bytes": 34487,
-        "sha256": "09baf2476c8404a4ebfd84ee69ee76365a6631516218a199a7ed039139e428f1"
+        "sha256": "ac3994f39b915d35d6264151fb3a1d81cbc7c14ed4a005f184fbfcc8a6bbc14d"
       },
       "preview": {
         "path": "collection/bibi-dong/preview.png",
@@ -792,7 +792,7 @@
     },
     {
       "id": "twin-shi",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "双石大战",
@@ -801,9 +801,9 @@
       "background": "#111822",
       "keywords": "完美世界 雙石大戰 石昊 石毅 虚神界 虛神界 天空战场 鲲鹏 鯤鵬 重瞳 至尊骨 Perfect World Shi Hao Shi Yi Twin Shi",
       "manifest": {
-        "path": "plugins/twin-shi/2/manifest.json",
+        "path": "plugins/twin-shi/3/manifest.json",
         "bytes": 76164,
-        "sha256": "30baee021d68aa050db4718c2379151e1cddf1e140e70ac87bb5eebc4404a218"
+        "sha256": "147edd862c98d8c8fbfe703e5851fd8d499ec9b1259b2f3f8b365285a24bdf7b"
       },
       "preview": {
         "path": "collection/twin-shi/preview.png",
@@ -813,7 +813,7 @@
     },
     {
       "id": "young-hao",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "小石昊 · 石村小不点",
@@ -822,9 +822,9 @@
       "background": "#091b1e",
       "keywords": "完美世界 动漫 石昊小时候 童年 小不点 小石昊 熊孩子 荒天帝 石村 柳神 青鳞鹰 银月 狻猊 兽奶 毛球 搬血境 虚神界 最爱吃兽奶 完美世界動畫 小不點 石昊小時候 青鱗鷹 虛神界 Shi Hao Little One Little Dot Stone Village Perfect World Wanmei Shijie",
       "manifest": {
-        "path": "plugins/young-hao/1/manifest.json",
+        "path": "plugins/young-hao/2/manifest.json",
         "bytes": 31279,
-        "sha256": "9cc216c13522de00b56e8dcd5dd1126c0c8a8a1a2cc10342a915c7d6cb322823"
+        "sha256": "7dc4858704d2d33a9f2fc5857e010b9f0a332691efb0e94662c50fef74c91ad6"
       },
       "preview": {
         "path": "collection/young-hao/preview.png",
@@ -834,7 +834,7 @@
     },
     {
       "id": "huang-tiandi",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "荒天帝 · 独断万古",
@@ -843,9 +843,9 @@
       "background": "#0d151f",
       "keywords": "完美世界 石昊 荒天帝 獨斷萬古 鲲鹏 鯤鵬 轮回 輪迴 上苍之手 上蒼之手 Perfect World Shi Hao Shihao Huang Tiandi Huangtiandi",
       "manifest": {
-        "path": "plugins/huang-tiandi/3/manifest.json",
+        "path": "plugins/huang-tiandi/4/manifest.json",
         "bytes": 78926,
-        "sha256": "985d8c76785e8a7e42cb41af83b27d27285b07e649b85b66787e4a04b99d0814"
+        "sha256": "8f8a7686824892563d8e20edaf99fd96d894ed3a62866bed466a25d326121f19"
       },
       "preview": {
         "path": "collection/huang-tiandi/preview.png",
@@ -855,7 +855,7 @@
     },
     {
       "id": "willow-god",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "柳神 · 一叶三千界",
@@ -864,9 +864,9 @@
       "background": "#0c1e1b",
       "keywords": "完美世界 一葉三千界 祖祭灵 祖祭靈 石村 柳枝 Perfect World Liu Shen Liushen Willow God Willow Deity",
       "manifest": {
-        "path": "plugins/willow-god/2/manifest.json",
+        "path": "plugins/willow-god/3/manifest.json",
         "bytes": 81273,
-        "sha256": "2b03cb68a7e9d1cf3b71f09660580025abd4e34010ddc96d96708b465149745d"
+        "sha256": "e3fff9d13d48bf12591d43d96bdf6344ad8a216c60129432800faa17767abe77"
       },
       "preview": {
         "path": "collection/willow-god/preview.png",
@@ -876,7 +876,7 @@
     },
     {
       "id": "shi-yi",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "石毅 · 重瞳开天",
@@ -885,9 +885,9 @@
       "background": "#061419",
       "keywords": "完美世界 重瞳開天 天生重瞳 虚神界 虛神界 上苍劫光 上蒼劫光 麒麟九踏 补天术 補天術 Perfect World Shi Yi Shiyi Double Pupils",
       "manifest": {
-        "path": "plugins/shi-yi/2/manifest.json",
+        "path": "plugins/shi-yi/3/manifest.json",
         "bytes": 69600,
-        "sha256": "1496a4012da3c168d976fec7436bb7240007609a150fb77c136354f325dd2b61"
+        "sha256": "65f69b2321da69fde0fac5bcd1046d212d74ab48b223a69fb0544cbd4f8863e8"
       },
       "preview": {
         "path": "collection/shi-yi/preview.png",
@@ -918,7 +918,7 @@
     },
     {
       "id": "double-pupils",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "重瞳者",
@@ -927,9 +927,9 @@
       "background": "#09131e",
       "keywords": "石毅 完美世界 虚神界 虛神界 麒麟步 上苍劫光 上蒼劫光 补天术 補天術 至尊骨 Perfect World Shi Yi Shiyi Double Pupils",
       "manifest": {
-        "path": "plugins/double-pupils/2/manifest.json",
+        "path": "plugins/double-pupils/3/manifest.json",
         "bytes": 78013,
-        "sha256": "e76285a3775cceb81e8c8c1ed24a66b38b0b3124846acf134d06083b7e162052"
+        "sha256": "0ed3790f72f9e099cbfaa2857e13f5202003b469217b822169a6029c06aabdbb"
       },
       "preview": {
         "path": "collection/double-pupils/preview.png",
@@ -939,7 +939,7 @@
     },
     {
       "id": "huo-linger",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "火桑花开",
@@ -948,9 +948,9 @@
       "background": "#19131b",
       "keywords": "完美世界 火桑花開 火灵儿 火靈兒 火桑林 火国公主 朱雀 Perfect World Huo Ling’er Huo Linger Huolinger Fire Mulberry",
       "manifest": {
-        "path": "plugins/huo-linger/2/manifest.json",
-        "bytes": 74905,
-        "sha256": "161fda4f246c6df04685504718991ef97365fdcc2f25304cf327e66d2a52c92d"
+        "path": "plugins/huo-linger/3/manifest.json",
+        "bytes": 76037,
+        "sha256": "972a888f2af86e1af90fc6362c23a28f45315bb7efbf4f941a9b0bfb4124693e"
       },
       "preview": {
         "path": "collection/huo-linger/preview.png",
@@ -960,7 +960,7 @@
     },
     {
       "id": "dark-huo-linger",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "黑化火灵儿 · 双生劫",
@@ -969,9 +969,9 @@
       "background": "#100f16",
       "keywords": "完美世界 火之灰烬 灰烬 黑暗火灵儿 黑化火靈兒 黑暗火靈兒 黑暗火凰 朱雀 离火城 双生咒 火桑花 Perfect World Dark Huo Ling’er Hui Jin Huo Linger Huolinger Ashes of Fire",
       "manifest": {
-        "path": "plugins/dark-huo-linger/2/manifest.json",
+        "path": "plugins/dark-huo-linger/3/manifest.json",
         "bytes": 41295,
-        "sha256": "8f03e5f463cbb31b5245c4466822f7f72469439637147d23763727c5d7b0bb5c"
+        "sha256": "62ba9536feedbcbc97f0afecc7fa7e2effbfa3cb9fc8ae41c5c21199d07371f7"
       },
       "preview": {
         "path": "collection/dark-huo-linger/preview.png",
@@ -1002,7 +1002,7 @@
     },
     {
       "id": "seven-gods",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "独战七神",
@@ -1011,9 +1011,9 @@
       "background": "#101d20",
       "keywords": "完美世界 七神下界 石昊 荒天帝 黄羽 Perfect World Shi Hao",
       "manifest": {
-        "path": "plugins/seven-gods/2/manifest.json",
+        "path": "plugins/seven-gods/3/manifest.json",
         "bytes": 72816,
-        "sha256": "f2c2f540bfbfec3fc0b64282bafe9f65655c9b9ddb904f490dd125310d779d46"
+        "sha256": "44ca97c1e7e975dfcff65aecdda8d523a38d88051abab7b28736f55b251a61c2"
       },
       "preview": {
         "path": "collection/seven-gods/preview.png",
@@ -1023,7 +1023,7 @@
     },
     {
       "id": "monv",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "魔女",
@@ -1032,9 +1032,9 @@
       "background": "#101320",
       "keywords": "完美世界 截天教 截天术 截天術 天狐仙子 镇神珠 神魔战域 黑衣 真身 Perfect World Mo Nü Mo Nu Witch",
       "manifest": {
-        "path": "plugins/monv/2/manifest.json",
+        "path": "plugins/monv/3/manifest.json",
         "bytes": 73362,
-        "sha256": "168b84ec836792860b1f1ab86a956f3ca71051f79ef5d6001c65dd029936aabf"
+        "sha256": "3ed864051531e9e7dbbdb164534d7caac0ea45abe0dd4c6842863ad4fe406747"
       },
       "preview": {
         "path": "collection/monv/preview.png",
@@ -1044,7 +1044,7 @@
     },
     {
       "id": "yuechan",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "月婵 · 补天凝月",
@@ -1053,9 +1053,9 @@
       "background": "#0d1224",
       "keywords": "完美世界 完美世界动画 月婵仙子 月嬋 月嬋仙子 补天教 补天术 補天教 主身 次身 清漪 神凰 真龙 Yue Chan Yuechan Qing Yi Perfect World Heaven Mending",
       "manifest": {
-        "path": "plugins/yuechan/3/manifest.json",
+        "path": "plugins/yuechan/4/manifest.json",
         "bytes": 31355,
-        "sha256": "b52df16e65d0f1c2a728b7fc15fc1582a80dc85b97f66ea11e288c26f4c16c24"
+        "sha256": "c50909acb8b3d2c8fa725d666dcbb126d1e09ed9cda36bbabf7da47350171317"
       },
       "preview": {
         "path": "collection/yuechan/3/preview.png",
@@ -1065,7 +1065,7 @@
     },
     {
       "id": "qingyi",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "清漪 · 青月焰",
@@ -1074,9 +1074,9 @@
       "background": "#0c1726",
       "keywords": "完美世界 完美世界动画 清漪 清漪仙子 月婵 月嬋 青月焰 补天术 補天術 玉笛 神识 金色识海 Perfect World Qing Yi Qingyi Yuechan Azure Moon Flame",
       "manifest": {
-        "path": "plugins/qingyi/3/manifest.json",
+        "path": "plugins/qingyi/4/manifest.json",
         "bytes": 42966,
-        "sha256": "119c4e5e211bd8bae5179957b8d15cd5864be81a0ba617c0671ce84d35fa3156"
+        "sha256": "22a220dfe7aef733e627ae280539f14a46fec11d7d3793ace58d7d9d7318bbc8"
       },
       "preview": {
         "path": "collection/qingyi/2/preview.png",
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "rain-bells",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "雨中钟声",
@@ -1095,9 +1095,9 @@
       "background": "#171719",
       "keywords": "死亡笔记 死亡筆記 夜神月 雷姆 沉默 Death Note Light Yagami L Silence",
       "manifest": {
-        "path": "plugins/rain-bells/2/manifest.json",
+        "path": "plugins/rain-bells/3/manifest.json",
         "bytes": 63334,
-        "sha256": "be28fdc59cb8c57e8d8a5f4acd2670b5ef140f96f6b9f263f0eb1cced2bdb880"
+        "sha256": "e0cd512579039fb2e656ffd4ad72a16e90c2910a7553cd07733fe03a4df9ada3"
       },
       "preview": {
         "path": "collection/rain-bells/preview.png",
@@ -1107,7 +1107,7 @@
     },
     {
       "id": "namek-awakening",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "金色觉醒",
@@ -1116,9 +1116,9 @@
       "background": "#fbfdf3",
       "keywords": "七龙珠 七龍珠 龙珠Z 那美克星 超级赛亚人 孙悟空 弗利萨 Dragon Ball Z Namek Goku Frieza",
       "manifest": {
-        "path": "plugins/namek-awakening/2/manifest.json",
+        "path": "plugins/namek-awakening/3/manifest.json",
         "bytes": 66410,
-        "sha256": "4e9ec65a230b75d30dc37d2d38a2329bede366f1e9557367c1fb4571c63dd4e8"
+        "sha256": "31a9b5df624ea4f1b617e9a8de95420e23e9d95cade9bb7bfc3293a4099bee34"
       },
       "preview": {
         "path": "collection/namek-awakening/preview.png",
@@ -1128,7 +1128,7 @@
     },
     {
       "id": "kikyo-starlight",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "星落桔梗",
@@ -1137,9 +1137,9 @@
       "background": "#171a30",
       "keywords": "犬夜叉 桔梗 戈薇 完结篇 Inuyasha Kikyo Kikyō Kagome",
       "manifest": {
-        "path": "plugins/kikyo-starlight/2/manifest.json",
+        "path": "plugins/kikyo-starlight/3/manifest.json",
         "bytes": 64763,
-        "sha256": "9f19dc909c09c5eb650c6b6b8d83c0b81a620944640aef597c28daed6e96b53f"
+        "sha256": "4ec542929a63a4b73f20608ccd69c46630be258f2cc29b12ceb7ea2437ecd6df"
       },
       "preview": {
         "path": "collection/kikyo-starlight/preview.png",
@@ -1149,7 +1149,7 @@
     },
     {
       "id": "youji",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "幽姬 · 朱雀印",
@@ -1158,9 +1158,9 @@
       "background": "#130f1d",
       "keywords": "诛仙 誅仙 幽姨 鬼王宗 朱雀圣使 朱雀聖使 狐岐山 朱羽 You Ji Youji Zhu Xian Jade Dynasty Vermilion Bird",
       "manifest": {
-        "path": "plugins/youji/2/manifest.json",
+        "path": "plugins/youji/3/manifest.json",
         "bytes": 62185,
-        "sha256": "4a5330bfda6bc2e492610bfb1167405359067d0320cf55fe533b31c28caf2696"
+        "sha256": "7f8e17218cb9c98e8df3fd6fcd5d4a25273eba9dffbfdae17bcdeedaa7349e86"
       },
       "preview": {
         "path": "collection/youji/preview.png",
@@ -1170,7 +1170,7 @@
     },
     {
       "id": "tianya-dance",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "一舞惊鸿",
@@ -1179,9 +1179,9 @@
       "background": "#f5faff",
       "keywords": "诛仙 誅仙 陆雪琪 陸雪琪 天水寨 天琊 鬼厉 Zhu Xian Jade Dynasty Lu Xueqi",
       "manifest": {
-        "path": "plugins/tianya-dance/2/manifest.json",
+        "path": "plugins/tianya-dance/3/manifest.json",
         "bytes": 65161,
-        "sha256": "470442f424692a9ba71d11cd9cc1505e0f71dabf3ecf5ef0ddc581d7e6fc0002"
+        "sha256": "87ca1f4af753d6280041d69c5f091a5db19df60e6113b823b41e4290729c3059"
       },
       "preview": {
         "path": "collection/tianya-dance/preview.png",
@@ -1191,7 +1191,7 @@
     },
     {
       "id": "fujihana",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "藤花夜行",
@@ -1200,9 +1200,9 @@
       "background": "#0c161f",
       "keywords": "鬼灭之刃 鬼滅之刃 鬼滅の刃 炭治郎 祢豆子 禰豆子 善逸 炼狱 煉獄 蝴蝶忍 紫藤 水之呼吸 无限列车 無限列車 Demon Slayer Kimetsu no Yaiba Wisteria",
       "manifest": {
-        "path": "plugins/fujihana/2/manifest.json",
+        "path": "plugins/fujihana/3/manifest.json",
         "bytes": 73960,
-        "sha256": "8f4c87817a71752e479b6c5ac2f3f5cac4d9cf260aeba29136e5a416f7b66e6b"
+        "sha256": "f7091d1d6bf1bef116b24bcab301325e566c5452be68a6ce95e72158b1b7f430"
       },
       "preview": {
         "path": "collection/fujihana/preview.png",
@@ -1212,7 +1212,7 @@
     },
     {
       "id": "bleach",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "月牙天冲",
@@ -1221,9 +1221,9 @@
       "background": "#17181b",
       "keywords": "死神 境界 月牙天衝 斩月 斬月 黑崎一护 黑崎一護 卍解 Bleach Getsuga Tensho Ichigo",
       "manifest": {
-        "path": "plugins/bleach/2/manifest.json",
+        "path": "plugins/bleach/3/manifest.json",
         "bytes": 67355,
-        "sha256": "00c9afd96ee6c0ee08922b252e803fabc3e254d60f3e27d1fadb20712d20350f"
+        "sha256": "ac3d1da8c298586d9616287dfe8cb91f126c5158965d7016738b0559bc7f8fb1"
       },
       "preview": {
         "path": "collection/bleach/preview.png",
@@ -1233,7 +1233,7 @@
     },
     {
       "id": "inuyasha",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "穿越时空的思念",
@@ -1242,9 +1242,9 @@
       "background": "#fffaf1",
       "keywords": "犬夜叉 穿越時空的思念 桔梗 铁碎牙 鐵碎牙 四魂之玉 Inuyasha Affections Touching Across Time",
       "manifest": {
-        "path": "plugins/inuyasha/2/manifest.json",
+        "path": "plugins/inuyasha/3/manifest.json",
         "bytes": 67647,
-        "sha256": "34f4b86a2ac0d0d66d53675f33605fcc1f745ea12829e49e65c3f8ebdd85ed6c"
+        "sha256": "e478024be9a465ced3e7b2035754fde94df1b1be22b804a2a511abc0369cc07c"
       },
       "preview": {
         "path": "collection/inuyasha/preview.png",
@@ -1254,7 +1254,7 @@
     },
     {
       "id": "attack-on-titan",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "自由之翼",
@@ -1263,9 +1263,9 @@
       "background": "#f8f5e8",
       "keywords": "进击的巨人 進撃の巨人 進擊的巨人 调查兵团 調查兵團 Attack on Titan Wings of Freedom AOT",
       "manifest": {
-        "path": "plugins/attack-on-titan/2/manifest.json",
+        "path": "plugins/attack-on-titan/3/manifest.json",
         "bytes": 68362,
-        "sha256": "3836097b6084a32f51b33e4414132e1d685e4ed72efc051c4ca993ee10030125"
+        "sha256": "8de8a5c62131dbf57ea8a64af895b111fd13b2ee1e4c08e43942c889703e1631"
       },
       "preview": {
         "path": "collection/attack-on-titan/preview.png",
@@ -1275,7 +1275,7 @@
     },
     {
       "id": "eren",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "艾伦 · 向前",
@@ -1284,9 +1284,9 @@
       "background": "#11191c",
       "keywords": "艾伦·耶格尔 艾伦耶格尔 艾連·葉卡 艾倫·耶格爾 エレン・イェーガー 进击的巨人 進撃の巨人 進擊的巨人 始祖 道路 Eren Yeager Eren Jaeger Attack on Titan AOT",
       "manifest": {
-        "path": "plugins/eren/2/manifest.json",
+        "path": "plugins/eren/3/manifest.json",
         "bytes": 76704,
-        "sha256": "469a358a9a7bcbb4bfcb56a8516167e8a2f2201a5f6c51dcd68c3f200ea8d307"
+        "sha256": "1896d86eac09d84cdd1fd1f014a7a5d79820be14b94cae9bbbb876c96b21f76b"
       },
       "preview": {
         "path": "collection/eren/preview.png",
@@ -1296,7 +1296,7 @@
     },
     {
       "id": "mar-heaven",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "魔兵传奇 · 童话之门",
@@ -1305,9 +1305,9 @@
       "background": "#fffcf3",
       "keywords": "魔兵傳奇 魔法世界 魔兵天界 童話之門 虎水银太 銀太 百宝 百寶 巴波 多洛丝 魔石 棋兵 メルヘヴン MÄR Heaven MAR Heaven Märchen Awakens Romance Ginta Babbo ÄRM",
       "manifest": {
-        "path": "plugins/mar-heaven/2/manifest.json",
+        "path": "plugins/mar-heaven/3/manifest.json",
         "bytes": 77478,
-        "sha256": "82277a816a6ac00c81df055a8fba1ac7218011b5835f21ecebf00bbb591026e1"
+        "sha256": "29fda5e366fe402b61a6ab1b5ebe8bfbb69bfa289dcb94b4dab756569c288964"
       },
       "preview": {
         "path": "collection/mar-heaven/preview.png",
@@ -1317,7 +1317,7 @@
     },
     {
       "id": "dorothy",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "桃乐丝 · 西风魔女",
@@ -1326,9 +1326,9 @@
       "background": "#101228",
       "keywords": "魔兵传奇 魔兵傳奇 桃樂絲 多洛丝 多洛絲 西風魔女 西风魔帚 次元拉链 雨犬托托 ドロシー メルヘヴン Dorothy West Wind MÄR Heaven MAR Heaven ÄRM Toto",
       "manifest": {
-        "path": "plugins/dorothy/2/manifest.json",
+        "path": "plugins/dorothy/3/manifest.json",
         "bytes": 77059,
-        "sha256": "2c023847ec986f8e6e032d7248425c9b509993fb04f95d86948c7af9b1caff16"
+        "sha256": "966e7efc6cd865cbeeab78c024d1aef3eb3a079a626042f67682be41a3e7fd8f"
       },
       "preview": {
         "path": "collection/dorothy/preview.png",
@@ -1338,7 +1338,7 @@
     },
     {
       "id": "phantom",
-      "revision": 1,
+      "revision": 2,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "魅影 · 永恒棋局",
@@ -1347,9 +1347,9 @@
       "background": "#100f20",
       "keywords": "魔兵传奇 魔兵傳奇 魔法世界 魅影 永恆棋局 象棋兵团 十三星座骑士 僵尸刺青 灵魂无限 幻影之镜 火焰弹 幻影加农炮 雷姆雷斯 死亡之龙 红蝶 MÄR Heaven MAR Heaven Phantom ファントム メルヘヴン Chess Pieces ÄRM Soul Infinity Allumage Lemures",
       "manifest": {
-        "path": "plugins/phantom/1/manifest.json",
+        "path": "plugins/phantom/2/manifest.json",
         "bytes": 45772,
-        "sha256": "cd62f491383df7d762837a2359551e188f8fe40759101e7fb30732e44bd7eff6"
+        "sha256": "f4c1ddde16c6823793f5e17bd2ddd2b0cc18ecf1c785f682181378d8945ae622"
       },
       "preview": {
         "path": "collection/phantom/preview.png",
@@ -1359,7 +1359,7 @@
     },
     {
       "id": "parasyte",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "寄生兽 · 共生",
@@ -1368,9 +1368,9 @@
       "background": "#faf8f2",
       "keywords": "寄生獣 寄生獸 生命的准则 セイの格率 岩明均 泉新一 小右 右手 ミギー Parasyte The Maxim Shinichi Izumi Migi Symbiosis",
       "manifest": {
-        "path": "plugins/parasyte/2/manifest.json",
+        "path": "plugins/parasyte/3/manifest.json",
         "bytes": 75232,
-        "sha256": "12bfb50ac54cda7ff56a556f2f42d2f70cbefefd4c741be25f4a76d52861e5a2"
+        "sha256": "afa567c8479f2ea2ba7d679ad8f348d78d3df362503b95033295f5798b09e21d"
       },
       "preview": {
         "path": "collection/parasyte/preview.png",
@@ -1380,7 +1380,7 @@
     },
     {
       "id": "tempest",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "绝园的暴风雨",
@@ -1389,9 +1389,9 @@
       "background": "#0d1e28",
       "keywords": "絶園のテンペスト 絕園的暴風雨 不破爱花 不破愛花 泷川吉野 滝川吉野 不破真广 不破真広 锁部叶风 鎖部葉風 始源之树 绝园之树 Zetsuen no Tempest Blast of Tempest Aika Fuwa Hakaze Yoshino Mahiro",
       "manifest": {
-        "path": "plugins/tempest/2/manifest.json",
+        "path": "plugins/tempest/3/manifest.json",
         "bytes": 74908,
-        "sha256": "809d58aece8203fb8806923f88299e50575a32b9abd58dc2fc384ee0efc792a2"
+        "sha256": "408516282246b94533cb1c80ec869248c9229081d6be151ac1cd302c569dbab4"
       },
       "preview": {
         "path": "collection/tempest/preview.png",
@@ -1401,7 +1401,7 @@
     },
     {
       "id": "haku",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "白 · 雾中初雪",
@@ -1410,9 +1410,9 @@
       "background": "#fbfcfc",
       "keywords": "火影忍者 波之国 波之國 雾隐 霧隱 再不斩 再不斬 冰遁 白 ハク Haku Naruto Zabuza Land of Waves",
       "manifest": {
-        "path": "plugins/haku/2/manifest.json",
+        "path": "plugins/haku/3/manifest.json",
         "bytes": 75111,
-        "sha256": "98857163ae17129f2063ec3d4c4e97e9987e4032ced3d1f329a7a0e4803c0a15"
+        "sha256": "1b40d35fc78d2a433aa993a82b6e433fb68c75720584954c4ea31f57d77c32d2"
       },
       "preview": {
         "path": "collection/haku/preview.png",
@@ -1422,7 +1422,7 @@
     },
     {
       "id": "code-geass",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "零之镇魂曲",
@@ -1431,9 +1431,9 @@
       "background": "#15111e",
       "keywords": "反叛的鲁路修 叛逆的鲁鲁修 魯路修 魯魯修 零之鎮魂曲 反逆のルルーシュ コードギアス 黑色骑士团 朱雀 C.C. Code Geass Lelouch of the Rebellion Zero Requiem",
       "manifest": {
-        "path": "plugins/code-geass/2/manifest.json",
+        "path": "plugins/code-geass/3/manifest.json",
         "bytes": 90525,
-        "sha256": "73408508aa9379dd7c6a160739c5d51e7c3c4eff8310a632967bc286dbf8944d"
+        "sha256": "8d785fd09e24169d247617f1947d9bb7f599c540b19aa7bfef99b3a3ad563665"
       },
       "preview": {
         "path": "collection/code-geass/preview.png",
@@ -1443,7 +1443,7 @@
     },
     {
       "id": "bijuu",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "尾兽列传",
@@ -1452,9 +1452,9 @@
       "background": "#161514",
       "keywords": "火影忍者 尾獸列傳 守鹤 守鶴 又旅 矶抚 磯撫 孙悟空 孫悟空 穆王 犀犬 重明 牛鬼 九喇嘛 九尾 尾兽玉 Naruto Shippuden Bijū Tailed Beasts Shukaku Matatabi Isobu Son Goku Kokuo Saiken Chomei Gyuki Kurama",
       "manifest": {
-        "path": "plugins/bijuu/2/manifest.json",
+        "path": "plugins/bijuu/3/manifest.json",
         "bytes": 82107,
-        "sha256": "cbad4d97dbf866c96fac020d4f644610b0ccb3d9c18272a813261331087bf8f7"
+        "sha256": "97411433b33bf30a12f1c1aa9242f87cbfd74c84dedf8e6a36ce358ede708ecf"
       },
       "preview": {
         "path": "collection/bijuu/preview.png",
@@ -1464,7 +1464,7 @@
     },
     {
       "id": "gear-fourth",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "四档 · 路飞",
@@ -1473,9 +1473,9 @@
       "background": "#151214",
       "keywords": "海贼王 航海王 海賊王 路飞 魯夫 路飛 四檔 弹跳人 坦克人 蛇人 武装色 猿王枪 大蛇炮 黑曼巴 ルフィ ギア4 One Piece Monkey D. Luffy Gear 4 Fourth Boundman Tankman Snakeman",
       "manifest": {
-        "path": "plugins/gear-fourth/2/manifest.json",
+        "path": "plugins/gear-fourth/3/manifest.json",
         "bytes": 68728,
-        "sha256": "d966259c1b89fa8eb2de7ddb4fb05552370eca3baa47bab9363b198538b471de"
+        "sha256": "45f412b24bd18d7f0c76eca3f6ca8afd39f6163942d915a5f9b0e806473ee537"
       },
       "preview": {
         "path": "collection/gear-fourth/preview.png",
@@ -1527,7 +1527,7 @@
     },
     {
       "id": "eight-gates",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "八门遁甲 · 夜凯",
@@ -1536,9 +1536,9 @@
       "background": "#100e10",
       "keywords": "火影忍者 八门凯 八門遁甲 迈特凯 邁特凱 迈特·凯 夜凱 死门 夕象 昼虎 朝孔雀 マイト・ガイ Naruto Might Guy Maito Gai Eight Gates Night Guy",
       "manifest": {
-        "path": "plugins/eight-gates/2/manifest.json",
+        "path": "plugins/eight-gates/3/manifest.json",
         "bytes": 58176,
-        "sha256": "ccc56e24d58e22679127bbe3667bb63067d86faae1eae8ddcb5b2eeb733f7cc7"
+        "sha256": "1f45d8992d35e7f8a65a6b8696286e5ae7238d0dfd571af374828380144c5adc"
       },
       "preview": {
         "path": "collection/eight-gates/preview.png",
@@ -1548,7 +1548,7 @@
     },
     {
       "id": "moon-lions",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "月下双狮",
@@ -1557,9 +1557,9 @@
       "background": "#101225",
       "keywords": "月下雙獅 火影忍者 日向雏田 日向雛田 日向ヒナタ 白眼 柔步双狮拳 柔拳 八卦空掌 Naruto Hinata Hyuga Byakugan Twin Lion Fists",
       "manifest": {
-        "path": "plugins/moon-lions/2/manifest.json",
+        "path": "plugins/moon-lions/3/manifest.json",
         "bytes": 70267,
-        "sha256": "4f981ee6f09e17fcc4dd7354e512f59daca03c5c805a13961cc0325e4c509916"
+        "sha256": "d7e07ef4d5c8da436574dcb2264a56a38aa26c4584421f9e798a42bfecbb8264"
       },
       "preview": {
         "path": "collection/moon-lions/preview.png",
@@ -1569,7 +1569,7 @@
     },
     {
       "id": "shisui",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "瞬身止水",
@@ -1578,9 +1578,9 @@
       "background": "#071417",
       "keywords": "火影忍者 宇智波止水 宇智波シスイ うちはシスイ 瞬身之术 万花筒写轮眼 萬花筒寫輪眼 别天神 別天神 南贺川 须佐能乎 Naruto Shisui Uchiha Kotoamatsukami Sharingan",
       "manifest": {
-        "path": "plugins/shisui/2/manifest.json",
+        "path": "plugins/shisui/3/manifest.json",
         "bytes": 69459,
-        "sha256": "a8904efa38e52aeb083745408c5cec6c181d83ce06cdd36e1691720752d97f8c"
+        "sha256": "bb910bcc86399324c9820372b2dc112d7c27a4237f3a3ea9e2ccfc445b3f1f8f"
       },
       "preview": {
         "path": "collection/shisui/preview.png",
@@ -1590,7 +1590,7 @@
     },
     {
       "id": "shanks",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "红发香克斯",
@@ -1599,9 +1599,9 @@
       "background": "#121011",
       "keywords": "海贼王 航海王 海賊王 红发海贼团 紅髮傑克 紅髮香克斯 四皇 神避 霸王色霸气 格里芬 赤髪のシャンクス One Piece Red-Haired Shanks Kamusari Divine Departure Gryphon",
       "manifest": {
-        "path": "plugins/shanks/2/manifest.json",
+        "path": "plugins/shanks/3/manifest.json",
         "bytes": 65486,
-        "sha256": "b7eb5c854dc1e180b428bc2128e0e7046701d3a23f7bebc996dc396c79eda9fe"
+        "sha256": "01d8ec269653b61c9542f8ca717aa1358e6fae119ada7bf11e82be8404146781"
       },
       "preview": {
         "path": "collection/shanks/preview.png",

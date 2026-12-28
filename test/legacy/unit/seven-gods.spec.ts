@@ -18,7 +18,7 @@ describe('seven gods battles', () => {
     expect(volley.canAccelerate(920, 1)).toBe(false)
   })
 
-  it('keeps the core in a narrow split pane and scales with the drawn loop', () => {
+  it('anchors the core to the loop even next to a split divider', () => {
     const box = new DOMRect(40, 60, 320, 420)
     const sizes = [35, 110].map(radius => {
       const layout = battleLayout(box, 'circle', true, radius)
@@ -28,8 +28,8 @@ describe('seven gods battles', () => {
       layout.place({ translate, scale } as unknown as CanvasRenderingContext2D, { x: 41, y: 479 })
       const [x, y] = translate.mock.calls[0]
       const [size] = scale.mock.calls[0]
-      expect(layout.center.x + x - 225 * size).toBeGreaterThanOrEqual(box.left)
-      expect(layout.center.y + y + 225 * size).toBeLessThanOrEqual(box.bottom)
+      expect(layout.center.x + x).toBe(41)
+      expect(layout.center.y + y).toBe(479)
       return size
     })
     expect(sizes[1]).toBeGreaterThan(sizes[0])

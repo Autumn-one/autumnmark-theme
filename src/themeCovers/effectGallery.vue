@@ -111,7 +111,7 @@ import { prepareMoonGallery } from '../themeInteraction/moon/textures'
 import { prepareDanxin } from '../themeInteraction/danxin/brush'
 import { timing } from '../themeInteraction/danxin/gestures'
 import { prepareWillow } from '../themeInteraction/willow/art'
-import { paintMulberryEffect } from '../themeInteraction/fireMulberry/gallery'
+import { mulberryPreviews } from '../themeInteraction/fireMulberry/gallery'
 import { prepareMulberry } from '../themeInteraction/fireMulberry/sprites'
 import { paintPreview, techniques } from '../themeInteraction/doublePupils'
 import { prepareStamps } from '../themeInteraction/doublePupils/stamps'
@@ -141,14 +141,18 @@ function previews(): Preview[] {
   if (base === 'gear-fourth') return gearPreviews
   if (base === 'xianni-moon') return moonEffects.map(moonPreview)
   if (base === 'seven-gods') {
-    return battles.map(kind => ({
-      label: 'experience.sevenGodsEffects.' + kind,
-      duration: replayTime[kind],
-      paint: (c, t) => {
-        c.scale(0.76, 0.76)
-        battleGestures[kind](c, { t, i: 1, a: 0, power: 1, accent: '#ffd989' })
+    return battles.map(effect => {
+      const kind = effect === 'reverseCircle' ? 'circle' : effect
+      return {
+        label: 'experience.sevenGodsEffects.' + effect,
+        duration: replayTime[kind],
+        paint: (c, t) => {
+          const zoom = effect === 'reverseCircle' || kind === 'middle' ? 0.55 : 0.76
+          c.scale(zoom, zoom)
+          battleGestures[kind](c, { t, i: effect === 'reverseCircle' ? -1 : 1, a: 0, power: 1, accent: '#ffd989' })
+        }
       }
-    }))
+    })
   }
   if (base === 'shi-yi') {
     return shiYiEffects.map(kind => ({
@@ -176,12 +180,7 @@ function previews(): Preview[] {
       paint: (c, t) => replayMadara(c, kind, t)
     }))
   }
-  if (base === 'huo-linger') {
-    return duelEffects.map(kind => ({
-      label: 'experience.huoLingerEffects.' + kind,
-      paint: (c, t) => paintMulberryEffect(c, kind, t)
-    }))
-  }
+  if (base === 'huo-linger') return mulberryPreviews()
   if (base === 'xianni-danxin' || base === 'dorothy' || base === 'huang-tiandi' || base === 'monv' || base === 'twin-shi' || base === 'willow-god' || base === 'berserk') {
     const group = { 'xianni-danxin': 'danxinEffects', dorothy: 'dorothyEffects', 'huang-tiandi': 'huangEffects', monv: 'monvEffects', berserk: 'berserkEffects', 'willow-god': 'willowEffects', 'twin-shi': 'twinShiEffects' }[base]
     return duelEffects.map(kind => ({

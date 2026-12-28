@@ -155,20 +155,16 @@ export const fallingSun: Shape = (c, { t, a, i, power, viewport }) => {
   const radius = (0.09 + grow * 0.91) * (1 - compress * 0.23 + fall * 0.09)
   const alpha = c.globalAlpha
   const dark = ramp(t, 0, 0.21) * (1 - ramp(t, 0.71, 0.99))
-  const centerX = Math.min(width - 133 * scale, Math.max(133 * scale, x))
-  const centerY = Math.min(height - 149 * scale, Math.max(199 * scale, y))
   const lift = 53 * grow + 9 * compress
   const altitude = (1 - fall) * lift - fall * 48
-  const originX = x + (centerX - x) * ease(t / 0.3)
-  const originY = y + (centerY - y) * ease(t / 0.3) - altitude
-  c.translate(originX - x, originY - y)
+  c.translate(0, -altitude)
   const shade = c.createRadialGradient(0, 0, 0, 0, 0, 310 * scale)
   shade.addColorStop(0, '#9e2804')
   shade.addColorStop(0.43, '#571203')
   shade.addColorStop(1, '#10090d')
   c.globalAlpha = alpha * dark * (0.51 + 0.46 * power)
   c.fillStyle = shade
-  c.fillRect(-originX, -originY, width, height)
+  c.fillRect(-x, altitude - y, width, height)
   c.globalAlpha = alpha
   c.scale(scale * spin, scale)
   const phase = spin * a + 7.2 * t

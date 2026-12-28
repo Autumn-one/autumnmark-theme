@@ -233,7 +233,7 @@ export function paint(c: Pen, kind: Effect, data: Cast, width: number, height: n
       width, height, t, scale)
     return
   }
-  const centered = ['wheel', 'arrival', 'departure', 'save', 'middle'].includes(kind)
+  const centered = ['wheel', 'arrival', 'departure', 'save'].includes(kind)
   if (centered) c.translate(width / 2 - x, height / 2 - y)
   if (kind !== 'charge') c.globalAlpha *= 1 - smooth(t, 0.64, 1)
   switch (kind) {

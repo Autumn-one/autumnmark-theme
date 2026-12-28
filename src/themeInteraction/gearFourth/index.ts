@@ -2,7 +2,7 @@ import type { Frame, Pen } from '../arcs/ink'
 import type { Point } from '../canvas'
 import type { Design, Shape } from '../designs/motion'
 import { moves, playFrame, type Move } from './moves'
-import { painter, red, gold, silk, ease, smooth, range } from './ink'
+import { painter, red, gold, silk, ease } from './ink'
 
 const covers: readonly Move[] = ['click', 'charge', 'reward', 'circle', 'cobra']
 export const gearDurations = {
@@ -91,12 +91,8 @@ function gesture(kind: keyof typeof gearDurations | 'bazooka'): Shape {
     const { t, i, a, power } = f
     const size = paneScale(width, height) * scale
     if (kind === 'middle') {
-      // Draw the first pull at the pointer, then center the burst even in a narrow split pane.
-      const pull = smooth(range(t, 0, 0.23))
-      const x = (width / 2 - (f.viewport?.x ?? width / 2)) * pull
-      const y = (height / 2 - (f.viewport?.y ?? height / 2)) * pull
       const zoom = Math.min(width / 823, height / 682, 1.6) * scale
-      playFrame(c, kind, t, x, y, zoom, width, height)
+      playFrame(c, kind, t, 0, 0, zoom, width, height)
     } else if (kind === 'arrival' || kind === 'departure') {
       const { wave, vapor, at, end } = painter(c)
       const angle = f.viewport ? Math.atan2(height / 2 - f.viewport.y, width / 2 - f.viewport.x) : 0

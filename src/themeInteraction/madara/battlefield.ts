@@ -547,9 +547,7 @@ export function battlefield(c: Pen, W: number, H: number) {
     const axis = laser ? 0.081 : -0.34
     const span = W * 1.4
     const u = out(ramp(t, 0.09, 0.45))
-    const px = clamp(x, W * 0.25, W * 0.75)
-    const py = clamp(y, H * 0.35, H * 0.65)
-    at(c, px, py, axis, 1, fade(t, 0.04, 0.55), () => {
+    at(c, x, y, axis, 1, fade(t, 0.04, 0.55), () => {
       light(c, 0, 0, W * 1.25, H * 1.32, col, 0.33)
       if (!laser) {
         for (let i = 0; i < 12; i++) {
@@ -630,11 +628,9 @@ export function battlefield(c: Pen, W: number, H: number) {
       }
     })
   }
-  function moon(t: number, x: number, y: number, trace?: readonly Point[], spin = 1, origin = -PI / 2) {
+  function moon(t: number, px: number, py: number, trace?: readonly Point[], spin = 1, origin = -PI / 2) {
     const u = out(ramp(t, 0.06, 0.48))
     const r = R * 0.393 * u
-    const px = x + (W / 2 - x) * u
-    const py = y + (H * 0.46 - y) * u
     const a = fade(t, 0.06, 0.76)
     const dusk = c.createRadialGradient(px, py, 0, px, py, max(W, H) * 0.78)
     dusk.addColorStop(0, 'rgba(28,0,7,' + a * 0.95 + ')')
