@@ -1,0 +1,35 @@
+{
+  "id": "shao-siming",
+  "name": "少司命 · 万叶飞花流",
+  "author": "AutumnMark",
+  "revision": 1,
+  "dark": false,
+  "background": "#fcfbf7",
+  "keywords": "秦时明月 秦時明月 少司命 阴阳家 陰陽家 木部 万叶飞花流 萬葉飛花流 罗生堂下 羅生堂下 小灵 紫衣 叶蝶 九宫移魂术 亮色 Qin's Moon The Legend of Qin Shao Siming Shao Si Ming",
+  "standalone": true,
+  "fullWidth": true,
+  "rotateAll": true,
+  "fitTitles": true,
+  "scene": {
+    "effect": "shao-siming",
+    "music": "pines",
+    "ambient": "leaves",
+    "effects": "rustle",
+    "primary": "#684580",
+    "secondary": "#167463"
+  },
+  "styles": ["folio", "shao-siming.theme"],
+  "media": [
+    "assets/themes/shao-siming/forest.webp",
+    "themeCovers/art/shao-siming-2.webp",
+    "themeCovers/art/shao-siming-3.webp",
+    "themeCovers/art/shao-siming-4.webp",
+    "themeCovers/art/shao-siming-5.webp"
+  ],
+  "audio": ["leaves", "rustle", "leaf", "wing", "altar"],
+  "cues": { "wheel": "leaf", "circle": "altar", "middle": "wing" },
+  "sidebar": 75,
+  "writing": true,
+  "hint": "simingHint",
+  "gallery": "replay"
+}

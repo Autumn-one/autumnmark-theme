@@ -1,6 +1,7 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
 import { checkAnchors, checkDirections } from './pointer-anchors.mjs'
 import { checkBibiDong, checkBibiDongGallery } from './bibi-dong.mjs'
+import { checkSiming, checkSimingGallery } from './shao-siming.mjs'
 import { checkEmpress, checkEmpressGallery } from './zhetian-empress.mjs'
 import { createRequire } from 'node:module'
 import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, copyFileSync, rmSync } from 'node:fs'
@@ -43,6 +44,7 @@ const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
 const circles = new Map([
   ['katakuri', ['circle', 'reverseCircle']],
   ['bibi-dong', ['circle', 'reverseCircle']],
+  ['shao-siming', ['circle', 'reverseCircle']],
   ['chrollo', ['clockwise', 'counterclockwise']]
 ])
 const markdown = releases.length === 1 && circles.has(releases[0].id)
@@ -252,6 +254,7 @@ try{
     win.webContents.setBackgroundThrottling(false)
     win.setIgnoreMouseEvents(true)
     win.blur()
+    if (process.platform === 'win32') win.setFocusable(false)
   })
   await expect(page.locator('.document-body:not(.large-file-document) .mu-paragraph').first()).toBeAttached()
   const result = await page.evaluate(()=>window.electron.ipcRenderer.sendSync('mt::theme::plugins').installed.map(i=>i.id))
@@ -328,7 +331,7 @@ try{
       }
       if (circles.has(name)) {
         const { checkCoverGestures } = await import('./cover-gestures.mjs')
-        await checkCoverGestures(page, frame, expect, releases.length === 1, circles.get(name))
+        await checkCoverGestures(page, frame, expect, releases.length === 1, circles.get(name), release.dark)
       }
       if (name === 'chrollo') {
         const { checkChrollo } = await import('./chrollo.mjs')
@@ -399,6 +402,7 @@ try{
       }
       if (name === 'boa-hancock') await checkHancock(frame, manifest)
       if (name === 'bibi-dong') await checkBibiDong(page, frame, expect, releases.length === 1)
+      if (name === 'shao-siming') await checkSiming(app, page, frame, expect, releases.length === 1)
       if (name === 'zhetian-empress') await checkEmpress(page, frame, expect)
       if(manifest.options.cover){
         await expect(page.locator('.mu-container > h1').nth(1)).toHaveCSS('--am-slot','2',{timeout:1400})
@@ -426,6 +430,7 @@ try{
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
         if (name === 'huo-linger' || name === 'seven-gods') await checkDirections(gallery, expect)
         if (name === 'bibi-dong') await checkBibiDongGallery(gallery, expect)
+        if (name === 'shao-siming') await checkSimingGallery(gallery, expect)
         if (name === 'zhetian-empress') await checkEmpressGallery(gallery, expect)
         await gallery.locator('dialog[open] button').first().click({timeout:1800})
         await page.locator('dialog.plugin-gallery[open]').evaluateAll(items=>items.forEach(item=>item.close()))

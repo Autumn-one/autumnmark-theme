@@ -1,0 +1,18 @@
+{
+  "zh": {
+    "experience": {
+      "simingHint": "在正文里移动鼠标即可画圈。顺时针聚叶成刃，逆时针让枯枝重新开花。左击弹出飞叶，右击以藤缚叶，中键唤醒九宫。按住左键聚气，松开后叶刃随蓄力散射。进出文档、移步、停留、快划、滚动、选字和保存也有回应。点击五幅题图可分别触发本卷特效，在特效画廊里可慢放或拖动进度条。"
+    },
+    "covers": {
+      "shao-siming": { "1": "万叶飞花", "2": "罗生堂下", "3": "木叶成蝶", "4": "叶刃千重", "5": "紫兰无言" }
+    }
+  },
+  "en": {
+    "experience": {
+      "simingHint": "Trace a circle with the pointer. Clockwise unleashes a storm of leaf blades. Counterclockwise brings a tree back into bloom. Click for a leaf dart, right-click for vines, or middle-click for the Nine Palaces. Hold and release for a charged volley. Enter, leave, move, pause, flick, scroll, select or save to see more. Click each chapter painting for its effect or replay it in slow motion in the gallery."
+    },
+    "covers": {
+      "shao-siming": { "1": "Ten Thousand Leaves", "2": "Below Luosheng Hall", "3": "Leaf Wings", "4": "The Hidden Edge", "5": "Silent Orchids" }
+    }
+  }
+}

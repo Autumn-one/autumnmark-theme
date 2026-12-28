@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 46" fill="none">
+  <defs><linearGradient id="jade" y2="1"><stop stop-color="#aabc6c"/><stop offset="1" stop-color="#096857"/></linearGradient></defs>
+  <g fill="url(#jade)">
+    <path d="M16 39Q26 22 51 39Q32 49 16 39M48 26Q39 18 41 1Q56 11 48 26M53 24Q58 10 90 5Q77 23 53 24"/>
+    <path d="M31 34Q18 26 16 12Q30 15 31 34M43 29Q69 24 79 35Q54 40 43 29" opacity=".75"/>
+  </g>
+  <path d="M1 41C35 38 36 31 68 16M31 35 23 22M49 27 45 12M41 30 64 32M15 39 38 39M56 22 83 10" stroke="#d5ae60" stroke-width="1.4"/>
+  <g fill="#9770ae"><circle cx="33" cy="17" r="2.5"/><circle cx="65" cy="4" r="1.8"/><circle cx="83" cy="26" r="2"/></g>
+</svg>

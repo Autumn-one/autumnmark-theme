@@ -791,6 +791,27 @@
       }
     },
     {
+      "id": "shao-siming",
+      "revision": 1,
+      "api": 1,
+      "minAppVersion": "0.32.16",
+      "name": "少司命 · 万叶飞花流",
+      "author": "AutumnMark",
+      "dark": false,
+      "background": "#fcfbf7",
+      "keywords": "秦时明月 秦時明月 少司命 阴阳家 陰陽家 木部 万叶飞花流 萬葉飛花流 罗生堂下 羅生堂下 小灵 紫衣 叶蝶 九宫移魂术 亮色 Qin's Moon The Legend of Qin Shao Siming Shao Si Ming",
+      "manifest": {
+        "path": "plugins/shao-siming/1/manifest.json",
+        "bytes": 33655,
+        "sha256": "f1e42979d5ce9db16d4fc47465c05d034587cde15f08fcd14042f700f53b99cd"
+      },
+      "preview": {
+        "path": "collection/shao-siming/preview.png",
+        "bytes": 912066,
+        "sha256": "13f5e8120e01a71683ff851bcaef80f7983d6ff748cd4132c17ab24b84ea3301"
+      }
+    },
+    {
       "id": "zhetian-empress",
       "revision": 1,
       "api": 1,

@@ -1,0 +1,17 @@
+[
+  "src/assets/themes/covers.css",
+  "src/assets/themes/folio.css",
+  "src/assets/themes/shao-siming.theme.css",
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/shao-siming/api.ts",
+  "src/themeInteraction/shao-siming/botany.ts",
+  "src/themeInteraction/shao-siming/chapters.ts",
+  "src/themeInteraction/shao-siming/effects.ts",
+  "src/themeInteraction/shao-siming/gallery.ts",
+  "src/themeInteraction/shao-siming/gestures.ts",
+  "src/themeInteraction/shao-siming/input.ts",
+  "src/themeInteraction/shao-siming/main.ts",
+  "src/themeInteraction/shao-siming/rituals.ts",
+  "src/themeInteraction/shao-siming/stage.ts"
+]

@@ -1,0 +1,164 @@
+@font-face {
+  font-family: 'Siming Ink';
+  src: url('./gear-fourth/brush.woff2?inline') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --editorBgColor: #fcfbf7;
+  --editorColor: #302d3e;
+  --sideBarBgColor: #f2eff5;
+  --themeColor: #674280;
+  --folio-ink: #462b60;
+  --folio-soft: #605570;
+  --folio-rule: #ded9e1;
+  --folio-print: #ac8151;
+  --folio-second: #126957;
+  --folio-tint: #efebf4;
+  --folio-quote: #f6f3f9;
+  --folio-inline: #774176;
+  --folio-literal: #105b53;
+  --folio-mark: #d7ead7;
+  --folio-mark-ink: #204b41;
+  --folio-prose-spacing: 0.024em;
+  --folio-heading-spacing: 0.055em;
+  --folio-code-radius: 5px;
+  --codeBgColor: #eee9f3;
+  --linkColor: #136857;
+  --h1Color: #36204f;
+  --h2Color: #44305e;
+  --h3Color: #145f55;
+  --h4Color: #75406d;
+  --h5Color: #755026;
+  --h6Color: #675c71;
+  --proseHeadingFont: 'Noto Serif SC', 'Songti SC', SimSun, Georgia, serif;
+  --cover-height: calc(100cqi / 3);
+  --cover-sky: #f4f3ec;
+  --cover-veil: #fdf9ef;
+  --cover-art: url('./shao-siming/forest.webp?inline');
+  --cover-caption: '卷 壹';
+  --cover-caption-2: '卷 贰';
+  --cover-caption-3: '卷 叁';
+  --cover-caption-4: '卷 肆';
+  --cover-caption-5: '卷 伍';
+  --am-color-1: #116152;
+  --siming-jewel: url('./shao-siming/diadem.svg?inline');
+  --siming-sprig: url('./shao-siming/sprig.svg?inline');
+}
+
+.theme-sidebar::before {
+  background: var(--am-art-3) 76% center / cover no-repeat;
+  aspect-ratio: 4 / 5;
+  max-height: 44%;
+  mask-image: linear-gradient(transparent, #000 45%, #0009);
+  opacity: 0.22;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-width: 100%;
+    --am-align: 0px;
+    --am-extension: none;
+    --am-feather: none;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    margin-block: 1.45rem 1.15rem;
+    padding: 6.6cqi 53% 5cqi 5.6%;
+    font: 400 var(--am-title-size, clamp(20px, 9.5cqi, 94px)) / 1.18 'Siming Ink', STKaiti, KaiTi, var(--proseHeadingFont);
+    letter-spacing: 0.035em;
+    color: var(--h1Color);
+    text-shadow: 0 1px 1px #fff, 0 0 0.15em #fffbe8;
+    border-radius: 3px;
+    background: var(--cover-sky);
+    box-shadow: 0 8px 24px -17px #48346491;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    background:
+      linear-gradient(90deg, #fffdf284, #fffdf26e 30%, transparent 51%),
+      var(--am-picture, var(--cover-art)) center / cover no-repeat;
+    box-shadow: inset 0 0 0 1px #9560352b;
+    animation: none;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    position: relative;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {
+    content: var(--am-caption, var(--cover-caption));
+    left: 0.4cqi;
+    bottom: calc(100% + 0.9cqi);
+    padding-left: 4.1cqi;
+    font: 600 clamp(10px, 1.54cqi, 18px) / 3.8cqi var(--proseHeadingFont);
+    color: var(--am-color, var(--folio-second));
+    letter-spacing: 0.18em;
+    white-space: pre;
+    background: var(--siming-jewel) left center / auto 94% no-repeat;
+  }
+
+  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {
+    content: '';
+    left: 0.6cqi;
+    top: calc(100% + 0.4cqi);
+    width: 21cqi;
+    height: 3.7cqi;
+    background:
+      var(--siming-sprig) right center / auto 94% no-repeat,
+      linear-gradient(90deg, var(--am-color), #c9954d 61%, transparent 78%) left 82% / 100% 1px no-repeat;
+  }
+
+  @container style(--am-slot: 4) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+      width: 59%;
+      font-size: 0.67em;
+    }
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: 0 0 0.23em 1.42em;
+    background:
+      var(--siming-jewel) left 0.16em / 1.05em auto no-repeat,
+      linear-gradient(90deg, #b88d4f, #83ab94 11%, #bea7d0 27%, transparent 86%) left bottom / 100% 1px no-repeat;
+  }
+
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    padding-left: 1.86em;
+    background: var(--siming-sprig) left center / 1.55em auto no-repeat;
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    padding: 0.94em 3.5em 0.94em 1.32em;
+    background:
+      var(--siming-sprig) right 0.95em bottom 0.65em / 2.45em auto no-repeat,
+      linear-gradient(108deg, #eee9f5d9, #f5f2fa99 63%, #e3f1e9b3);
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert)::before {
+    background: linear-gradient(#8865a6, #cda561 47%, #4b9986);
+  }
+
+  :scope.mu-container .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: #534666;
+    letter-spacing: 0.05em;
+  }
+
+  :scope.mu-container .mu-thematic-break:not(.mu-active)::before {
+    height: 1.65em;
+    top: calc(50% - 0.825em);
+    background:
+      var(--siming-jewel) center / contain no-repeat,
+      linear-gradient(90deg, transparent 4%, #ba9a61 45%, transparent 47% 53%, #ba9a61 55%, transparent 96%) center / 100% 1px no-repeat !important;
+  }
+
+  @container (width < 440px) {
+    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 4% 52%;
+      font-size: max(15px, calc(var(--am-title-size, 8.6cqi) * 0.91));
+    }
+  }
+}

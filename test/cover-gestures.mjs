@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict'
 
-export async function checkCoverGestures (page, frame, expect, story, [clockwise, counterclockwise]) {
+export async function checkCoverGestures (page, frame, expect, story, [clockwise, counterclockwise], dark = true) {
   const host = page.locator('.editor-wrapper').first()
   const response = name => frame.locator('canvas[data-response="' + name + '"]')
 
   for (const layer of ['interaction', 'motion', 'background']) {
     const root = page.frameLocator('iframe[data-plugin-layer="' + layer + '"]').locator('html')
-    await expect(root).toHaveCSS('color-scheme', 'dark')
+    await expect(root).toHaveCSS('color-scheme', dark ? 'dark' : 'light')
   }
 
   if (story) {
