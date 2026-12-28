@@ -1,0 +1,240 @@
+@font-face {
+  font-family: 'Yuntian Brush';
+  src: am-file(brush.woff2) format('woff2');
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --editorBgColor: #fffbf5;
+  --editorColor: #322e34;
+  --themeColor: #a52b24;
+  --proseAccent: #992c24;
+  --selectionColor: #eea37a63;
+  --highlightColor: #f6c7668c;
+  --sideBarBgColor: #f6eee5;
+  --sideBarBorderColor: #e5d4c3;
+  --sideBarColor: #422e2d;
+  --sideBarTextColor: #6d5550;
+  --sideBarTitleColor: #6a231f;
+  --sideBarIconColor: #906151;
+  --sideBarItemHoverBgColor: #eddcd0;
+  --itemBgColor: #fff7ed;
+  --floatBgColor: #fffdf8;
+  --floatBorderColor: #e5d2bf;
+  --floatHoverColor: #f6e8de;
+  --floatFontColor: var(--editorColor);
+  --inputBgColor: #fffefc;
+  --iconColor: #7f625d;
+  --buttonBgColor: #f1e4d8;
+  --buttonPrimaryBgColor: #a52b24;
+  --buttonPrimaryBgColorHover: #ba3a30;
+  --buttonPrimaryBgColorActive: #87251d;
+  --buttonPrimaryFontColor: #fffdf9;
+  --buttonPrimaryFontColorHover: #fffdf9;
+  --buttonPrimaryFontColorActive: #fffdf9;
+  --strongColor: #96221d;
+  --emColor: #6b405d;
+  --blockquoteTextColor: #60362f;
+  --blockquoteBorderColor: #be4635;
+  --codeBgColor: #f7e9df;
+  --codeBlockBgColor: #f6f1ea;
+  --codeBlockColor: #272b35;
+  --footnoteBgColor: #f6eadf;
+  --hrColor: #c38242;
+  --tableBorderColor: #e3cdb5;
+  --linkColor: #176263;
+  --listMarkerColor: #a33126;
+  --headingColor: #482929;
+  --h1Color: #34181c;
+  --h2Color: #85211e;
+  --h3Color: #664023;
+  --h4Color: #563854;
+  --h5Color: #65493b;
+  --h6Color: #71625c;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+  --wl-kai: KaiTi, 'Kaiti SC', STKaiti, 'Noto Serif CJK SC', serif;
+  --wl-brush: 'Yuntian Brush', var(--wl-kai);
+  --wl-seal: am-file(seal.svg);
+  --am-art-1: am-file(yuntian.webp);
+  --am-art-2: am-file(ji-realm.webp);
+  --am-art-3: am-file(banner.webp);
+  --am-art-4: am-file(tribulation.webp);
+  --am-art-5: am-file(reunion.webp);
+  --cover-art: var(--am-art-1);
+}
+
+.theme-sidebar::before {
+  background: var(--am-art-1) 70% center / cover no-repeat;
+  mask-image: linear-gradient(transparent, #0009 34%, #000 78%, #0005);
+  opacity: .48;
+}
+
+.side-bar .side-bar-file.active {
+  background: #fff9ee;
+  box-shadow: inset 2px 0 var(--themeColor);
+  color: #8d221d;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: clamp(112px, 33.333cqi, 464px);
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    gap: clamp(5px, 1.4cqi, 16px);
+    margin-block: 24px 26px;
+    padding: .44em 52% .44em 6%;
+    box-sizing: border-box;
+    min-height: var(--am-height);
+    border: 0;
+    border-radius: 5px;
+    color: var(--h1Color);
+    font: 400 min(var(--am-title-size, 9cqi), 86px) / 1.18 var(--wl-brush);
+    letter-spacing: .04em;
+    text-align: start;
+    overflow-wrap: anywhere;
+    text-shadow: 0 1px 2px #fff8eb, 0 0 .24em #fff8ed;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    z-index: -1;
+    inset: 0;
+    border-radius: inherit;
+    background:
+      linear-gradient(90deg, #fff7e99e, #fff9ef70 29%, transparent 51%),
+      var(--am-picture, var(--cover-art)) var(--wl-focal, 70%) 40% / cover no-repeat #f8eade;
+    box-shadow: inset 0 0 0 1px #9a581a30, 0 4px 14px #95582e0d;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: '仙逆　王林  ·  ' var(--wl-chapter, '卷壹');
+    pointer-events: none;
+    user-select: none;
+    grid-row: 1;
+    justify-self: start;
+    padding: 0 4.9em 0 .34em;
+    font: 400 clamp(11px, 1.95cqi, 21px) / 1.76 var(--wl-brush);
+    letter-spacing: .09em;
+    color: transparent;
+    text-shadow: none;
+    background:
+      linear-gradient(90deg, #fff3d8 2.82em, var(--wl-accent, #902b25) 2.82em) text,
+      linear-gradient(135deg, #b83829, #8b201e) left center / 2.82em 100% no-repeat,
+      var(--wl-seal) right center / 1.46em no-repeat,
+      linear-gradient(90deg, #9c562033, #b67837) right 1.4em center / 3em 1px no-repeat;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading) {
+    box-shadow: none;
+    text-shadow: none;
+    border-radius: 0;
+    font-family: var(--wl-kai);
+    letter-spacing: .045em;
+    border: none;
+    line-height: 1.5;
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    margin-block: 1.4em .6em;
+    padding: 0 0 .26em 1.52em;
+    color: var(--h2Color);
+    font: 400 1.73em / 1.45 var(--wl-brush);
+    background: var(--wl-seal) left center / 1.2em no-repeat,
+      linear-gradient(90deg, #b27c3e, #d8a67599 31%, transparent 95%) right bottom / calc(100% - 1.5em) 1px no-repeat;
+  }
+
+  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {
+    color: var(--h3Color);
+    padding-left: .95em;
+    background: linear-gradient(135deg, #c99044 46%, #9d3528 48%) left center / .45em .45em no-repeat;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+    position: relative;
+    margin: 1.2em 0;
+    padding: .85em 1.45em .85em 3.05em;
+    background: linear-gradient(100deg, #fae7d9, #fbecde96 64%, transparent);
+    border: 0;
+    border-left: 2px solid var(--blockquoteBorderColor);
+    color: var(--blockquoteTextColor);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video))::before {
+    content: '“';
+    position: absolute;
+    inset: .17em auto auto .24em;
+    background: none;
+    width: auto;
+    height: auto;
+    font: 3em / 1 Georgia, serif;
+    color: #b7753d;
+    pointer-events: none;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    color: var(--blockquoteTextColor);
+    font: 1.12em / 1.78 var(--wl-kai);
+    margin-block: .12em;
+  }
+
+  :scope .mu-paragraph { color: var(--editorColor); line-height: max(var(--mu-line-height, 1.7), 1.8); }
+  :scope code.mu-inline-rule { color: #852623; background: var(--codeBgColor); }
+  :scope mark { background-color: #ffde9a; color: #482c1a; }
+
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    border: none !important;
+    height: 1.7em;
+    background: var(--wl-seal) center / 1.62em no-repeat,
+      linear-gradient(90deg, transparent, #b47a39 44%, transparent 48% 52%, #b47a39 56%, transparent)
+        center / 100% 1px no-repeat !important;
+  }
+
+  @container (width < 490px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 4.5% 50%;
+      font-size: clamp(17px, var(--am-title-size, 8.5cqi), 38px);
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      padding-right: 0;
+      background-size: 100%, 2.82em 100%, 0, 0;
+    }
+  }
+
+  @container (width < 280px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after { display: none; }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background-image: linear-gradient(90deg, #fffbf4f5, #fffbf482 42%, transparent 74%), var(--am-picture, var(--cover-art));
+    }
+  }
+}

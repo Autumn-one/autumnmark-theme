@@ -1,0 +1,118 @@
+{
+  "entry": {
+    "id": "xianni-wang-lin",
+    "name": "王林 · 云天抢亲",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffbf5",
+    "keywords": "仙逆 王林抢亲 王林 抢婚 李慕婉 云天宗 镇天 白发 极境神识 天逆珠 古神禁幡 天劫 林婉 亮色 Xian Ni Xianni Renegade Immortal Wang Lin Li Muwan Yuntian Wedding"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--wl-chapter:'卷壹';--wl-accent:#9a271f;--wl-focal:70%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--wl-chapter:'卷贰';--wl-accent:#842338;--wl-focal:72%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--wl-chapter:'卷叁';--wl-accent:#175452;--wl-focal:76%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--wl-chapter:'卷肆';--wl-accent:#514079;--wl-focal:80%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--wl-chapter:'卷伍';--wl-accent:#a42e20;--wl-focal:74%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 70,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "reunion",
+      "ambient": "leaves",
+      "effects": "spark",
+      "primary": "#a52b24",
+      "secondary": "#ad7427"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "altar",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击放出极境赤电，右键布禁，中键展开天逆空间。按住左键聚雷，松手引劫。移动鼠标画圈，顺时针祭禁幡引天劫，逆时针聚极境破空。点击题图右侧，重温本卷。",
+        "names": {
+          "1": "云天抢亲",
+          "2": "极境一念",
+          "3": "古神禁幡",
+          "4": "天劫镇宗",
+          "5": "与婉同归"
+        },
+        "scores": {
+          "reunion": "重逢"
+        }
+      },
+      "en": {
+        "hint": "Click for scarlet lightning, right-click for a seal, middle-click for the Heaven Defying Bead. Hold to gather thunder and release to strike. Trace a clockwise circle for the banner storm, counterclockwise for the Ji Realm. Click the right half of a cover for its chapter effect.",
+        "names": {
+          "1": "The Wedding",
+          "2": "A Single Thought",
+          "3": "The Banner",
+          "4": "Heaven’s Thunder",
+          "5": "Together"
+        },
+        "scores": {
+          "reunion": "Reunion"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 云天抢亲\n\n> 她把合卺酒举到唇边时，满殿的灯火忽然向同一侧偏去。\n\n## 白发入山门\n\n云天宗的长阶铺了十里红绸。李慕婉听见一声脆响，低头看去，杯沿裂开了一线。\n\n风从殿外进来。**王林**站在风里，发上还沾着结婴时未散的寒气。\n\n### 灯下\n\n- 司礼的声音停在了半句。\n- 她放下酒盏，第一次抬眼望向门外。\n\n# 极境一念\n\n孙镇伟挡在两人之间。王林的目光越过他的肩头，先看了一眼婉儿。\n\n她轻轻摇了摇头。\n\n一道赤电掠过。方才还挤满人的玉阶，顷刻让出一条路来。\n\n---\n\n# 古神禁幡\n\n五道威压从山巅降下。王林收回神识，黑幡在他掌心寸寸展开。\n\n| 幡上 | 殿前 |\n| --- | --- |\n| 金纹离幡 | 禁制合拢 |\n| 墨雾压境 | 退路尽封 |\n\n他还留着最后一着。\n\n# 天劫镇宗\n\n一缕劫雷悬在指尖。云海深处，第二声雷迟迟没有落下。\n\n> 殿前的五位始祖，终于有人先低下了头。\n\n# 与婉同归\n\n王林把收来的魂血交到李慕婉手中。方才引下天劫的那只手，此刻正替她解开发簪上缠住的一缕红线。\n\n- [x] 收好魂血\n- [ ] 待他从赵国归来\n",
+      "en": "# The Wedding\n\n> As the cup reached her lips, every flame in the hall bent toward the east.\n\n## A figure on the steps\n\nRed silk lined the steps of the Yuntian Sect. Li Muwan heard a tiny crack. A hairline fracture ran along the rim of her cup.\n\n**Wang Lin** stood in the doorway, white hair still rimed with frost.\n\n### Under the lanterns\n\n- The officiant stopped in the middle of a word.\n- She put down the cup and looked up.\n\n# A Single Thought\n\nSun Zhenwei stood between them. Wang Lin looked past him to Muwan. She shook her head.\n\nA thread of scarlet lightning crossed the hall. A path opened on the crowded steps.\n\n---\n\n# The Banner\n\nFive presences bore down from the summit. Wang Lin withdrew his divine sense and unfurled a black banner.\n\n| On the silk | In the hall |\n| --- | --- |\n| Golden marks rose | The seals closed |\n| Black mist gathered | Every exit vanished |\n\nHe kept one last move in reserve.\n\n# Heaven’s Thunder\n\nA strand of lightning rested on his fingertips. The second thunderclap never came.\n\n> At last, one of the five ancestors bowed.\n\n# Together\n\nWang Lin placed the drops of soul blood in Li Muwan’s palm. With the same hand that had summoned the storm, he untangled a red thread from her hairpin.\n\n- [x] Keep the soul blood safe\n- [ ] Wait for his return from Zhao\n"
+    }
+  },
+  "media": [
+    "yuntian.webp",
+    "ji-realm.webp",
+    "banner.webp",
+    "tribulation.webp",
+    "reunion.webp",
+    "brush.woff2",
+    "seal.svg"
+  ],
+  "audio": [
+    "reunion",
+    "leaves",
+    "spark",
+    "paper",
+    "chime",
+    "rustle",
+    "altar",
+    "shatter",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

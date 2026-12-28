@@ -392,6 +392,27 @@
       }
     },
     {
+      "id": "xianni-wang-lin",
+      "name": "王林 · 云天抢亲",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffbf5",
+      "keywords": "仙逆 王林抢亲 王林 抢婚 李慕婉 云天宗 镇天 白发 极境神识 天逆珠 古神禁幡 天劫 林婉 亮色 Xian Ni Xianni Renegade Immortal Wang Lin Li Muwan Yuntian Wedding",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-wang-lin/1/manifest.json",
+        "bytes": 20109,
+        "sha256": "ef32f391ec86fe9ad404c60d8d8c327670e7a028c0eadaef163f865a8c95515d"
+      },
+      "preview": {
+        "path": "collection/xianni-wang-lin/preview.png",
+        "bytes": 828282,
+        "sha256": "bc6c0c0f988e7fa8e8f1348f8b2b45da26f9b1ab218e7368a9e80880cbf9e2e6"
+      }
+    },
+    {
       "id": "xianni-liumei",
       "revision": 1,
       "api": 1,
