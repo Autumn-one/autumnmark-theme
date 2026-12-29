@@ -1,4 +1,5 @@
-import { at, blade, dot, fire, gate, mirror, points, repeat, seal, shard, wall, wing } from '../../src/documentBlocks/drawing'
+import { at, dot, fire, gate, mirror, points, repeat, seal, shard, wall, wing } from '../../src/documentBlocks/drawing'
+import { broadsword as blade } from '../../src/documentBlocks/swords'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 
 export default {

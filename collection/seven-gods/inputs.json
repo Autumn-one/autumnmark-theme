@@ -28,6 +28,7 @@
   "src/themeInteraction/sevenGods/index.ts",
   "src/themeInteraction/sevenGods/particles.ts",
   "src/themeInteraction/sevenGods/wings.ts",
+  "src/themeInteraction/steel.ts",
   "src/themeMotion/coverMotion.ts",
   "src/themeMotion/index.ts",
   "src/themeMotion/motion.css",

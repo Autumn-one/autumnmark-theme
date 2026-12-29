@@ -164,7 +164,7 @@ let loading: Promise<void> | undefined
 export let artwork: ReturnType<typeof plates> | undefined
 
 async function decode() {
-  const pack = await featuredPack('seven-gods')
+  const pack = await featuredPack()
   if (artwork && pack.revision === revision) return
   const image = new Image()
   image.src = pack.media['themeInteraction/sevenGods/battle.webp']

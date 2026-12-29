@@ -1,3 +1,4 @@
+import { polish } from '../steel'
 import type { Pen } from '../arcs/ink'
 import { artwork } from './art'
 import {
@@ -22,6 +23,8 @@ import {
 } from './particles'
 
 const { cos, sin } = Math
+
+const thunderEdge = new Path2D('M-136 0L18 -14L49 0L18 14Z')
 
 export function thunderSwords(g: Pen, t: number) {
   const violet = '#9963ff'
@@ -50,9 +53,13 @@ export function thunderSwords(g: Pen, t: number) {
         g.rotate(angle)
         g.scale(spread, spread)
         glow(g, 0, 0, 179, 68, violet, 0.85)
-        polygon(g, [-136, 0, 18, -14, 49, 0, 18, 14], '#6c38df', cream, 2)
-        polygon(g, [-136, 0, 18, 0, 32, 10], '#fff5fe')
+        polish(g, thunderEdge, {
+          root: [32, 0], tip: [-136, 0], halfWidth: 14,
+          shadow: '#351774', tint: '#8855f3', light: '#fff6ff'
+        })
         polygon(g, [23, -48, 50, -14, 116, 0, 50, 14, 23, 48, 32, 0], gold, cream, 2)
+        polygon(g, [30, -30, 49, -7, 99, 0, 49, 7, 30, 30, 42, 0], '#4b1987')
+        polygon(g, [29, 0, 41, -10, 65, 0, 41, 10], gold, cream, 1.6)
         star(g, 41, 0, 24, cream, 0.84)
       })
     }

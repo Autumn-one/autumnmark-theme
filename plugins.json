@@ -1128,7 +1128,7 @@
     },
     {
       "id": "seven-gods",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "独战七神",
@@ -1137,9 +1137,9 @@
       "background": "#101d20",
       "keywords": "完美世界 七神下界 石昊 荒天帝 黄羽 Perfect World Shi Hao",
       "manifest": {
-        "path": "plugins/seven-gods/4/manifest.json",
-        "bytes": 84800,
-        "sha256": "b6c2aeac5edca2b4c6817760a24fd021f1a171de014586f1a37058719c749e00"
+        "path": "plugins/seven-gods/5/manifest.json",
+        "bytes": 84801,
+        "sha256": "5000abf429741e77b2b0499b21a8bd3efa6374390fc863d82e9b5b2f6eb06f48"
       },
       "preview": {
         "path": "collection/seven-gods/preview.png",
