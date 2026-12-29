@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, noise, tau, type Pen } from './api'
 
 export const ink = '#173f62'
@@ -152,24 +153,20 @@ export function flake(c: Pen, x: number, y: number, r: number, a: number) {
   })
 }
 
+const edge = new Path2D('M-5 0L-4 -65L0 -83L4 -65L5 0Z')
+
 export function sword(c: Pen, x: number, y: number, angle: number, size: number, rain = false) {
   at(c, x, y, angle, size / 100, () => {
     const steel = rain ? jade : ink
     const core = rain ? '#82e7ce' : '#489fdb'
-    const bevel = tint(c, -5, 0, 5, 0, '#d0faff', steel, core, white, steel, '#efffff')
-    const bronze = tint(c, -14, 0, 14, 0, gold, '#fff0a2', '#b87333', '#fff5b4', gold)
     c.scale(rain ? .68 : 1, 1)
-    path(c, 'M-5 0L-4 -65L0 -83L4 -65L5 0Z', bevel, '#e9ffff', .85)
-    path(c, 'M-2 -6L0 -74L2 -6L0 -2Z', steel)
-    path(c, 'M0 -72L.5 -9L0 -8L-.5 -9Z', '#e4fcff')
-    path(c, 'M-2 1H2L1.7 19H-1.7Z', steel, bronze, .7)
-    for (let k = 0; k < 4; k++) {
-      const h = 5 + 3 * k
-      c.beginPath()
-      c.moveTo(-1.6, h - 1)
-      c.lineTo(1.6, h + 1)
-      stroke(c, gold, .8)
-    }
+    polish(c, edge, {
+      root: [0, 0], tip: [0, -83], halfWidth: 5,
+      shadow: rain ? '#105355' : '#11375b', tint: rain ? '#3ab69c' : '#459ecb', light: '#ebffff'
+    })
+    wrappedGrip(c, [0, 0], [0, 19], 4.7, steel, '#fce3a7')
+    const bronze = gilt(c, -14, -3, 14, 2)
+    path(c, 'M-3 -12L0 -8L3 -12L0 -5ZM-2 -17L0 -14L2 -17L0 -13Z', '#e6feff')
     path(c, 'M-14 -5Q-10 0 -4 -2L0 -7L4 -2Q10 0 14 -5Q13 3 5 2L0 5L-5 2Q-13 3 -14 -5', steel, bronze, 1.24)
     path(c, 'M0 -4L3 0L0 3L-3 0Z', core, '#ffeba9', .86)
     path(c, 'M0 16L3.2 19L0 24L-3.2 19Z', bronze, ink)
