@@ -1,0 +1,122 @@
+{
+  "entry": {
+    "id": "li-hanyi",
+    "name": "李寒衣 · 雪月剑仙",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fbfdfe",
+    "keywords": "少年歌行 少年歌行动漫 风花雪月篇 雪月城 李寒衣 雪月剑仙 月夕花晨 铁马冰河 听雨 八月飞雪 止水剑法 纸落云烟 赵玉真 雷无桀 青城山 国漫 亮色 Li Hanyi Li Han Yi Shao Nian Ge Xing Great Journey of Teenagers Snow Moon Sword Immortal"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--lh-ink:#583752;--lh-volume:\"第一式\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--lh-ink:#163e6a;--lh-volume:\"第二式\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--lh-ink:#124f52;--lh-volume:\"第三式\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--lh-ink:#59416a;--lh-volume:\"第四式\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--lh-ink:#792b40;--lh-volume:\"第五式\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--lh-ink:#143f58;--lh-volume:\"第六式\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "rain",
+      "effects": "spark",
+      "primary": "#126387",
+      "secondary": "#b33861"
+    },
+    "cues": {
+      "circle": "shatter",
+      "wheel": "wing",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击剑挑桃花，右键纸落云烟，中键双剑齐出。按住左键凝霜，松开斩出铁马冰河。移动鼠标顺时针画圈聚满城花，逆时针画圈唤八月飞雪。点击六幅题图右侧，各有一式。",
+        "names": {
+          "1": "月夕花晨",
+          "2": "铁马冰河",
+          "3": "听雨传剑",
+          "4": "登阁问剑",
+          "5": "青城桃信",
+          "6": "苍山止水"
+        }
+      },
+      "en": {
+        "hint": "Click for a blossom cut, right-click for cloud and ink, or middle-click to draw both swords. Hold to gather frost, then release. Trace a circle clockwise for Moonlit Bloom or counterclockwise for August Snow. Click the right side of each cover to try its technique.",
+        "names": {
+          "1": "Moonlit Bloom",
+          "2": "Frozen River",
+          "3": "Rain Listener",
+          "4": "Broken Mask",
+          "5": "Peach Blossom",
+          "6": "Still Waters"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 月夕花晨\n\n> 雪月城的春天有两次。一次在枝头，一次在李寒衣的剑上。\n\n## 一城花事\n\n她拔剑时，街上卖花的姑娘忽觉肩头一轻。再仰头，**满城的花**已绕过登天阁，向一处去了。\n\n---\n\n| 剑招 | 所见 | 试剑 |\n| :--- | :--- | :--- |\n| 月夕花晨 | 落英聚月 | 顺时针画圈 |\n| 八月飞雪 | 霜棱破空 | 逆时针画圈 |\n| 纸落云烟 | 墨卷生烟 | 右键单击 |\n\n[TOC]\n\n# 铁马冰河\n\n### 苍山试锋\n\n按住左键，等剑身结霜。松开时，剑气掠过雪脊，远峰裂开一道天光。\n\n> [!TIP]\n> 在正文空白处按下中键，听雨与铁马冰河会同时出鞘。\n\n# 听雨传剑\n\n<!-- tabs -->\n\n## | 师父\n\n山间雨急。雷无桀练到第七遍，仍没能拔出听雨。\n\n## | 姐姐\n\n他收剑时才看见，屋檐下已多了一套干衣裳。\n\n<!-- /tabs -->\n\n# 登阁问剑\n\n1. 在阁下报上姓名。\n2. 登至顶楼，向雪月剑仙问剑。\n\n<!-- fold -->\n\n### 三剑之约\n\n要她下山，先接住她的三剑。\n\n<!-- /fold -->\n\n# 青城桃信\n\n- [x] 带听雨上青城\n- [ ] 等一树桃花开\n\n一枚花瓣夹在剑谱里，摊开是春天，合上是十六年。[^tao]\n\n[^tao]: 山中那株桃树，开花总比别处早些。\n\n# 苍山止水\n\n#### 见山仍是山\n\n水面落了一片雪。她等涟漪散尽，才把最后一式记在纸上。\n\n```ts\nconst swords = ['听雨', '铁马冰河']\n```\n",
+      "en": "# Moonlit Bloom\n\n> Spring comes twice to Snow Moon City. First on the branches, then on Li Hanyi’s blade.\n\n## Flowers above the city\n\nA flower seller felt her baskets grow light. **Every petal in town** was circling the tower.\n\n---\n\n| Technique | Sign | Gesture |\n| :--- | :--- | :--- |\n| Moonlit Bloom | A wreath of petals | Circle clockwise |\n| August Snow | Shattering ice | Circle counterclockwise |\n| Cloud and Ink | Flying pages | Right-click |\n\n[TOC]\n\n# Frozen River\n\n### On Mount Cang\n\nHold the left button to gather frost. Release to send a blade of light across the peaks.\n\n> [!TIP]\n> Middle-click in the margin to draw both swords.\n\n# Rain Listener\n\n<!-- tabs -->\n\n## | Teacher\n\nThe rain was getting heavier. On the seventh try, Lei Wujie still could not draw the sword.\n\n## | Sister\n\nWhen he put it away, a dry robe was waiting under the eaves.\n\n<!-- /tabs -->\n\n# Broken Mask\n\n1. Call out your name at the tower gate.\n2. Climb to the top and challenge the Sword Immortal.\n\n<!-- fold -->\n\n### The promise\n\nTo bring her down from the mountain, first withstand three strokes.\n\n<!-- /fold -->\n\n# Peach Blossom\n\n- [x] Climb Mount Qingcheng\n- [ ] Wait for the peach tree to bloom\n\nA petal pressed between two pages held a whole spring. Sixteen years passed before the book opened again.[^tree]\n\n[^tree]: Up on the mountain, one tree always flowered early.\n\n# Still Waters\n\n#### Mountains once more\n\nA snowflake touched the lake. She waited for the ripples to settle before writing down the last stroke.\n\n```ts\nconst swords = ['Rain Listener', 'Frozen River']\n```\n"
+    }
+  },
+  "media": [
+    "moon.webp",
+    "ice.webp",
+    "rain.webp",
+    "mask.webp",
+    "court.webp",
+    "cangshan.webp",
+    "blossom.svg",
+    "flake.svg",
+    "jian.svg",
+    "branch.svg"
+  ],
+  "audio": [
+    "pines",
+    "rain",
+    "spark",
+    "shatter",
+    "wing",
+    "skyfall",
+    "paper",
+    "chime",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
