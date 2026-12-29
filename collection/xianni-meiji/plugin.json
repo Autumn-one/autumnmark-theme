@@ -1,0 +1,114 @@
+{
+  "entry": {
+    "id": "xianni-meiji",
+    "name": "魅姬 · 九叶惑心",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffbfc",
+    "keywords": "仙逆 动漫 魅姬 仙遗族 三祖 三长老 九叶术咒师 九叶惑心 祖灵树 符兽图谱 龙虎 魅惑 意境 分魂 法轮 亮色 浅色 紫藤 Xian Ni Renegade Immortal Mei Ji Meiji Nine Leaves"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--mj-volume:'卷一';--mj-ink:#50204f}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--mj-volume:'卷二';--mj-ink:#224853}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--mj-volume:'卷三';--mj-ink:#652151}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--mj-volume:'卷四';--mj-ink:#223b72}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--mj-volume:'卷五';--mj-ink:#792934}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 68,
+    "scene": {
+      "music": "midnight",
+      "ambient": "leaves",
+      "effects": "chime",
+      "primary": "#753676",
+      "secondary": "#b24a6f"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "middle": "altar",
+      "circle": "rift"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击点亮眉心花印，右键分魂，中键转动封魂法轮。长按左键聚齐九叶，松手破印。移动鼠标画圈，顺时针展卷召出龙虎，逆时针收拢碎镜、开启惑心之眼。点击题图右半侧，施展各卷术法。",
+        "names": {
+          "1": "紫雾初逢",
+          "2": "九叶通灵",
+          "3": "一缕分魂",
+          "4": "蛟龙出卷",
+          "5": "白虎啸林"
+        }
+      },
+      "en": {
+        "hint": "Click to bloom the crest, right-click to split a soul or middle-click for the sealing wheel. Hold and release to unleash nine leaves. Circle clockwise for the spirit beasts or counterclockwise for the eye of enchantment. Click the right half of each cover to cast its art.",
+        "names": {
+          "1": "A Veil of Violet",
+          "2": "Nine Leaves",
+          "3": "Soul and Shadow",
+          "4": "The Ink Dragon",
+          "5": "The White Tiger"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 紫雾初逢\n\n> 王林退了半步。隔着那半步，紫雾里的女子弯了弯眼睛，指尖还停在原处。\n\n## 仙遗三祖\n\n风从地底深处吹来，拂动她耳边的金环。魅姬认得王林身上那缕气息。那是她从自己魂中分出去的，竟兜兜转转，送上了门。\n\n---\n\n[TOC]\n\n# 九叶通灵\n\n## 眉心一印\n\n她抬指一点，眉心的金纹便活了。叶脉顺着指尖爬上半空，转眼已是第九片。\n\n| 术法 | 起手 | 所见 |\n| :--- | :--- | :--- |\n| 九叶咒 | 长按后松开 | 金叶尽绽，紫芒破印 |\n| 符兽图谱 | 顺时针画圈 | 画卷横开，蛟虎齐出 |\n| 惑心之眼 | 逆时针画圈 | 碎镜倒旋，紫瞳初开 |\n\n# 一缕分魂\n\n<!-- tabs -->\n\n#### | 三祖\n\n法轮一转，她忽然收了笑。那缕意境竟已有了自己的打算。\n\n#### | 分魂\n\n金轮困得住一缕粉雾，困不住雾里那个念头。她也想给自己留一条生路。\n\n<!-- /tabs -->\n\n# 蛟龙出卷\n\n## 一笔成鳞\n\n卷轴才开了三寸，就听见水声。墨线从纸背隆起，化作青紫的龙脊，金须扫过卷外的云。\n\n# 白虎啸林\n\n虎啸比风先到。王林一剑穿过虎身，落下的却只有**几点湿墨**。她手里的另一端画轴，还没放开。\n",
+      "en": "# A Veil of Violet\n\n> Wang Lin took half a step back. Across that small distance, the woman in the mist smiled. Her hand had yet to move.\n\n## Third Ancestor\n\nA breath of wind stirred the gold rings at her ears. Mei Ji knew the presence he carried. A strand of her own soul had found its way back to her.\n\n---\n\n[TOC]\n\n# Nine Leaves\n\n## The Golden Crest\n\nAt a touch, fine gold veins climbed into the air. She counted nine leaves.\n\n| Art | Gesture | What appears |\n| :--- | :--- | :--- |\n| Nine Leaves | Hold and release | A burst of violet and gold |\n| Spirit Scroll | Circle clockwise | A dragon and tiger in ink |\n| Enchantment | Circle counterclockwise | Mirrors close around a violet eye |\n\n# Soul and Shadow\n\n<!-- tabs -->\n\n#### | Ancestor\n\nAs the wheel turned, her smile faded. The fragment had made plans of its own.\n\n#### | Shadow\n\nGold could bind a breath of mist. It could never bind the will to live.\n\n<!-- /tabs -->\n\n# The Ink Dragon\n\n## The first stroke\n\nShe opened the scroll a hand’s breadth. Water roared. A ridge of scales rose from the ink and golden whiskers brushed the clouds.\n\n# The White Tiger\n\nThe roar came first. Wang Lin’s blade passed through the tiger, shaking loose **a few drops of ink**. She still held the other end of the scroll.\n"
+    }
+  },
+  "media": [
+    "gaze.webp",
+    "leaves.webp",
+    "mirror.webp",
+    "dragon.webp",
+    "tiger.webp",
+    "jiao.webp",
+    "hu.webp",
+    "crest.svg",
+    "silk.svg",
+    "brush.woff2"
+  ],
+  "audio": [
+    "midnight",
+    "leaves",
+    "chime",
+    "paper",
+    "rustle",
+    "altar",
+    "rift",
+    "spring",
+    "orbit",
+    "flight",
+    "pines",
+    "theatre",
+    "reunion"
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64">
+  <g fill="#742963" stroke="#b17135" stroke-width="1.1">
+    <path transform="rotate(0)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(40)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(80)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(120)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(160)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(200)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(240)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(280)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+    <path transform="rotate(320)" d="M0-5Q-11-15 0-30Q11-15 0-5M0-10Q-3-16 0-24Q3-16 0-10Z" fill-rule="evenodd"/>
+  </g>
+  <circle r="4.5" fill="#d5903f"/>
+  <circle r="2" fill="#fff4ce"/>
+</svg>

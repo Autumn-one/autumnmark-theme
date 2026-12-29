@@ -1797,6 +1797,27 @@
         "bytes": 1078117,
         "sha256": "720224d3b40010761dff63a344652f4f4391d0ac723033807be0b499916a9ada"
       }
+    },
+    {
+      "id": "xianni-meiji",
+      "name": "魅姬 · 九叶惑心",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffbfc",
+      "keywords": "仙逆 动漫 魅姬 仙遗族 三祖 三长老 九叶术咒师 九叶惑心 祖灵树 符兽图谱 龙虎 魅惑 意境 分魂 法轮 亮色 浅色 紫藤 Xian Ni Renegade Immortal Mei Ji Meiji Nine Leaves",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-meiji/1/manifest.json",
+        "bytes": 26031,
+        "sha256": "dc65eb31246c659b03e53fcc34ff38e0bd113f2cfbcefecf34086b7abd3c6cd3"
+      },
+      "preview": {
+        "path": "collection/xianni-meiji/preview.png",
+        "bytes": 1465965,
+        "sha256": "c0f2b32dc7d7f8b88a0533a54b44e637ef981240bf545b6f2822bfa0210a8c5e"
+      }
     }
   ]
 }
