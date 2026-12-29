@@ -2159,16 +2159,16 @@
       "id": "eren-freedom",
       "name": "艾伦·耶格尔 · 自由之海",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fcfcf7",
       "keywords": "进击的巨人 進撃の巨人 進擊的巨人 艾伦耶格尔 艾伦·耶格尔 艾連·葉卡 艾倫·耶格爾 エレン・イェーガー 调查兵团 自由之翼 战锤巨人 始祖巨人 进击巨人 硬质化 地鸣 道路 立体机动装置 动漫 精选 浅色 亮色 Attack on Titan Eren Yeager Eren Jaeger AOT Sea of Freedom The Rumbling Paths",
       "api": 1,
       "manifest": {
-        "path": "plugins/eren-freedom/1/manifest.json",
+        "path": "plugins/eren-freedom/2/manifest.json",
         "bytes": 25005,
-        "sha256": "04e25f4bd0ad5282a83ed62ca9056a99a510ec39cc4ae468d9a49b95891d5f7b"
+        "sha256": "683dbfd1809c4c56e521398d3f19c8328cbc9e10821f8dffc6775711d66ddcc5"
       },
       "preview": {
         "path": "collection/eren-freedom/preview.png",

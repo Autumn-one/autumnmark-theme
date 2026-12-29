@@ -1,3 +1,4 @@
+import { reflection } from '../../src/themeInteraction/reflection'
 import { clamp, ease, noise, type Pen } from './api'
 import { brass, disc, feather, flare, glow, light, path, polygon, ramp, ripple, sparks, teal } from './paint'
 
@@ -44,14 +45,17 @@ export function blade(c: Pen, t: number, angle: number) {
   c.translate(x, -29)
   c.rotate(-.06)
   const steel = new Path2D('M-159 -7H21L-2 7H-159Z')
-  c.fillStyle = ramp(c, 0, -8, 0, 9, '#133c54', '#e4ffff', '#77b0b8', '#ffffff')
+  c.fillStyle = ramp(c, 0, -7, 0, 7, '#41617b', '#d4fbff', '#57959f', '#113651', '#77b0b8', '#ffffff')
   c.fill(steel)
+  reflection(c, steel, [-159, 0], [18, 0], .17 + .66 * f, '#0e304c9f', '#e0ffffde')
   path(c, steel, '#103b49', 1.8)
+  path(c, new Path2D('M-157 5H-3L15 -5'), '#f4ffff', 1.56)
   for (let i = 1; i < 8; i++) {
     const j = -20 * i
-    polygon(c, '#376277', j + 5, -7, j - 3, 7, j - 5, 7)
+    polygon(c, '#244353', j + 5, -7, j - 3, 7, j - 5, 7)
+    polygon(c, '#fafef9', j + 6, -6, j - 2, 6, j - 3, 6)
   }
-  c.fillStyle = '#233c49'
+  c.fillStyle = ramp(c, -167, -9, -162, 8, '#17273c', '#7d9898', '#203b42', '#364f69')
   c.fillRect(-187, -5, 29, 10)
   c.fillRect(-162, -12, 6, 24)
   c.fillStyle = brass
