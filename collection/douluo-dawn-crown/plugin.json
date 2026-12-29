@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "id": "douluo-dawn-crown",
+    "name": "比比东 · 紫金晨冕",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffcff",
+    "keywords": "斗罗大陆 斗罗大陆动画 动漫 比比东 武魂殿 教皇 武魂帝国 女皇 死亡蛛皇 噬魂蛛皇 罗刹神 罗刹魔镰 双生武魂 死亡领域 永恒之创 六翅紫光翼 亮色 浅色 Soul Land Douluo Dalu Bibi Dong Bi Bi Dong Dawn Crown Light"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--crown-ink:#50247a;--crown-order:'I'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--crown-ink:#762b63;--crown-order:'II'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--crown-ink:#155565;--crown-order:'III'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--crown-ink:#8c2648;--crown-order:'IV'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--crown-ink:#593279;--crown-order:'V'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 72,
+    "scene": {
+      "music": "theatre",
+      "ambient": "space",
+      "effects": "spark",
+      "primary": "#7337a0",
+      "secondary": "#137664"
+    },
+    "cues": {
+      "wheel": "wing",
+      "middle": "chime",
+      "circle": "rift"
+    },
+    "labels": {
+      "zh": {
+        "hint": "左键挥出半月，右键织网，中键展开六翅紫光翼。长按左键凝聚双镰，松开斩出永恒之创。不按键画圈，顺时针展开死亡领域，逆时针释放空间撕裂之深渊斩。点击五张题图的右侧，分别唤醒权杖、蛛刺、蛛皇、魂环和魔镰。",
+        "names": {
+          "1": "紫金晨冕",
+          "2": "银丝缚影",
+          "3": "噬魂蛛皇",
+          "4": "永恒之创",
+          "5": "帝国之巅"
+        }
+      },
+      "en": {
+        "hint": "Left click for a crescent, right click for a web, or middle click to unfurl six wings. Hold and release for Eternal Wound. Trace a circle without pressing a button. Clockwise raises the Death Domain. Counterclockwise tears open the Abyss. Click the right half of each illustration for its own ability.",
+        "names": {
+          "1": "Crown at Dawn",
+          "2": "Beneath the Silk",
+          "3": "The Soul Eater",
+          "4": "Eternal Wound",
+          "5": "The Empire"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 紫金晨冕\n\n武魂城的晨钟响过三遍，长阶下仍跪着送信的人。比比东读完了那封信，将它折回原样，连纸角那道细小的折痕也一一合拢。\n\n> 让他进来。今日，教皇殿的门为他开一次。\n\n## 权杖落地\n\n她说得很轻。殿门向两侧退去时，两列银甲同时低下了头。只有**权杖**上的紫晶还映着来人。\n\n[TOC]\n\n# 银丝缚影\n\n晨光里悬着一滴露，风吹过，却迟迟不落。等那人看清托住它的一根紫丝，整座长廊已在网中。\n\n| 魂技 | 手势 | 所见 |\n| --- | --- | --- |\n| 死亡蛛网束缚 | 右键 | 紫丝张开，向内收束 |\n| 六翅紫光翼 | 中键 | 三对翼膜依次舒展 |\n| 永恒之创 | 按住左键再松开 | 双镰斜斩成十字 |\n\n---\n\n# 噬魂蛛皇\n\n她没有回头。身后六道锋芒齐齐扬起，连同两只前螯，在石阶上刻下一弯碧色的月。\n\n<!-- tabs -->\n\n#### | 死亡蛛皇\n\n鼠标顺时针画圈。八只蛛足依次落地，紫雾沿着丝线铺满死亡领域。\n\n#### | 噬魂蛛皇\n\n鼠标逆时针画圈。两只碧绿前螯合击，碎晶被卷入空间裂口。\n\n<!-- /tabs -->\n\n# 永恒之创\n\n两道翡翠色的弧光在空中相交。比比东已经收起双镰，穿过石柱的裂痕还在向上爬。\n\n# 帝国之巅\n\n最后一声钟响时，金冠下的目光终于从城门移开。她将那封信压在地图最北的一角，伸手抚平了纸上的山河。\n",
+      "en": "# Crown at Dawn\n\nThe messenger was still kneeling when the third bell sounded over Spirit City. Bibi Dong folded his letter along its old creases, down to the tiny dog-ear at the corner.\n\n> Let him in. For today, the doors of this hall will open to him.\n\n## The Scepter\n\nHer voice barely carried across the steps. Two ranks of guards bowed as the doors opened. The amethyst in her **scepter** held the visitor’s reflection.\n\n[TOC]\n\n# Beneath the Silk\n\nA dewdrop hung in the air, perfectly still in the breeze. By the time he saw the purple thread that held it, the web stretched from pillar to pillar.\n\n| Ability | Gesture | Effect |\n| --- | --- | --- |\n| Death Web | Right click | A violet net tightens |\n| Violet Wings | Middle click | Three pairs unfurl |\n| Eternal Wound | Hold and release | Jade blades cross |\n\n---\n\n# The Soul Eater\n\nSix spears rose behind her. Together with her two claws they cut a green crescent into the marble.\n\n<!-- tabs -->\n\n#### | Death Spider Emperor\n\nCircle clockwise. Eight legs touch down in sequence as a violet mist fills the web.\n\n#### | Soul Eating Spider Emperor\n\nCircle counterclockwise. Two emerald claws meet, drawing shards into a tear in space.\n\n<!-- /tabs -->\n\n# Eternal Wound\n\nTwin arcs of jade crossed in the air. The blades were gone, yet a crack still crept up the pillar.\n\n# The Empire\n\nAs the last bell fell silent, she looked away from the gates. She laid the letter on the northern edge of her map and smoothed the mountains under her palm.\n"
+    }
+  },
+  "media": [
+    "tiara.webp",
+    "silk.webp",
+    "carapace.webp",
+    "wound.webp",
+    "empress.webp",
+    "diadem.svg",
+    "tracery.svg"
+  ],
+  "audio": [
+    "theatre",
+    "space",
+    "spark",
+    "paper",
+    "chime",
+    "wing",
+    "rift",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight"
+  ]
+}

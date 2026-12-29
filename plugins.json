@@ -1923,6 +1923,27 @@
         "bytes": 798029,
         "sha256": "1b041c6099471ea52d7820879dfdd428e77fabd60dc58cffa8f870b5681ad629"
       }
+    },
+    {
+      "id": "douluo-dawn-crown",
+      "name": "比比东 · 紫金晨冕",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffcff",
+      "keywords": "斗罗大陆 斗罗大陆动画 动漫 比比东 武魂殿 教皇 武魂帝国 女皇 死亡蛛皇 噬魂蛛皇 罗刹神 罗刹魔镰 双生武魂 死亡领域 永恒之创 六翅紫光翼 亮色 浅色 Soul Land Douluo Dalu Bibi Dong Bi Bi Dong Dawn Crown Light",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/douluo-dawn-crown/1/manifest.json",
+        "bytes": 25196,
+        "sha256": "afd14de2220bcfd3ce0a0c50e298bb8c70f8ef24cf5306a82500d2188556d2fe"
+      },
+      "preview": {
+        "path": "collection/douluo-dawn-crown/preview.png",
+        "bytes": 1100542,
+        "sha256": "bf490b809a7a4a596e60014f688416a91d090eeebb9ba504829acc96bf60df66"
+      }
     }
   ]
 }
