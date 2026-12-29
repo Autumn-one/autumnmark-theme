@@ -11,5 +11,6 @@
   "src/themeInteraction/orochimaru/stage.ts",
   "src/themeInteraction/orochimaru/summons.ts",
   "src/themeInteraction/orochimaru/techniques.ts",
-  "src/themeInteraction/pointerPath.ts"
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/steel.ts"
 ]

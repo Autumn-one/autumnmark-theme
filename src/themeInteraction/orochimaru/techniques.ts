@@ -1,3 +1,4 @@
+import { polish } from '../steel'
 import { arc, clamp, curve, glow, gold, ice, jade, line, mark, out, polar, scales, seal, shape, snake, turn, violet, type Pen } from './ink'
 import { eightBranches, rashomon, reanimation } from './summons'
 
@@ -148,23 +149,17 @@ function sword(c: Pen, t: number, power: number, flick: boolean) {
   }
   c.save()
   c.translate(flick ? -length / 2 : -47, 2)
-  const steel = c.createLinearGradient(0, -width, 0, width)
-  steel.addColorStop(0, '#ffffff')
-  steel.addColorStop(0.27, '#97d9f5')
-  steel.addColorStop(0.47, '#385492')
-  steel.addColorStop(0.5, '#e8ffff')
-  steel.addColorStop(0.85, '#7eabe2')
-  steel.addColorStop(1, '#fffdf6')
-  c.beginPath()
-  c.moveTo(0, -width)
-  c.lineTo(length * 0.82, -width)
-  c.lineTo(length, 0)
-  c.lineTo(length * 0.82, width)
-  c.lineTo(0, width)
-  c.closePath()
-  c.fillStyle = steel
-  c.fill()
-  line(c, '#efffff', 1.9)
+  const steel = new Path2D()
+  steel.moveTo(0, -width)
+  steel.lineTo(length * .82, -width)
+  steel.lineTo(length, 0)
+  steel.lineTo(length * .82, width)
+  steel.lineTo(0, width)
+  steel.closePath()
+  polish(c, steel, {
+    root: [0, 0], tip: [length, 0], halfWidth: width,
+    shadow: '#231c54', tint: '#6287d1', light: '#d8ffff'
+  })
   glow(c, length, 0, 54, '#b0f9ff', 1)
   c.translate(length, 0)
   for (let i = 0; i < 14; i++) {

@@ -1,4 +1,5 @@
-import { accent, at, band, blade, dot, fade, fan, fill, line, moon, ring, tree } from '../../src/documentBlocks/drawing'
+import { accent, at, band, dot, fade, fan, fill, line, moon, ring, tree } from '../../src/documentBlocks/drawing'
+import { jian as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

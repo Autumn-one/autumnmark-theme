@@ -209,7 +209,7 @@
     },
     {
       "id": "orochimaru",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "大蛇丸 · 不尸转生",
@@ -218,9 +218,9 @@
       "background": "#100e18",
       "keywords": "火影忍者 传说三忍 傳說三忍 音隱 音隐村 白蛇 蛇叔 大蛇丸 不屍轉生 草薙剑 草薙劍 潜影蛇手 咒印 八岐之术 八岐之術 秽土转生 穢土轉生 罗生门 羅生門 Naruto Orochimaru Sannin Kusanagi Edo Tensei",
       "manifest": {
-        "path": "plugins/orochimaru/2/manifest.json",
-        "bytes": 46360,
-        "sha256": "33788a8805b0082b3002edeaef8c82829198b75ae717b169859c14b523377f2b"
+        "path": "plugins/orochimaru/3/manifest.json",
+        "bytes": 46361,
+        "sha256": "37c59ea663fa1479bb443fa3295715a848ab3e563052eb681e813ffdfdc7d5ed"
       },
       "preview": {
         "path": "collection/orochimaru/preview.png",
