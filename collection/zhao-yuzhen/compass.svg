@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-48 -48 96 96">
+  <path d="M-17-43H17L43-17V17L17 43H-17L-43 17V-17Z" fill="#185851" stroke="#c89343" stroke-width="3"/>
+  <circle r="23" fill="#fff6dc" stroke="#dab96e" stroke-width="2"/>
+  <path d="M0-21a21 21 0 0 1 0 42a10.5 10.5 0 0 1 0-21a10.5 10.5 0 0 0 0-21" fill="#22655c"/>
+  <circle cy="10.5" r="4" fill="#fff6dc"/><circle cy="-10.5" r="4" fill="#9c3451"/>
+  <g fill="none" stroke="#ffdc94" stroke-width="3">
+  <path transform="rotate(0)" d="M-8 -28h16M-8 -33h16M-8 -38h16"/>
+  <path transform="rotate(45)" d="M-8 -28h6m4 0h6M-8 -33h16M-8 -38h16"/>
+  <path transform="rotate(90)" d="M-8 -28h16M-8 -33h6m4 0h6M-8 -38h16"/>
+  <path transform="rotate(135)" d="M-8 -28h6m4 0h6M-8 -33h6m4 0h6M-8 -38h16"/>
+  <path transform="rotate(180)" d="M-8 -28h6m4 0h6M-8 -33h6m4 0h6M-8 -38h6m4 0h6"/>
+  <path transform="rotate(225)" d="M-8 -28h16M-8 -33h6m4 0h6M-8 -38h6m4 0h6"/>
+  <path transform="rotate(270)" d="M-8 -28h6m4 0h6M-8 -33h16M-8 -38h6m4 0h6"/>
+  <path transform="rotate(315)" d="M-8 -28h16M-8 -33h16M-8 -38h6m4 0h6"/>
+  </g>
+</svg>

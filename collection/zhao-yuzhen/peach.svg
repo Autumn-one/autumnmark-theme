@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -36 72 72">
+  <defs><linearGradient id="pink" x1="0" x2=".2" y1="1" y2="0">
+    <stop stop-color="#bd204d"/><stop offset=".55" stop-color="#ff97a3"/><stop offset="1" stop-color="#fff1de"/>
+  </linearGradient></defs>
+  <path d="M-5 6Q-30 6-35 32Q-6 27-5 6M7-6Q32-8 34-30Q11-29 7-6" fill="#1f8272" stroke="#dcbb78"/>
+  <g id="blossom">
+    <g id="petal">
+      <path d="M0 1C-5-5-18-15-10-24Q-6-29 0-25Q9-30 12-21C14-12 5-5 0 1Z" fill="url(#pink)" stroke="#c14b66" stroke-width="1.2"/>
+      <path d="M0-2Q5-18 4-19M-1-4L-6-16M0-3L0-20" stroke="#f8b6ae" fill="none" stroke-width="1.4"/>
+    </g>
+    <use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/>
+    <use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+    <circle r="4.8" fill="#a82d4b"/>
+    <path d="M-10-2L0 0L2-10M-5 9L0 0L9 5M0 0L9-5" fill="none" stroke="#ffeab3" stroke-width="1.3"/>
+    <path d="M-10-2h.1M2-10h.1M-5 9h.1M9 5h.1M9-5h.1" fill="none" stroke="#ffdc72" stroke-width="4.7" stroke-linecap="round"/>
+  </g>
+</svg>

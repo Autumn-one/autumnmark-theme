@@ -1,0 +1,139 @@
+{
+  "entry": {
+    "id": "zhao-yuzhen",
+    "name": "赵玉真 · 道剑仙",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf8",
+    "keywords": "少年歌行 风花雪月篇 动画 动漫 国漫 赵玉真 道剑仙 青城山 无量剑阵 青霄剑 离火阵心诀 大龙象力 太乙狮子诀 桃花剑 一剑入神游 李寒衣 雪月剑仙 亮色 Zhao Yuzhen Zhao Yu Zhen Shao Nian Ge Xing Great Journey of Teenagers"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--zy-ink:#124b49;--zy-sky:#c3e5dc;--zy-chapter:\"青城壹\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--zy-ink:#153f59;--zy-sky:#c8deec;--zy-chapter:\"青城贰\";--zy-frame:50cqi;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--zy-ink:#215246;--zy-sky:#b9dcba;--zy-chapter:\"青城叁\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--zy-ink:#4f336a;--zy-sky:#d9cced;--zy-chapter:\"青城肆\";--zy-frame:45cqi;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--zy-ink:#8a3027;--zy-sky:#ffd19b;--zy-chapter:\"青城伍\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--zy-ink:#523478;--zy-sky:#d5caf8;--zy-chapter:\"青城陆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--zy-ink:#71341e;--zy-sky:#f6cf8c;--zy-chapter:\"青城柒\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--zy-ink:#812949;--zy-sky:#f3c0d7;--zy-chapter:\"青城捌\";}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 24,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#17675e",
+      "secondary": "#ac3657"
+    },
+    "cues": {
+      "circle": "altar",
+      "wheel": "leaf",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击桃花落剑，右键展开护身卦，中键唤太乙青狮。长按左键点亮八卦，松手出剑，满蓄力一剑入神游。松开按键，顺时针画圈布无量剑阵，逆时针以离火融雪催桃。点击题图右侧、二至六级标题和引用另有招式。",
+        "names": {
+          "1": "桃花初见",
+          "2": "雪庭问剑",
+          "3": "青城闲日",
+          "4": "紫衣听雪",
+          "5": "离火催春",
+          "6": "大龙象力",
+          "7": "一剑神游",
+          "8": "桃花为聘"
+        }
+      },
+      "en": {
+        "hint": "Click for a peachwood cut, right-click for a protective seal, middle-click for the jade lion. Hold to light the trigrams, release to draw your sword. Trace a circle with no buttons held. Clockwise summons the sword formation, counterclockwise melts snow and brings a peach tree to life. Click the right half of a cover, subheadings and quotes for more.",
+        "names": {
+          "1": "First Bloom",
+          "2": "The Snow Court",
+          "3": "A Day on Qingcheng",
+          "4": "Listening to Snow",
+          "5": "Springfire",
+          "6": "Dragon and Elephant",
+          "7": "One Sword Beyond",
+          "8": "A Vow in Blossom"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 桃花初见\n\n> 山上落了一夜雪。赵玉真蹲在桃树下等了半个时辰，没等到桃子，倒等来一个问剑的人。\n\n## 青城山上\n\n小道士把**桃木剑**埋进雪里。剑上藏着一点离火，雪一化，满树的花都醒了。他还未来得及高兴，墙头已落下一道白影。\n\n---\n\n| 招式 | 手势 | 所见 |\n| :--- | :--- | :--- |\n| 无量剑阵 | 顺时针画圈 | 青霄分影，万剑归一 |\n| 离火阵心诀 | 逆时针画圈 | 冰消雪融，桃树开花 |\n| 一剑入神游 | 长按左键再松开 | 八卦亮尽，金剑开天 |\n\n[TOC]\n\n# 雪庭问剑\n\n### 来客\n\n<!-- tabs -->\n\n## | 问剑\n\n她只说要问一剑。他一边答应，一边把落在剑穗上的雪抖干净。\n\n## | 赴约\n\n临走时，她约好三月后再来。院门已经关了，他还站在树下算日子。\n\n<!-- /tabs -->\n\n# 青城闲日\n\n> [!TIP]\n> 单击落花，右键结印，中键唤出青狮。松开鼠标按键画圈，或轻点题图右侧、小标题和引文试剑。\n\n#### 山中清课\n\n- [x] 晒干桃木，换一条红剑穗\n- [ ] 给小仙女留一颗最甜的桃子\n\n# 紫衣听雪\n\n<!-- fold open -->\n\n### 弟子问卦\n\n1. 飞轩把卦摊在石桌上。\n2. 李凡松把剑藏在背后。\n3. 师父听了半晌风声，说，今日宜扫雪。\n\n<!-- /fold -->\n\n八柄剑等分一周，相隔 $2\\pi/8$。飞轩在雪地上写下 `45°`。\n\n```ts title=\"青霄.ts\" {2}\nconst swords = 8\nconst arc = 360 / swords\n```\n\n# 离火催春\n\n##### 树下埋剑\n\n当年他只想在*大雪天*吃一颗桃子。如今树已经高过了院墙。[^tree]\n\n[^tree]: 桃树在院门左边，最先开花的一枝伸到了墙外。\n\n# 大龙象力\n\n###### 今日下山\n\n他在纸上写下「~~等她来~~」，又划去，改成「==我去见她==」。\n\n```input\n留给徒弟的一句话\n```\n\n# 一剑神游\n\n- 山门前的桃花起了风。\n- 一线金光穿过云海，山下的人听见了剑鸣。\n\n# 桃花为聘\n\n他想起那年春天，若早知道她会来，一定要多留一颗桃子。\n",
+      "en": "# First Bloom\n\n> Zhao Yuzhen waited half an hour for his tree to bear fruit. Instead, a visitor stepped out of the snow and asked for a duel.\n\n## Mount Qingcheng\n\nHe had buried a **peachwood sword** under the tree. A spark of fire in the blade melted the snow and woke every blossom.\n\n---\n\n| Art | Gesture | Effect |\n| :--- | :--- | :--- |\n| Boundless Swords | Circle clockwise | Blades converge on Qingxiao |\n| Springfire | Circle counterclockwise | Ice melts and a peach tree blooms |\n| One Sword Beyond | Hold and release | Light all eight trigrams to part the sky |\n\n[TOC]\n\n# The Snow Court\n\n### A visitor\n\n<!-- tabs -->\n\n## | A duel\n\nShe asked for one exchange. He shook the snow from his sword tassel as he agreed.\n\n## | A promise\n\nShe would return in three months. Long after the gate closed, he was still counting the days.\n\n<!-- /tabs -->\n\n# A Day on Qingcheng\n\n> [!TIP]\n> Click for a flower, right-click for a seal and middle-click for a lion. Trace a circle without pressing a button. Try the right side of a cover, a subheading or a quote.\n\n#### Morning work\n\n- [x] Tie a new red tassel to the sword\n- [ ] Save her the sweetest peach\n\n# Listening to Snow\n\n<!-- fold open -->\n\n### A lesson in divination\n\n1. Feixuan set out the trigrams.\n2. Li Fansong hid his sword behind his back.\n3. Their master listened to the wind. A fine day to sweep snow, he said.\n\n<!-- /fold -->\n\nEight swords divide a circle into arcs of $2\\pi/8$, or `45°`.\n\n```ts title=\"qingxiao.ts\" {2}\nconst swords = 8\nconst arc = 360 / swords\n```\n\n# Springfire\n\n##### Beneath the tree\n\nHe had only wanted a peach *in winter*. Now the tree rose above the courtyard wall.[^tree]\n\n[^tree]: The branch above the gate was always the first to bloom.\n\n# Dragon and Elephant\n\n###### Leaving the mountain\n\nHe crossed out ~~wait for her~~ and wrote ==go to her==.\n\n```input\nA note to his students\n```\n\n# One Sword Beyond\n\n- The wind stirred the flowers at the gate.\n- Gold split the clouds. The valley rang like steel.\n\n# A Vow in Blossom\n\nHad he known she would come that first spring, he would have saved another peach.\n"
+    }
+  },
+  "media": [
+    "spring.webp",
+    "court.webp",
+    "leisure.webp",
+    "violet.webp",
+    "fire.webp",
+    "guard.webp",
+    "spirit.webp",
+    "vow.webp",
+    "qingcheng.webp",
+    "peach.svg",
+    "compass.svg",
+    "jian.svg",
+    "sprig.svg",
+    "cloud.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "chime",
+    "paper",
+    "altar",
+    "leaf",
+    "skyfall",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
