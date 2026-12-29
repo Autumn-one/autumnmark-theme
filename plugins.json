@@ -351,7 +351,7 @@
     },
     {
       "id": "xianni-danxin",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "雾海丹心",
@@ -360,9 +360,9 @@
       "background": "#071a24",
       "keywords": "仙逆 Xian Ni Renegade Immortal 霧海丹心 修魔海 王林 马良 馬良 李慕婉 结丹 結丹 青龙玉简 Wang Lin Li Muwan Sea of Devils",
       "manifest": {
-        "path": "plugins/xianni-danxin/4/manifest.json",
+        "path": "plugins/xianni-danxin/5/manifest.json",
         "bytes": 87486,
-        "sha256": "4928645d1a8e80c2a9db7a992d46732dfee88b20d552ed234e597032a68f4404"
+        "sha256": "2f71a997cc648e2b9934c62868bc387161a68d16f2ab8b71c7ca7dbe7dc19a9c"
       },
       "preview": {
         "path": "collection/xianni-danxin/preview.png",

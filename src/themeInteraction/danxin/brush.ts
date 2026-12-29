@@ -1,3 +1,4 @@
+import { reflection } from '../reflection'
 import type { Pen } from '../arcs/ink'
 import { featuredPack } from '../../util/featuredPacks'
 
@@ -18,6 +19,8 @@ export const jadeLight = '#42edce',
   crimson = '#ff233c',
   ivory = '#ffefca',
   frost = '#cafffc'
+const crimsonEdge = new Path2D('M85 178L91 465L100 560L109 465L116 178L107 207L100 519L93 207Z')
+
 const frames = {
   ring: [0, 0, 626, 568],
   sword: [840, 0, 205, 580],
@@ -30,7 +33,7 @@ let revision = 0
 let pending: Promise<void> | undefined
 
 async function decodeAtlas() {
-  const pack = await featuredPack('xianni-danxin')
+  const pack = await featuredPack()
   if (atlas && revision === pack.revision) return
   const image = new Image()
   image.src = pack.media['themeInteraction/danxin/atlas.webp']
@@ -258,6 +261,11 @@ export function token(
   local(c, x, y, angle, 1, op, () => {
     c.globalCompositeOperation = 'screen'
     c.drawImage(sheet, u, top, sw, sh, -width / 2, -size / 2, width, size)
+    if (key === 'sword') {
+      c.translate(-width / 2, -size / 2)
+      c.scale(width / sw, size / sh)
+      reflection(c, crimsonEdge, [100, 178], [100, 560], .5 + .3 * Math.sin(y / 108), '#730421ac', '#ffd4a9df')
+    }
   })
 }
 
