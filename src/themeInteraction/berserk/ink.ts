@@ -1,3 +1,4 @@
+import { reflection } from '../reflection'
 import { dot, ease, fill, glint, stroke, trace, turn, wash, type Pen } from '../arcs/ink'
 import { feather, fracture, line, ring, seed, sparks, white } from '../arcs/particles'
 
@@ -81,6 +82,9 @@ export function cut(c: Pen, t: number, angle: number, color: string) {
   c.restore()
 }
 
+const slab = new Path2D('M-306 -34H-35L0 0 -35 34H-306Z')
+const groundEdge = new Path2D('M-306 25H-178L-168 20L-161 25H-36L0 0L-35 34H-306Z')
+
 export function greatsword(c: Pen, t: number) {
   const impact = ease(t * 3.8)
   c.save()
@@ -106,15 +110,34 @@ export function greatsword(c: Pen, t: number) {
     c.rotate(0.45 - 1.08 * impact)
     c.translate(Math.min(1, t * 3.9) * 310 - 120, 0)
     fill(c, '#502d22', 'M-352 -6H-306V6H-352Z')
-    const blade = 'M-306 -34H-35L0 0 -35 34H-306Z'
-    fill(c, '#141010', blade)
-    stroke(c, '#d5c5b1', 2.5, blade)
-    fill(c, '#f9dfc4', 'M-306 25H-178L-168 20 -161 25H-36L0 0 -35 34H-306Z')
+    const iron = c.createLinearGradient(0, -34, 0, 34)
+    iron.addColorStop(0, '#bc9971')
+    iron.addColorStop(.13, '#3b3743')
+    iron.addColorStop(.28, '#17161a')
+    iron.addColorStop(.77, '#2d2523')
+    iron.addColorStop(1, '#0a0808')
+    c.fillStyle = iron
+    c.fill(slab)
+    c.lineWidth = 2.5
+    c.strokeStyle = '#d5c5b1'
+    c.stroke(slab)
+    const grind = c.createLinearGradient(-306, 0, 0, 22)
+    for (const [i, tint] of ['#604e3c', '#ead6bf', '#bd8d67', '#65544e', '#e0eff5', '#aa8271'].entries()) {
+      grind.addColorStop(i / 5, tint)
+    }
+    c.fillStyle = grind
+    c.fill(groundEdge)
     fill(c, '#ab907f', 'M-306 -34H-35L0 0 -37 -28H-306Z')
+    reflection(c, slab, [-306, 0], [0, 0], .18 + impact * .67, '#120706b0', '#c59b743b')
+    stroke(c, '#ffecd8', 1.5, 'M-297 33H-36L-1 0M-281 -33H-43')
+    fill(c, '#4e3e3a', 'M-310 -40H-296V40H-310Z')
+    dot(c, -300, 0, 6.5, '#c69c65')
+    dot(c, -301, 1, 4.4, '#271c18')
+    dot(c, -299, -2, 1.6, '#fff2c8')
     stroke(c, '#d9bea1', 2, 'M-310 -40H-296V40H-310Z')
     for (let i = 0; i < 45; i++) {
       const n = -290 + seed(i) * 231
-      line(c, n, 25, n + 4 + seed(i + 7) * 16, 22 - seed(i + 4) * 40, '#806756', 1)
+      line(c, n, 25, n + 4 + seed(i + 7) * 16, 22 - seed(i + 4) * 40, i % 3 ? '#9379698a' : '#e1c8a87d', i % 4 ? .8 : 1.44)
     }
     c.restore()
   }
@@ -128,7 +151,14 @@ export function thrust(c: Pen, t: number) {
   c.save()
   c.globalAlpha *= 1 - t
   for (let i = 0; i < 3; i++) line(c, x - 385, 6 * i, x, i * 2, steel, 1.7 - i * 0.45)
-  fill(c, steel, 'M-265 1Q-12 -4 235 -35Q33 -2 -265 3Z')
+  const thrustLight = c.createLinearGradient(-265, 0, 235, -35)
+  thrustLight.addColorStop(0, '#7a84b0')
+  thrustLight.addColorStop(.46, '#f6faff')
+  thrustLight.addColorStop(.67, '#7987aa')
+  thrustLight.addColorStop(1, '#fff')
+  c.fillStyle = thrustLight
+  c.fill(new Path2D('M-265 1Q-12 -4 235 -35Q33 -2 -265 3Z'))
+  stroke(c, '#eaf9ff', 1, 'M-256 3Q33 -2 235 -35')
   c.restore()
   wash(c, x, -12, 48, '#bad5f9a8')
   glint(c, x, -12, 34, steel)

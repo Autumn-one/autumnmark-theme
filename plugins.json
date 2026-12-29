@@ -834,7 +834,7 @@
     },
     {
       "id": "berserk",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "剑风传奇",
@@ -843,9 +843,9 @@
       "background": "#151314",
       "keywords": "剑锋传奇 劍風傳奇 剣風伝奇 ベルセルク 烙印勇士 格斯 格里菲斯 卡思嘉 卡斯嘉 捷度 屠龙剑 屠龍劍 黑色剑士 鹰之团 蚀 Berserk Guts Griffith Casca Judeau Dragonslayer Eclipse",
       "manifest": {
-        "path": "plugins/berserk/4/manifest.json",
-        "bytes": 85919,
-        "sha256": "381f6eec5d7a5b2d835098941f3fd96975eeb15661b0fb5e677428d3c368b8be"
+        "path": "plugins/berserk/5/manifest.json",
+        "bytes": 85910,
+        "sha256": "4aa9db9018e487937d1f1c7a1d63628cc28d585fbf5016f74993bfda4a3cc1b9"
       },
       "preview": {
         "path": "collection/berserk/preview.png",
