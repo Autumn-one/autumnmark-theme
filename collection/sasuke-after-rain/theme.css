@@ -1,0 +1,354 @@
+:root {
+  color-scheme: light;
+  --editorBgColor: #fafcfe;
+  --editorColor: #26364e;
+  --themeColor: #3159a1;
+  --proseAccent: #305695;
+  --selectionColor: #aad7fc99;
+  --highlightColor: #ffe2a5;
+  --sideBarBgColor: #eaf0f8;
+  --sideBarBorderColor: #cad5e6;
+  --sideBarColor: #203958;
+  --sideBarTextColor: #415977;
+  --sideBarTitleColor: #1e3359;
+  --sideBarIconColor: #4b6288;
+  --sideBarItemHoverBgColor: #d5e3f9;
+  --itemBgColor: #ffffff;
+  --floatBgColor: #fcfdff;
+  --floatBorderColor: #c5d5eb;
+  --floatHoverColor: #e5eeff;
+  --floatFontColor: #1e355a;
+  --inputBgColor: #fff;
+  --iconColor: #465d85;
+  --buttonBgColor: #e5edfc;
+  --buttonPrimaryBgColor: #305396;
+  --buttonPrimaryBgColorHover: #284781;
+  --buttonPrimaryBgColorActive: #223560;
+  --buttonPrimaryFontColor: #fff;
+  --strongColor: #a6233e;
+  --emColor: #564195;
+  --blockquoteTextColor: #3b4770;
+  --blockquoteBorderColor: #b92d44;
+  --codeBgColor: #ecf0fb;
+  --codeColor: #594293;
+  --tableBorderColor: #c9d7eb;
+  --h1Color: #193966;
+  --h2Color: #213d68;
+  --h3Color: #6e3359;
+  --h4Color: #364e81;
+  --h5Color: #45516e;
+  --h6Color: #5a6783;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+  --storm-type: 'Kaiti SC', STKaiti, KaiTi, 'Songti SC', 'Noto Serif CJK SC', Georgia, serif;
+  --storm-crest: am-file(crest.svg);
+  --storm-eye: am-file(eye.svg);
+  --storm-sword: am-file(blade.svg);
+  --storm-rule: linear-gradient(90deg, #bb3549, #5f82b9 28%, #8dccef 76%, transparent);
+  --am-art-1: am-file(chidori.webp);
+  --am-art-2: am-file(amaterasu.webp);
+  --am-art-3: am-file(kirin.webp);
+  --am-art-4: am-file(indra.webp);
+  --am-art-5: am-file(home.webp);
+  --cover-art: var(--am-art-1);
+}
+
+.theme-sidebar::before {
+  background: var(--am-art-5) 73% 50% / cover no-repeat;
+  mask-image: linear-gradient(transparent, black);
+  opacity: .3;
+}
+
+.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content,
+.side-bar .side-bar-file.active {
+  background: linear-gradient(100deg, #fff, #d7e7ff);
+  box-shadow: inset 3px 0 #b42741, inset 0 -1px #c1d4ef;
+}
+
+.side-bar-toc .el-tree-node.is-current > .el-tree-node__content .el-tree-node__label {
+  color: #254577;
+  font-weight: 600;
+}
+
+.mu-container {
+  --link-color: var(--themeColor);
+  --strong-color: var(--strongColor);
+  --em-color: var(--emColor);
+  --blockquote-border-color: var(--blockquoteBorderColor);
+  --table-border-color: var(--tableBorderColor);
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: clamp(112px, 33.3333cqi, 620px);
+    --strong-color: currentColor;
+    --link-color: currentColor;
+    display: grid;
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    gap: clamp(5px, 1.45cqi, 20px);
+    box-sizing: border-box;
+    margin-block: 20px 32px;
+    min-height: var(--am-height);
+    padding: .55em 56% .75em 6%;
+    color: var(--storm-ink, var(--h1Color));
+    border: 0;
+    text-align: start;
+    letter-spacing: .04em;
+    font: 700 clamp(17px, var(--am-title-size, 8.6cqi), 90px)/1.15 var(--storm-type);
+    text-shadow: 0 1px 2px white, 0 0 12px #ffffffd9;
+    overflow-wrap: anywhere;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    pointer-events: none;
+    inset: 0;
+    z-index: -1;
+    border-radius: 3px;
+    background:
+      linear-gradient(90deg, #fffffff2, #ffffffa0 24%, transparent 45%),
+      var(--am-picture, var(--cover-art)) 69% 44% / cover no-repeat #f1f7ff;
+    box-shadow: inset 0 0 0 1px #24395c21, 0 12px 26px -19px #25448099;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: 'UCHIHA　' var(--storm-numeral, '01');
+    color: var(--storm-ink, var(--h1Color));
+    pointer-events: none;
+    user-select: none;
+    grid-row: 1;
+    width: max-content;
+    padding: 0 4.6em 0 2.35em;
+    font: 600 clamp(9px, 1.58cqi, 20px)/2 Georgia, serif;
+    letter-spacing: .23em;
+    white-space: nowrap;
+    background:
+      var(--storm-crest) left center / 1.65em auto no-repeat,
+      linear-gradient(90deg, currentColor, transparent) right center / 3.9em 1px no-repeat;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    white-space: pre-wrap;
+    min-width: 0;
+  }
+
+  :scope > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {
+    font-size: clamp(16px, var(--am-title-size, 6cqi), 6cqi);
+  }
+
+  @container (width < 410px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background-image:
+        linear-gradient(90deg, #fffffffc, #ffffffca 38%, transparent 55%),
+        var(--am-picture, var(--cover-art));
+    }
+
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      content: '巻 ' var(--storm-volume, '壱');
+      font-family: var(--storm-type);
+      font-size: 11px;
+      padding-right: 2.5em;
+      background-size: 1.55em auto, 2em 1px;
+    }
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    font: 700 calc(1.65 * var(--mu-font-size))/1.45 var(--storm-type);
+    margin-block: 1.3em .6em;
+    padding: .11em .3em .32em 1.54em;
+    color: var(--h2Color);
+    border: 0;
+    box-shadow: none;
+    text-shadow: none;
+    letter-spacing: .07em;
+    background: var(--storm-crest) left 38% / 1.1em auto no-repeat,
+      var(--storm-rule) left bottom / 76% 1px no-repeat;
+  }
+
+  :scope h3.mu-atx-heading {
+    font: 600 calc(1.4 * var(--mu-font-size))/1.5 var(--storm-type);
+    padding-left: 1.25em;
+    background: var(--storm-eye) 0 center / .82em auto no-repeat;
+    color: var(--h3Color);
+    box-shadow: none;
+  }
+
+  :scope h4.mu-atx-heading { color: var(--h4Color); }
+  :scope h5.mu-atx-heading { color: var(--h5Color); }
+  :scope h6.mu-atx-heading { color: var(--h6Color); }
+  :scope .mu-paragraph:not(.toc-container) {
+    --strong-color: var(--strongColor);
+    --em-color: var(--emColor);
+    color: var(--editorColor);
+    line-height: max(1.85, var(--mu-line-height));
+  }
+
+  :scope strong { color: var(--strong-color); }
+  :scope em { color: var(--em-color); }
+  :scope a.mu-inline-rule { color: var(--link-color); text-underline-offset: .23em; }
+  :scope code.mu-inline-rule { background: var(--codeBgColor); color: var(--codeColor); padding: .1em .32em; }
+  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker { color: #a92443; }
+  :scope mark { background: linear-gradient(transparent 42%, #ffe2a5 42%); color: #563528; }
+  :scope .mu-content::selection, :scope .mu-content :not(.mu-hide)::selection { background: var(--selectionColor); }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    margin-block: 1.3em;
+    border: 0;
+    border-radius: 0 3px 3px 0;
+    background:
+      linear-gradient(114deg, transparent 91%, #a6c4f039 91% 93%, transparent 93% 95%, #b1caf733 95%),
+      linear-gradient(109deg, #e9f3ff, #f2f1fb 89%);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    padding: .6em 1.55em;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    width: 3px;
+    background: linear-gradient(#ad2a42 27%, #fff 27% 32%, #36598d 32%);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {
+    font-family: var(--storm-type);
+    font-size: calc(var(--mu-font-size) * 1.2);
+    color: var(--blockquoteTextColor);
+    margin-block: .18em;
+    letter-spacing: .035em;
+  }
+
+  :scope .mu-thematic-break:not(.mu-active) {
+    margin-block: 1.55em;
+  }
+
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: 44px;
+    border: 0;
+    background:
+      var(--storm-sword) center / min(75%, 340px) auto no-repeat,
+      linear-gradient(90deg, transparent, #789bcc 33%, transparent 33% 67%, #789bcc 67%, transparent) center / 100% 1px no-repeat;
+  }
+}
+
+.mu-container .mu-code-block {
+  background: #edf3fb;
+  border-inline-start: 3px solid #5574a8;
+}
+
+.mu-container .mu-table-inner tr > td {
+  background: #ffffffec;
+}
+
+.mu-container .mu-table-inner tr:nth-child(even) > td { background: #edf4fe; }
+.mu-container .mu-table-inner tr:not(:first-child) td:first-child { font-weight: 600; color: #2e4880; }
+.mu-container .mu-table-inner tr:last-child td { box-shadow: inset 0 -2px #7a9ed0; }
+.mu-container .mu-table-inner tr:not(:first-child):hover td { background: #e8e5ff; }
+
+.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td) {
+  color: #f6fbff;
+  font-family: var(--storm-type);
+  font-weight: 650;
+  letter-spacing: .06em;
+  background: linear-gradient(118deg, #233962, #39598e);
+  border-color: #526d99;
+}
+
+.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :first-child > .mu-table-cell-content {
+  background: var(--storm-crest) left center / 1.13em auto no-repeat;
+  padding-inline-start: 1.55em;
+}
+
+.mu-container .mu-content-tabs-bar {
+  padding-inline: .15em;
+  border: none;
+  background: var(--storm-rule) bottom / 100% 1px no-repeat;
+}
+
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source) {
+  border-radius: 3px 10px 0 0;
+  color: #445777;
+  font-weight: 500;
+}
+
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover {
+  background: #e2ecff;
+  color: #162f60;
+}
+
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
+  padding-inline: 2.32em 1.1em;
+  color: #fff;
+  background: var(--storm-eye) .64em center / 1.16em auto no-repeat,
+    linear-gradient(112deg, #24365d 64%, #394c79 64% 69%, #304570 69%);
+  border-bottom: 2px solid #cc3348;
+  font-weight: 600;
+}
+
+.mu-container .mu-content-tab-input { color: #283f69; background: #edf5ff; border-color: #ae2a47; }
+.mu-container .mu-content-tabs-end {
+  height: 20px;
+  border: none;
+  background: var(--storm-crest) center / 16px auto no-repeat,
+    linear-gradient(90deg, #849fd0, transparent 48% 52%, #849fd0) center / 100% 1px no-repeat;
+}
+
+:is(.mu-container, .markdown-body) .toc-container.toc-container {
+  --toc-paper: #fbfdff;
+  --toc-ink: #203764;
+  --toc-text: #263c60;
+  --toc-accent: #85203c;
+  --toc-number: #a82743;
+  --toc-rule: #d0deee;
+  --toc-twig: #819eca;
+  --toc-highlight: #e5eeff;
+  --toc-sky: linear-gradient(108deg, #e2ebfb, #f7fbff 52%, #ddedff);
+  --toc-ribbon: var(--storm-crest) center 34% / 1.56em auto no-repeat, linear-gradient(#192d52, #43588a);
+  --toc-heading: var(--storm-type);
+  box-shadow: 0 12px 24px -20px #1b376c;
+  border-radius: 4px;
+}
+
+:is(.mu-container, .markdown-body) .toc-container > .toc-title {
+  border-radius: 4px 4px 0 0;
+  border-bottom: 1px solid #bdcfe8;
+}
+
+:is(.mu-container, .markdown-body) .toc-container > .toc-title::after {
+  mask: none;
+  background: var(--storm-sword) right 9% center / min(64%, 330px) auto no-repeat;
+}
+
+.mu-container .toc-container .toc-list > .toc-item > .toc-row > [role='link']::before {
+  text-align: center;
+  line-height: 1.88;
+  width: 1.88em;
+  background: radial-gradient(closest-side, #fff 77%, #8facd3 81% 84%, transparent 87%);
+}
+
+@media print {
+  .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading), .mu-table-inner, .toc-container {
+    print-color-adjust: exact;
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "entry": {
+    "id": "sasuke-after-rain",
+    "name": "宇智波佐助 · 雷雨初霁",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fafcfe",
+    "keywords": "火影忍者 火影忍者疾风传 宇智波佐助 うちはサスケ 千鸟 天照 麒麟 炎遁 加具土命 须佐能乎 写轮眼 轮回眼 天手力 因陀罗之矢 终末之谷 雷遁 亮色 浅色 Naruto Shippuden Sasuke Uchiha After the Rain Chidori Kirin Amaterasu Sharingan Rinnegan Susanoo"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--storm-ink:#193966;--storm-volume:'壱';--storm-numeral:'01'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--storm-ink:#7b1f34;--storm-volume:'弐';--storm-numeral:'02'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--storm-ink:#155263;--storm-volume:'参';--storm-numeral:'03'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--storm-ink:#432875;--storm-volume:'肆';--storm-numeral:'04'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--storm-ink:#704223;--storm-volume:'伍';--storm-numeral:'05'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "sidebar": 68,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "midnight",
+      "ambient": "rain",
+      "effects": "spark",
+      "primary": "#3159a1",
+      "secondary": "#a12f4c"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "shatter",
+      "middle": "rift"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击使出千鸟，右键点燃天照，中键发动天手力。按住左键聚雷，松开落下麒麟。移动鼠标顺时针画圈射出因陀罗之矢，逆时针画圈施展炎遁·加具土命。点击每幅题图的右半边可试该卷招式。",
+        "names": {
+          "1": "千鸟",
+          "2": "天照",
+          "3": "麒麟",
+          "4": "因陀罗之矢",
+          "5": "归途"
+        }
+      },
+      "en": {
+        "hint": "Click for Chidori, right-click for Amaterasu, middle-click to swap places. Hold to gather lightning and release for Kirin. Circle clockwise for Indra’s Arrow or counterclockwise for Kagutsuchi. Click the right half of any cover to try its technique.",
+        "names": {
+          "1": "Chidori",
+          "2": "Amaterasu",
+          "3": "Kirin",
+          "4": "Indra’s Arrow",
+          "5": "Homeward"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 千鸟鸣涧\n\n雷声被瀑布吞没，掌心却传来千百只鸟一齐振翅的声音。佐助俯低身子，**写轮眼**里只剩下一条笔直的路。\n\n> 那一年，他以为走得够快，就能把所有牵挂留在身后。\n\n## 掌中雷光\n\n同一束雷，可以收在掌心，也能沿着刀锋，越过一步之遥。\n\n---\n\n| 雷遁 | 形态 | 施术时机 |\n| :--- | :--- | :--- |\n| 千鸟 | 雷光凝于掌心 | 看清破绽，直取一点 |\n| 千鸟锐枪 | 雷刃向前延伸 | 隔开身位，远距离突刺 |\n| 麒麟 | 引云中落雷 | 雷云聚拢的刹那 |\n\n# 黑炎照夜\n\n<!-- tabs -->\n\n#### | 天照\n\n他终于看清了哥哥留下的东西。黑色火苗从视线落处窜起，任凭雨水浇落，仍旧烧得寂静。\n\n#### | 加具土命\n\n另一只眼收拢了四散的炎。火沿着肋骨一般的紫色弧线生长，末端凝成锋利的刃。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 云上麒麟\n\n火龙穿过屋顶，雨点落在断墙上。等到云间亮起一双眼睛，他才把手放下。雷从天而降。很久以后，耳边才响起石块落地的声音。\n\n# 因陀罗之矢\n\n须佐能乎张开双翼，雷光在弦上越聚越亮。山谷对面，那个穿橙衣的少年还站在那里。\n\n# 雨霁归途\n\n晨光穿过云层。佐助把那块刻着一道划痕的护额收好，转身走向村外。\n\n> 这一次，他知道有人在等他回来。",
+      "en": "# A Thousand Birds\n\nThe waterfall swallows the thunder. In his palm a thousand wings beat as one. Sasuke leans forward. His **Sharingan** finds a single line through the spray.\n\n> Once, he thought he could outrun every tie that bound him.\n\n## Lightning in the hand\n\nThe same current can gather in the palm or run along the edge of a blade.\n\n---\n\n| Lightning style | Form | Timing |\n| :--- | :--- | :--- |\n| Chidori | A spark in the palm | When the guard opens |\n| Sharp Spear | An extended blade | From beyond arm’s reach |\n| Kirin | Lightning from the sky | As the clouds gather |\n\n# Black Fire\n\n<!-- tabs -->\n\n#### | Amaterasu\n\nAt last he understands what his brother left behind. Where his gaze falls, black flames rise in the rain.\n\n#### | Kagutsuchi\n\nHis other eye draws the flames back. Fire runs along the violet ribs and hardens to a blade.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Kirin\n\nThe fire dragon breaks through the roof. Rain strikes the ruined wall. Only when a pair of eyes opens in the clouds does he lower his hand. The sky falls. The clatter of stones reaches him much later.\n\n# Indra’s Arrow\n\nViolet wings unfold. The bowstring hums with lightning. Across the valley the boy in orange is still there.\n\n# After the Rain\n\nMorning breaks through the clouds. Sasuke puts away the scratched headband and takes the road out of the village.\n\n> This time, someone is waiting for him to come home."
+    }
+  },
+  "media": [
+    "chidori.webp",
+    "amaterasu.webp",
+    "kirin.webp",
+    "indra.webp",
+    "home.webp",
+    "crest.svg",
+    "blade.svg",
+    "eye.svg"
+  ],
+  "audio": [
+    "midnight",
+    "rain",
+    "spark",
+    "wing",
+    "shatter",
+    "rift",
+    "paper",
+    "chime",
+    "spring",
+    "orbit",
+    "pines",
+    "flight",
+    "theatre"
+  ]
+}

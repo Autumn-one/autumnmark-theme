@@ -1965,6 +1965,27 @@
         "bytes": 892139,
         "sha256": "2e7ce1ad3e0d684326c1dee733cd6e344a46ddb7164d018eb6b4535595702272"
       }
+    },
+    {
+      "id": "sasuke-after-rain",
+      "name": "宇智波佐助 · 雷雨初霁",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fafcfe",
+      "keywords": "火影忍者 火影忍者疾风传 宇智波佐助 うちはサスケ 千鸟 天照 麒麟 炎遁 加具土命 须佐能乎 写轮眼 轮回眼 天手力 因陀罗之矢 终末之谷 雷遁 亮色 浅色 Naruto Shippuden Sasuke Uchiha After the Rain Chidori Kirin Amaterasu Sharingan Rinnegan Susanoo",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/sasuke-after-rain/1/manifest.json",
+        "bytes": 24303,
+        "sha256": "44ad42a8b39aad7dd28a3be1bbc5ef94736b6a74c5e8f700fa9fbae9c9abc0ec"
+      },
+      "preview": {
+        "path": "collection/sasuke-after-rain/preview.png",
+        "bytes": 696941,
+        "sha256": "5a38a79e9fa1f56113f26e7e8f63ee17cb663d8f183cae0eba1ef2485e43cd12"
+      }
     }
   ]
 }
