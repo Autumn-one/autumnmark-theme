@@ -2301,6 +2301,27 @@
         "bytes": 755307,
         "sha256": "3e8b43d79e4dc57810f6c52ee9e1520cff46488b4031713e896233d69c1d0c85"
       }
+    },
+    {
+      "id": "kagome-shikon",
+      "name": "阿离 · 破魔之矢",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffef9",
+      "keywords": "犬夜叉 阿离 阿籬 阿篱 日暮戈薇 日暮篱 戈薇 日暮かごめ 四魂之玉 破魔之箭 食骨之井 御神木 梓山之弓 穿越时空的思念 完结篇 亮色 Inuyasha Kagome Higurashi Shikon Jewel Sacred Arrow",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/kagome-shikon/1/manifest.json",
+        "bytes": 41783,
+        "sha256": "2da038c7c2a5fb8c8cab7b2137f2233257525c0185a884c87210cc54b0622b52"
+      },
+      "preview": {
+        "path": "collection/kagome-shikon/preview.png",
+        "bytes": 561102,
+        "sha256": "9ec339b6b4856a758feb53462a923e5b0f1328e8bfabc2088af21480488d0b31"
+      }
     }
   ]
 }

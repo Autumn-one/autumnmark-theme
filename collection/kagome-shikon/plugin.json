@@ -1,0 +1,123 @@
+{
+  "entry": {
+    "id": "kagome-shikon",
+    "name": "阿离 · 破魔之矢",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffef9",
+    "keywords": "犬夜叉 阿离 阿籬 阿篱 日暮戈薇 日暮篱 戈薇 日暮かごめ 四魂之玉 破魔之箭 食骨之井 御神木 梓山之弓 穿越时空的思念 完结篇 亮色 Inuyasha Kagome Higurashi Shikon Jewel Sacred Arrow"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--kg-ink:#155447;--kg-position:46% 36%;--kg-width:57%;--kg-blend:32%;--kg-leaf:\"第壹话\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--kg-ink:#823352;--kg-position:28% 40%;--kg-width:51%;--kg-blend:16%;--kg-leaf:\"第贰话\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--kg-ink:#863455;--kg-position:48% 42%;--kg-width:56%;--kg-blend:30%;--kg-leaf:\"第叁话\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--kg-ink:#20456b;--kg-position:46% 40%;--kg-width:58%;--kg-blend:30%;--kg-leaf:\"第肆话\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--kg-ink:#6d3d79;--kg-position:70% 47%;--kg-width:62%;--kg-blend:20%;--kg-leaf:\"第伍话\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--kg-ink:#195267;--kg-position:35% 41%;--kg-width:53%;--kg-blend:22%;--kg-leaf:\"第陆话\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "leaves",
+      "effects": "chime",
+      "primary": "#ae3454",
+      "secondary": "#146451"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击射出破魔箭，右键唤出言灵「坐下！」，中键震碎四魂之玉。按住左键拉弓，松开贯穿瘴气。不按键画圈，顺时针净化合玉，逆时针开启食骨之井。点击六幅题图右侧，各有一种不同回应。",
+        "names": {
+          "1": "风过御神木",
+          "2": "破魔之矢",
+          "3": "日暮归途",
+          "4": "梓弓映心",
+          "5": "四魂之愿",
+          "6": "井畔明日"
+        }
+      },
+      "en": {
+        "hint": "Click for a sacred arrow, right-click for the Sit command, middle-click to shatter the Jewel. Hold to draw the bow and release to pierce the miasma. Circle without pressing a button, clockwise to purify the Jewel or counterclockwise to open the well. Click the art on each cover for a different effect.",
+        "names": {
+          "1": "The Sacred Tree",
+          "2": "Sacred Arrow",
+          "3": "The Way Home",
+          "4": "Bow of Mount Azusa",
+          "5": "The One Wish",
+          "6": "Beyond the Well"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 风过御神木\n\n> 再走一趟吧。书包里还有两份便当，分给大家刚好。\n\n## 神社的早晨\n\n风从井口吹来，带着青草和泥土的味道。阿离把**箭筒**往肩上一提，听见远处有人喊她的名字。\n\n---\n\n# 破魔之矢\n\n她望向深林，一线微光从浓雾里透出来。*只要看清碎片的位置，就还有机会。*\n\n| 随身物品 | 来处 | 用处 |\n| --- | --- | --- |\n| 长弓 | 梓山 | 让箭抵达心念所向 |\n| 小玻璃瓶 | 日暮家 | 收好四魂之玉碎片 |\n| 急救包 | 现代 | 为同伴包扎 |\n\n# 日暮归途\n\n<!-- tabs -->\n\n## | 现代\n\n- [x] 把自行车停在神社门口\n- [ ] 明天的英语小测还要再复习一次\n\n## | 战国\n\n- 带上药箱和便当\n- 给七宝捎一袋糖\n\n<!-- /tabs -->\n\n# 梓弓映心\n\n<!-- fold open -->\n\n### 给明天的自己\n\n害怕的时候，也可以再往前一步。先看清要守护的人，再把弓拉满。\n\n<!-- /fold -->\n\n> [!TIP]\n> 让鼠标沿着光点顺时针画一圈，散落的碎片会重新聚拢。\n\n# 四魂之愿\n\n#### 一支箭的距离\n\n```ts title=\"wish.ts\" {2}\nconst jewel = '四魂之玉'\nconst wish = `让${jewel}永远消失`\n```\n\n在漆黑的玉里，我听见了你的声音。[^井]\n\n[^井]: 食骨之井连着两个时代。\n\n# 井畔明日\n\n##### 穿过五百年的风\n\n今天的风里有怎样的气味？\n\n```input\n桔梗花、阳光，还有雨后的树叶。\n```\n\n###### 带回去的答案\n\n我想去的地方，是 <u data-blank=\"有大家的地方\">＿＿＿＿</u>。\n\n[TOC]\n",
+      "en": "# The Sacred Tree\n\n> I packed two lunches. There's enough for everyone if we share.\n\n## Morning at the shrine\n\nThe well smells of grass and rain. Kagome reaches for her **quiver**. Someone on the other side is calling her name.\n\n---\n\n# Sacred Arrow\n\nA sliver of light cuts through the fog. *There. Now I know where to aim.*\n\n| In my bag | From | Purpose |\n| --- | --- | --- |\n| Bow | Mount Azusa | Reach the target |\n| Glass vial | Home | Keep the shards safe |\n| First aid kit | Present day | Help a friend |\n\n# The Way Home\n\n<!-- tabs -->\n\n## | Today\n\n- [x] Leave the bicycle at the shrine\n- [ ] Study for the English quiz\n\n## | Five centuries ago\n\n- Pack bandages and lunch\n- Bring sweets for Shippo\n\n<!-- /tabs -->\n\n# Bow of Mount Azusa\n\n<!-- fold open -->\n\n### To my future self\n\nEven when I am scared, I can take one more step. Remember who needs me, then draw the bow.\n\n<!-- /fold -->\n\n> [!TIP]\n> Move the pointer in a clockwise circle to gather the shards.\n\n# The One Wish\n\n#### An arrow's flight\n\n```ts title=\"wish.ts\" {2}\nconst jewel = 'Shikon Jewel'\nconst wish = `Let the ${jewel} vanish forever`\n```\n\nIn the darkness of the Jewel, I heard your voice.[^well]\n\n[^well]: The Bone-Eater's Well connects the two eras.\n\n# Beyond the Well\n\n##### A familiar breeze\n\nWhat does the breeze smell like?\n\n```input\nBellflowers and sunlit leaves after rain.\n```\n\n###### My answer\n\nHome is <u data-blank=\"where my friends are\">＿＿＿＿</u>.\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "journey.webp",
+    "arrow.webp",
+    "scarf.webp",
+    "azusa.webp",
+    "shikon.webp",
+    "tomorrow.webp",
+    "goshinboku.webp",
+    "jewel.svg",
+    "gate.svg",
+    "feather.svg",
+    "divider.svg",
+    "sakura.svg"
+  ],
+  "audio": [
+    "spring",
+    "leaves",
+    "chime",
+    "paper",
+    "rift",
+    "wing",
+    "shatter",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre",
+    "pines"
+  ]
+}
