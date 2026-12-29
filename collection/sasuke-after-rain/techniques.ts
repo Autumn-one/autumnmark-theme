@@ -1,3 +1,4 @@
+import { polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import type { Pen, Point } from './api'
 import { bolt, burst, clamp, fill, iris, leaf, light, noise, out, oval, plasma, star, stroke, tau } from './brush'
 import { chidori, indra, kirin } from './lightning'
@@ -102,6 +103,8 @@ export function current(c: Pen, path: Point[], seed: number, held = false) {
   star(c, x, y, held ? 28 : 15)
 }
 
+const kusanagi = new Path2D('M-154 -6L127 -5L178 0L128 6H-154Z')
+
 export function draw(c: Pen, art: Art, t: number) {
   const p = out(t * 3.5)
   const seed = Math.floor(t * 14)
@@ -175,7 +178,11 @@ export function draw(c: Pen, art: Art, t: number) {
         bolt(c, -163, 0, 330, 0, seed)
         burst(c, t, 78, tint, 19)
       } else {
-        fill(c, new Path2D('M-211 -6H-148V6H-211ZM-156 -12H-152V12H-156Z'), '#1c2240')
+        polish(c, kusanagi, {
+          root: [-154, 0], tip: [178, 0], halfWidth: 6, shadow: '#192455', tint: '#598be8', light: '#edffff'
+        })
+        wrappedGrip(c, [-211, 0], [-151, 0], 12, '#1c2240', '#7b7ea1')
+        fill(c, new Path2D('M-158 -12H-152V12H-158Z'), '#151836')
         stroke(c, new Path2D('M-206 0H-159'), 1.5, '#df375e')
       }
       star(c, 240 * t - 86, 0, 76)

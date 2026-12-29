@@ -3,7 +3,7 @@
     "id": "sasuke-after-rain",
     "name": "宇智波佐助 · 雷雨初霁",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fafcfe",
@@ -108,5 +108,8 @@
     "pines",
     "flight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "blade.svg": "2/blade.svg"
+  }
 }

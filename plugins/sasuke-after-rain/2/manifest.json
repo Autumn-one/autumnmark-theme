@@ -1,0 +1,199 @@
+{
+  "id": "sasuke-after-rain",
+  "api": 1,
+  "revision": 2,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--storm-ink:#193966;--storm-volume:'壱';--storm-numeral:'01'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--storm-ink:#7b1f34;--storm-volume:'弐';--storm-numeral:'02'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--storm-ink:#155263;--storm-volume:'参';--storm-numeral:'03'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--storm-ink:#432875;--storm-volume:'肆';--storm-numeral:'04'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--storm-ink:#704223;--storm-volume:'伍';--storm-numeral:'05'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "sidebar": 68,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "midnight",
+      "ambient": "rain",
+      "effects": "spark",
+      "primary": "#3159a1",
+      "secondary": "#a12f4c"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "shatter",
+      "middle": "rift"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击使出千鸟，右键点燃天照，中键发动天手力。按住左键聚雷，松开落下麒麟。移动鼠标顺时针画圈射出因陀罗之矢，逆时针画圈施展炎遁·加具土命。点击每幅题图的右半边可试该卷招式。",
+        "names": {
+          "1": "千鸟",
+          "2": "天照",
+          "3": "麒麟",
+          "4": "因陀罗之矢",
+          "5": "归途"
+        }
+      },
+      "en": {
+        "hint": "Click for Chidori, right-click for Amaterasu, middle-click to swap places. Hold to gather lightning and release for Kirin. Circle clockwise for Indra’s Arrow or counterclockwise for Kagutsuchi. Click the right half of any cover to try its technique.",
+        "names": {
+          "1": "Chidori",
+          "2": "Amaterasu",
+          "3": "Kirin",
+          "4": "Indra’s Arrow",
+          "5": "Homeward"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 千鸟鸣涧\n\n雷声被瀑布吞没，掌心却传来千百只鸟一齐振翅的声音。佐助俯低身子，**写轮眼**里只剩下一条笔直的路。\n\n> 那一年，他以为走得够快，就能把所有牵挂留在身后。\n\n## 掌中雷光\n\n同一束雷，可以收在掌心，也能沿着刀锋，越过一步之遥。\n\n---\n\n| 雷遁 | 形态 | 施术时机 |\n| :--- | :--- | :--- |\n| 千鸟 | 雷光凝于掌心 | 看清破绽，直取一点 |\n| 千鸟锐枪 | 雷刃向前延伸 | 隔开身位，远距离突刺 |\n| 麒麟 | 引云中落雷 | 雷云聚拢的刹那 |\n\n# 黑炎照夜\n\n<!-- tabs -->\n\n#### | 天照\n\n他终于看清了哥哥留下的东西。黑色火苗从视线落处窜起，任凭雨水浇落，仍旧烧得寂静。\n\n#### | 加具土命\n\n另一只眼收拢了四散的炎。火沿着肋骨一般的紫色弧线生长，末端凝成锋利的刃。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 云上麒麟\n\n火龙穿过屋顶，雨点落在断墙上。等到云间亮起一双眼睛，他才把手放下。雷从天而降。很久以后，耳边才响起石块落地的声音。\n\n# 因陀罗之矢\n\n须佐能乎张开双翼，雷光在弦上越聚越亮。山谷对面，那个穿橙衣的少年还站在那里。\n\n# 雨霁归途\n\n晨光穿过云层。佐助把那块刻着一道划痕的护额收好，转身走向村外。\n\n> 这一次，他知道有人在等他回来。",
+      "en": "# A Thousand Birds\n\nThe waterfall swallows the thunder. In his palm a thousand wings beat as one. Sasuke leans forward. His **Sharingan** finds a single line through the spray.\n\n> Once, he thought he could outrun every tie that bound him.\n\n## Lightning in the hand\n\nThe same current can gather in the palm or run along the edge of a blade.\n\n---\n\n| Lightning style | Form | Timing |\n| :--- | :--- | :--- |\n| Chidori | A spark in the palm | When the guard opens |\n| Sharp Spear | An extended blade | From beyond arm’s reach |\n| Kirin | Lightning from the sky | As the clouds gather |\n\n# Black Fire\n\n<!-- tabs -->\n\n#### | Amaterasu\n\nAt last he understands what his brother left behind. Where his gaze falls, black flames rise in the rain.\n\n#### | Kagutsuchi\n\nHis other eye draws the flames back. Fire runs along the violet ribs and hardens to a blade.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Kirin\n\nThe fire dragon breaks through the roof. Rain strikes the ruined wall. Only when a pair of eyes opens in the clouds does he lower his hand. The sky falls. The clatter of stones reaches him much later.\n\n# Indra’s Arrow\n\nViolet wings unfold. The bowstring hums with lightning. Across the valley the boy in orange is still there.\n\n# After the Rain\n\nMorning breaks through the clouds. Sasuke puts away the scratched headband and takes the road out of the village.\n\n> This time, someone is waiting for him to come home."
+    }
+  },
+  "styles": [
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fafcfe;\n  --editorColor: #26364e;\n  --themeColor: #3159a1;\n  --proseAccent: #305695;\n  --selectionColor: #aad7fc99;\n  --highlightColor: #ffe2a5;\n  --sideBarBgColor: #eaf0f8;\n  --sideBarBorderColor: #cad5e6;\n  --sideBarColor: #203958;\n  --sideBarTextColor: #415977;\n  --sideBarTitleColor: #1e3359;\n  --sideBarIconColor: #4b6288;\n  --sideBarItemHoverBgColor: #d5e3f9;\n  --itemBgColor: #ffffff;\n  --floatBgColor: #fcfdff;\n  --floatBorderColor: #c5d5eb;\n  --floatHoverColor: #e5eeff;\n  --floatFontColor: #1e355a;\n  --inputBgColor: #fff;\n  --iconColor: #465d85;\n  --buttonBgColor: #e5edfc;\n  --buttonPrimaryBgColor: #305396;\n  --buttonPrimaryBgColorHover: #284781;\n  --buttonPrimaryBgColorActive: #223560;\n  --buttonPrimaryFontColor: #fff;\n  --strongColor: #a6233e;\n  --emColor: #564195;\n  --blockquoteTextColor: #3b4770;\n  --blockquoteBorderColor: #b92d44;\n  --codeBgColor: #ecf0fb;\n  --codeColor: #594293;\n  --tableBorderColor: #c9d7eb;\n  --h1Color: #193966;\n  --h2Color: #213d68;\n  --h3Color: #6e3359;\n  --h4Color: #364e81;\n  --h5Color: #45516e;\n  --h6Color: #5a6783;\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --storm-type: 'Kaiti SC', STKaiti, KaiTi, 'Songti SC', 'Noto Serif CJK SC', Georgia, serif;\n  --storm-crest: am-file(crest.svg);\n  --storm-eye: am-file(eye.svg);\n  --storm-sword: am-file(blade.svg);\n  --storm-rule: linear-gradient(90deg, #bb3549, #5f82b9 28%, #8dccef 76%, transparent);\n  --am-art-1: am-file(chidori.webp);\n  --am-art-2: am-file(amaterasu.webp);\n  --am-art-3: am-file(kirin.webp);\n  --am-art-4: am-file(indra.webp);\n  --am-art-5: am-file(home.webp);\n  --cover-art: var(--am-art-1);\n}\n\n.theme-sidebar::before {\n  background: var(--am-art-5) 73% 50% / cover no-repeat;\n  mask-image: linear-gradient(transparent, black);\n  opacity: .3;\n}\n\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content,\n.side-bar .side-bar-file.active {\n  background: linear-gradient(100deg, #fff, #d7e7ff);\n  box-shadow: inset 3px 0 #b42741, inset 0 -1px #c1d4ef;\n}\n\n.side-bar-toc .el-tree-node.is-current > .el-tree-node__content .el-tree-node__label {\n  color: #254577;\n  font-weight: 600;\n}\n\n.mu-container {\n  --link-color: var(--themeColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: clamp(112px, 33.3333cqi, 620px);\n    --strong-color: currentColor;\n    --link-color: currentColor;\n    display: grid;\n    position: relative;\n    isolation: isolate;\n    grid-template-columns: minmax(0, 1fr);\n    align-content: center;\n    gap: clamp(5px, 1.45cqi, 20px);\n    box-sizing: border-box;\n    margin-block: 20px 32px;\n    min-height: var(--am-height);\n    padding: .55em 56% .75em 6%;\n    color: var(--storm-ink, var(--h1Color));\n    border: 0;\n    text-align: start;\n    letter-spacing: .04em;\n    font: 700 clamp(17px, var(--am-title-size, 8.6cqi), 90px)/1.15 var(--storm-type);\n    text-shadow: 0 1px 2px white, 0 0 12px #ffffffd9;\n    overflow-wrap: anywhere;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    pointer-events: none;\n    inset: 0;\n    z-index: -1;\n    border-radius: 3px;\n    background:\n      linear-gradient(90deg, #fffffff2, #ffffffa0 24%, transparent 45%),\n      var(--am-picture, var(--cover-art)) 69% 44% / cover no-repeat #f1f7ff;\n    box-shadow: inset 0 0 0 1px #24395c21, 0 12px 26px -19px #25448099;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: 'UCHIHA　' var(--storm-numeral, '01');\n    color: var(--storm-ink, var(--h1Color));\n    pointer-events: none;\n    user-select: none;\n    grid-row: 1;\n    width: max-content;\n    padding: 0 4.6em 0 2.35em;\n    font: 600 clamp(9px, 1.58cqi, 20px)/2 Georgia, serif;\n    letter-spacing: .23em;\n    white-space: nowrap;\n    background:\n      var(--storm-crest) left center / 1.65em auto no-repeat,\n      linear-gradient(90deg, currentColor, transparent) right center / 3.9em 1px no-repeat;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    white-space: pre-wrap;\n    min-width: 0;\n  }\n\n  :scope > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {\n    font-size: clamp(16px, var(--am-title-size, 6cqi), 6cqi);\n  }\n\n  @container (width < 410px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background-image:\n        linear-gradient(90deg, #fffffffc, #ffffffca 38%, transparent 55%),\n        var(--am-picture, var(--cover-art));\n    }\n\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      content: '巻 ' var(--storm-volume, '壱');\n      font-family: var(--storm-type);\n      font-size: 11px;\n      padding-right: 2.5em;\n      background-size: 1.55em auto, 2em 1px;\n    }\n  }\n\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    font: 700 calc(1.65 * var(--mu-font-size))/1.45 var(--storm-type);\n    margin-block: 1.3em .6em;\n    padding: .11em .3em .32em 1.54em;\n    color: var(--h2Color);\n    border: 0;\n    box-shadow: none;\n    text-shadow: none;\n    letter-spacing: .07em;\n    background: var(--storm-crest) left 38% / 1.1em auto no-repeat,\n      var(--storm-rule) left bottom / 76% 1px no-repeat;\n  }\n\n  :scope h3.mu-atx-heading {\n    font: 600 calc(1.4 * var(--mu-font-size))/1.5 var(--storm-type);\n    padding-left: 1.25em;\n    background: var(--storm-eye) 0 center / .82em auto no-repeat;\n    color: var(--h3Color);\n    box-shadow: none;\n  }\n\n  :scope h4.mu-atx-heading { color: var(--h4Color); }\n  :scope h5.mu-atx-heading { color: var(--h5Color); }\n  :scope h6.mu-atx-heading { color: var(--h6Color); }\n  :scope .mu-paragraph:not(.toc-container) {\n    --strong-color: var(--strongColor);\n    --em-color: var(--emColor);\n    color: var(--editorColor);\n    line-height: max(1.85, var(--mu-line-height));\n  }\n\n  :scope strong { color: var(--strong-color); }\n  :scope em { color: var(--em-color); }\n  :scope a.mu-inline-rule { color: var(--link-color); text-underline-offset: .23em; }\n  :scope code.mu-inline-rule { background: var(--codeBgColor); color: var(--codeColor); padding: .1em .32em; }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker { color: #a92443; }\n  :scope mark { background: linear-gradient(transparent 42%, #ffe2a5 42%); color: #563528; }\n  :scope .mu-content::selection, :scope .mu-content :not(.mu-hide)::selection { background: var(--selectionColor); }\n\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.3em;\n    border: 0;\n    border-radius: 0 3px 3px 0;\n    background:\n      linear-gradient(114deg, transparent 91%, #a6c4f039 91% 93%, transparent 93% 95%, #b1caf733 95%),\n      linear-gradient(109deg, #e9f3ff, #f2f1fb 89%);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n    padding: .6em 1.55em;\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 3px;\n    background: linear-gradient(#ad2a42 27%, #fff 27% 32%, #36598d 32%);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    font-family: var(--storm-type);\n    font-size: calc(var(--mu-font-size) * 1.2);\n    color: var(--blockquoteTextColor);\n    margin-block: .18em;\n    letter-spacing: .035em;\n  }\n\n  :scope .mu-thematic-break:not(.mu-active) {\n    margin-block: 1.55em;\n  }\n\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 44px;\n    border: 0;\n    background:\n      var(--storm-sword) center / min(75%, 340px) auto no-repeat,\n      linear-gradient(90deg, transparent, #789bcc 33%, transparent 33% 67%, #789bcc 67%, transparent) center / 100% 1px no-repeat;\n  }\n}\n\n.mu-container .mu-code-block {\n  background: #edf3fb;\n  border-inline-start: 3px solid #5574a8;\n}\n\n.mu-container .mu-table-inner tr > td {\n  background: #ffffffec;\n}\n\n.mu-container .mu-table-inner tr:nth-child(even) > td { background: #edf4fe; }\n.mu-container .mu-table-inner tr:not(:first-child) td:first-child { font-weight: 600; color: #2e4880; }\n.mu-container .mu-table-inner tr:last-child td { box-shadow: inset 0 -2px #7a9ed0; }\n.mu-container .mu-table-inner tr:not(:first-child):hover td { background: #e8e5ff; }\n\n.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  color: #f6fbff;\n  font-family: var(--storm-type);\n  font-weight: 650;\n  letter-spacing: .06em;\n  background: linear-gradient(118deg, #233962, #39598e);\n  border-color: #526d99;\n}\n\n.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :first-child > .mu-table-cell-content {\n  background: var(--storm-crest) left center / 1.13em auto no-repeat;\n  padding-inline-start: 1.55em;\n}\n\n.mu-container .mu-content-tabs-bar {\n  padding-inline: .15em;\n  border: none;\n  background: var(--storm-rule) bottom / 100% 1px no-repeat;\n}\n\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source) {\n  border-radius: 3px 10px 0 0;\n  color: #445777;\n  font-weight: 500;\n}\n\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover {\n  background: #e2ecff;\n  color: #162f60;\n}\n\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {\n  padding-inline: 2.32em 1.1em;\n  color: #fff;\n  background: var(--storm-eye) .64em center / 1.16em auto no-repeat,\n    linear-gradient(112deg, #24365d 64%, #394c79 64% 69%, #304570 69%);\n  border-bottom: 2px solid #cc3348;\n  font-weight: 600;\n}\n\n.mu-container .mu-content-tab-input { color: #283f69; background: #edf5ff; border-color: #ae2a47; }\n.mu-container .mu-content-tabs-end {\n  height: 20px;\n  border: none;\n  background: var(--storm-crest) center / 16px auto no-repeat,\n    linear-gradient(90deg, #849fd0, transparent 48% 52%, #849fd0) center / 100% 1px no-repeat;\n}\n\n:is(.mu-container, .markdown-body) .toc-container.toc-container {\n  --toc-paper: #fbfdff;\n  --toc-ink: #203764;\n  --toc-text: #263c60;\n  --toc-accent: #85203c;\n  --toc-number: #a82743;\n  --toc-rule: #d0deee;\n  --toc-twig: #819eca;\n  --toc-highlight: #e5eeff;\n  --toc-sky: linear-gradient(108deg, #e2ebfb, #f7fbff 52%, #ddedff);\n  --toc-ribbon: var(--storm-crest) center 34% / 1.56em auto no-repeat, linear-gradient(#192d52, #43588a);\n  --toc-heading: var(--storm-type);\n  box-shadow: 0 12px 24px -20px #1b376c;\n  border-radius: 4px;\n}\n\n:is(.mu-container, .markdown-body) .toc-container > .toc-title {\n  border-radius: 4px 4px 0 0;\n  border-bottom: 1px solid #bdcfe8;\n}\n\n:is(.mu-container, .markdown-body) .toc-container > .toc-title::after {\n  mask: none;\n  background: var(--storm-sword) right 9% center / min(64%, 330px) auto no-repeat;\n}\n\n.mu-container .toc-container .toc-list > .toc-item > .toc-row > [role='link']::before {\n  text-align: center;\n  line-height: 1.88;\n  width: 1.88em;\n  background: radial-gradient(closest-side, #fff 77%, #8facd3 81% 84%, transparent 87%);\n}\n\n@media print {\n  .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading), .mu-table-inner, .toc-container {\n    print-color-adjust: exact;\n    break-inside: avoid;\n  }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/sasuke-after-rain/preview.png",
+      "bytes": 696941,
+      "sha256": "5a38a79e9fa1f56113f26e7e8f63ee17cb663d8f183cae0eba1ef2485e43cd12"
+    },
+    "chidori.webp": {
+      "path": "collection/sasuke-after-rain/chidori.webp",
+      "bytes": 343368,
+      "sha256": "dd0fdab3c142e4221996b045d222b260bf09af7f430b2de7c9f2de25b9f754d0"
+    },
+    "amaterasu.webp": {
+      "path": "collection/sasuke-after-rain/amaterasu.webp",
+      "bytes": 343372,
+      "sha256": "f5e6ca21f38a3f2355cf24630417a4a56c57362a85d1c3d660b3cc301ff5453f"
+    },
+    "kirin.webp": {
+      "path": "collection/sasuke-after-rain/kirin.webp",
+      "bytes": 448024,
+      "sha256": "010bcbe6e8f54d67ad7c816ddc002846f3f7c983afed00e4fe631a5a90d22828"
+    },
+    "indra.webp": {
+      "path": "collection/sasuke-after-rain/indra.webp",
+      "bytes": 367922,
+      "sha256": "0f3063a78abfb11196f7ad2454fdec1e617b71ad6e6f6a877433f782943a0bf1"
+    },
+    "home.webp": {
+      "path": "collection/sasuke-after-rain/home.webp",
+      "bytes": 324514,
+      "sha256": "157fc17050413d3e5c2203293c04fdad41ade2ff83c3d7a9b85e78255139fb9e"
+    },
+    "crest.svg": {
+      "path": "collection/sasuke-after-rain/crest.svg",
+      "bytes": 350,
+      "sha256": "6ac173e92ae13e52a08ed0ee1a0a0340b67e381952d74c3b78dd50e2c3210ce1"
+    },
+    "blade.svg": {
+      "path": "collection/sasuke-after-rain/2/blade.svg",
+      "bytes": 1595,
+      "sha256": "6ce2bfb95319ab3f1a857974435855ce702940883ab35b157d83838701fe70e2"
+    },
+    "eye.svg": {
+      "path": "collection/sasuke-after-rain/eye.svg",
+      "bytes": 686,
+      "sha256": "4c9e9806487f5273040cbdda3fbab9620d16a7accf554321c71af13b21f91b53"
+    },
+    "main.js": {
+      "path": "plugins/sasuke-after-rain/2/main.js",
+      "bytes": 36670,
+      "sha256": "e4bd156280ceda687017b09c2487f9283bfc559313349edd00ed91f60c2171f0"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/rain.ogg": {
+      "path": "src/themeAudio/sounds/rain.ogg",
+      "bytes": 56474,
+      "sha256": "a47fffc6d52261a94749e854a35b2a0bdb9e2be38baf8cb23b098af5806a9111"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}
