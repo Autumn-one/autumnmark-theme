@@ -1,0 +1,351 @@
+:root {
+  --themeColor: #ab3459;
+  --themeColor10: #b43a5e17;
+  --themeColor20: #b43a5e33;
+  --editorColor: #303544;
+  --editorBgColor: #fffdf8;
+  --proseAccent: #a52d4c;
+  --headingColor: #283956;
+  --h1Color: #273956;
+  --h2Color: #323853;
+  --h3Color: #97294a;
+  --highlightColor: #ffdfad;
+  --selectionColor: #f9cbd4;
+  --codeBgColor: #f4e9e6;
+  --codeBlockBgColor: #f3f2f5;
+  --codeBlockColor: #313950;
+  --blockquoteBorderColor: #cf5a72;
+  --tableBorderColor: #e2d4cf;
+  --sideBarBgColor: #faf3ef;
+  --sideBarBorderColor: #ead9d4;
+  --sideBarColor: #3b384c;
+  --sideBarTitleColor: #632e44;
+  --sideBarTextColor: #5d4755;
+  --sideBarIconColor: #765263;
+  --sideBarItemHoverBgColor: #f3dfda;
+  --itemBgColor: #fffdf8;
+  --buttonPrimaryBgColor: #a72f52;
+  --buttonPrimaryBgColorHover: #8c2341;
+  --hn-serif: 'Songti SC', 'STSong', 'Source Han Serif SC', 'Noto Serif CJK SC', 'Yu Mincho', 'SimSun', Georgia, serif;
+  --hn-brush: 'STKaiti', 'KaiTi', 'Kaiti SC', var(--hn-serif);
+  --hn-sky: am-file(seireitei.svg);
+  --hn-edge: am-file(edge.svg);
+  --hn-ten: am-file(division.svg);
+  --hn-flower: am-file(narcissus.svg);
+  --hn-guard: am-file(guard.svg);
+  --am-art-1: am-file(roofs.webp);
+  --am-art-2: am-file(shikai.webp);
+  --am-art-3: am-file(veranda.webp);
+  --am-art-4: am-file(storm.webp);
+  --am-art-5: am-file(persimmon.webp);
+  --cover-art: var(--am-art-1);
+}
+
+.side-bar.theme-sidebar::before, .theme-sidebar::before {
+  background: var(--hn-sky) 70% bottom / auto min(35%, 290px) no-repeat;
+  mask-image: linear-gradient(transparent 68%, #000);
+  opacity: .24;
+}
+
+.side-bar .outline-heading h2 {
+  background: var(--hn-ten) left center / 1.45em no-repeat;
+  padding-inline-start: 1.85em;
+  color: #853247;
+  letter-spacing: .11em;
+}
+
+.side-bar .side-bar-file.active,
+.side-bar .side-bar-toc :is(.el-tree-node, .virtual-outline-row).is-current > .el-tree-node__content {
+  color: #8c2140;
+  background: linear-gradient(98deg, #f9ced1, #fff8ed 72%, #ffdfbf);
+  box-shadow: inset 3px 0 #b83b5c, inset 0 -1px #e9baa6;
+}
+
+.side-bar .side-bar-toc .is-current > .el-tree-node__content .el-tree-node__label {
+  padding-inline-start: 1.5em;
+  background: var(--hn-guard) left center / 1.22em no-repeat;
+}
+
+.editor-tabs .tabs-container > li.active {
+  color: #862543;
+  background: linear-gradient(112deg, #ffdfd5, #fffbf6 68%, #ffe7bd);
+  box-shadow: inset 0 -2px #ba3c5b;
+}
+
+.covers-list .thumbnail { background-position: 65% 35%; }
+
+.mu-container {
+  container-type: inline-size;
+  color: var(--editorColor);
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope .mu-paragraph {
+    --link-color: #9e304e;
+    --strong-color: #912541;
+    color: inherit;
+    font-size: 1em;
+    line-height: max(1.8, var(--mu-line-height, 1.8));
+  }
+
+  :scope :is(.mu-atx-heading, .mu-setext-heading) {
+    --strong-color: inherit;
+    color: var(--headingColor);
+    font-family: var(--hn-serif);
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-shadow: none;
+    background: none;
+    border: 0;
+    box-shadow: none;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    min-height: max(136px, 30cqi);
+    margin: .86em 0 .6em;
+    padding: max(48px, 8.5cqi) 55% max(36px, 7cqi) 5.6%;
+    font: 700 clamp(20px, var(--am-title-size, 8.3cqi), 76px)/1.24 var(--hn-brush);
+    color: var(--hn-ink, var(--h1Color));
+    letter-spacing: .045em;
+    text-shadow: 0 2px #fffcf3, 0 0 10px #fff;
+    text-align: start;
+    border-radius: 3px;
+    background:
+      linear-gradient(103deg, #fae2d400 1.2%, #fffaf4bd 2%, #fffdf6ed 38%, transparent 68%),
+      radial-gradient(circle, #be6a6744 .8px, transparent 1px) 0 0 / 5px 5px,
+      linear-gradient(140deg, #fdf4df, var(--hn-light, #cfe6eb) 64%);
+    box-shadow: 0 1px 0 #c7835a, 0 0 0 1px #e2cfc0, 0 5px 14px #45283e14;
+    print-color-adjust: exact;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 0 18%;
+    z-index: -2;
+    border-radius: inherit;
+    background: var(--am-picture, var(--am-art-1)) 65% 34% / cover no-repeat;
+    mask-image: linear-gradient(110deg, transparent 23%, #0003 31%, #000 44%);
+    pointer-events: none;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    content: '十番隊   /   ' var(--hn-number, '01');
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    padding: 4.2cqi 0 0 9.9%;
+    font: 700 clamp(10px, 1.65cqi, 19px)/1.35 var(--hn-serif);
+    letter-spacing: .17em;
+    color: #98334e;
+    white-space: pre;
+    text-shadow: none;
+    background:
+      var(--hn-ten) 5.65% 3.38cqi / max(16px, 3.7cqi) no-repeat,
+      var(--hn-edge) 7.9% calc(100% - 2.85cqi) / 39% auto no-repeat,
+      linear-gradient(110deg, transparent 42%, #fffdf5aa 42.2% 42.7%, transparent 42.9% 44%, #fffcf7ac 44.2%, transparent 44.5%),
+      linear-gradient(158deg, #f6adc074, transparent 18%) left top / 52% 100% no-repeat;
+    pointer-events: none;
+  }
+
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    min-width: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-wrap: balance;
+  }
+
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    padding: .24em 0 .29em 1.65em;
+    margin: 1.25em 0 .58em;
+    font-size: 1.59em;
+    background:
+      var(--hn-guard) left center / 1.36em no-repeat,
+      linear-gradient(95deg, #394660, #c34967 12%, #e6ae65 27%, transparent 86%) left bottom / 100% 1px no-repeat;
+  }
+
+  :scope h3.mu-atx-heading {
+    padding-inline-start: 1.48em;
+    font-size: 1.33em;
+    color: var(--h3Color);
+    background: var(--hn-flower) left center / 1.17em no-repeat;
+  }
+
+  :scope :is(h4, h5, h6).mu-atx-heading {
+    padding-inline-start: .68em;
+    border-inline-start: 4px double #bd6a49;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    margin-block: 1.36em;
+    padding: .85em 1.35em;
+    border: 0;
+    border-radius: 2px 18px 2px 2px;
+    color: #663448;
+    background:
+      var(--hn-flower) right 1em center / 1.9em no-repeat,
+      linear-gradient(112deg, #fce2e3, #fff2e7 58%, #fff5dd);
+    box-shadow: inset 0 -1px #edd0b7;
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    width: 5px;
+    background: repeating-linear-gradient(45deg, #a63455 0 7px, #ffbb89 7px 10px);
+  }
+
+  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {
+    margin-block: 0;
+    padding-inline-end: 2.1em;
+    font: 600 1.12em/1.75 var(--hn-brush);
+  }
+
+  :scope mark { color: #703a17; background: #ffdfad; }
+  :scope code.mu-inline-rule { color: #8f2548; background: #fae7e5; }
+  :scope .mu-task-list-item > .mu-task-list-checkbox::before { background: #fff4e4; box-shadow: inset 0 0 0 1px #cd8b71; }
+  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before { background: #a33b58; }
+
+  @container (width < 500px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      min-height: max(102px, 35cqi);
+      padding: 34px 54% 25px 5%;
+      font-size: clamp(15px, var(--am-title-size, 8cqi), 36px);
+      letter-spacing: .02em;
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      padding: 11px 0 0 calc(5% + 21px);
+      background-position: 5% 9px, 8% calc(100% - 9px), center, left top;
+      letter-spacing: .06em;
+    }
+  }
+}
+
+:root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active) {
+  position: relative;
+  height: max(2.8em, 46px);
+  margin-block: 1.05em;
+  background: none;
+  border: none;
+}
+
+:root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active)::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  transform: none;
+  border: 0;
+  background:
+    var(--hn-edge) center / min(94%, 24em) auto no-repeat,
+    linear-gradient(90deg, transparent, #d4877c calc(50% - 10em), transparent calc(50% - 6em) calc(50% + 7em), #c5a491 calc(50% + 11em), transparent)
+      center / 100% 1px no-repeat;
+}
+
+:root .mu-container .mu-thematic-break:not(.mu-active)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse closest-side, #fff, #ffbf7599 32%, transparent) center / 2.4em 56% no-repeat;
+}
+
+:is(.mu-container, .markdown-body) .mu-table-inner {
+  --table-border-color: #dfd1cb;
+  color: #323849;
+  background: #fffdf9;
+  box-shadow: 0 2px #ca8253;
+  font-variant-numeric: tabular-nums;
+}
+
+:is(.mu-container, .markdown-body) .mu-table-inner tr:nth-child(even) > td:not(.mu-table-cell-selected) { background-color: #fcf1ee; }
+:is(.mu-container, .markdown-body) .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) { background-color: #ffe4d3; }
+:is(.mu-container, .markdown-body) .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td) {
+  --strong-color: #fff7e5;
+  color: #fff7e5;
+  background: linear-gradient(115deg, #2e354c, #48475e);
+  font: 700 1.04em/1.68 var(--hn-serif);
+  letter-spacing: .045em;
+  box-shadow: inset 0 2px #c97567, inset 0 -1px #edb978;
+}
+
+:is(.mu-container, .markdown-body) .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td):first-child {
+  padding-inline-start: 2.12em;
+  background: var(--hn-ten) left .45em center / 1.28em no-repeat, linear-gradient(116deg, #932e50, #582f4c);
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tabs-bar, .mu-export-tablist) {
+  border-bottom: 1px solid #c8726e;
+  background: linear-gradient(0deg, #faebe5, transparent 80%);
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding-inline: 2.1em 1.08em;
+  color: #77324b;
+  background: var(--hn-flower) left .52em center / 1.12em no-repeat, #f9e1df;
+  box-shadow: inset 0 1px #e8b8a6;
+  border-radius: 2px 18px 0 0;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #ffcfbf; }
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
+  color: #fff7df;
+  background: var(--hn-guard) left .48em center / 1.28em no-repeat, linear-gradient(115deg, #4b314c, #9a2e51);
+  border-bottom-color: #ffbc74;
+  box-shadow: inset 0 1px #c77957;
+}
+
+.mu-container :is(.mu-content-tabs-source, .mu-content-tabs-add) { color: #733348; }
+.mu-container :is(.mu-content-tab-input, .mu-content-tabs-source[aria-pressed='true']) { color: #82213c; background: #ffdfd9; }
+.mu-container .mu-content-tabs-end {
+  height: 1.48em;
+  border: 0;
+  background:
+    var(--hn-edge) center / auto 100% no-repeat,
+    linear-gradient(90deg, transparent, #e0ad90 25%, transparent 39% 61%, #e0ad90 75%, transparent) center / 100% 1px no-repeat;
+}
+
+:root :is(.mu-container, .markdown-body) .toc-container {
+  --toc-paper: #fffbf5;
+  --toc-ink: #293853;
+  --toc-text: #40384c;
+  --toc-accent: #9f294b;
+  --toc-number: #a02c4e;
+  --toc-rule: #e5d3ca;
+  --toc-twig: #d5ab99;
+  --toc-highlight: #fce4dd;
+  --toc-sky: linear-gradient(102deg, #fff8eb 8%, #fff7edbf 40%, transparent 83%), var(--hn-sky) center 63% / cover;
+  --toc-ribbon: var(--hn-ten) center 34% / 77% auto no-repeat, linear-gradient(133deg, #46364e, #b23558);
+  --toc-heading: var(--hn-serif);
+  border-radius: 3px;
+  box-shadow: 0 3px 13px #472a3b0d;
+}
+:root :is(.mu-container, .markdown-body) .toc-container > .toc-title { border-bottom: 1px solid #c18455; }
+:root :is(.mu-container, .markdown-body) .toc-container > .toc-title::after { content: none; }
+:root .mu-container .toc-container .toc-children .toc-row::before {
+  transform: rotate(45deg);
+  border-radius: 0;
+  background: #bf5465;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active)::after {
+    animation: hn-edge-light 4.8s ease-in-out infinite;
+  }
+  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab {
+    transition: color .2s, background-position .26s ease;
+  }
+  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab:hover {
+    background-position: left .66em center, center;
+  }
+}
+
+@keyframes hn-edge-light {
+  0%, 42% { opacity: 0; transform: translateX(-4.6em); }
+  57% { opacity: .96; }
+  77%, 100% { opacity: 0; transform: translateX(6em); }
+}

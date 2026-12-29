@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f7fcfb"/><stop offset=".6" stop-color="#fce3c4"/><stop offset="1" stop-color="#f1a99c"/>
+    </linearGradient>
+    <linearGradient id="haze" x2="0" y2="1">
+      <stop stop-color="#fff1d5" stop-opacity="0"/><stop offset="1" stop-color="#fff1d5"/>
+    </linearGradient>
+    <g id="roof">
+      <path fill="#fff3dc" d="M9 8h96v60H9Z"/>
+      <path fill="currentColor" opacity=".48" d="M9 12h96v9H9zM63 21h42v42H63z"/>
+      <path fill="currentColor" d="m0 13 20-14h68q6 10 28 14v3H0Z"/>
+      <path fill="#fff0cf" d="M38 14 55-1l20 15Z"/>
+      <path fill="currentColor" d="m44 14 11-10 12 10ZM15 26h4v13h-4zm10 0h4v13h-4zm10 0h4v13h-4zm10 0h4v13h-4z"/>
+    </g>
+    <g id="tower">
+      <path fill="#fff6de" d="M0 0h57l6 178H-6Z"/>
+      <path fill="currentColor" opacity=".48" d="M0 9h57l6 169H39L37 14H0Z"/>
+      <path fill="currentColor" d="M-12 6Q11 4 20-9h13Q43 4 71 6L57 12H0Z"/>
+      <path d="M6 23h4v15H6zm12 0h4v15h-4zm10 50h4v15h-4z" fill="currentColor"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h840v350H0Z"/>
+  <circle cx="594" cy="125" r="80" fill="#fffcef"/>
+  <path fill="#fffdf3" d="m420 96 115-8 35 4 143 4zm42 31 92-12 38 10 91 3zM85 146l98-14 67 9 77 4z"/>
+  <path fill="#f7c4a9" d="m0 201 91-28 39 9 44-26 56 15 55-43 56 27 53-22 42 24 63 11 108-39 86 34 84-42 63-7v236H0Z"/>
+  <path fill="#bea8ac" d="m0 202 53-21 104 17 72 8 55-20 57-15 47 13 64 24 44-49 21-10 47 17 67-1 52 21 157-42v206H0Z"/>
+  <g color="#867f95">
+    <use href="#tower" transform="translate(530 98) scale(.74)"/>
+    <use href="#tower" transform="translate(492 128) scale(.46)"/>
+    <use href="#tower" transform="translate(586 140) scale(.36)"/>
+    <path d="m328 288 103-87 34-3 14-37 123-1 27 10 45 59 59 60Z" fill="currentColor"/>
+    <use href="#roof" transform="translate(-25 259) scale(.85)"/>
+    <use href="#roof" transform="translate(58 195) scale(.85)"/>
+    <use href="#roof" transform="translate(141 259) scale(.85)"/>
+    <use href="#roof" transform="translate(224 211) scale(.85)"/>
+    <use href="#roof" transform="translate(307 243) scale(.85)"/>
+    <use href="#roof" transform="translate(390 211) scale(.85)"/>
+    <use href="#roof" transform="translate(473 227) scale(.85)"/>
+    <use href="#roof" transform="translate(556 227) scale(.85)"/>
+    <use href="#roof" transform="translate(639 211) scale(.85)"/>
+    <use href="#roof" transform="translate(722 243) scale(.85)"/>
+    <use href="#roof" transform="translate(805 195) scale(.85)"/>
+  </g>
+  <path fill="url(#haze)" d="M0 157h840v116H0Z"/>
+  <g color="#635e79">
+    <use href="#tower" transform="translate(135 147) scale(.86)"/>
+    <use href="#tower" transform="translate(718 132)"/>
+    <use href="#roof" transform="translate(-10 281) scale(1.26)"/>
+    <use href="#roof" transform="translate(114 233) scale(1.26)"/>
+    <use href="#roof" transform="translate(238 265) scale(1.26)"/>
+    <use href="#roof" transform="translate(362 249) scale(1.26)"/>
+    <use href="#roof" transform="translate(486 249) scale(1.26)"/>
+    <use href="#roof" transform="translate(610 265) scale(1.26)"/>
+    <use href="#roof" transform="translate(734 233) scale(1.26)"/>
+    <use href="#roof" transform="translate(858 265) scale(1.26)"/>
+  </g>
+  <g color="#39445e">
+    <use href="#roof" transform="translate(-62 280) scale(1.74)"/>
+    <use href="#roof" transform="translate(98 314) scale(1.74)"/>
+    <use href="#roof" transform="translate(258 263) scale(1.74)"/>
+    <use href="#roof" transform="translate(418 263) scale(1.74)"/>
+    <use href="#roof" transform="translate(578 297) scale(1.74)"/>
+    <use href="#roof" transform="translate(738 297) scale(1.74)"/>
+  </g>
+  <path d="M0 290Q85 215 201 292T546 314T840 246V308Q748 246 551 334T198 313Q92 244 0 337Z" fill="#dd728e" opacity=".68"/>
+  <path d="M0 329Q74 237 204 313T559 329T840 296" stroke="#fff4de" stroke-width="3" fill="none"/>
+</svg>

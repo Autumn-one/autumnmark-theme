@@ -1,0 +1,115 @@
+{
+  "entry": {
+    "id": "rangiku-haineko",
+    "name": "松本乱菊 · 灰猫轮舞",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf8",
+    "keywords": "死神 境·界 境界 松本乱菊 松本亂菊 灰猫 灰貓 猫轮舞 猫輪舞 护廷十三队 十番队 副队长 斩魄刀 始解 亮色 浅色 动漫 BLEACH Matsumoto Rangiku Haineko Neko Rinbu Shikai"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--hn-ink:#213b59;--hn-light:#bfe6ed;--hn-number:\"01\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--hn-ink:#243954;--hn-light:#c4d6e7;--hn-number:\"02\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--hn-ink:#873041;--hn-light:#ffd5ae;--hn-number:\"03\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--hn-ink:#523362;--hn-light:#e4d5f4;--hn-number:\"04\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--hn-ink:#254f5a;--hn-light:#cae6df;--hn-number:\"05\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "leaves",
+      "effects": "rustle",
+      "primary": "#a73355",
+      "secondary": "#345574"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "移动鼠标带起刃灰。单击挥刃，右键展开灰幕，中键触发赤火炮。按住左键聚灰，松开斩出，蓄力越久范围越大。在空白处移动鼠标画圈，顺时针卷起猫轮舞，逆时针聚灰还刃。每幅题图右侧都有独立特效。",
+        "names": {
+          "1": "晴昼十番",
+          "2": "低吟吧，灰猫",
+          "3": "廊下一盏",
+          "4": "猫轮舞",
+          "5": "柿影留月"
+        }
+      },
+      "en": {
+        "hint": "Move to scatter ash. Click to cut, right-click for an ash screen or middle-click for Shakkahō. Hold and release for a growing slash. Trace a circle with the pointer, clockwise for Cat Round Dance or counterclockwise to reforge the blade. Click the right half of each cover for a unique effect.",
+        "names": {
+          "1": "Sunlit Eaves",
+          "2": "Growl, Haineko",
+          "3": "One More Cup",
+          "4": "Cat Round Dance",
+          "5": "A Silver Moon"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 晴昼十番\n\n> 纸门一开，满屋子都是风。队长压住公文的那一刻，乱菊已经翻上了屋顶。\n\n## 午后的值勤簿\n\n午后的静灵廷亮得晃眼。乱菊用发带束起那摞没批完的文书，却把新队士的巡逻路线记得一清二楚。\n\n---\n\n# 低吟吧，灰猫\n\n刀尖先消失了。紧接着，**整把刀化作银灰**，从狭窄的巷口钻了进去。她的手里只剩刀柄。\n\n| 动作 | 灰猫 | 鼠标手势 |\n| --- | --- | --- |\n| 挥柄 | 落灰成刃 | 单击 |\n| 围合 | 猫轮舞 | 顺时针画圈 |\n| 收束 | 聚灰还刃 | 逆时针画圈 |\n\n# 廊下一盏\n\n<!-- tabs -->\n\n## | 值勤中\n\n墙头露出一角粉色的披巾。乱菊已经等在那里，伸手把掉队的新人拉了上来。\n\n## | 收工后\n\n檐下的酒还温着。她又添了一只小杯，把靠风的位置让了出来。\n\n<!-- /tabs -->\n\n# 猫轮舞\n\n### 风起之处\n\n一粒灰轻得托不住光。千千万万粒灰一起升起时，巷口的风也有了刃。\n\n- [x] 确认队士全部撤离\n- [ ] 把巡逻记录交给队长\n\n# 柿影留月\n\n树梢还挂着最后一枚柿子。她将它摘下来，把另一半放在身边的石阶上。河面上的银光，久久没有散去。\n\n[TOC]\n",
+      "en": "# Sunlit Eaves\n\n> A gust swept through the office. By the time her captain caught the papers, Rangiku was on the roof.\n\n## The afternoon watch\n\nShe had tied up the unfinished reports with a ribbon. She knew every turn of the new recruit’s patrol by heart.\n\n---\n\n# Growl, Haineko\n\nThe point disappeared first. Then **the steel became ash** and poured down the narrow street. Only the hilt remained.\n\n| Motion | Haineko | Gesture |\n| --- | --- | --- |\n| Cut | Ash edge | Click |\n| Enclose | Cat Round Dance | Clockwise circle |\n| Recall | Reforge the blade | Counterclockwise circle |\n\n# One More Cup\n\n<!-- tabs -->\n\n## | On patrol\n\nA pink scarf fluttered over the wall. Rangiku reached down to help the last recruit climb up.\n\n## | Off duty\n\nThe sake was still warm. She set out another cup and offered her friend the seat by the breeze.\n\n<!-- /tabs -->\n\n# Cat Round Dance\n\n### Where the wind rises\n\nA single flake was too light to catch the sun. When ten thousand rose together, even the wind had an edge.\n\n- [x] Account for the last patrol\n- [ ] Deliver the report to the captain\n\n# A Silver Moon\n\nOne persimmon still hung from the tree. She picked it and left half on the empty step beside her. Silver lingered on the water.\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "roofs.webp",
+    "shikai.webp",
+    "veranda.webp",
+    "storm.webp",
+    "persimmon.webp",
+    "guard.svg",
+    "division.svg",
+    "edge.svg",
+    "seireitei.svg",
+    "narcissus.svg"
+  ],
+  "audio": [
+    "spring",
+    "leaves",
+    "rustle",
+    "rift",
+    "wing",
+    "shatter",
+    "chime",
+    "paper",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
