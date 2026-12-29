@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 592 64">
+  <defs>
+    <g id="edge">
+      <path d="M0 33Q140 19 270 33Q118 31 0 33" fill="#196466"/>
+      <path d="M107 39Q182 23 274 35" fill="none" stroke="#c34038" stroke-width="1.4"/>
+      <path d="M148 26L218 28L244 33L218 36Z" fill="#aeccca" stroke="#367577"/>
+      <path d="M148 26L218 28L244 33L218 32Z" fill="#f4fffe"/>
+      <path d="M208 41L249 37L261 39L248 42Z" fill="#227075"/>
+      <path d="M178 20L216 20L230 24L214 24Z" fill="#639794"/>
+      <path d="M121 22L127 28L121 34L115 28Z" fill="#d19048"/>
+      <circle cx="247" cy="33" r="4" fill="#bb2a32"/>
+      <circle cx="264" cy="33" r="2.6" fill="#c68c45"/>
+    </g>
+  </defs>
+  <use href="#edge"/>
+  <use href="#edge" transform="translate(592) scale(-1 1)"/>
+  <ellipse cx="296" cy="52" rx="39" ry="4" fill="none" stroke="#6cacae"/>
+  <ellipse cx="296" cy="52" rx="59" ry="8" fill="none" stroke="#bacfcb"/>
+  <svg x="264" y="0" width="64" height="64" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="paper" x2=".5" y2="1"><stop stop-color="#fc6440"/><stop offset=".72" stop-color="#b92231"/><stop offset="1" stop-color="#75112d"/></linearGradient>
+  </defs>
+  <g transform="rotate(-21 40 40)" stroke-linecap="round">
+    <path d="M40 5V71" stroke="#183e46" stroke-width="4"/>
+    <path d="M40 58V70" stroke="#bd813b" stroke-width="6"/>
+    <path d="M38 60h4m-4 7h4" stroke="#ffe9ab" stroke-width="1.6"/>
+    <path d="M3 35Q8 18 39 11Q69 16 77 35Q39 49 3 35Z" fill="url(#paper)" stroke="#711927" stroke-width="1.3"/>
+    <path d="M4 35Q36 45 76 35Q40 61 4 35" fill="#65182a"/>
+    <path d="M9 32Q39 43 71 32M40 11Q18 18 13 37M40 11Q27 20 24 39M40 11L37 40M40 11Q50 21 51 40M40 11Q59 20 64 37" stroke="#fbd189" stroke-width="1.1" fill="none"/>
+    <path d="M9 36L40 44L72 36M23 39L40 46L59 39" stroke="#ffce8b" fill="none"/>
+    <circle cx="40" cy="9" r="3.6" fill="#deb473"/>
+    <path d="M71 38v15m0 2v8" stroke="#c72330" stroke-width="2.4"/>
+    <circle cx="71" cy="52" r="3.2" fill="#eab049"/>
+  </g>
+</svg>
+</svg>

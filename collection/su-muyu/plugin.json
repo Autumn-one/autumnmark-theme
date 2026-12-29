@@ -1,0 +1,123 @@
+{
+  "entry": {
+    "id": "su-muyu",
+    "name": "苏暮雨 · 伞下十八剑",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fbfcf8",
+    "keywords": "少年歌行 少年歌行动画 风花雪月篇 暗河传 执伞鬼 苏暮雨 蛛影 十八剑阵 十八刀阵 红纸伞 无剑城 苏家 国漫 武侠 水墨 亮色 Su Muyu Su Mu Yu Shao Nian Ge Xing Great Journey of Teenagers Dark River"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--su-frame:64%;--su-position:calc(76% - 2cqi) 45%;--su-size:auto max(100%,40.5cqi);--su-ink:#133e44;--su-wash:linear-gradient(103deg,transparent 20%,#0002 34%,#000 60%);--su-chapter:\"暗河 · 壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--su-frame:100%;--su-position:78% 47%;--su-size:cover;--su-ink:#832434;--su-wash:linear-gradient(100deg, #000b, #000 50%);--su-chapter:\"暗河 · 贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--su-frame:70%;--su-paper-height:84.4cqi;--su-paper-pos:95% 58%;--su-position:calc(80% - 1.7cqi) 46%;--su-size:auto max(131%,44cqi);--su-ink:#173e5a;--su-wash:linear-gradient(103deg,transparent 6%,#0001 18%,#000 42%);--su-chapter:\"暗河 · 叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--su-frame:60%;--su-paper-height:87.8cqi;--su-paper-pos:97% 36%;--su-position:calc(32% + 11cqi) 32%;--su-size:auto max(155%,66.8cqi);--su-ink:#164a4a;--su-wash:linear-gradient(103deg,transparent 6%,#0001 18%,#000 42%);--su-chapter:\"暗河 · 肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--su-frame:100%;--su-position:76% 29%;--su-size:cover;--su-ink:#163953;--su-wash:linear-gradient(100deg, #000b, #000 50%);--su-chapter:\"暗河 · 伍\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--su-frame:100%;--su-position:83% 61%;--su-size:cover;--su-ink:#6b391f;--su-wash:linear-gradient(100deg, #000b, #000 50%);--su-chapter:\"暗河 · 陆\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 10,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "rain",
+      "effects": "drop",
+      "primary": "#aa2634",
+      "secondary": "#106365"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击飞刃点水，右键撑伞，中键落剑雨。左键按住拈丝，伞骨依次点亮，松手破阵。移动鼠标即可画圈，顺时针散成十八剑阵，逆时针收刃归伞。点击题图右侧，查看这一卷的专属招式。",
+        "names": {
+          "1": "暮雨拦城",
+          "2": "一伞遮天",
+          "3": "暗河照影",
+          "4": "城头列刃",
+          "5": "伞骨藏锋",
+          "6": "落日归舟"
+        }
+      },
+      "en": {
+        "hint": "Click to cut the water, right-click to open the umbrella, or middle-click for blade rain. Hold to light the ribs and release to strike. Trace a circle without pressing a button, clockwise to deploy eighteen blades or counterclockwise to recall them. Click the right side of a cover for its own effect.",
+        "names": {
+          "1": "At the Gate",
+          "2": "A Paper Sky",
+          "3": "Watchful Eyes",
+          "4": "At the Wall",
+          "5": "Hidden Steel",
+          "6": "Home by Dusk"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 苏暮雨\n\n> 雨还在下。苏暮雨把伞往旁边偏了偏，替檐下那盏将熄的灯挡了一阵风。\n\n## 执伞人\n\n青石板上，脚步轻得听不见。再抬头时，**暗河**的苏家家主已经站在了城门前。\n\n---\n\n| 伞中机关 | 起手 | 收势 |\n| --- | --- | --- |\n| 十七根伞骨 | 旋伞散刃 | 牵丝回鞘 |\n| 一柄心剑 | 抽柄直刺 | 垂锋听雨 |\n\n# 一伞遮天\n\n桥上卖花的孩子已经走远，红伞才从桥头移开。\n\n<!-- tabs -->\n\n## | 伞外\n\n雨线被细刃切成两截，半空里亮了一瞬。\n\n## | 伞内\n\n他把剑柄转回掌心，接住一滴从伞沿滚落的雨。\n\n<!-- /tabs -->\n\n# 暗河照影\n\n### 一念之间\n\n水中倒映着两条路。他记得来时的那一条，也记得自己答应过，要带人走到光里去。\n\n[TOC]\n\n# 城头列刃\n\n檐铃响了三声。每一声之后，都有一根银丝从雨里现出轮廓。\n\n- [x] 送行人过桥\n- [ ] 等雨停，收伞归去\n\n# 伞骨藏锋\n\n十七把细刃散到四方，余下的一柄，始终握在自己手中。\n\n```ts\nconst ribs = 17\nconst blades = ribs + 1\n```\n\n# 落日归舟\n\n风吹动船头那盏小灯。此时江上，已没有一个人需要他拔剑。\n",
+      "en": "# Su Muyu\n\n> Rain still fell. He tilted the umbrella to shelter a little lamp from the wind.\n\n## The Umbrella Ghost\n\nNo footstep sounded on the wet stone. The head of the **Su clan** was already at the gate.\n\n---\n\n| Mechanism | Draw | Return |\n| --- | --- | --- |\n| Seventeen ribs | Scatter | Pull the silk |\n| One sword | Draw the handle | Lower the point |\n\n# A Paper Sky\n\nHe waited until the flower seller had crossed the bridge.\n\n<!-- tabs -->\n\n## | Outside\n\nFor one instant the blades divided every thread of rain.\n\n## | Inside\n\nA single drop rolled off the rim and into his palm.\n\n<!-- /tabs -->\n\n# Watchful Eyes\n\n### At the crossroads\n\nTwo paths lay reflected in the water. He remembered his promise to lead the others into daylight.\n\n[TOC]\n\n# At the Wall\n\nThe bell under the eaves rang three times. At each note another thread caught the light.\n\n- [x] See the travellers across\n- [ ] Wait out the rain\n\n# Hidden Steel\n\nSeventeen blades flew out. The last stayed in his hand.\n\n```ts\nconst ribs = 17\nconst blades = ribs + 1\n```\n\n# Home by Dusk\n\nA lantern swung over the water. Tonight the sword could rest.\n"
+    }
+  },
+  "media": [
+    "gate.webp",
+    "canopy.webp",
+    "vigil.webp",
+    "rampart.webp",
+    "array.webp",
+    "dusk.webp",
+    "ferry.webp",
+    "umbrella.svg",
+    "sword.svg",
+    "hub.svg",
+    "divider.svg"
+  ],
+  "audio": [
+    "pines",
+    "rain",
+    "drop",
+    "rift",
+    "wing",
+    "shatter",
+    "chime",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

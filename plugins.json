@@ -2427,6 +2427,27 @@
         "bytes": 475728,
         "sha256": "9a96e41c088c40b09b60a8e41eaf9897a2e890d037371a315349302c13b18895"
       }
+    },
+    {
+      "id": "su-muyu",
+      "name": "苏暮雨 · 伞下十八剑",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fbfcf8",
+      "keywords": "少年歌行 少年歌行动画 风花雪月篇 暗河传 执伞鬼 苏暮雨 蛛影 十八剑阵 十八刀阵 红纸伞 无剑城 苏家 国漫 武侠 水墨 亮色 Su Muyu Su Mu Yu Shao Nian Ge Xing Great Journey of Teenagers Dark River",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/su-muyu/1/manifest.json",
+        "bytes": 35944,
+        "sha256": "3c71519db00b9726e16422b4eb9ce635879bc94e062e4ec55f2604433a8521e6"
+      },
+      "preview": {
+        "path": "collection/su-muyu/preview.png",
+        "bytes": 452942,
+        "sha256": "68c34aded69e5293aba4de6e2b89e4756c2bf2d3c392b7dac509d0dda21587b6"
+      }
     }
   ]
 }

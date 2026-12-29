@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88">
+  <g transform="translate(44 44)" fill="#b22934" stroke="#85343d" stroke-linejoin="round">
+    <circle r="34" fill="none" stroke="#cf9657" stroke-width="1.5"/>
+    <path transform="rotate(0.00)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(21.18)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(42.35)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(63.53)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(84.71)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(105.88)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(127.06)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(148.24)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(169.41)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(190.59)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(211.76)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(232.94)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(254.12)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(275.29)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(296.47)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(317.65)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#448383" stroke="#fff0bc" stroke-width="1.3"/>
+    <path transform="rotate(338.82)" d="M0 -43L3 -24L0 -9L-3 -24Z" fill="#aa2430" stroke="#fff0bc" stroke-width="1.3"/>
+    <circle r="8" fill="#104450" stroke="#ffd185" stroke-width="2"/>
+    <path d="M0 -6L3 0L0 6L-3 0Z" fill="#edaf51" stroke="none"/>
+  </g>
+</svg>
