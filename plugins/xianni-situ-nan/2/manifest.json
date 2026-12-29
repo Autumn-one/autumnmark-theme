@@ -1,0 +1,222 @@
+{
+  "id": "xianni-situ-nan",
+  "api": 1,
+  "revision": 2,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--sn-fit:122% auto;--sn-pos:25% 11%;--sn-volume:\"卷壹\";--sn-ink:#782529}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--sn-pos:30% 21%;--sn-volume:\"卷贰\";--sn-ink:#942513}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--sn-fit:114% auto;--sn-pos:10% 23%;--sn-volume:\"卷叁\";--sn-ink:#571f35}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--sn-pos:50% 26%;--sn-volume:\"卷肆\";--sn-ink:#1d4652}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--sn-pos:84% 30%;--sn-volume:\"卷伍\";--sn-ink:#4c3264}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--sn-pos:12% 33%;--sn-fade:32%;--sn-volume:\"卷陆\";--sn-ink:#16444c}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "falls",
+      "effects": "spark",
+      "primary": "#b23623",
+      "secondary": "#16717b"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "altar"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击施展寂灭指，右键凝黄泉冰焰，中键护住双魂。长按左键点亮九窍，松开破空。移动鼠标顺时针画圈唤朱雀展翼，逆时针画圈令三丹与冰焰倒卷入天逆珠。点击每卷题图右侧可看本卷神通。",
+        "names": {
+          "1": "朱雀归来",
+          "2": "寂灭一指",
+          "3": "断臂护魂",
+          "4": "重塑肉身",
+          "5": "问鼎初醒",
+          "6": "并肩远行"
+        }
+      },
+      "en": {
+        "hint": "Click for Extinction, right-click for ice flame, middle-click to shelter two souls. Hold to light nine gates and release to split the sky. Circle clockwise for the Vermilion Bird or counterclockwise to draw the three cores into the pearl. Click the right of a cover for its art.",
+        "names": {
+          "1": "Vermilion Dawn",
+          "2": "Finger of Extinction",
+          "3": "Two Souls",
+          "4": "Reborn",
+          "5": "Awakening",
+          "6": "Side by Side"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 朱雀归来\n\n> 司徒南从前总说，等他有了肉身，头一件事便是去做个逍遥王爷。\n\n## 天逆珠里\n\n王林摊开掌心。**石珠**还是凉的，耳边却响起一声久违的笑。那人嫌他走得慢，自己倒在珠里睡了几百年。[^珠]\n\n---\n\n# 寂灭一指\n\n| 神通 | 所见 | 所守 |\n| :--- | :--- | :--- |\n| 寂灭指 | 长空开裂 | 一条生路 |\n| 黄泉升窍诀 | 三丹凝寒 | 一身修为 |\n| 元神出窍 | 双灯不灭 | 两缕魂魄 |\n\n### 指落长空\n\n他只朝天上指了指。片刻后，云层从正中分开，山头才传来一声闷雷。\n\n# 断臂护魂\n\n<!-- tabs -->\n\n## | 珠外\n\n王林听见有人喊他。那声音隔着风雪，越来越远。\n\n## | 珠内\n\n司徒南将两缕将散的魂护进天逆珠。等王林再来问他，他已经闭上了眼。\n\n<!-- /tabs -->\n\n> [!IMPORTANT]\n> 珠里还有两点灯火。只要这两点光还在，他便能认得回家的路。\n\n# 重塑肉身\n\n<!-- fold open -->\n\n**醒来的第一句话**\n\n先欠下一壶酒。等我们都活着回去，再来算利息。\n\n<!-- /fold -->\n\n他抬起双手，左看右看。那只久违的手，头一次伸出去，便重重拍在老友肩头。\n\n- [x] 寻回故人\n- [x] 重见天日\n- [ ] 备一坛好酒\n\n# 问鼎初醒\n\n风吹过白发。昔日的**二代朱雀子**对着水面看了半天，终于笑了。*这张脸，倒比王林还年轻些。*\n\n#### 寒气入窍\n\n行气九周，每三周结一丹。记下第 $n$ 周的寒丹数 $D_n$。\n\n$$\nD_n = \\left\\lfloor\\frac n3\\right\\rfloor, \\quad 0 \\leq n \\leq 9\n$$\n\n```ts title=\"黄泉升窍诀\" {2}\nconst turns = 9\nconst cores = Math.floor(turns / 3)\n```\n\n# 并肩远行\n\n##### 朱雀星外\n\n他在星图上勾掉了~~王府~~，又把它添了回去。==先陪兄弟走这一程。==\n\n###### 酒钱簿\n\n今日记账，王林欠酒 <u data-blank=\"一\">＿＿</u> 壶。\n\n```input\n等老子当了王爷，给你留个好位子。\n```\n\n[TOC]\n\n[^珠]: 天逆珠曾是司徒南元神的栖身之处。\n",
+      "en": "# Vermilion Dawn\n\n> Once he had a body again, Situ Nan used to say, the first thing he would do was become a prince of leisure.\n\n## Inside the pearl\n\nThe **stone pearl** was cold. Then Wang Lin heard an old friend laugh. How could a man who had slept for centuries complain about being kept waiting?[^pearl]\n\n---\n\n# Finger of Extinction\n\n| Art | Sign | What it kept safe |\n| :--- | :--- | :--- |\n| Extinction | A fissure in the sky | A way out |\n| Underworld art | Three cold cores | A lifetime of training |\n| Spirit ward | Two burning lamps | Two souls |\n\n### An open sky\n\nHe raised one finger. Clouds parted, and a moment later thunder rolled across the ridge.\n\n# Two Souls\n\n<!-- tabs -->\n\n## | Outside\n\nWang Lin heard someone call through the snow. The wind rose and carried the voice away.\n\n## | Inside\n\nSitu Nan drew the two fading souls into the pearl. By the time Wang Lin returned, his friend was asleep.\n\n<!-- /tabs -->\n\n> [!IMPORTANT]\n> Two lights still burned in the pearl. They would guide him home.\n\n# Reborn\n\n<!-- fold open -->\n\n**A debt to collect**\n\nYou owe me a jar of wine. We'll settle the interest when we both get back.\n\n<!-- /fold -->\n\nHe turned his new hands over. The first thing he did with the one he had lost was slap his old friend on the shoulder.\n\n- [x] Find an old friend\n- [x] Step into daylight\n- [ ] Bring wine\n\n# Awakening\n\nWhite hair stirred in the breeze. The **second Vermilion Bird** looked down at his reflection and grinned. *Younger than Wang Lin.*\n\n#### Cold cores\n\nOne core forms every three cycles. After $n$ cycles the count is $D_n$.\n\n$$\nD_n=\\left\\lfloor\\frac n3\\right\\rfloor, \\quad 0 \\leq n \\leq 9\n$$\n\n```ts title=\"Cold cores\" {2}\nconst turns = 9\nconst cores = Math.floor(turns / 3)\n```\n\n# Side by Side\n\n##### Beyond the stars\n\nHe crossed ~~palace~~ off his map, then pencilled it back in. ==My friend comes first.==\n\n###### Wine ledger\n\nWang Lin owes <u data-blank=\"one\">＿＿</u> jar of wine.\n\n```input\nWhen I'm a prince I'll save you the best seat.\n```\n\n[TOC]\n\n[^pearl]: Situ Nan once sheltered his spirit in the Heaven Defying Pearl.\n"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeColor: #ab3020;\n  --themeColor10: #bb361716;\n  --themeColor20: #ba391b30;\n  --editorColor: #303d43;\n  --editorBgColor: #fffdf8;\n  --proseAccent: #a02c19;\n  --headingColor: #183f49;\n  --h1Color: #7e2623;\n  --h2Color: #183f49;\n  --h3Color: #a33422;\n  --selectionColor: #c4e7e6;\n  --highlightColor: #ffdc82;\n  --codeBgColor: #f9e9dd;\n  --codeBlockBgColor: #edf6f5;\n  --codeBlockColor: #163c48;\n  --blockquoteBorderColor: #b73820;\n  --tableBorderColor: #c7dcda;\n  --sideBarBgColor: #f5f6f0;\n  --sideBarBorderColor: #d7ddd4;\n  --sideBarColor: #163f46;\n  --sideBarTitleColor: #143e46;\n  --sideBarTextColor: #455957;\n  --sideBarIconColor: #557371;\n  --sideBarItemHoverBgColor: #e2ece5;\n  --itemBgColor: #fffdf8;\n  --buttonPrimaryBgColor: #a6311d;\n  --buttonPrimaryBgColorHover: #89221a;\n  --sn-brush: 'STKaiti', 'KaiTi', 'Kaiti SC', 'FangSong', 'Songti SC', 'Noto Serif CJK SC', Georgia, serif;\n  --sn-paper: am-file(realm.webp);\n  --sn-plume: am-file(plume.svg);\n  --sn-pearl: am-file(pearl.svg);\n  --sn-wing: am-file(wing.svg);\n  --sn-frost: am-file(rift.svg);\n  --am-art-1: am-file(pearl.webp);\n  --am-art-2: am-file(void.webp);\n  --am-art-3: am-file(oath.webp);\n  --am-art-4: am-file(rebirth.webp);\n  --am-art-5: am-file(ascend.webp);\n  --am-art-6: am-file(companion.webp);\n  --cover-art: var(--sn-paper);\n}\n\n.side-bar.theme-sidebar::before, .theme-sidebar::before {\n  background: var(--sn-paper) left bottom / auto min(55%, 390px) no-repeat;\n  mask-image: linear-gradient(transparent 46%, #000);\n  opacity: .59;\n}\n.side-bar .outline-heading h2 {\n  padding-inline-start: 1.75em;\n  font-family: var(--sn-brush);\n  letter-spacing: .1em;\n  color: #902815;\n  background: var(--sn-pearl) left center / 1.32em no-repeat;\n}\n\n.side-bar :is(.side-bar-file, .side-bar-toc .el-tree-node__content):hover { background-color: #daeae4b3; }\n.side-bar .side-bar-file.active,\n.side-bar .side-bar-toc :is(.el-tree-node, .virtual-outline-row).is-current > .el-tree-node__content {\n  color: #962912;\n  background: linear-gradient(103deg, #f8dcc5, #fffaf1d9 78%, #f6e5cfaa);\n  box-shadow: inset 3px 0 #bb3617, inset 0 -1px #e5c9ac;\n}\n.side-bar .side-bar-toc .is-current > .el-tree-node__content .el-tree-node__label {\n  padding-inline-start: 1.55em;\n  background: var(--sn-plume) left center / 1.28em no-repeat;\n}\n.editor-tabs .tabs-container > li.active {\n  color: #972612;\n  background: linear-gradient(113deg, #fbe7d4, #fffdf8 66%, #d6eeea);\n  box-shadow: inset 0 -2px #b6361a;\n}\n.covers-list .thumbnail { background-position: center 30%; }\n.covers-list button[data-cover='3'] .thumbnail { background-position: 50% 24%; }\n\n.mu-container {\n  container-type: inline-size;\n  color: var(--editorColor);\n  --link-color: #006a76;\n  --strong-color: #9f2a19;\n  --em-color: #145e62;\n  --code-new-inline-diff-background-color: #cdeee2;\n  --code-old-inline-diff-background-color: #ffdad3;\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    color: inherit;\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    font-size: 1em;\n    --link-color: #006a76;\n    --strong-color: #9f2a19;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    --strong-color: inherit;\n    --em-color: inherit;\n    --link-color: inherit;\n    color: var(--headingColor);\n    background: none;\n    text-shadow: none;\n    box-shadow: none;\n    border: 0;\n    font: 700 1.17em/1.5 var(--sn-brush);\n    letter-spacing: .04em;\n    text-align: start;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    display: flex;\n    align-items: center;\n    box-sizing: border-box;\n    min-height: max(148px, 29cqi);\n    margin: .76em 0 .58em;\n    padding: max(47px, 8cqi) 54% max(34px, 6.6cqi) 6.5%;\n    font: 700 clamp(21px, var(--am-title-size, 7.35cqi), 79px)/1.25 var(--sn-brush);\n    letter-spacing: .035em;\n    color: var(--sn-ink, var(--h1Color));\n    text-shadow: 0 1px #fff, 0 0 8px #fffdf4;\n    background:\n      linear-gradient(102deg, #fffdf845, #fffcf0b3 30%, transparent 65%),\n      var(--sn-paper) left 61% / 100% auto no-repeat, #fff7ed;\n    border-radius: 3px 22px;\n    box-shadow: 0 0 0 1px #bf884b7a, 0 7px 17px #5a261014;\n    print-color-adjust: exact;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: 0 0 0 auto;\n    z-index: -1;\n    width: 59%;\n    background: var(--am-picture, var(--am-art-1)) var(--sn-pos, 25% 11%) / var(--sn-fit, cover) no-repeat;\n    mask-image: linear-gradient(102deg, transparent 10%, #0001 14%, #000a 26%, #000 var(--sn-fade, 39%));\n    border-radius: inherit;\n    pointer-events: none;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: var(--sn-volume, '卷壹');\n    position: absolute;\n    top: clamp(14px, 4.3cqi, 70px);\n    left: 6.8%;\n    padding: .22em 9.3em .22em .46em;\n    color: #fff6db;\n    background: linear-gradient(120deg, #8b2417, #ca4724) left / 3.2em 100% no-repeat,\n      var(--sn-pearl) 7.35em center / 1.32em no-repeat,\n      var(--sn-wing) right center / 8.5em auto no-repeat;\n    text-shadow: none;\n    font: bold clamp(11px, 1.82cqi, 22px)/1.24 var(--sn-brush);\n    letter-spacing: .17em;\n    border-radius: 2px;\n    pointer-events: none;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    white-space: pre-wrap;\n    overflow-wrap: anywhere;\n    text-wrap: balance;\n    min-width: 0;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: .16em 0 .27em 1.54em;\n    margin: 1.33em 0 .62em;\n    font-size: 1.6em;\n    background: var(--sn-plume) left .07em / 1.4em no-repeat,\n      linear-gradient(90deg, #b32b1b, #dda251 18%, #9bbdbb 51%, transparent) left bottom / 100% 1px no-repeat;\n  }\n  :scope h3.mu-atx-heading {\n    padding: .12em .25em .12em 1.48em;\n    color: var(--h3Color);\n    font-size: 1.37em;\n    background: var(--sn-pearl) left center / 1.17em no-repeat;\n  }\n  :scope h4.mu-atx-heading {\n    font-size: 1.26em;\n    color: #115c69;\n    padding-inline-start: 1.62em;\n    background: var(--sn-frost) left center / 1.37em no-repeat;\n  }\n  :scope h5.mu-atx-heading {\n    padding-inline-start: .64em;\n    color: #88322b;\n    border-inline-start: 4px double #cc753b;\n  }\n  :scope h6.mu-atx-heading {\n    font-size: 1.03em;\n    color: #68512b;\n    letter-spacing: .14em;\n    text-decoration: underline #dca94d;\n    text-underline-offset: .32em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    color: #234b54;\n    margin-block: 1.23em;\n    background: var(--sn-plume) right .84em center / 2.2em no-repeat,\n      linear-gradient(112deg, #ffefdf, #fffaf3 50%, #e9f4f2);\n    border: 0;\n    border-radius: 1px 17px;\n    box-shadow: inset 0 0 0 1px #e0b98e70;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 3px;\n    background: linear-gradient(#b22b18, #dea342, #197587);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    padding-inline-end: 2em;\n    margin-block: .26em;\n    font: 600 1.12em/1.82 var(--sn-brush);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph + .mu-paragraph) {\n    background: var(--sn-frost) right .85em bottom .9em / 2em no-repeat, linear-gradient(127deg, #e1f3f2, #fffaf1);\n  }\n  :scope .mu-block-quote .mu-block-quote:not(.mu-github-alert) {\n    background: #fffcf4a8;\n    border-inline-start: 2px solid #377e82;\n  }\n  :scope :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading) :is(a.mu-inline-rule, .mu-link) {\n    text-decoration: underline #d29743;\n    text-underline-offset: .21em;\n    text-decoration-thickness: .09em;\n  }\n  :scope .mu-paragraph a.mu-inline-rule.mu-reference-link { text-decoration-style: dashed; }\n  :scope .mu-paragraph a.mu-inline-rule.mu-auto-link { text-decoration-style: dotted; }\n  :scope :is(a.mu-inline-rule, .mu-link):hover { color: #b32a14; background: #ffefd1; }\n  :scope code.mu-inline-rule {\n    color: #902f23;\n    background: #fbecdf;\n    padding: .14em .36em;\n    border-radius: 2px 6px;\n    box-shadow: inset 0 -1px #e8c399;\n  }\n  :scope mark {\n    padding: .07em .17em;\n    color: #623613;\n    background: linear-gradient(175deg, #fff0bc, #ffdb7f);\n    border-radius: 2px 5px;\n  }\n  :scope :is(.mu-order-list, .mu-bullet-list) > li::marker {\n    color: #af341d;\n    font: 700 1em var(--sn-brush);\n  }\n  :scope .mu-bullet-list > li:not(.mu-task-list-item)::marker { content: '◆  '; font-size: .8em; }\n  :scope .mu-bullet-list .mu-bullet-list > li:not(.mu-task-list-item)::marker { content: '◇  '; color: #126876; }\n  :scope .mu-order-list[data-style^='lower'] > li::marker { color: #096a72; font-style: italic; }\n  :scope .mu-order-list[data-style^='upper'] > li::marker { color: #8d541b; }\n  :scope .mu-order-list[data-style$='roman'] > li::marker { font-family: Georgia, serif; }\n  :scope .mu-order-list[data-delimiter='.']:not([data-style]) > .mu-list-item::before {\n    background: linear-gradient(118deg, #832219, #c0351c);\n    color: #fffae3;\n    border-radius: 2px 7px;\n    box-shadow: inset 0 0 0 1px #c69050;\n  }\n  :scope .mu-task-list-item > .mu-task-list-checkbox::before {\n    background: #ecf6f2;\n    box-shadow: inset 0 0 0 1px #3c8586;\n    border-radius: 3px 7px;\n  }\n  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n    background: linear-gradient(135deg, #922119, #c8451a);\n    box-shadow: inset 0 0 0 1px #bd7239;\n  }\n  :scope .mu-content:not(.mu-hide)::selection, :scope .mu-content :not(.mu-hide)::selection {\n    color: #173c42;\n    background: var(--selectionColor);\n  }\n  @container (width < 500px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      min-height: clamp(106px, 34cqi, 160px);\n      padding: 36px 52% max(30px, 9cqi) 4.5%;\n      font-size: clamp(16px, var(--am-title-size, 7cqi), 33px);\n      letter-spacing: .01em;\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      top: 11px;\n      left: 5%;\n      padding-inline-end: 6em;\n      background-size: 3.2em 100%, 1em, 5.55em auto;\n      background-position: left, 5.45em center, right center;\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before { background-size: cover; background-position-x: 50%; }\n  }\n}\n:root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active) {\n  position: relative;\n  height: max(2.85em, 46px);\n  margin-block: 1.15em;\n  border: 0;\n  background: none;\n}\n:root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active)::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  height: 100%;\n  transform: none;\n  border: none;\n  background: var(--sn-pearl) center / min(10%, 2.28em) auto no-repeat,\n    var(--sn-wing) center / min(100%, 21em) auto no-repeat,\n    linear-gradient(90deg, transparent, #c7914c calc(50% - 10em), transparent calc(50% - 7em) calc(50% + 7em), #c7914c calc(50% + 10em), transparent)\n      center / 100% 1px no-repeat;\n  pointer-events: none;\n}\n:root .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background: radial-gradient(ellipse closest-side, #78ffff82, transparent) center / 2.5em 78% no-repeat;\n  pointer-events: none;\n}\n.mu-container .mu-thematic-break.mu-active {\n  color: #9d391f;\n  background: linear-gradient(90deg, #ffeddb, transparent);\n}\n\n:is(.mu-container, .markdown-body) .mu-table-inner {\n  --table-border-color: #bed4d1;\n  color: #1b414c;\n  background: #fffefb;\n  box-shadow: 0 2px #bd7e32;\n  font-variant-numeric: tabular-nums;\n}\n:is(.mu-container, .markdown-body) .mu-table-inner tr:nth-child(even) > td:not(.mu-table-cell-selected) { background-color: #ecf6f4; }\n:is(.mu-container, .markdown-body) .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) { background-color: #ffead1; }\n:is(.mu-container, .markdown-body) .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  --strong-color: #ffe9b4;\n  --link-color: #a4f4ee;\n  --em-color: #ffdda4;\n  background: linear-gradient(113deg, #123844, #185966);\n  color: #fff6de;\n  font: 700 1.1em/1.65 var(--sn-brush);\n  letter-spacing: .055em;\n  box-shadow: inset 0 2px #cf8c37, inset 0 -1px #f4c06b;\n}\n:is(.mu-container, .markdown-body) .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td):first-child {\n  padding-inline-start: max(2.15em, var(--mu-cell-padding-x, 13px));\n  background: var(--sn-pearl) left .48em center / 1.33em no-repeat, linear-gradient(113deg, #123844, #185966);\n}\n.mu-container .mu-table-inner .mu-table-cell:is([colspan], [rowspan]) { box-shadow: inset 2px 0 #c99b5e; }\n.mu-container .mu-table-inner .mu-table-cell-selected { background-color: #c8e7e2; }\n.mu-container .mu-table-guide { background: #c66724; }\n\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  border-bottom: 1px solid #c59245;\n  background: linear-gradient(0deg, #f9ebdf, transparent 78%);\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {\n  padding-inline: 2.22em 1em;\n  border-radius: 2px 16px 0 0;\n  background: var(--sn-plume) left .52em center / 1.35em no-repeat, #fbebdc;\n  color: #8d301d;\n  box-shadow: inset 0 1px #efd2b0;\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #ffddba; }\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  background: var(--sn-pearl) left .5em center / 1.29em no-repeat, linear-gradient(111deg, #852223, #be3d19);\n  color: #fff9e5;\n  box-shadow: inset 0 1px #ce8037;\n  border-bottom-color: #ffc665;\n}\n.mu-container :is(.mu-content-tabs-source, .mu-content-tabs-add) { color: #275d60; }\n.mu-container :is(.mu-content-tab-input, .mu-content-tabs-source[aria-pressed='true']) { color: #86261a; background: #ffe9d1; }\n.mu-container .mu-content-tabs-end {\n  height: 1.34em;\n  border-bottom: 0;\n  background: var(--sn-pearl) center / auto 80% no-repeat,\n    var(--sn-wing) center / auto 100% no-repeat,\n    linear-gradient(90deg, transparent, #b4d0cc 31%, transparent 46% 54%, #b4d0cc 69%, transparent) center / 100% 1px no-repeat;\n}\n\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: #fffdf8;\n  --toc-ink: #193e43;\n  --toc-text: #35464f;\n  --toc-accent: #9b2a18;\n  --toc-number: #a23220;\n  --toc-rule: #daddd0;\n  --toc-twig: #99c0bb;\n  --toc-highlight: #fce6d0;\n  --toc-sky: linear-gradient(90deg, #fff9edeb, #fffbf25e 49%, transparent 75%), var(--sn-paper) right 27% / 100% auto no-repeat;\n  --toc-ribbon: var(--sn-pearl) center 41% / 74% auto no-repeat, linear-gradient(99deg, #7f201d, #c3471b);\n  --toc-heading: var(--sn-brush);\n  border-radius: 3px 18px;\n  box-shadow: 0 5px 17px #4035200e;\n}\n:root :is(.mu-container, .markdown-body) .toc-container > .toc-title {\n  border-radius: 3px 18px 0 0;\n  border-bottom: 1px solid #d19c55;\n}\n:root :is(.mu-container, .markdown-body) .toc-container > .toc-title::after { content: none; }\n:root :is(.mu-container, .markdown-body) .toc-container .toc-children .toc-row::before {\n  border-radius: 100% 0;\n  background: #aa3a1f;\n}\n:root .mu-container .toc-row:hover { color: #962511; }\n\n:root .mu-container .mu-github-alert[data-alert-type='note'] { --mu-alert-color: #15678d; --sn-sigil: var(--sn-pearl); }\n:root .mu-container .mu-github-alert[data-alert-type='tip'] { --mu-alert-color: #0b705c; --sn-sigil: var(--sn-frost); }\n:root .mu-container .mu-github-alert[data-alert-type='important'] { --mu-alert-color: #714386; --sn-sigil: var(--sn-pearl); }\n:root .mu-container .mu-github-alert[data-alert-type='warning'] { --mu-alert-color: #965511; --sn-sigil: var(--sn-plume); }\n:root .mu-container .mu-github-alert[data-alert-type='caution'] { --mu-alert-color: #ad2718; --sn-sigil: var(--sn-plume); }\n.mu-container .mu-block-quote.mu-github-alert {\n  background: linear-gradient(106deg, color-mix(in srgb, var(--mu-alert-color) 10%, #fffef7), #fffdf8);\n  border-inline-start: 3px solid var(--mu-alert-color);\n  border-radius: 2px 15px;\n  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mu-alert-color) 24%, transparent);\n}\n.mu-container .mu-github-alert .mu-alert-title {\n  font: 700 1.07em/1.68 var(--sn-brush);\n  letter-spacing: .05em;\n  padding-inline-end: 1.6em;\n  background: var(--sn-sigil) right center / 1.36em no-repeat;\n  border-bottom: 1px solid color-mix(in srgb, var(--mu-alert-color) 16%, transparent);\n}\n.mu-container .mu-fold-block-header::before, .markdown-body .mu-export-fold {\n  background: linear-gradient(113deg, #e4f2ee, #fff8ed);\n  box-shadow: inset 0 0 0 1px #c8dbd4, inset 3px 0 #227177;\n  border-radius: 2px 15px;\n}\n.mu-container .mu-fold-block-toggle, .markdown-body .mu-export-fold > summary {\n  color: #175663;\n  font: bold 1.05em/1.55 var(--sn-brush);\n  padding-inline-end: 2.1em;\n  background: var(--sn-frost) right .55em center / 1.3em no-repeat;\n}\n.mu-container .mu-fold-block-toggle[aria-expanded='true'], .markdown-body .mu-export-fold[open] > summary {\n  color: #9c321f;\n  background-image: var(--sn-plume);\n}\n.mu-container .mu-fold-block-settings > summary, .mu-container .mu-fold-block-toggle::before { color: #9a5123; }\n.mu-container .mu-fold-block-actions button:hover { background-color: #ffebd5; }\n.mu-container .mu-input-box [data-input-box] {\n  color: #164854;\n  background: repeating-linear-gradient(to bottom, transparent 0 calc(1lh - 1px), #e2d1b67d calc(1lh - 1px) 1lh) left .65em / 100% 1lh,\n    linear-gradient(117deg, #fffdf4, #f9efdd);\n  border: 1px solid #cba569;\n  border-radius: 2px 14px;\n  box-shadow: inset 3px 0 #b83e1e;\n}\n.mu-container .mu-input-box.mu-active [data-input-box] { border-color: #aa341d; }\n.mu-container :is(u.mu-inline-blank, u[data-blank]) {\n  color: #0b616c;\n  background: #daefec;\n  text-decoration: underline #0e7a81 2px;\n  text-underline-offset: .22em;\n  border-radius: 3px;\n}\n.mu-container .mu-inline-blank:hover { background: #ffe5b9; }\n.mu-blank-editor { color: #8d2f1f; background: #fff9ed; border-color: #bf6531; }\n.mu-container :is(.mu-gray:not(.mu-hide), .mu-reference-marker, .mu-link-in-bracket, .mu-image-marked-text, .mu-html-tag) { color: #796951; }\n.mu-container :is(.mu-reference-label, .mu-language) { color: #9f321f; }\n.mu-container .mu-reference-title { color: #195f69; font-style: italic; }\n.mu-container :is(a[name], a[id]):target { outline: 2px solid #c79042; outline-offset: 3px; }\n.mu-container .mu-soft-line-break:not(.mu-hide) { color: #286970; }\n.mu-container .mu-html-escape-marker { color: #915625; }\n.mu-container .mu-inline-image.mu-image-fail::before { color: #a3311d; }\n.mu-container :is(.mu-fold-toggle, .mu-copy-header-link) { color: #aa381e; }\n.mu-container .mu-fold-toggle.mu-folded { background: #fbe5cd; border-radius: 2px 7px; }\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: #486460;\n  text-decoration: line-through #759b97;\n}\n.mu-container .mu-paragraph :is(strong, b).mu-inline-rule { color: var(--strong-color); }\n.mu-container .mu-paragraph em.mu-inline-rule { color: var(--em-color); }\n.mu-container .mu-paragraph :is(em strong, strong em).mu-inline-rule { color: #853566; }\n.mu-container abbr[title] { color: #0b636e; text-decoration: underline dotted #ac6533; text-underline-offset: .2em; }\n.mu-container :is(s, strike).mu-raw-html { color: #786461; text-decoration-color: #b9462a; }\n.mu-container :is(.mu-table-cell, .mu-footnote, .mu-html-preview) :is(mark, code.mu-inline-rule) {\n  color: #772b16;\n  background: #ffe5ad;\n  border-radius: 2px 5px;\n}\n.mu-container :is(.mu-table-cell, .mu-footnote) a.mu-inline-rule { text-decoration: underline #c68a36; }\n.mu-container .mu-html-preview details, .markdown-body details:not(.mu-export-fold) {\n  background: linear-gradient(100deg, #f0f8f4, #fff5e6);\n  border: 1px solid #c8d7c9;\n  border-radius: 2px 10px;\n}\n.mu-container .mu-html-preview summary, .markdown-body details:not(.mu-export-fold) > summary {\n  color: #195f68;\n  font-weight: bold;\n}\n.mu-container .mu-html-preview :is(code, samp, var) { color: #8f291d; background: #f9ebdc; }\n.mu-container .mu-html-container { box-shadow: inset 3px 0 #26747a; }\n.mu-container .mu-emoji-marked-text::before { filter: drop-shadow(0 1px 1px #c97e314d); }\n.mu-container .mu-emoji-marked-text:not(.mu-hide), .mu-container .mu-html-escape:not(.mu-hide) { color: #996122; }\n.mu-container .mu-html-escape::before { color: #344f54; }\n.mu-container .mu-hard-line-break-space::before { color: #a44721; }\n.mu-container del.mu-inline-rule:not(.mu-inline-diff-deletion) {\n  color: #786461;\n  text-decoration: line-through #b9462a 1.6px;\n}\n.mu-container ins.mu-inline-diff-addition {\n  color: #075349;\n  background: var(--code-new-inline-diff-background-color);\n  box-shadow: inset 0 -2px #379477;\n}\n.mu-container del.mu-inline-diff-deletion {\n  color: #86201d;\n  background: var(--code-old-inline-diff-background-color);\n  box-shadow: inset 0 -2px #cc5b42;\n}\n.mu-container :is(ins.mu-inline-diff-addition, del.mu-inline-diff-deletion) { border-radius: 1px 5px; box-decoration-break: clone; }\n.mu-container sup.mu-inline-rule:not(.mu-inline-footnote-identifier) { color: #a72e17; font-weight: bold; }\n.mu-container sub.mu-inline-rule { color: #056975; font-weight: bold; }\n.mu-container u.mu-raw-html:not(.mu-inline-blank) { text-decoration: underline #b65f29 1.5px; text-underline-offset: .18em; }\n.mu-container kbd {\n  color: #1e4852;\n  background: linear-gradient(#fffef5, #e4efe9);\n  border: 1px solid #9bbdb6;\n  border-radius: 4px;\n  box-shadow: 0 2px #b6cec7;\n  font: 600 .88em/1.5 var(--mu-code-font-family, monospace);\n  padding: .06em .35em;\n}\n.mu-container .mu-ruby-render rt { color: #a03818; }\n.mu-container .mu-content :is(.mu-ruby, .mu-math):not(.mu-hide) > :is(.mu-math-render, .mu-ruby-render) {\n  background: #fffcf3;\n  box-shadow: 0 0 0 1px #d1ad6a, 0 5px 12px #70372118;\n}\n.mu-container .mu-content .mu-inline-footnote-identifier {\n  background: linear-gradient(120deg, #144654, #18747a);\n  border-radius: 2px 6px;\n  box-shadow: inset 0 -1px #c59650;\n  color: #fff7df;\n}\n.mu-container .mu-inline-footnote-identifier > a { color: inherit; }\n:root .mu-container figure.mu-footnote {\n  opacity: 1;\n  background: linear-gradient(110deg, #e8f4f2, #fff9ee);\n  border-inline-start: 2px solid #368487;\n  border-radius: 0 15px 0 12px;\n  color: #354f54;\n  padding-block-start: 1.85em;\n}\n.mu-container figure.mu-footnote > .mu-footnote-input { color: #923221; }\n.mu-container figure.mu-footnote > i.mu-footnote-backlink { color: #136c74; }\n\n.mu-container pre.mu-frontmatter {\n  background: linear-gradient(106deg, #fbefe0, #fdf9f1);\n  color: #613c22;\n  border-block: 2px solid #d6ac6b;\n  border-inline: 1px solid #efdbc1;\n  border-radius: 2px 12px;\n}\n.mu-container pre.mu-frontmatter :is(.token.key, .token.property, .token.atrule) { color: #932e1a; }\n.mu-container pre.mu-code-panel:not(.mu-input-box), .markdown-body .mu-export-code pre {\n  --mu-code-line-highlight: #df8e3a2e;\n  --mu-code-edge-background: linear-gradient(transparent, #c9e4e1);\n  color: #183e49;\n  background: #f1f8f6;\n  border: 1px solid #c3dad5;\n  border-radius: 2px 14px;\n}\n.mu-container pre.mu-code-block:not(.mu-input-box) {\n  box-shadow: inset 3px 0 #24767a, 0 3px 9px #1246490a;\n}\n.mu-container pre.mu-code-block.mu-indented-code {\n  box-shadow: inset 3px 0 #bd7937;\n  border-radius: 0 11px 0 0;\n}\n.mu-container pre.mu-code-panel > .mu-code-block-title,\n.markdown-body .mu-export-code figcaption {\n  color: #8a311d;\n  font: bold 1.06em/1.5 var(--sn-brush);\n  background-color: transparent;\n}\n.mu-container pre.mu-code-block::before, .mu-container pre.mu-code-block > .mu-language-input { color: #175f69; }\n.mu-container pre.mu-code-block::after { border-bottom-color: #c0dad4; }\n.mu-container .mu-line-numbers-rows > span::before { color: #547679; }\n.mu-container .mu-code-panel .mu-code-copy:hover { color: #a53d24; }\n.mu-container .mu-code-panel .mu-compact-toggle, .mu-container .mu-code-settings { color: #15626d; }\n.mu-container pre.mu-code-panel:not(.mu-input-box) > code.mu-code { color: #183e49; text-shadow: none; }\n.mu-container pre.mu-code-panel .token { text-shadow: none; }\n.mu-container pre.mu-code-panel .token:is(.comment, .doctype, .prolog) { color: #586e72; }\n.mu-container pre.mu-code-panel .token:is(.function, .keyword, .tag) { color: #a22d18; }\n.mu-container pre.mu-code-panel .token:is(.operator, .punctuation) { color: #4e546c; background: transparent; }\n.mu-container pre.mu-code-panel .token:is(.string, .template-string, .attr-value) { color: #0a6855; }\n.mu-container pre.mu-code-panel .token:is(.number, .boolean, .constant) { color: #89480e; }\n.mu-container pre.mu-code-panel .token:is(.class-name, .property, .attr-name, .builtin) { color: #70418c; }\n.markdown-body .mu-export-code-highlight { background-color: #df8e3a2e; }\n\n.mu-container .mu-content .mu-math > .mu-math-render, .mu-container .mu-display-math .katex { color: #095c68; }\n.mu-container .mu-content .mu-math:not(.mu-hide) .mu-math-text { color: #8c371d; }\n.mu-container .mu-math-block .mu-math-preview {\n  color: #134954;\n  border-block: 1px solid #b5d2ce;\n  background: linear-gradient(108deg, #e2f2ef, #fcfdf8 48%, #f9eed9);\n  border-radius: 1px 14px;\n}\n.mu-container figure.mu-math-block > .mu-math-preview .katex-display { color: #134954; }\n.mu-container figure.mu-html-block:not(.mu-content-tabs-boundary) .mu-html-preview {\n  color: #234651;\n  box-shadow: inset 2px 0 #d19a50;\n  background: #fffbf2;\n  padding-inline: .8em;\n}\n.mu-container figure:is(.mu-html-block, .mu-math-block, .mu-diagram-block).mu-active > :is(.mu-html-container, .mu-math-container, .mu-diagram-container) {\n  color: #173e49;\n  background: #ebf5f1;\n  border-color: #a6c5bf;\n  border-radius: 2px 12px;\n}\n.mu-container .mu-diagram-card {\n  background: #fffefa;\n  border: 1px solid #bfcebe;\n  border-radius: 2px 15px;\n}\n.mu-container .mu-diagram-header {\n  color: #184e5a;\n  background: linear-gradient(118deg, #dff1ee, #fff3df);\n  border-bottom: 1px solid #cdaa66;\n}\n.mu-container .mu-diagram-title { font-weight: bold; letter-spacing: .05em; }\n.mu-container .mu-diagram-source-toggle { background-color: #fffaf0; color: #97331b; }\n.mu-container .mu-diagram-source-toggle:is(:hover, [aria-expanded='true']) { color: #fff7df; background: #1b6772; }\n.mu-container .mu-diagram-source-open > .mu-diagram-preview-panel { border-top-color: #c7964a; }\n.mu-container .mu-diagram-caption { color: #854026; }\n.mu-container .mu-diagram-block :is(.mu-diagram-preview, .mermaid, .vega-lite, .flowchart, .sequence, .plantuml) {\n  background: linear-gradient(115deg, #f3f9f6, #fffdf9 54%, #fff6e7);\n  border-radius: 2px 11px;\n}\n.mu-container :is(.mu-inline-drawing, .mu-embedded-picture-badge, .mu-embedded-drawing-button) {\n  background-color: #ebf5f1;\n  color: #185962;\n}\n.mu-container :is(.mu-diagram-error, .mu-math-error) { color: #a93121; }\n.mu-container :is(.mu-embedded-picture-surface > img, .mu-image-success:not(.mu-inline-image-selected) > .mu-image-container > img, video, audio, .mu-embedded-drawing-button) {\n  border-radius: 3px 10px;\n  box-shadow: 0 0 0 1px #c09c5a6b, 0 3px 12px #12454814;\n}\n.mu-container :is(.mu-inline-drawing, .mu-embedded-drawing) .mu-embedded-drawing-button:hover { outline: 1px solid #237980; }\n.mu-container .mu-image-marked-text.mu-image-fail { color: #ac2c1b; }\n\n.source-code .CodeMirror.cm-s-default { color: #253e44; background-color: #fffdf8; --selection-color: #c7e9e3; }\n.source-code .cm-s-default :is(.cm-header, .cm-strong, .cm-tag) { color: #992d1c; }\n.source-code .cm-s-default :is(.cm-quote, .cm-link, .cm-em, .cm-string, .cm-string-2) { color: #096768; }\n.source-code .cm-s-default :is(.cm-keyword, .cm-atom, .cm-def, .cm-variable-2, .cm-variable-3) { color: #743677; }\n.source-code .cm-s-default :is(.cm-url, .cm-number, .cm-attribute, .cm-operator) { color: #865012; }\n.source-code .cm-s-default :is(.cm-formatting, .cm-comment, .CodeMirror-linenumber) { color: #627477; }\n.source-code .cm-s-default .cm-strikethrough { color: #845049; }\n:root .source-code .CodeMirror :is(.cm-header-2, .cm-math-block) { color: #155965; }\n:root .source-code .CodeMirror :is(.cm-header-3, .cm-math-inline) { color: #773878; }\n:root .source-code .CodeMirror .cm-header-4 { color: #16706a; }\n:root .source-code .CodeMirror .cm-header-5 { color: #8f4026; }\n:root .source-code .CodeMirror .cm-header-6 { color: #765017; }\n\n@media (forced-colors: active) {\n  .mu-container :is(.mu-content-tab[aria-selected='true'], .mu-checkbox-checked) { outline: 2px solid Highlight; }\n  .mu-container :is(.mu-block-quote, .mu-table-inner, .mu-input-box [data-input-box]) { border: 1px solid CanvasText; }\n}\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: sn-breath 3.8s ease-in-out infinite alternate;\n  }\n  [data-decoration-motion]:not([data-motion-paused]) .mu-container :is(.mu-content-tab, .mu-fold-block-toggle) {\n    transition: color .18s, background-position .26s ease;\n  }\n  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab:hover {\n    background-position: left .7em center, center;\n  }\n  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-table-inner td { transition: background-color .18s; }\n}\n@keyframes sn-breath {\n  from { opacity: .18; background-size: 1.4em 55%; }\n  to { opacity: .92; background-size: 4.6em 96%; }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/xianni-situ-nan/preview.png",
+      "bytes": 587007,
+      "sha256": "2a34b40017c80f2435646450570b01c3fcd111e951910b57411e283f93cf45b2"
+    },
+    "pearl.webp": {
+      "path": "collection/xianni-situ-nan/pearl.webp",
+      "bytes": 255136,
+      "sha256": "b3e65a6366fd8ce4e5c3aeb33f0a8265f68bdb8af6596e3734492f52d58bc74c"
+    },
+    "void.webp": {
+      "path": "collection/xianni-situ-nan/void.webp",
+      "bytes": 86010,
+      "sha256": "c7844daf01dcd2e2145c9d16eda2d47a34d57241f2bb54f20a669abc2df7375e"
+    },
+    "oath.webp": {
+      "path": "collection/xianni-situ-nan/oath.webp",
+      "bytes": 49458,
+      "sha256": "a66b72b7aab3c2f8625c992d06569f7ebe7a52994f2f5f24a9b52e6bb9c62d51"
+    },
+    "rebirth.webp": {
+      "path": "collection/xianni-situ-nan/rebirth.webp",
+      "bytes": 95798,
+      "sha256": "0738e2fa72d5343376c53a8b8d876cb7b1db7e3032d0c3e5abe61b0236339017"
+    },
+    "ascend.webp": {
+      "path": "collection/xianni-situ-nan/ascend.webp",
+      "bytes": 38794,
+      "sha256": "688c0b6401c54bd3e4f458ab852cc3a47185a607d3cdee7b4bb94caa7a37ba62"
+    },
+    "companion.webp": {
+      "path": "collection/xianni-situ-nan/companion.webp",
+      "bytes": 43184,
+      "sha256": "1c60a293c08c2991e2e84e01e779474f4156a68506766562b7f426b3538a6ffe"
+    },
+    "realm.webp": {
+      "path": "collection/xianni-situ-nan/realm.webp",
+      "bytes": 287716,
+      "sha256": "7bb536cdcb58a629db5f24ca5c914f24356c7febdcafb607628ccabe6aff9bc7"
+    },
+    "plume.svg": {
+      "path": "collection/xianni-situ-nan/plume.svg",
+      "bytes": 798,
+      "sha256": "d8b9d45cce6e8ce9d5e57d1f5395fcf73e65b3b2abdd6901af674cfb0c308659"
+    },
+    "pearl.svg": {
+      "path": "collection/xianni-situ-nan/pearl.svg",
+      "bytes": 815,
+      "sha256": "752c76c130787b8f20056210fd53ab30fd873d94535f5bd9dd58335eda82a21c"
+    },
+    "wing.svg": {
+      "path": "collection/xianni-situ-nan/wing.svg",
+      "bytes": 1208,
+      "sha256": "d9e83ad0035d1ee1890f44ae4707b7bc58afe360802f365a46a75a63ce75fe09"
+    },
+    "rift.svg": {
+      "path": "collection/xianni-situ-nan/rift.svg",
+      "bytes": 419,
+      "sha256": "38542515e41537aa8209a2f10b4d279062b2e9bc56df2856acb753fd341e4f66"
+    },
+    "main.js": {
+      "path": "plugins/xianni-situ-nan/2/main.js",
+      "bytes": 35148,
+      "sha256": "d18eb41f52bf3b60fc5499dc9a7347bcac5afe2bd82d09ecc7a3ec22fa1c1033"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/falls.ogg": {
+      "path": "src/themeAudio/sounds/falls.ogg",
+      "bytes": 56785,
+      "sha256": "508ad1594a38fd09e2cb68e66f35213bc6abed3475023817355c7d3202b34de5"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}

@@ -2327,16 +2327,16 @@
       "id": "xianni-situ-nan",
       "name": "司徒南 · 朱雀归来",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf8",
       "keywords": "仙逆 仙逆动画 司徒南 司徒老祖 王林 二代朱雀子 朱雀星 天逆珠 寂灭指 黄泉升窍诀 冰焰 元神 亮色 浅色 Situ Nan Situnan Xian Ni Renegade Immortal Vermilion Bird",
       "api": 1,
       "manifest": {
-        "path": "plugins/xianni-situ-nan/1/manifest.json",
+        "path": "plugins/xianni-situ-nan/2/manifest.json",
         "bytes": 43908,
-        "sha256": "c6d4c85c062b20369921bcf3fd9fd4893e73895218e62558bf100306564ba0f6"
+        "sha256": "9158352b81e5a4c7d84336bb627bc7c422e333b86f87e9899a2c39ea5e1fd44c"
       },
       "preview": {
         "path": "collection/xianni-situ-nan/preview.png",
