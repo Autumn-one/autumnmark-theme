@@ -2448,6 +2448,27 @@
         "bytes": 452942,
         "sha256": "68c34aded69e5293aba4de6e2b89e4756c2bf2d3c392b7dac509d0dda21587b6"
       }
+    },
+    {
+      "id": "su-baiyi",
+      "name": "苏白衣 · 天凝入梦",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#f9fcff",
+      "keywords": "君有云 君有云第二季 君有雲 苏白衣 蘇白衣 天凝剑法 仙人书 昆仑七剑 君语 学宫 北昆仑 南宫夕儿 谢看花 国漫 动漫 亮色 武侠 雪山 Su Baiyi Su Bai Yi Jun You Yun Word of Honor Kunlun",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/su-baiyi/1/manifest.json",
+        "bytes": 39964,
+        "sha256": "1d854f0139314bfba4ac7b43617f514527f4ca91be844338ef5c194ffe8ceaf6"
+      },
+      "preview": {
+        "path": "collection/su-baiyi/preview.png",
+        "bytes": 810621,
+        "sha256": "8f8b76bfc1dc594c968ddacc51ca9924fa1b288a884345cee85a4b4461f3870c"
+      }
     }
   ]
 }
