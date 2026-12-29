@@ -1,4 +1,5 @@
-import { accent, at, band, bird, blade, dot, house, lake, ring, sword } from '../../src/documentBlocks/drawing'
+import { accent, at, band, bird, dot, house, lake, ring } from '../../src/documentBlocks/drawing'
+import { broadsword as blade, swordSeal as sword } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

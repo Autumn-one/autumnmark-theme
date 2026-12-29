@@ -1,6 +1,9 @@
+import { reflection } from '../reflection'
 import { featuredPack } from '../../util/featuredPacks'
 import type { Pen } from '../arcs/ink'
 import { prepareSprite } from '../sprite'
+
+const goldEdge = new Path2D('M376 141L742 143L805 154L735 149L386 151ZM375 166L745 164L805 154L739 159L384 157Z')
 
 const sheets = ['power', 'blade', 'relic'] as const
 const artCuts = {
@@ -25,7 +28,7 @@ let revision: number | undefined
 let loading: Promise<void> | undefined
 
 async function decode() {
-  const pack = await featuredPack('huang-tiandi')
+  const pack = await featuredPack()
   if (revision === pack.revision) return
   const images = await Promise.all(
     sheets.map(async(sheet) => {
@@ -82,5 +85,10 @@ export function sprite(
     c.clip()
   }
   c.drawImage(image, -width / 2, -h / 2, width, h)
+  if (name === 'sword') {
+    c.translate(-width / 2, -h / 2)
+    c.scale(width / 844, h / 314)
+    reflection(c, goldEdge, [375, 154], [805, 154], .5 + .26 * Math.sin(x / 170), '#64330aa8', '#ffdc91dc')
+  }
   c.restore()
 }

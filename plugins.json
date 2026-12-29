@@ -960,7 +960,7 @@
     },
     {
       "id": "huang-tiandi",
-      "revision": 5,
+      "revision": 6,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "荒天帝 · 独断万古",
@@ -969,9 +969,9 @@
       "background": "#0d151f",
       "keywords": "完美世界 石昊 荒天帝 獨斷萬古 鲲鹏 鯤鵬 轮回 輪迴 上苍之手 上蒼之手 Perfect World Shi Hao Shihao Huang Tiandi Huangtiandi",
       "manifest": {
-        "path": "plugins/huang-tiandi/5/manifest.json",
-        "bytes": 90861,
-        "sha256": "1e91e1050c693b9b658e41cedecab2c3f851b5843bf563971f37a7be533a42cb"
+        "path": "plugins/huang-tiandi/6/manifest.json",
+        "bytes": 90866,
+        "sha256": "4730fff3310190d82b019e271135f914db0956bb8595e9a396b54ba4d1ac9b01"
       },
       "preview": {
         "path": "collection/huang-tiandi/preview.png",
