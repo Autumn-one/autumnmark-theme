@@ -2390,16 +2390,16 @@
       "id": "wuxin-lotus",
       "name": "无心 · 一念莲华",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf8",
       "keywords": "少年歌行 少年歌行动画 无心 无心和尚 叶安世 白衣妖僧 一念莲华 莲花 天外天 寒水寺 忘忧 黄金棺材 心魔引 般若心钟 八方天魔舞 罗刹堂 神足通 佛法六通 萧瑟 雷无桀 亮色 浅色 Wu Xin Wuxin Ye Anshi Shao Nian Ge Xing Great Journey of Teenagers Lotus",
       "api": 1,
       "manifest": {
-        "path": "plugins/wuxin-lotus/1/manifest.json",
+        "path": "plugins/wuxin-lotus/2/manifest.json",
         "bytes": 35311,
-        "sha256": "6252a537a7a169ee44a7ad0fbccbadeac687e5dcbfe75675b8156ca710a81954"
+        "sha256": "ea28b45680e027ff50fa2bb27aec689ae2247e4230c37b4e7fdbafd07cd73f4d"
       },
       "preview": {
         "path": "collection/wuxin-lotus/preview.png",

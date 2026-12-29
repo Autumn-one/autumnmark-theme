@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 import { at, bronze, cinnabar, dot, flame, glow, gold, ink, jade, leaf, light, lotus, mala, pearl, ramp, ring, scatter, shape, star } from './ink'
 import { halo, rays } from './visions'
@@ -109,11 +110,17 @@ export function strike(c: Pen, t: number) {
   scatter(c, (t - .24) * 1.36, 78, cinnabar, 140)
 }
 
+const blade = new Path2D('M0 6L-4-6L-3-47H3L4-6Z')
+
 export function sword(c: Pen, r: number) {
   at(c, 0, -r, 1, 0, () => {
-    shape(c, 'M0 6L-4-6L-3-47H3L4-6Z', '#b5e2db', ink, .9)
-    shape(c, 'M0 4L0-46H3L4-6Z', light)
-    shape(c, 'M-11-44L-3-49V-62H3V-49L11-44L1-46L0-42L-2-46Z', gold, bronze, .95)
+    polish(c, blade, {
+      root: [0, -47], tip: [0, 6], halfWidth: 3.7,
+      shadow: ink, tint: jade, light: '#e2fff4'
+    })
+    wrappedGrip(c, [0, -47], [0, -62], 4.8, cinnabar, '#ffdb83')
+    const fittings = gilt(c, -9, -52, 9, -45)
+    shape(c, 'M-12-43Q-11-49-4-49L0-52L4-49Q11-49 12-43L4-46L0-41L-4-46ZM0-66L4-62L0-59L-4-62Z', fittings, bronze, .83)
     pearl(c, 0, -48, 3.8, cinnabar)
     star(c, 0, 5, 8)
   })
