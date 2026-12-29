@@ -1,4 +1,5 @@
-import { at, crown, dot, gate, hills, points, radial, ring, rose, snow, sword, tower } from '../../src/documentBlocks/drawing'
+import { at, crown, dot, gate, hills, points, radial, ring, rose, snow, tower } from '../../src/documentBlocks/drawing'
+import { swordSeal as sword } from '../../src/documentBlocks/swords'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 
 export default {

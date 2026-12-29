@@ -1,3 +1,4 @@
+import { polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import type { Pen } from './api'
 
 export const tau = Math.PI * 2
@@ -188,9 +189,11 @@ export const splinter = engraving(180, c => {
 })
 
 export const sword = engraving(840, c => {
-  const blade = ramp(c.createLinearGradient(-7, 0, 7, 0), '#1974c9', '#95e9ff', '#f2ffff', '#3385dc', '#133979', '#98eaff')
+  const blade = new Path2D('M0 -98L5 -77 6 46 0 57 -6 46 -5 -77Z')
   const gold = ramp(c.createLinearGradient(-13, -3, 15, 0), '#874019', '#ffdb7f', '#b06a28', '#fff4bc', '#ce7123')
-  shape(c, 'M0 -98L5 -77 6 46 0 57 -6 46 -5 -77Z', blade, '#2e5c95', .55)
+  polish(c, blade, {
+    root: [0, 45], tip: [0, -98], halfWidth: 6, shadow: '#102861', tint: '#328be2', light: '#cffbff'
+  })
   for (const side of [-1, 1]) {
     c.save()
     c.scale(side, 1)
@@ -208,7 +211,7 @@ export const sword = engraving(840, c => {
     c.restore()
   }
   shape(c, 'M-3 52H3V85H-3Z', '#0e3a73', gold, 1)
-  for (let i = 0; i < 8; i++) line(c, '#f0b667', .6, new Path2D('M-3 ' + (58 + i * 3) + 'l6 -2'))
+  wrappedGrip(c, [0, 53], [0, 85], 6, '#0e3a73', '#ffd29a')
   for (const side of [1, -1]) {
     c.save()
     c.scale(side, 1)
