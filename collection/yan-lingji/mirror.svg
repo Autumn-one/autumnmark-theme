@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88">
+  <defs>
+    <radialGradient id="iris"><stop stop-color="#061d36"/><stop offset=".38" stop-color="#10244c"/><stop offset=".4" stop-color="#87f5ff"/><stop offset=".64" stop-color="#1eb4c2"/><stop offset="1" stop-color="#132950"/></radialGradient>
+  </defs>
+  <g fill="none" stroke="#cc8940" stroke-width="2">
+    <circle cx="44" cy="44" r="31"/><path d="M44 3L60 28L84 44L60 60L44 85L28 60L4 44L28 28Z"/>
+    <path d="M17 17Q44 31 71 17Q57 44 71 71Q44 57 17 71Q31 44 17 17"/>
+  </g>
+  <path fill="#1c5775" stroke="#ffc87c" stroke-width="1.8" d="M5 44Q30 41 44 8Q56 41 83 44Q56 47 44 80Q32 47 5 44"/>
+  <path fill="#e2ffff" d="M12 44Q44 17 76 44Q44 71 12 44"/>
+  <circle cx="44" cy="44" r="13" fill="url(#iris)"/>
+  <circle cx="49" cy="39" r="2.6" fill="white"/>
+  <path fill="#e8461a" d="M44 0L48 8L44 15L40 8ZM44 88L48 80L44 73L40 80Z"/>
+</svg>

@@ -2553,6 +2553,27 @@
         "bytes": 637187,
         "sha256": "2fb95d03a61168756922ddd952e4c3bcc3250830f80da5fc576e2d12673a9beb"
       }
+    },
+    {
+      "id": "yan-lingji",
+      "name": "焰灵姬 · 百越心火",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffcf7",
+      "keywords": "天行九歌 动漫 玄机 国漫 秦时明月 焰灵姬 百越心火 火灵簪 火媚术 火魅术 水晶牢 双剑 天泽 韩非 流沙 亮色 Yan Lingji Yan Ling Ji Tian Xing Jiu Ge Nine Songs of the Moving Heavens Baiyue",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/yan-lingji/1/manifest.json",
+        "bytes": 44883,
+        "sha256": "0d672f0f49dd25de443e9f177b42394a88293c1245093ab5a38fc242c7c3d489"
+      },
+      "preview": {
+        "path": "collection/yan-lingji/preview.png",
+        "bytes": 507672,
+        "sha256": "d2fd20080de672e6991a378c54ae9e58a8bed406977c5f0fa7529ff0d1aafbef"
+      }
     }
   ]
 }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 170">
+  <defs>
+    <linearGradient id="trail" x2="1" y2="0"><stop stop-color="#f2b064" stop-opacity="0"/><stop offset=".52" stop-color="#ef732b" stop-opacity=".65"/><stop offset="1" stop-color="#a11c31"/></linearGradient>
+    <linearGradient id="a"><stop stop-color="#edd39a" stop-opacity="0"/><stop offset="1" stop-color="#d69343"/></linearGradient>
+  </defs>
+  <path fill="url(#trail)" d="M0 144C133 123 180 112 162 81C128 25 200 68 224 0C208 72 137 44 175 76C233 124 81 140 0 144"/>
+  <path fill="url(#trail)" d="M41 158C53 72 202 129 224 54C229 103 122 119 146 141Q93 124 41 158M91 69C149 60 119 107 158 90C117 116 149 77 91 69"/>
+  <path fill="none" stroke="url(#a)" stroke-width="2" d="M2 130C102 56 133 140 180 106S126 47 190 31Q218 24 222 12M60 161C170 104 186 151 224 84"/>
+  <g fill="#cc8628"><path d="M151 11L154 23L165 26L154 28L151 40L148 28L137 26L148 23ZM190 129L192 137L200 139L192 141L190 149L188 141L180 139L188 137Z"/><circle cx="126" cy="49" r="3"/><circle cx="202" cy="76" r="2"/><circle cx="109" cy="89" r="2"/></g>
+</svg>

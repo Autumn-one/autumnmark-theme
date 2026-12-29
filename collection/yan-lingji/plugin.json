@@ -1,0 +1,139 @@
+{
+  "entry": {
+    "id": "yan-lingji",
+    "name": "焰灵姬 · 百越心火",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffcf7",
+    "keywords": "天行九歌 动漫 玄机 国漫 秦时明月 焰灵姬 百越心火 火灵簪 火媚术 火魅术 水晶牢 双剑 天泽 韩非 流沙 亮色 Yan Lingji Yan Ling Ji Tian Xing Jiu Ge Nine Songs of the Moving Heavens Baiyue"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yl-ink:#831f28;--yl-paper:#ffe6ce;--yl-seal:\"百越 · 壹\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yl-ink:#154963;--yl-paper:#ddf3f8;--yl-seal:\"百越 · 贰\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yl-ink:#932339;--yl-paper:#ffe8de;--yl-seal:\"百越 · 叁\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yl-ink:#7a3115;--yl-paper:#ffe8c6;--yl-seal:\"百越 · 肆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yl-ink:#3d336b;--yl-paper:#e6e8ff;--yl-seal:\"百越 · 伍\";--yl-frame:47cqi;--yl-mist:47%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--yl-ink:#782335;--yl-paper:#f6dfde;--yl-seal:\"百越 · 陆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--yl-ink:#8b233d;--yl-paper:#f9e2e3;--yl-seal:\"百越 · 柒\";--yl-frame:47cqi;--yl-mist:47%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--yl-ink:#164258;--yl-paper:#d7eff3;--yl-seal:\"百越 · 捌\";--yl-mist:48%;}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "spark",
+      "primary": "#a52929",
+      "secondary": "#12647c"
+    },
+    "cues": {
+      "circle": "altar",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击点火，右键唤火盾，中键交叉双剑。长按左键凝簪，松手出箭，六簪全亮后松手触发满蓄力焰阵。松开按键画圈，顺时针双刃旋焰，逆时针水镜回魂。点击题图右侧、二至六级标题和引用可施展其他招式。",
+        "names": {
+          "1": "指尖流焰",
+          "2": "蓝衣踏水",
+          "3": "一念心火",
+          "4": "六簪焰阵",
+          "5": "火媚窥心",
+          "6": "夜闯韩宫",
+          "7": "绛衣过关",
+          "8": "月照百越"
+        }
+      },
+      "en": {
+        "hint": "Click for a flame, right-click for a fire shield and middle-click for twin swords. Hold to light six pins, then release for a volley. Trace a circle without pressing a button. Clockwise spins the blades, counterclockwise shatters the mirror. Click a cover on the right, a subheading or a quote for more effects.",
+        "names": {
+          "1": "Fingertip Flame",
+          "2": "Azure Dance",
+          "3": "A Spark of Affection",
+          "4": "Six Burning Pins",
+          "5": "Veil of Memories",
+          "6": "At the Han Palace",
+          "7": "Crimson Veil",
+          "8": "Moon over Baiyue"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 指尖流焰\n\n> 路过那盏熄了的宫灯时，她只用指尖轻轻一挑。等巡夜的人回过头，整条长廊都亮了。\n\n## 百越来客\n\n韩非问起她的故乡。焰灵姬笑着反问，**你怕火吗？** 她掌中那一星光，忽明忽暗，像有人在水底眨眼。\n\n---\n\n| 火术 | 手势 | 所见 |\n| :--- | :--- | :--- |\n| 双刃旋焰 | 顺时针画圈 | 双剑绕行，六簪齐发 |\n| 水镜回魂 | 逆时针画圈 | 蓝瞳睁开，水晶碎裂 |\n| 六簪焰阵 | 长按左键再松开 | 六簪点亮后万箭穿阵 |\n\n[TOC]\n\n# 蓝衣踏水\n\n### 起舞之前\n\n<!-- tabs -->\n\n## | 水中\n\n水晶牢里听不见雨声。她贴着冰凉的牢壁，数自己吹出的小气泡。\n\n## | 火中\n\n火苗贴着她的掌纹一路走。到了指尖，竟也学她转了一个圈。\n\n<!-- /tabs -->\n\n# 一念心火\n\n> [!TIP]\n> 在正文单击点火，右键展开火盾，中键交叉双剑。画圈时松开鼠标按键，或试试点击题图右侧、小标题和引文。\n\n#### 簪上刻痕\n\n- [x] 收起第六支火灵簪\n- [ ] 替百越旧人留一盏灯\n\n# 六簪焰阵\n\n<!-- fold open -->\n\n### 一舞成阵\n\n1. 足尖掠地，在青砖上留下一道弧。\n2. 六簪应声，箭在火里成形。\n3. 侍卫向后退去。她早已到了殿门外。\n\n<!-- /fold -->\n\n每支簪相隔 $2\\pi/6$。她用脚尖在地上写了个 `60°`，转眼又抹去。\n\n```ts title=\"焰阵.ts\" {2}\nconst pins = 6\nconst turn = 360 / pins\n```\n\n# 火媚窥心\n\n##### 梦里故乡\n\n她原想看一眼他的记忆，水镜里却映出一条*很久以前*走过的小路。[^home]\n\n[^home]: 路的尽头，有人正等她回家吃饭。\n\n# 夜闯韩宫\n\n###### 夜半留笺\n\n她把「~~擅闯~~」二字划去，端端正正写下「==赴约==」。\n\n```input\n给韩非留一句话\n```\n\n# 绛衣过关\n\n- 两盏红灯，一顶花轿。\n- 帘子轻轻一晃，守关的人忘了问她的名字。\n\n# 月照百越\n\n月亮在水里碎了八回。她安静地坐在岸边，等它第九次圆起来。\n",
+      "en": "# Fingertip Flame\n\n> She brushed a dark lantern with one fingertip. When the guard turned back, every lamp in the corridor was alight.\n\n## A visitor from Baiyue\n\nHan Fei asked her about home. **Are you afraid of fire?** she asked in return. A spark flickered in her hand like an eye blinking underwater.\n\n---\n\n| Art | Gesture | Effect |\n| :--- | :--- | :--- |\n| Twin blades | Circle clockwise | Two blades and six flying pins |\n| Mirror of memory | Circle counterclockwise | A blue eye opens behind shattering crystal |\n| Six burning pins | Hold and release | Wait for six lights to loose a volley |\n\n[TOC]\n\n# Azure Dance\n\n### Before the dance\n\n<!-- tabs -->\n\n## | Water\n\nNo sound of rain reached the crystal prison. She counted the bubbles she blew against its walls.\n\n## | Fire\n\nA flame traced the lines of her palm. At her fingertip it turned a little pirouette.\n\n<!-- /tabs -->\n\n# A Spark of Affection\n\n> [!TIP]\n> Click to light a spark. Right-click for a shield or middle-click to cross swords. Trace circles without holding a button. Try clicking the right side of a cover, a subheading or a quotation.\n\n#### Marks on the pins\n\n- [x] Find the sixth hairpin\n- [ ] Leave a lantern for a friend from Baiyue\n\n# Six Burning Pins\n\n<!-- fold open -->\n\n### The formation\n\n1. Her toe sweeps an arc on the tiles.\n2. Fire gathers around the six pins and takes the shape of arrows.\n3. The guards step back. She has already slipped away.\n\n<!-- /fold -->\n\nEach pair of pins spans $2\\pi/6$. She traced `60°` in the dust, then brushed it away.\n\n```ts title=\"formation.ts\" {2}\nconst pins = 6\nconst turn = 360 / pins\n```\n\n# Veil of Memories\n\n##### A road home\n\nShe wanted a glimpse of his memories. Instead she found a road she had walked *long ago*.[^home]\n\n[^home]: Someone was waiting at the end of it, keeping her dinner warm.\n\n# At the Han Palace\n\n###### A note at midnight\n\nShe crossed out ~~trespassing~~ and wrote ==by invitation==.\n\n```input\nLeave a message for Han Fei\n```\n\n# Crimson Veil\n\n- Two red lanterns and a sedan chair.\n- A curtain stirred. The guards forgot to ask her name.\n\n# Moon over Baiyue\n\nEight times the moon broke on the water. She sat very still and waited for it to grow whole a ninth time.\n"
+    }
+  },
+  "media": [
+    "ember.webp",
+    "dance.webp",
+    "heart.webp",
+    "volley.webp",
+    "gaze.webp",
+    "court.webp",
+    "silk.webp",
+    "moon.webp",
+    "flame.svg",
+    "mirror.svg",
+    "pins.svg",
+    "baiyue.svg",
+    "veil.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "spark",
+    "altar",
+    "wing",
+    "shatter",
+    "paper",
+    "chime",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
