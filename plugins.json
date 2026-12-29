@@ -897,7 +897,7 @@
     },
     {
       "id": "zhetian-empress",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "狠人大帝 · 一念花开",
@@ -906,9 +906,9 @@
       "background": "#0b151b",
       "keywords": "遮天 遮天动画 辰东 狠人大帝 狠人女帝 白衣女帝 吞天大帝 南岭天帝 荒主 小囡囡 荒古禁地 红尘仙 一念花开 君临天下 飞仙诀 万化圣诀 吞天魔功 吞天魔罐 大道宝瓶 青铜指环 鬼脸面具 不为成仙 Zhe Tian Shrouding the Heavens Ruthless Empress Hen Ren Dadi",
       "manifest": {
-        "path": "plugins/zhetian-empress/2/manifest.json",
+        "path": "plugins/zhetian-empress/3/manifest.json",
         "bytes": 47111,
-        "sha256": "7a7279cc3ed52dcf6ffebb060adea6220089e8256cafd44bdb29945c5ca38610"
+        "sha256": "c16334b79912357b7e344eb5de4b0e9ae675f9c27e9064b83407b5d4755eddd1"
       },
       "preview": {
         "path": "collection/zhetian-empress/preview.png",

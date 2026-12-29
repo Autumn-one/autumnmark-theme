@@ -1,3 +1,4 @@
+import { gilt, polish } from '../steel'
 export type Pen = CanvasRenderingContext2D
 export const tau = Math.PI * 2
 export const gold = '#ffcc7e'
@@ -132,29 +133,28 @@ export function blossom(c: Pen, r: number, t: number, angle: number, layers = 3)
   glow(c, 0, 0, center * 0.19, ivory)
 }
 
+const petalBlade = new Path2D('M0 0L12 -7L17 -3L28 -4L100 0L28 4L17 3L12 7Z')
+const socket = new Path2D('M1 0L12 -6L21 0L12 6Z')
+
 export function blade(c: Pen, x: number, y: number, len: number, angle: number, color: string) {
   if (len < 1) return
   c.save()
   c.translate(x, y)
   c.rotate(angle)
   c.scale(len / 100, len / 100)
-  const g = c.createLinearGradient(0, -5, 0, 5)
-  g.addColorStop(0, color)
-  g.addColorStop(0.43, ivory)
-  g.addColorStop(0.52, color)
-  g.addColorStop(1, '#76502d')
-  c.fillStyle = g
-  c.strokeStyle = ivory
-  c.lineWidth = 0.75
+  polish(c, petalBlade, {
+    root: [12, 0], tip: [100, 0], halfWidth: 4, shadow: '#592f4c', tint: color, light: ivory
+  })
+  c.fillStyle = gilt(c, 8, -6, 14, 6)
+  c.fill(socket)
+  c.fillStyle = '#592f4c'
   c.beginPath()
-  c.moveTo(0, 0)
-  for (const [a, b] of [[12, -7], [17, -3], [28, -4], [100, 0], [28, 4], [17, 3], [12, 7]]) c.lineTo(a, b)
-  c.closePath()
+  c.arc(12, 0, 3, 0, tau)
   c.fill()
-  c.stroke()
-  c.fillStyle = '#553b2a'
-  c.fillRect(9, -2.2, 5, 4.4)
-  beam(c, 16, 0, 86, 0, '#fff9dece', 1.4)
+  c.fillStyle = color
+  c.beginPath()
+  c.arc(12, -.55, 1.8, 0, tau)
+  c.fill()
   c.restore()
 }
 

@@ -4,6 +4,7 @@
   "src/assets/themes/zhetian-empress.theme.css",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/steel.ts",
   "src/themeInteraction/zhetian-empress/blades.ts",
   "src/themeInteraction/zhetian-empress/effects.ts",
   "src/themeInteraction/zhetian-empress/gallery.ts",
