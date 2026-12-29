@@ -3,7 +3,7 @@
     "id": "aizen",
     "name": "蓝染惣右介 · 镜花水月",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fafcff",
@@ -129,5 +129,9 @@
     "flight",
     "theatre",
     "rift"
-  ]
+  ],
+  "assetOverrides": {
+    "edge.svg": "2/edge.svg",
+    "divider.svg": "2/divider.svg"
+  }
 }

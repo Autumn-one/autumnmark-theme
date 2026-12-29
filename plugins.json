@@ -2537,16 +2537,16 @@
       "id": "aizen",
       "name": "蓝染惣右介 · 镜花水月",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fafcff",
       "keywords": "死神 BLEACH 境界 蓝染惣右介 藍染惣右介 蓝染总右介 藍染 鏡花水月 完全催眠 黑棺 破道之九十 断空 崩玉 虚夜宫 虚圈 破面篇 五番队 斩魄刀 亮色 动漫 Aizen Sosuke Sōsuke Kyoka Suigetsu Hogyoku Las Noches Kurohitsugi",
       "api": 1,
       "manifest": {
-        "path": "plugins/aizen/1/manifest.json",
-        "bytes": 39227,
-        "sha256": "d4ddebb334a6388e63e67693b8e27aa29a7584c62e8275d1570e1e0d1ded6d11"
+        "path": "plugins/aizen/2/manifest.json",
+        "bytes": 39232,
+        "sha256": "5fca56e669a26d65198a211b68521727bd9295971f7376829856f8978b2b6c57"
       },
       "preview": {
         "path": "collection/aizen/preview.png",

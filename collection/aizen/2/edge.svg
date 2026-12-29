@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs><linearGradient id="gilt" x2=".18" y2="1"><stop offset="0.00" stop-color="#814019"/><stop offset="0.17" stop-color="#e69734"/><stop offset="0.33" stop-color="#fff6bc"/><stop offset="0.50" stop-color="#c17a27"/><stop offset="0.67" stop-color="#924720"/><stop offset="0.83" stop-color="#ffd477"/><stop offset="1.00" stop-color="#8b401b"/></linearGradient>
+    <linearGradient id="polished" x2=".1" y2="1"><stop offset="0.00" stop-color="#143c54"/><stop offset="0.17" stop-color="#7faebf"/><stop offset="0.33" stop-color="#f7ffff"/><stop offset="0.50" stop-color="#74baca"/><stop offset="0.67" stop-color="#173557"/><stop offset="0.83" stop-color="#c0f3ff"/><stop offset="1.00" stop-color="#3a698b"/></linearGradient></defs>
+  <path d="M7 65L23 12 30 44Z" fill="#8acfe2"/><path d="M36 65L66 41 56 60Z" fill="#7360ae"/>
+  <g transform="rotate(46 40 40)">
+    <path d="M36 21H44L42 70 38 84 36 75Z" fill="url(#polished)" stroke="#162948" stroke-width="2"/>
+    <path d="M41 22H43L41 67 38 80Z" fill="white"/><path d="M36 1H44V19H36Z" fill="#133b49"/>
+    <path d="M39 23L38 77L40 55Z" fill="#143769"/>
+    <path d="M40 0L43 5 40 9 37 5ZM40 9L43 14 40 18 37 14Z" fill="white"/>
+    <path d="M29 18H51V23H29Z" fill="url(#gilt)" stroke="#694322" stroke-width="1.8"/>
+  </g>
+</svg>

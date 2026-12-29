@@ -1,3 +1,5 @@
+import { reflection } from '../../src/themeInteraction/reflection'
+import { gilt } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 
 export const teal = '#047d98'
@@ -149,18 +151,31 @@ export function slash(c: Pen, t: number, angle: number, color = teal, span = 108
   c.restore()
 }
 
+const mirrorEdge = new Path2D('M-3.2 -33H2.6L2 52L-.6 67L-2.6 58Z')
+
 export function blade(c: Pen, size = 1) {
   c.save()
   c.scale(size, size)
-  face(c, [-3.2, -33, 2.6, -33, 2, 52, -.6, 67, -2.6, 58], '#c6f6ff', ink, .8)
-  face(c, [-2.5, -33, .1, -33, -.6, 65, -2.2, 58], '#477194')
-  line(c, 1.6, -32, .7, 56, white, 1.2)
+  const silver = c.createLinearGradient(-3, 0, 2.6, 0)
+  silver.addColorStop(0, '#d6ffff')
+  silver.addColorStop(.36, '#164579')
+  silver.addColorStop(.52, '#4799bb')
+  silver.addColorStop(.56, white)
+  silver.addColorStop(1, '#81d8ef')
+  c.fillStyle = silver
+  c.fill(mirrorEdge)
+  c.lineWidth = .83
+  c.strokeStyle = ink
+  c.stroke(mirrorEdge)
+  const { a, b } = c.getTransform()
+  reflection(c, mirrorEdge, [0, -33], [0, 63], .53 + .26 * a / (Math.hypot(a, b) || 1), '#060d549d', '#cafbffdc')
+  face(c, [1.6, -32, .7, 54, -.6, 65, .1, 51], white)
   face(c, [-3, -65, 3, -65, 3, -35, -3, -35], '#103f46', ink)
   for (let i = 0; i < 5; i++) {
     const y = -62 + 5.6 * i
     face(c, [0, y - 2.5, 1.75, y, 0, y + 2.5, -1.75, y], '#bcf5dc')
   }
-  face(c, [-11, -36, 11, -36, 10, -32, -10, -32], gold, '#614325')
+  face(c, [-11, -36, 11, -36, 10, -32, -10, -32], gilt(c, -11, -35, 11, -32), '#614325')
   line(c, -3, -65, 3, -65, gold, 2)
   c.restore()
 }
