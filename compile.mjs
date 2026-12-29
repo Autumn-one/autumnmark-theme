@@ -36,9 +36,12 @@ function specialize(file, { id, scene }) {
   const key = pathOf(file)
   const shared = /^(?:themeInteraction\/[^/]+\.ts|themeMotion\/(?:index|scene|coverMotion)\.ts)$/.test(key)
   // Even dead branches change esbuild's identifier frequencies and invalidate other published bundles.
-  const foreignEffect = test => ts.isBinaryExpression(test) &&
-    test.operatorToken.kind === ts.SyntaxKind.EqualsEqualsEqualsToken &&
-    test.left.getText(root) === 'scene.effect' && ts.isStringLiteral(test.right) && test.right.text !== scene.effect
+  const foreignEffect = test => {
+    if (!ts.isBinaryExpression(test)) return false
+    if (test.operatorToken.kind === ts.SyntaxKind.BarBarToken) return foreignEffect(test.left) && foreignEffect(test.right)
+    return test.operatorToken.kind === ts.SyntaxKind.EqualsEqualsEqualsToken &&
+      test.left.getText(root) === 'scene.effect' && ts.isStringLiteral(test.right) && test.right.text !== scene.effect
+  }
   const visit = n => {
     if (shared && ts.isIfStatement(n) && ts.isBlock(n.parent) && !n.elseStatement && foreignEffect(n.expression)) {
       replace(n, '')
@@ -87,6 +90,10 @@ function specialize(file, { id, scene }) {
       }
     }
     if (key === 'themeInteraction/designs/winter.ts' && ts.isExportDeclaration(n) && id !== 'kimimaro') {
+      replace(n, '')
+      return
+    }
+    if (ts.isImportDeclaration(n) && n.moduleSpecifier.text.startsWith('../akatsukiNight/') && id !== 'akatsuki-night') {
       replace(n, '')
       return
     }

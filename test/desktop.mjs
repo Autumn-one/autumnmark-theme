@@ -1,6 +1,7 @@
 import { checkPhantom, checkPhantomGallery } from './phantom.mjs'
 import { checkAnchors, checkDirections } from './pointer-anchors.mjs'
 import { checkSandBone, checkSandPages } from './sand-bone.mjs'
+import { checkAkatsukiNight } from './akatsuki-night.mjs'
 import { checkBibiDong, checkBibiDongGallery } from './bibi-dong.mjs'
 import { checkEsdeath, checkIceGallery } from './esdeath.mjs'
 import { checkSiming, checkSimingGallery } from './shao-siming.mjs'
@@ -322,6 +323,7 @@ try{
         await expect(click).toHaveCount(0)
       }
       await checkCrossing(frame, name)
+      if (name === 'akatsuki-night') await checkAkatsukiNight(page, frame, expect)
       if (name === 'sand-bone') await checkSandBone(page, frame, expect, sandOnly)
       if (name === 'xianni-hongdie') await checkHongdie(frame, motion, background)
       if (name === 'zoro') {

@@ -631,6 +631,23 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
   }
 
   function circle(point: Loop) {
+    if (scene.effect === 'ravenFlight') {
+      const box = host.getBoundingClientRect()
+      const clearance = Math.min(point.x - box.left, box.right - point.x, point.y - box.top, box.bottom - point.y)
+      const radius = Math.min(box.width / 2, box.height / 2, 310, Math.max(82, clearance * 1.2),
+        Math.max(162, point.radius * 2.35)) * scale
+      const duration = point.spin > 0 ? 2180 : 2340
+      animate('circle', point, radius * 1.2, duration, (c, age) => {
+        c.canvas.style.opacity = String(c.globalAlpha)
+        c.globalAlpha = 1
+        c.scale(radius / 200, radius / 200)
+        design.circle(c, {
+          t: age / duration, a: point.origin, i: point.spin, power: scale, accent: scene.primary
+        })
+      })
+      if (active) active.canvas.dataset.direction = point.spin > 0 ? 'clockwise' : 'counterclockwise'
+      return
+    }
     if (scene.effect === 'sandBone') {
       const box = host.getBoundingClientRect()
       const radius = Math.min(box.width / 2, box.height / 2, 345, Math.max(182, point.radius * 2.36)) * scale

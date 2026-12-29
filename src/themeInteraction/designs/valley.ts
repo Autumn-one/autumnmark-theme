@@ -30,6 +30,7 @@ import {
   type Shape
 } from './motion'
 import { trace } from '../arcs/ink'
+import { nightGestures } from '../akatsukiNight/gestures'
 
 const cliff = layers(
   icon('M-10 8L-7 -7L-2 -10L3 -2L6 -5L10 9Z', '#946543', '#583923'),
@@ -160,20 +161,13 @@ const moon: Shape = (c) => {
   dot(c, -3, -3, 7, '#241c31')
 }
 export const akatsukiNight: Design = {
-  charge: layers(plant(moon, 26), spiral(plume, 11, 3, 9, true)),
-  release: layers(spiral(plume, 15, 2.4, 13), flight(raven, 5, 13, -16)),
-  circle: layers(plant(moon, 21), orbit(raven, 7, 33, 11, 0.6, 1, true)),
-  middle: layers(plant(moon, 34, 9, -5), drift(raven, 9, 10, 6, 0, -25)),
-  combo: layers(plant(raven, 32), fan(plume, 6, 16, 3, 18)),
-  wheel: drift(plume, 14, 9, 12, 0.57, 16),
-  flick: projectile(raven, '#a62a4e', 7, -7, 15),
-  stroke: layers(plant(plume, 14), (c) => dot(c, -11, 8, 2, '#ec5367')),
-  arrival: flight(raven, 7, 16, -16),
-  departure: flight(plume, 10, 14, 17, true),
-  dwell: layers(plant(moon, 18, 11, -7), plant(raven, 18, -6, 9)),
-  selection: (c, f) => {
-    put(c, f, moon, 9, -1, 7)
-    put(c, f, raven, -5, 1, 10)
+  ...nightGestures,
+  selection(c, f) {
+    c.fillStyle = '#af365b87'
+    c.fillRect(-20, -9, 40, 18)
+    stroke(c, '#ee6b70', 0.7, 'M-20 9H20')
+    const stamp = f.firstInRow ? moon : f.lastInRow ? raven : plume
+    put(c, f, stamp, 0, 9 - 2 * f.t, 8 * f.t, stamp === plume ? 0.56 : 0)
   }
 }
 

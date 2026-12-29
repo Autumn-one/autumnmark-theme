@@ -43,7 +43,7 @@
     },
     {
       "id": "akatsuki-night",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "晓夜鸦影",
@@ -51,9 +51,9 @@
       "dark": true,
       "background": "#15151e",
       "manifest": {
-        "path": "plugins/akatsuki-night/3/manifest.json",
-        "bytes": 76746,
-        "sha256": "ade6d72f17f5fbac05ac5a6bd9e2c5c2e0a63338b5af72af31d9264af9ae92ec"
+        "path": "plugins/akatsuki-night/4/manifest.json",
+        "bytes": 80371,
+        "sha256": "9f9e3455b418cf00abb4f19b3e2e35d0b9f51100ddfd4660bf7ba09696aac484"
       },
       "preview": {
         "path": "collection/akatsuki-night/preview.png",

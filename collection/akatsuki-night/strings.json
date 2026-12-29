@@ -2,7 +2,8 @@
   "de": {
     "experience": {
       "stop": "Stopp",
-      "playAll": "Alle abspielen"
+      "playAll": "Alle abspielen",
+      "nightHint": "Zeichne einen Kreis im Uhrzeigersinn, um einen Krähenschwarm vor dem Blutmond zu sehen. Gegen den Uhrzeigersinn steigt eine einzelne Krähe im Regen aus dem Wasser. Halte die linke Maustaste gedrückt und lass sie los, um die Federn zu verstreuen."
     },
     "covers": {
       "gallery": "Effektgalerie",
@@ -19,7 +20,8 @@
   "en": {
     "experience": {
       "stop": "Stop preview",
-      "playAll": "Play all"
+      "playAll": "Play all",
+      "nightHint": "Circle clockwise to send a flock of crows across a blood moon. Circle counterclockwise to see a lone crow rise from the rain-dappled water. Hold the left button to gather feathers, then release to scatter them."
     },
     "covers": {
       "gallery": "Effect gallery",
@@ -36,7 +38,8 @@
   "es": {
     "experience": {
       "stop": "Detener",
-      "playAll": "Reproducir todo"
+      "playAll": "Reproducir todo",
+      "nightHint": "Traza un círculo en sentido horario para que una bandada de cuervos cruce la luna roja. En sentido antihorario, un cuervo solitario emerge del agua bajo la lluvia. Mantén pulsado el botón izquierdo para reunir plumas y suéltalo para esparcirlas."
     },
     "covers": {
       "gallery": "Galería de efectos",
@@ -53,7 +56,8 @@
   "fr": {
     "experience": {
       "stop": "Arrêter",
-      "playAll": "Tout lire"
+      "playAll": "Tout lire",
+      "nightHint": "Tracez un cercle dans le sens des aiguilles d’une montre pour voir une volée de corbeaux devant la lune de sang. Dans l’autre sens, un corbeau solitaire surgit de l’eau sous la pluie. Maintenez le bouton gauche pour rassembler les plumes, puis relâchez-le pour les disperser."
     },
     "covers": {
       "gallery": "Galerie des effets",
@@ -70,7 +74,8 @@
   "it": {
     "experience": {
       "stop": "Interrompi",
-      "playAll": "Riproduci tutto"
+      "playAll": "Riproduci tutto",
+      "nightHint": "Disegna un cerchio in senso orario per far volare uno stormo di corvi davanti alla luna rossa. In senso antiorario, un corvo solitario emerge dall’acqua sotto la pioggia. Tieni premuto il tasto sinistro per raccogliere le piume e rilascialo per disperderle."
     },
     "covers": {
       "gallery": "Galleria effetti",
@@ -87,7 +92,8 @@
   "ja": {
     "experience": {
       "stop": "停止",
-      "playAll": "すべて再生"
+      "playAll": "すべて再生",
+      "nightHint": "時計回りに円を描くと、血のように赤い月を背にカラスの群れが飛び立ちます。反時計回りでは、雨に波打つ水面から一羽のカラスが舞い上がります。左ボタンを長押しすると羽が集まり、離すと散ります。"
     },
     "covers": {
       "gallery": "エフェクト一覧",
@@ -104,7 +110,8 @@
   "ko": {
     "experience": {
       "stop": "중지",
-      "playAll": "모두 재생"
+      "playAll": "모두 재생",
+      "nightHint": "시계 방향으로 원을 그리면 붉은 달 앞에서 까마귀 떼가 날아오릅니다. 반시계 방향으로 그리면 빗방울이 떨어지는 수면에서 까마귀 한 마리가 솟아오릅니다. 왼쪽 버튼을 길게 눌러 깃털을 모으고 놓아서 흩날려 보세요."
     },
     "covers": {
       "gallery": "효과 모음",
@@ -121,7 +128,8 @@
   "nl": {
     "experience": {
       "stop": "Stoppen",
-      "playAll": "Alles afspelen"
+      "playAll": "Alles afspelen",
+      "nightHint": "Teken met de klok mee een cirkel om een zwerm kraaien voor de bloedmaan te zien. Tegen de klok in stijgt één kraai in de regen uit het water op. Houd de linkermuisknop ingedrukt om veren te verzamelen en laat los om ze te verspreiden."
     },
     "covers": {
       "gallery": "Effectengalerij",
@@ -138,7 +146,8 @@
   "pt": {
     "experience": {
       "stop": "Parar",
-      "playAll": "Reproduzir tudo"
+      "playAll": "Reproduzir tudo",
+      "nightHint": "Desenhe um círculo no sentido horário para ver um bando de corvos cruzar a lua de sangue. No sentido anti-horário, um corvo solitário emerge da água sob a chuva. Mantenha o botão esquerdo pressionado para juntar as penas e solte para espalhá-las."
     },
     "covers": {
       "gallery": "Galeria de efeitos",
@@ -155,7 +164,8 @@
   "ru": {
     "experience": {
       "stop": "Остановить",
-      "playAll": "Показать всё"
+      "playAll": "Показать всё",
+      "nightHint": "Нарисуйте круг по часовой стрелке, и на фоне кровавой луны взлетит стая воронов. Против часовой стрелки из воды под дождём поднимется одинокий ворон. Удерживайте левую кнопку мыши, чтобы собрать перья, и отпустите, чтобы развеять их."
     },
     "covers": {
       "gallery": "Галерея эффектов",
@@ -172,7 +182,8 @@
   "tr": {
     "experience": {
       "stop": "Durdur",
-      "playAll": "Tümünü oynat"
+      "playAll": "Tümünü oynat",
+      "nightHint": "Saat yönünde bir daire çizdiğinizde kanlı ayın önünden bir karga sürüsü geçer. Saat yönünün tersine çizdiğinizde yağmur altında sudan tek bir karga yükselir. Tüyleri toplamak için sol tuşu basılı tutun, dağıtmak için bırakın."
     },
     "covers": {
       "gallery": "Efekt galerisi",
@@ -189,7 +200,8 @@
   "zh-CN": {
     "experience": {
       "stop": "停止试听",
-      "playAll": "全部演示"
+      "playAll": "全部演示",
+      "nightHint": "顺时针画圈，血月升起，群鸦绕月飞散。逆时针画圈，雨落成潭，一只乌鸦破水而出。按住左键聚拢鸦羽，松开让群鸦飞出。中键唤起雷雨。"
     },
     "covers": {
       "gallery": "特效图鉴",
@@ -206,7 +218,8 @@
   "zh-TW": {
     "experience": {
       "stop": "停止試聽",
-      "playAll": "全部播放"
+      "playAll": "全部播放",
+      "nightHint": "順時針畫圈，血月升起，群鴉繞月飛散。逆時針畫圈，雨落成潭，一隻烏鴉破水而出。按住左鍵聚攏鴉羽，放開讓群鴉飛出。按中鍵喚起雷雨。"
     },
     "covers": {
       "gallery": "特效圖鑑",

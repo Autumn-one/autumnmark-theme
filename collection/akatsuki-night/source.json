@@ -3,7 +3,7 @@
   "name": "晓夜鸦影",
   "dark": true,
   "background": "#15151e",
-  "revision": 3,
+  "revision": 4,
   "author": "AutumnMark",
   "scene": {
     "effect": "ravenFlight",
@@ -29,5 +29,6 @@
     "wing"
   ],
   "sidebar": 45,
+  "hint": "nightHint",
   "writing": false
 }

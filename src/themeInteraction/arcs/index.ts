@@ -3,6 +3,7 @@ import { sixPathResponse } from '../sixPaths'
 import { youjiResponse, youjiTimes } from '../youji'
 import { madaraResponse } from '../madara'
 import { tempestScene } from '../tempest'
+import { rainFlight } from '../akatsukiNight/reactions'
 import { paths } from '../eren/scenes'
 import { westWind } from '../dorothy/scenes'
 import { magicStones } from '../mar/scenes'
@@ -72,7 +73,7 @@ const reactions = {
   meteorShower: { duration: 2100, draw: meteorShower },
   sunlitLeaves: { duration: 1940, draw: sunlitLeaves },
   unroll: { duration: 1810, draw: unroll },
-  ravenFlight: { duration: 2000, draw: ravenFlight },
+  ravenFlight: { duration: 2000, draw: rainFlight(ravenFlight) },
   crimsonIris: { duration: 1850, draw: crimsonIris },
   coastLine: { duration: 2300, draw: coastLine },
   pixelWings: { duration: 2030, draw: pixelWings },
