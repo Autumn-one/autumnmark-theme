@@ -11,5 +11,6 @@
   "src/themeInteraction/qingyi/main.ts",
   "src/themeInteraction/qingyi/moon.ts",
   "src/themeInteraction/qingyi/motion.ts",
-  "src/themeInteraction/qingyi/spells.ts"
+  "src/themeInteraction/qingyi/spells.ts",
+  "src/themeInteraction/steel.ts"
 ]

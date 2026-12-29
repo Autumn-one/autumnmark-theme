@@ -1,3 +1,4 @@
+import { polish, wrappedGrip } from '../steel'
 import { clamp, crescent, ease, embers, flare, gold, haze, ice, jade, lilac, rim, ripples, seed, smooth, star, tau, type Pen } from './ink'
 import { fire, orb } from './moon'
 
@@ -165,33 +166,17 @@ export function mantle(c: Pen, t: number) {
   embers(c, t, 253, lilac, 47)
 }
 
+const jadeEdge = new Path2D('M0 -220L-12 -178L-13 0H13L12 -178Z')
+
 function sword(c: Pen, length: number, angle: number, color: string) {
   c.save()
   c.rotate(angle)
   c.scale(length / 280, length / 280)
-  const edge = c.createLinearGradient(-13, 0, 13, 0)
-  edge.addColorStop(0, ice)
-  edge.addColorStop(0.22, color)
-  edge.addColorStop(0.51, '#ffffff')
-  edge.addColorStop(0.55, '#3f76ae')
-  edge.addColorStop(0.88, color)
-  edge.addColorStop(1, ice)
-  c.fillStyle = edge
-  c.beginPath()
-  c.moveTo(0, -220)
-  c.lineTo(-12, -178)
-  c.lineTo(-13, 0)
-  c.lineTo(13, 0)
-  c.lineTo(12, -178)
-  c.closePath()
-  c.fill()
-  c.strokeStyle = ice
-  c.lineWidth = 1.6
-  c.stroke()
-  c.fillStyle = gold
-  c.fillRect(-5, -1, 10, 48)
-  c.fillStyle = '#1e6f8e'
-  c.fillRect(-3, -1, 6, 48)
+  polish(c, jadeEdge, {
+    root: [0, 0], tip: [0, -220], halfWidth: 13,
+    shadow: '#113974', tint: color, light: '#eaffff'
+  })
+  wrappedGrip(c, [0, -1], [0, 48], 11, '#135478', gold)
   for (let i = 0; i < 5; i++) star(c, 0, -20 - 18 * i, 6 - i * 0.65, '#ffebbd')
   crescent(c, 0, -12, 45, 0, gold)
   crescent(c, 0, 5, 31, 0)
