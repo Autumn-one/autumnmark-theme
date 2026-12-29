@@ -1,6 +1,9 @@
+import { reflection } from '../reflection'
 import type { Pen } from '../arcs/ink'
 import { prepareSprite } from '../sprite'
 import { featuredPack } from '../../util/featuredPacks'
+
+const rainBlade = new Path2D('M416 193L332 286L74 557L41 594L89 553L363 287L441 201L422 219Z')
 
 const frames = {
   sword: [0, 8, 6, 624, 620],
@@ -99,5 +102,10 @@ export function place(
   c.rotate(angle)
   c.globalAlpha = Math.min(1, opacity)
   c.drawImage(sprite, -ax * w, -ay * h, w, h)
+  if (id === 'sword') {
+    c.translate(-ax * w, -ay * h)
+    c.scale(w / 624, h / 620)
+    reflection(c, rainBlade, [435, 191], [41, 594], .47 + .31 * Math.sin(8 * angle), '#052e6f99', '#9ffbffb0')
+  }
   c.restore()
 }

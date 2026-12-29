@@ -561,7 +561,7 @@
     },
     {
       "id": "xianni-moon",
-      "revision": 5,
+      "revision": 6,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "二战天道",
@@ -570,9 +570,9 @@
       "background": "#101628",
       "keywords": "仙逆 Xian Ni Renegade Immortal",
       "manifest": {
-        "path": "plugins/xianni-moon/5/manifest.json",
-        "bytes": 84849,
-        "sha256": "c153144a164cac263c3e0633d91aebcf7600f05cb392b416f552d19331448073"
+        "path": "plugins/xianni-moon/6/manifest.json",
+        "bytes": 84850,
+        "sha256": "1140c6e475746a69755151353908d1577be9322bd4b6e551865bbc1e220024c8"
       },
       "preview": {
         "path": "collection/xianni-moon/preview.png",
