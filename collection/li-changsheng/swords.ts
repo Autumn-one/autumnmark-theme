@@ -1,11 +1,11 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 import { arc, blossom, dot, flame, frost, glow, gold, ivory, jade, mark, pine, ripples, rose, slash, spray, star, stroke, sun } from './brush'
 
 const steel = new Path2D('M-31-4L35-3 51 0 35 3-31 4Z')
-const bevel = new Path2D('M-28 0H50L34 2-30 3Z')
 const hilt = new Path2D('M-34 0L-30-3Q-32-10-17-13Q-26-6-19-4L-13 0-19 4Q-26 6-17 13Q-32 10-30 3Z')
 const filigree = new Path2D('M-29-2Q-32-7-20-12Q-28-6-25-4L-18 0-25 4Q-28 6-20 12Q-32 7-29 2Z')
-const fuller = new Path2D('M-22 0L-16-2-8-.56 33 0-8 .56-16 2Z')
+const silk = new Path2D('M-50 0Q-61-7-69 0Q-60-5-53 2Z')
 const tassel = new Path2D('M-49 0Q-60-10-71 1Q-64-2-55 5L-62 2Q-57 7-49 0')
 
 export function sword(c: Pen, x: number, y: number, scale: number, angle: number, warm = false) {
@@ -14,38 +14,19 @@ export function sword(c: Pen, x: number, y: number, scale: number, angle: number
   c.translate(x, y)
   c.rotate(angle)
   c.scale(scale, scale)
-  c.strokeStyle = ink
-  c.lineWidth = .78
   const edge = warm ? flame : frost
-  const steelColor = c.createLinearGradient(0, -4, 0, 4)
-  steelColor.addColorStop(0, ivory)
-  steelColor.addColorStop(.09, warm ? '#ffe065' : '#8dffff')
-  steelColor.addColorStop(.45, edge)
-  steelColor.addColorStop(.61, ink)
-  steelColor.addColorStop(1, ivory)
-  c.fillStyle = steelColor
-  c.fill(steel)
-  c.stroke(steel)
-  c.fillStyle = ivory
-  c.fill(bevel)
-  c.fillStyle = ink
-  c.fillRect(-48, -2.4, 20, 4.8)
+  polish(c, steel, {
+    root: [-30, 0], tip: [51, 0], halfWidth: 4, shadow: warm ? '#721536' : '#0d345d',
+    tint: warm ? '#f36b37' : '#1ca3ca', light: warm ? '#fff5b7' : '#caffff'
+  })
+  wrappedGrip(c, [-49, 0], [-30, 0], 5, ink, sun)
   if (scale > .4) {
     c.fillStyle = warm ? rose : jade
     c.fill(tassel)
-    for (let i = -46; i < -30; i += 4) {
-      c.beginPath()
-      c.moveTo(i, -2)
-      c.lineTo(i + 2, 2)
-      stroke(c, sun, 1)
-    }
+    c.fillStyle = warm ? '#ff9163' : '#60d6bf'
+    c.fill(silk)
   }
-  const brass = c.createLinearGradient(-30, -7, -23, 8)
-  brass.addColorStop(0, '#ad5e25')
-  brass.addColorStop(.22, sun)
-  brass.addColorStop(.49, ivory)
-  brass.addColorStop(.75, gold)
-  brass.addColorStop(1, '#965823')
+  const brass = gilt(c, -30, -12, -25, 12)
   c.fillStyle = brass
   c.fill(hilt)
   c.strokeStyle = '#965823'
@@ -53,20 +34,22 @@ export function sword(c: Pen, x: number, y: number, scale: number, angle: number
   c.stroke(hilt)
   c.fillStyle = ink
   c.fill(filigree)
-  c.fillStyle = edge
-  c.fill(fuller)
-  c.fillStyle = gold
+  c.fillStyle = brass
   c.beginPath()
   c.moveTo(-34, 0)
   c.lineTo(-27, -4.3)
   c.lineTo(-15, 0)
   c.lineTo(-27, 4.3)
   c.fill()
-  dot(c, -27, 0, 3, ink)
-  dot(c, -49, 0, 3.5, gold)
+  dot(c, -27, 0, 3.4, ink)
+  dot(c, -27, 0, 2.2, edge)
+  c.fillStyle = gilt(c, -49, -3.5, -48, 3.5)
+  c.beginPath()
+  c.arc(-49, 0, 3.6, 0, tau)
+  c.fill()
   dot(c, -49, 0, 1.8, ink)
   if (scale > .4) {
-    star(c, -27, 0, 4)
+    star(c, -27.65, -.7, 2.5)
     glow(c, 43, 0, 8, warm ? gold : '#42dbfd')
     star(c, 43, 0, 6, ivory)
   }

@@ -3,7 +3,7 @@
     "id": "li-changsheng",
     "name": "李长生 · 大椿春秋",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf7",
@@ -135,5 +135,8 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "twin.svg": "2/twin.svg"
+  }
 }
