@@ -2238,6 +2238,27 @@
         "bytes": 825809,
         "sha256": "2657ba8c43effbc200041e76e14fd65a71d22003cbb26775631d1278d53fb224"
       }
+    },
+    {
+      "id": "qingbi-hutian",
+      "name": "青襞 · 壶天问仙",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffdfa",
+      "keywords": "择日飞升 择日飞升动画 青襞 青襞仙子 青壁 青璧 壶天宗 壶天问仙经 炼气士 许应 元神 泥丸宫 奈河 玄棺 彼岸花 纯阳异火 亮色 Qingbi Qing Bi Hutian Ze Ri Fei Sheng A Good Day to Ascend",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/qingbi-hutian/1/manifest.json",
+        "bytes": 23592,
+        "sha256": "32eee483936f7f9cebff0bdc2d564aae96675af28b5fae15b81163c7bc63dc8f"
+      },
+      "preview": {
+        "path": "collection/qingbi-hutian/preview.png",
+        "bytes": 524839,
+        "sha256": "5bdfeb0c1f2ed7fd60eccad419e26fadb3606427206729d9c60758ecb148d2ff"
+      }
     }
   ]
 }

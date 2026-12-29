@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="silk" x2=".7" y2="1"><stop stop-color="#fa8161"/><stop offset=".5" stop-color="#da2741"/><stop offset="1" stop-color="#891638"/></linearGradient>
+    <g id="petals">
+      <path fill="url(#silk)" d="M0 0Q-25 8-23-11Q-23-17-16-18C-23-9-11-7 0 0M0 0Q-21-26-8-29Q-3-30-3-24C-10-30-5-11 0 0M0 0C-6-22 9-27 11-17C3-21 7-8 0 0M0 0C-6 8-17 10-20 3C-11 7-9-1 0 0"/>
+      <path d="M0 0Q-30-3-28-28M0 0Q-29-21-16-35M0 0Q-5-15 3-34M0 0Q-22 8-35-16" stroke="#bc2b40" stroke-width="1.45"/>
+      <path d="M-30-28l4-1m8-7 4 2m15-1 4 1m-42 18 4-2" stroke="#c88940" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <g transform="translate(40 45)">
+    <path d="M0 0Q-4 17 10 34" stroke="#347787" stroke-width="3"/>
+    <use href="#petals" transform="rotate(-20) scale(.88)"/>
+    <use href="#petals" transform="scale(-.91 .94) rotate(-21)"/>
+    <use href="#petals" transform="rotate(10) scale(.8)"/>
+    <circle r="4" fill="#fdcc7c"/>
+  </g>
+</svg>

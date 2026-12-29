@@ -1,0 +1,114 @@
+{
+  "entry": {
+    "id": "qingbi-hutian",
+    "name": "青襞 · 壶天问仙",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdfa",
+    "keywords": "择日飞升 择日飞升动画 青襞 青襞仙子 青壁 青璧 壶天宗 壶天问仙经 炼气士 许应 元神 泥丸宫 奈河 玄棺 彼岸花 纯阳异火 亮色 Qingbi Qing Bi Hutian Ze Ri Fei Sheng A Good Day to Ascend"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--qb-frame:65%;--qb-position:69% 33%;--qb-ink:#1b4654;--qb-volume:\"卷壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--qb-frame:56%;--qb-position:52% 36%;--qb-ink:#732c41;--qb-volume:\"卷贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--qb-frame:59%;--qb-position:50% 65%;--qb-fit:auto 425%;--qb-ink:#215074;--qb-volume:\"卷叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--qb-frame:56%;--qb-position:52% 30%;--qb-ink:#863044;--qb-volume:\"卷肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--qb-frame:59%;--qb-position:50% 35%;--qb-ink:#5a375b;--qb-volume:\"卷伍\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "drop",
+      "primary": "#ac3049",
+      "secondary": "#317783"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "altar"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击绽放彼岸花，右键开天眼，中键唤元神结印。按住左键聚纯阳异火，松开破障。移动鼠标画圈，顺时针展开壶中天地，逆时针破玄棺封印。点击题图右侧可施展这一卷的招式。",
+        "names": {
+          "1": "云海回眸",
+          "2": "奈河传法",
+          "3": "白露访宫",
+          "4": "三光聚眉",
+          "5": "元神初现"
+        }
+      },
+      "en": {
+        "hint": "Click for a spider lily, right-click for the inner eye, or middle-click for the spirit seal. Hold to gather pure yang fire and release to break the veil. Circle clockwise to unfold a realm or counterclockwise to break the coffin seal. Click the right of each cover for its own effect.",
+        "names": {
+          "1": "Above the Clouds",
+          "2": "By the Nai River",
+          "3": "The Empty Palace",
+          "4": "The Inner Eye",
+          "5": "Spirit Beyond the Sky"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 云海回眸\n\n> 醒来时，发间的彼岸花还沾着露水。人间却已过了三千年。\n\n## 井外的天光\n\n石山古井下，最后一环铁索断了。青襞背起黑棺，沿着水声往人间走。\n\n---\n\n# 奈河传法\n\n月亮落在奈河里，许应只看见一轮。青襞教他凝神内观，再睁眼时，水面上下已是两个天地。\n\n| 所见 | 所习 | 所悟 |\n| --- | --- | --- |\n| 日月同辉 | 开天眼 | 见阴阳两界 |\n| 舟行静水 | 存想 | 收摄心神 |\n| 一点明焰 | 纯阳异火 | 照破迷障 |\n\n# 白露访宫\n\n她记得泥丸宫门前的石阶有多少级。走到最后一级，她停了许久。\n\n<!-- tabs -->\n\n## | 三千年前\n\n山门前总有人等她。她还没走到，隔着云就能听见一声招呼。\n\n## | 三千年后\n\n门前只余一滴露，沿着石狮的鬃毛，慢慢滚进她掌心。\n\n<!-- /tabs -->\n\n# 三光聚眉\n\n### 一念澄明\n\n她抬起手。红线轻轻一颤，**日、月、星**的光芒在眉间相逢。\n\n# 元神初现\n\n楼船破浪，天幕之外金轮层叠。她结了一个印，把身后万家灯火护在掌心。\n\n- [x] 赴泥丸宫寻故人\n- [ ] 待天明，再渡奈河\n\n[TOC]\n",
+      "en": "# Above the Clouds\n\n> A dewdrop still clung to the lily in her hair. Three thousand years had passed.\n\n## Daylight at the well\n\nThe last link gave way. Qingbi took up the black coffin and followed the sound of water back into the world.\n\n---\n\n# By the Nai River\n\nXu Ying saw one moon in the river. Qingbi showed him how to look within. When he opened his eyes again, he saw two worlds.\n\n| Sight | Practice | Insight |\n| --- | --- | --- |\n| Sun and moon | Inner eye | Two realms |\n| A still boat | Visualization | Quiet thoughts |\n| A single flame | Pure yang fire | Clarity |\n\n# The Empty Palace\n\nShe remembered every step to Niwan Palace. At the last one she paused.\n\n<!-- tabs -->\n\n## | Then\n\nHer friend would call out long before she reached the gate.\n\n## | Now\n\nA dewdrop slipped from the mane of a stone lion into her palm.\n\n<!-- /tabs -->\n\n# The Inner Eye\n\n### A clear thought\n\nThe scarlet thread trembled. The light of **sun, moon and stars** met at her brow.\n\n# Spirit Beyond the Sky\n\nThe ship rose through the waves. Beyond the sky, golden rings opened. With one seal she sheltered the lights on the shore.\n\n- [x] Return to Niwan Palace\n- [ ] Cross the river at dawn\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "cloud.webp",
+    "river.webp",
+    "dew.webp",
+    "sight.webp",
+    "spirit.webp",
+    "shore.webp",
+    "lycoris.svg",
+    "mirror.svg",
+    "strand.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "drop",
+    "rift",
+    "wing",
+    "altar",
+    "chime",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

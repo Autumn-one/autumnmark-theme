@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 48" fill="none" stroke-linecap="round">
+  <defs>
+    <linearGradient id="thread"><stop stop-color="#b02546" stop-opacity="0"/><stop offset=".35" stop-color="#b02546"/><stop offset="1" stop-color="#ea6551"/></linearGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#c9fffb"/><stop offset=".48" stop-color="#328696"/><stop offset="1" stop-color="#153e56"/></linearGradient>
+    <g id="silk">
+      <path d="M0 24C50 23 41 13 70 17S121 47 160 23C115 51 98 24 70 20S41 24 0 24" fill="url(#thread)"/>
+      <path d="M5 24C80 41 78 6 126 17Q150 23 160 22" stroke="url(#thread)"/>
+      <path d="M55 25Q101 14 141 25Q157 32 162 24M141 25Q152 16 159 20" stroke="#c7964d" stroke-width="1.25"/>
+      <path d="M94 17Q107 9 119 14Q111 8 104 10ZM129 32Q126 42 114 41Q119 32 129 32" fill="#c62844"/>
+      <path d="M109 19l4 4-4 4-4-4Z" fill="#bf853c"/>
+      <circle cx="72" cy="24" r="2" fill="#347d86"/>
+      <circle cx="137" cy="23" r="3" fill="#a82a39"/>
+    </g>
+  </defs>
+  <use href="#silk"/><use href="#silk" transform="translate(360 0) scale(-1 1)"/>
+  <g transform="translate(180 23)">
+    <circle r="18" stroke="#ca9143" stroke-width="1.45"/>
+    <path d="M0-22Q6-9 19 0Q6 8 0 23Q-6 8-19 0Q-6-9 0-22Z" fill="#fffcf1" stroke="#d3a358" stroke-width="1.25"/>
+    <path d="M-3-11H3C9-5 1-5 5-2C19 12-18 12-5-2C-1-5-9-5-3-11Z" stroke="#ad7d32" fill="url(#gem)"/>
+    <path d="M-7-5Q0-2 7-5" stroke="#cc3045" stroke-width="2"/>
+    <circle r="2" cy="2" fill="#fffbea"/><circle r="2.6" cy="20" fill="#c12b41"/>
+  </g>
+</svg>
