@@ -2091,6 +2091,27 @@
         "bytes": 826766,
         "sha256": "a23833bdd8b6fbab116e9f95bb489bd1d22de65687475f38a21bcd8eab4f6dbd"
       }
+    },
+    {
+      "id": "seven-dawn",
+      "name": "七神下界 · 山河破晓",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffdf7",
+      "keywords": "完美世界 动画 七神下界 石昊 石皇 荒天帝 至尊骨 轮回宝术 鲲鹏宝术 柳神 黄羽 黄金仙鹤 西陵祭坛 亮色 Perfect World Shi Hao Seven Gods Dawn Kunpeng",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/seven-dawn/1/manifest.json",
+        "bytes": 25085,
+        "sha256": "dd10088bf786fb9a63be4bd5b862f5bf83544f489600e053f1d0856f700d60ff"
+      },
+      "preview": {
+        "path": "collection/seven-dawn/preview.png",
+        "bytes": 444331,
+        "sha256": "d76badd5dc6da1613c62501f59c07e5e20924ef9cd509a670a584066aa2be71c"
+      }
     }
   ]
 }

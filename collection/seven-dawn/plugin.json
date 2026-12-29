@@ -1,0 +1,130 @@
+{
+  "entry": {
+    "id": "seven-dawn",
+    "name": "七神下界 · 山河破晓",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf7",
+    "keywords": "完美世界 动画 七神下界 石昊 石皇 荒天帝 至尊骨 轮回宝术 鲲鹏宝术 柳神 黄羽 黄金仙鹤 西陵祭坛 亮色 Perfect World Shi Hao Seven Gods Dawn Kunpeng"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--dawn-ink:#155552;--dawn-chapter:\"卷壹\";--dawn-crop:50% 30%;--dawn-width:58%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--dawn-ink:#085d6d;--dawn-chapter:\"卷贰\";--dawn-crop:63% 28%;--dawn-width:74%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--dawn-ink:#84421d;--dawn-chapter:\"卷叁\";--dawn-crop:55% 50%;--dawn-width:70%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--dawn-ink:#62441e;--dawn-chapter:\"卷肆\";--dawn-crop:54% 36%;--dawn-width:62%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--dawn-ink:#843920;--dawn-chapter:\"卷伍\";--dawn-crop:48% 34%;--dawn-width:57%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--dawn-ink:#992f23;--dawn-chapter:\"卷陆\";--dawn-crop:55% 35%;--dawn-width:63%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--dawn-ink:#384f78;--dawn-chapter:\"卷柒\";--dawn-crop:42% 36%;--dawn-width:59%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 21,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "flight",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#116863",
+      "secondary": "#bf522b"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "altar",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "左键落雷，右键唤金鹤羽阵，中键召七道神火。按住左键凝聚至尊骨，松开祭骨。移动鼠标画圈，顺时针催动轮回，逆时针展开鲲鹏双翼。点击七幅题图各有一式。",
+        "names": {
+          "1": "独守石国",
+          "2": "北海振翼",
+          "3": "西陵古祭",
+          "4": "黄羽临城",
+          "5": "轮回一瞬",
+          "6": "祭骨焚天",
+          "7": "雪尽归途"
+        }
+      },
+      "en": {
+        "hint": "Click for lightning, right-click for crane feathers, middle-click for seven pillars. Hold and release to sacrifice the Supreme Bone. Trace a circle clockwise to turn time or counterclockwise to unfurl the Kunpeng’s wings. Each cover has its own effect.",
+        "names": {
+          "1": "The Stone Emperor",
+          "2": "The Northern Sea",
+          "3": "Altar of Xiling",
+          "4": "The Golden Crane",
+          "5": "Turn of Time",
+          "6": "The Offering",
+          "7": "The Road Home"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 独守石国\n\n> 七道火光落向人间。石昊把战场选在了离城最远的地方。\n\n## 城门以外\n\n城里照旧有人卖饼，有人牵马。少年人皇回望了一眼，提着剑向海边走去。\n\n---\n\n# 北海振翼\n\n一尾巨鲲浮出海面。等浪花落下，水里的影子已经化作遮天的金翼。\n\n| 宝术 | 所见 | 用意 |\n| --- | --- | --- |\n| 鲲鹏宝术 | 金翼破浪 | 引敌远离村镇 |\n| 轮回宝术 | 年轮疾转 | 夺去对手的岁月 |\n\n# 西陵古祭\n\n石昊停在祭坛前。他算准了，三神看见那块**宝骨**，谁也舍不得空手回去。\n\n<!-- tabs -->\n\n## | 北海\n\n潮头压过礁石，天荒战戟始终没有应声。\n\n## | 西陵\n\n山腹里传来沉重的回响。三神伸手去取宝骨的那一刻，古老的祭坛醒了。\n\n<!-- /tabs -->\n\n# 黄羽临城\n\n黄金仙鹤从云中落下。黄羽知道，拿一城百姓作饵，石昊一定会来。\n\n# 轮回一瞬\n\n至尊骨亮了。草木在一息间枯荣，金羽落地时，鹤的寿元却还远未耗尽。\n\n### 最后的一招\n\n只余下这一块骨，还能换回多少人的明天？\n\n# 祭骨焚天\n\n碎裂的骨纹从胸口一路攀上脸颊。漫天金羽燃尽，少年的头发也白了。\n\n---\n\n# 雪尽归途\n\n雪地里，一截柳枝泛起青光。石昊认得回家的路。\n\n- [x] 守住城里的灯火\n- [ ] 再看一眼石村\n\n[TOC]\n",
+      "en": "# The Stone Emperor\n\n> Seven streaks of fire fell toward the lower realm. Shi Hao chose a battlefield far from the city.\n\n## Beyond the gates\n\nA baker opened his stall. A boy led a horse to water. The young emperor looked back once, then set off for the coast.\n\n---\n\n# The Northern Sea\n\nA great fish broke the surface. As the spray fell, a pair of golden wings blotted out the sky.\n\n| Art | Sign | Purpose |\n| --- | --- | --- |\n| Kunpeng | Wings over water | Lead the pursuit out to sea |\n| Reincarnation | Turning rings | Take years from a foe |\n\n# Altar of Xiling\n\nShi Hao knew that none of the three would walk away from the **precious bone**.\n\n<!-- tabs -->\n\n## | North Sea\n\nThe waves swallowed the reef. The halberd never answered.\n\n## | Xiling\n\nWhen the three reached for the bone, the altar stirred.\n\n<!-- /tabs -->\n\n# The Golden Crane\n\nHuang Yu knew how to draw the emperor out. He threatened the people inside the walls.\n\n# Turn of Time\n\nA forest aged in a breath. The golden crane still had years to spare.\n\n### One last move\n\nHow many tomorrows could one bone buy?\n\n# The Offering\n\nCracks spread from his chest. The feathers burned away and his hair turned white.\n\n---\n\n# The Road Home\n\nA willow twig glowed in the snow. Shi Hao knew the way from here.\n\n- [x] Keep the city's lanterns burning\n- [ ] See Stone Village once more\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "capital.webp",
+    "king.webp",
+    "sea.webp",
+    "altar.webp",
+    "adversary.webp",
+    "turn.webp",
+    "offering.webp",
+    "home.webp",
+    "wheel.svg",
+    "plume.svg",
+    "horizon.svg"
+  ],
+  "audio": [
+    "flight",
+    "waves",
+    "spark",
+    "wing",
+    "skyfall",
+    "altar",
+    "paper",
+    "chime",
+    "pines",
+    "spring",
+    "orbit",
+    "midnight",
+    "theatre"
+  ]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100">
+  <defs>
+    <linearGradient id="ore" x2=".35" y2="1">
+      <stop stop-color="#ffe5a2"/><stop offset=".42" stop-color="#e5a548"/><stop offset="1" stop-color="#965323"/>
+    </linearGradient>
+    <g id="ray">
+      <path d="M0-46 4-39 0-34-4-39Z" fill="#ffda83" stroke="#a06127" stroke-width="1.2"/>
+      <path d="M0-32C2-22 11-24 9-14L0-8-9-14C-11-24-2-22 0-32Z" fill="none" stroke="#fadc86" stroke-width="2"/>
+      <path d="M0-26 3-17 0-12-3-17Z" fill="url(#ore)"/>
+    </g>
+  </defs>
+  <circle r="40" fill="#13504e" stroke="url(#ore)" stroke-width="3"/>
+  <g stroke="#efb65a" fill="none">
+    <circle r="44"/><circle r="34" stroke-width="1.8" stroke-dasharray="1.7 2.75"/>
+    <circle r="29"/><circle r="10"/>
+  </g>
+  <use href="#ray"/><use href="#ray" transform="rotate(51.43)"/><use href="#ray" transform="rotate(102.86)"/>
+  <use href="#ray" transform="rotate(154.29)"/><use href="#ray" transform="rotate(205.71)"/>
+  <use href="#ray" transform="rotate(257.14)"/><use href="#ray" transform="rotate(308.57)"/>
+  <circle r="7" fill="#ffdea0"/><path d="M0-7 4 0 0 7-4 0Z" fill="#c14628"/>
+</svg>
