@@ -1,0 +1,139 @@
+{
+  "entry": {
+    "id": "sikong-qianluo",
+    "name": "司空千落 · 一枪入逍遥",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffef9",
+    "keywords": "少年歌行 动画 动漫 国漫 风花雪月 海外仙山 血染天启 司空千落 银月枪 一枪入逍遥 司空长风 枪仙 雪月城 朱雀 天启四守护 萧瑟 百鸟朝凤 翻云覆雨 燎原百里 异瞳 亮色 Sikong Qianluo Si Kong Qian Luo Shao Nian Ge Xing Great Journey of Teenagers Silver Moon Spear"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ql-ink:#0c526a;--ql-mist:#cff3f7;--ql-volume:\"雪月城 · 壹\";--ql-anchor:46.8cqi;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ql-ink:#145a51;--ql-mist:#d7f1de;--ql-volume:\"雪月城 · 贰\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ql-ink:#733219;--ql-mist:#ffe3ba;--ql-volume:\"雪月城 · 叁\";--ql-anchor:48cqi;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ql-ink:#305a3e;--ql-mist:#e7f1ce;--ql-volume:\"雪月城 · 肆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ql-ink:#832849;--ql-mist:#ffe0e5;--ql-volume:\"雪月城 · 伍\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--ql-ink:#882f29;--ql-mist:#ffe0c6;--ql-volume:\"雪月城 · 陆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--ql-ink:#163e78;--ql-mist:#dae8ff;--ql-volume:\"雪月城 · 柒\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--ql-ink:#0e565c;--ql-mist:#d3efed;--ql-volume:\"雪月城 · 捌\";}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 23,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#09696b",
+      "secondary": "#d26831"
+    },
+    "cues": {
+      "circle": "wing",
+      "wheel": "rustle",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击点枪，右键朱雀守阵，中键燎原百里。按住左键聚气，七星亮齐松开使出一枪入逍遥。不按键画圈，顺时针百鸟朝凤，逆时针翻云覆雨。试试滚轮、连击、小标题、引用与八幅题图右侧。",
+        "names": {
+          "1": "掌上春风",
+          "2": "白马出城",
+          "3": "银月横枪",
+          "4": "山间小憩",
+          "5": "花下听羽",
+          "6": "朱门听雪",
+          "7": "一枪入逍遥",
+          "8": "明月同归"
+        }
+      },
+      "en": {
+        "hint": "Click to thrust, right-click to guard, middle-click for a prairie fire. Hold until all seven stars light, then release. Circle clockwise for a phoenix or counterclockwise for a cloudburst with no button pressed. Try scrolling, rapid clicks, headings, quotes and the right side of each cover.",
+        "names": {
+          "1": "Spring Wind",
+          "2": "White Steed",
+          "3": "Silver Moon",
+          "4": "A Moment’s Rest",
+          "5": "The Magpie",
+          "6": "At the Red Gate",
+          "7": "Beyond the Sky",
+          "8": "One Moon"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 掌上春风\n\n> 风从苍山来，吹乱了她的额发。她朝屋檐上一伸手，笑道，「敢不敢跟我比一程？」\n\n## 雪月城来信\n\n萧瑟说下山的路有三条。司空千落已经挑了**最远的那条**。那条路过花市，卖糖人的老伯会捏一只提枪的小朱雀。\n\n---\n\n| 枪法 | 手势 | 枪势 |\n| :--- | :--- | :--- |\n| 百鸟朝凤 | 顺时针画圈 | 群鸟旋聚，朱雀开屏 |\n| 翻云覆雨 | 逆时针画圈 | 卷云倒悬，枪落成雨 |\n| 一枪入逍遥 | 按住左键，满蓄松开 | 七曜齐明，银枪破阵 |\n\n[TOC]\n\n# 白马出城\n\n### 马蹄声里\n\n<!-- tabs -->\n\n## | 先走一步\n\n白马先踏出了城门。她回头看了一眼，*那件青衫*还没追上来。\n\n## | 等你追来\n\n「谁说我在等你？」她拍了拍马颈，「它爱吃这儿的草。」\n\n<!-- /tabs -->\n\n# 银月横枪\n\n> [!TIP]\n> 单击出枪，右键展开朱雀守阵，中键燎原。松开鼠标按键画圈，或点题图右侧、标题和引文，试试其他招式。\n\n#### 十四层\n\n- [x] 把来挑战的人拦在楼梯口\n- [ ] 问清那位穿青衫的公子叫什么名字\n\n# 山间小憩\n\n<!-- fold open -->\n\n### 枪仙的功课\n\n1. 听清山风从哪儿来。\n2. 抬枪挑落一片叶子。\n3. 叶子落地之前，收枪。\n\n<!-- /fold -->\n\n她在沙地上画了个圆，点上七颗石子。相邻两点的圆心角是 $2\\pi/7$，枪尖转过一周刚好是 `360°`。\n\n```ts title=\"回风.ts\" {2}\nconst stars = 7\nconst arc = 2 * Math.PI / stars\n```\n\n# 花下听羽\n\n##### 枝头来客\n\n喜鹊落在指尖。她难得把银月枪搁在身旁，怕惊动了这位不请自来的客人。[^bird]\n\n[^bird]: 第二天清早，它衔来一段拴枪缨的红线。\n\n# 朱门听雪\n\n###### 夜半留笺\n\n她把「~~小心~~」划去，换成「==等我==」。\n\n```input\n给同行的人留一句话\n```\n\n# 一枪入逍遥\n\n- 城外千骑，长枪拦路。\n- 她将枪尖往前一送，积雪从两边飞起，露出一条通往天启的路。\n\n# 明月同归\n\n她终于想起出门前要说的话。可月下那人已牵来两匹马，一匹枣红，一匹雪白。\n",
+      "en": "# Spring Wind\n\n> A gust blew her fringe across her eyes. She reached up to the eaves. “Race you down the mountain?”\n\n## A letter from Snow Moon City\n\nXiao Se counted three routes. Qianluo chose **the longest one**. It led through the flower market, where an old man spun sugar into little scarlet birds carrying spears.\n\n---\n\n| Technique | Gesture | Effect |\n| :--- | :--- | :--- |\n| A Hundred Birds | Circle clockwise | A phoenix spreads its wings |\n| Cloudburst | Circle counterclockwise | Spear rain falls from a vortex |\n| Beyond the Sky | Hold and release at full charge | Seven stars break the line |\n\n[TOC]\n\n# White Steed\n\n### Beyond the gate\n\n<!-- tabs -->\n\n## | First to leave\n\nThe white horse crossed the threshold. She looked back. *The man in blue* was nowhere to be seen.\n\n## | Last to go\n\n“Who said I was waiting for you? My horse likes the grass here.”\n\n<!-- /tabs -->\n\n# Silver Moon\n\n> [!TIP]\n> Click to thrust, right-click to guard and middle-click for a prairie fire. Trace a circle without holding a button. Try a subheading, a quote or the right side of a cover.\n\n#### The fourteenth floor\n\n- [x] Stop the challengers at the stairs\n- [ ] Find out the name of the man in blue\n\n# A Moment’s Rest\n\n<!-- fold open -->\n\n### Her father’s lesson\n\n1. Listen for the direction of the wind.\n2. Flick a leaf from its branch.\n3. Recover before it hits the ground.\n\n<!-- /fold -->\n\nSeven stones on a circle. Each turn is $2\\pi/7$ radians. One sweep of her spear covers `360°`.\n\n```ts title=\"wind.ts\" {2}\nconst stars = 7\nconst arc = 2 * Math.PI / stars\n```\n\n# The Magpie\n\n##### A visitor\n\nFor once she put the spear down. A magpie had settled on her finger.[^bird]\n\n[^bird]: The next morning it brought back a thread from her tassel.\n\n# At the Red Gate\n\n###### A note at midnight\n\nShe crossed out ~~Be careful~~ and wrote ==Wait for me==.\n\n```input\nLeave a note for your travelling companion\n```\n\n# Beyond the Sky\n\n- A thousand riders waited outside the city.\n- With one thrust she parted the snow and cleared a road to Tianqi.\n\n# One Moon\n\nShe remembered what she meant to ask. But the man in the moonlight was already leading two horses, one chestnut and one white.\n"
+    }
+  },
+  "media": [
+    "wind.webp",
+    "ride.webp",
+    "silver.webp",
+    "rest.webp",
+    "magpie.webp",
+    "gate.webp",
+    "sky.webp",
+    "moon.webp",
+    "xueyue.webp",
+    "spear.svg",
+    "feather.svg",
+    "swallow.svg",
+    "twin.svg",
+    "cloud.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "paper",
+    "wing",
+    "rustle",
+    "skyfall",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

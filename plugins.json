@@ -2679,6 +2679,27 @@
         "bytes": 541335,
         "sha256": "b212d8a8e5486acf4f98e82d33a37f8f36618b7c7f102f83b1382c947cff5414"
       }
+    },
+    {
+      "id": "sikong-qianluo",
+      "name": "司空千落 · 一枪入逍遥",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffef9",
+      "keywords": "少年歌行 动画 动漫 国漫 风花雪月 海外仙山 血染天启 司空千落 银月枪 一枪入逍遥 司空长风 枪仙 雪月城 朱雀 天启四守护 萧瑟 百鸟朝凤 翻云覆雨 燎原百里 异瞳 亮色 Sikong Qianluo Si Kong Qian Luo Shao Nian Ge Xing Great Journey of Teenagers Silver Moon Spear",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/sikong-qianluo/1/manifest.json",
+        "bytes": 45376,
+        "sha256": "4b90780503969951d8b5e74209cff4e12b4d62c4bfa9efeb46d370cc9e915d26"
+      },
+      "preview": {
+        "path": "collection/sikong-qianluo/preview.png",
+        "bytes": 901475,
+        "sha256": "dcc6fd0eb35be824890b38879a32cafbe5535b449bf3747a0135716e79150d84"
+      }
     }
   ]
 }
