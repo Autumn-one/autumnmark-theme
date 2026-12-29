@@ -4,7 +4,12 @@
   "dark": false,
   "background": "#fcfaf4",
   "keywords": "火影忍者 君麻吕 君麻呂 辉夜一族 尸骨脉 屍骨脈 Naruto Kimimaro Kaguya Shikotsumyaku",
-  "revision": 3,
+  "revision": 4,
+  "assetOverrides": {
+    "themeInteraction/boneSpurs/selectAll/reach.avif": "4/reach.avif",
+    "themeInteraction/boneSpurs/selectAll/dive.avif": "4/dive.avif",
+    "themeInteraction/boneSpurs/selectAll/close.avif": "4/close.avif"
+  },
   "author": "AutumnMark",
   "scene": {
     "effect": "ivoryDance",

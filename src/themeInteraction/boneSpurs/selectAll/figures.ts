@@ -5,11 +5,11 @@ import { centerFor, portal, type Anchor, type Pillar } from './field'
 
 const { min, cos, sin, PI } = Math
 
-// Coordinates are the painted figure's pivot on the spire in its original drawing space.
+// Each pivot is measured in the original cel's pixels where the figure meets the spire.
 const poses = [
-  { base: [1235, 754], tilt: 0.0837497, size: 0.377 },
-  { base: [1666, 612], tilt: 0.0306592, size: 0.409 },
-  { base: [1498, 760], tilt: -0.047, size: 0.463 }
+  { base: [1340, 716], blend: [645, 759], tilt: 0.074, size: 0.445 },
+  { base: [1530, 604], blend: [551, 675], tilt: 0.031, size: 0.458 },
+  { base: [1572, 666], blend: [709, 781], tilt: -0.066, size: 0.476 }
 ]
 
 const appearances = [
@@ -72,11 +72,12 @@ function seamFlares(g: Pen, d: number, s: Shot, w: number) {
     (0.96 - 0.54 * travel) * light
   )
 }
-function occlude(g: Pen, bone: HTMLImageElement, p: Pillar, s: Shot, dir: number, k: number) {
+function occlude(g: Pen, bone: HTMLImageElement, p: Pillar, s: Shot, anchor: Anchor, waist: number) {
+  const { dir, size: k } = anchor
   const [x, y] = centerFor(p, s.q)
   const bx = ((p.x - x) * p.c + (p.y - y) * p.b) / (k * dir)
   const by = ((p.y - y) * p.c - (p.x - x) * p.b) / k
-  const wid = min(1.39, (p.h * p.thick) / (k * 1190))
+  const wid = min(waist / 82, (p.h * p.thick) / (k * 1190))
   const rand = rng(4726)
   const rim = s.pose === 2 ? 81 : s.pose === 0 ? 6 : 13
   const middle: Curve = (u) => [
@@ -177,15 +178,26 @@ function compose(
   const ratio = cl((origin - 24) / (unit * (close ? 390 : s.pose === 1 ? 267 : 337)))
   const aspect = cl(W / 1520)
   const view = close ? 0.58 + 0.42 * aspect : 0.86 + 0.14 * aspect
-  const k = cfg.size * view * ratio
+  const offset = close ? 27 : -24
+  // The first shot faces right. In a split pane the rear arm can reach the edge before the lance.
+  const forward = (dir > 0 ? anchor.x : W - anchor.x) / unit + offset
+  const behind = W / unit - forward
+  const k = Math.max(0, min(cfg.size * view * ratio, (forward - 12) / ox, (behind - 12) / (cel.width - ox)))
   const factor = g.canvas.width / 1260
   g.setTransform(factor, 0, 0, factor, 820 * factor, 550 * factor)
   g.clearRect(-820, -550, 1260, 790)
   g.save()
   g.lineJoin = 'round'
   g.lineCap = 'round'
-  place(g, close ? 27 : -24, close ? 4 : 13, cfg.tilt - p.angle * dir, k, k, () => {
-    g.drawImage(cel, -ox - 470, -oy - 103, 2584, 1104)
+  place(g, offset, close ? 4 : 13, cfg.tilt - p.angle * dir, k, k, () => {
+    g.translate(-ox, -oy)
+    g.imageSmoothingQuality = 'high'
+    g.drawImage(cel, 0, 0)
+    // Feather just the contact area so the fist and the low tip of the lance stay sharp.
+    const [top, bottom] = cfg.blend
+    g.globalCompositeOperation = 'destination-out'
+    g.fillStyle = grad(g, 0, top, 0, bottom, '#0000', '#0003', '#000c', '#000')
+    g.fillRect(ox - 340, top, 680, cel.height - top)
   })
   g.globalCompositeOperation = 'source-atop'
   g.fillStyle = grad(
@@ -202,7 +214,7 @@ function compose(
   )
   g.fillRect(-821, -552, 1264, 798)
   g.globalCompositeOperation = 'source-over'
-  occlude(g, bone, p, s, dir, unit)
+  occlude(g, bone, p, s, anchor, 218 * k)
   g.restore()
 }
 

@@ -687,7 +687,7 @@
     },
     {
       "id": "kimimaro",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "骨上生花",
@@ -696,9 +696,9 @@
       "background": "#fcfaf4",
       "keywords": "火影忍者 君麻吕 君麻呂 辉夜一族 尸骨脉 屍骨脈 Naruto Kimimaro Kaguya Shikotsumyaku",
       "manifest": {
-        "path": "plugins/kimimaro/3/manifest.json",
-        "bytes": 82505,
-        "sha256": "e623537c6667c1071e02cda10a0c6529b49f9df9c096464d0b0743aca33f08ab"
+        "path": "plugins/kimimaro/4/manifest.json",
+        "bytes": 82450,
+        "sha256": "e4323839f96a6020ad9769e37c9071b1b35937a8b6b9bc952e8d2f2acbc2af4d"
       },
       "preview": {
         "path": "collection/kimimaro/preview.png",
