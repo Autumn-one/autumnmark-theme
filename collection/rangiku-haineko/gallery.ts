@@ -34,6 +34,11 @@ nav { display:grid; gap:10px; grid-template-columns:repeat(5,minmax(0,1fr)); mar
 nav button { display:grid; gap:4px; place-items:center; font-size:12px; font-weight:600; line-height:1.3; }
 nav i { width:100%; height:clamp(32px,7.2vh,72px); border-radius:2px; background: center / cover;
   border:1px solid #fffaed; }
+nav [data-art=roofs] i { background-position: center 28%; }
+nav [data-art=shikai] i { background-position: 42% 20%; }
+nav [data-art=veranda] i { background-position: center 42%; }
+nav [data-art=storm] i { background-position: 70% 11%; }
+nav [data-art=persimmon] i { background-position: 45% top; }
 nav button:is([aria-pressed=true],:hover) i { box-shadow:0 0 0 2px #b72c49; }
 nav button[aria-pressed=true] { color:#98243a; }
 @media (max-width:690px) {
@@ -143,7 +148,6 @@ export function gallery() {
     } else {
       const thumb = document.createElement('i')
       thumb.style.backgroundImage = 'url("' + api.media[kind + '.webp'] + '")'
-      thumb.style.backgroundPosition = '65% 34%'
       btn.prepend(thumb)
       find('nav').append(btn)
     }

@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { join, resolve } from 'node:path'
@@ -35,28 +36,50 @@ page.on('console', msg => {
 async function checkCovers (headings) {
   await expect(headings).toHaveCount(5, { timeout: 20000 })
   await expect(headings.last()).toHaveCSS('--am-slot', '5')
-  const count = await headings.evaluateAll(nodes => {
-    const pictures = nodes.map(node => window.getComputedStyle(node, '::before').backgroundImage)
-    return new Set(pictures.filter(picture => picture.includes('data:image/webp'))).size
-  })
-  assert.equal(count, 5)
-  const slots = await headings.evaluateAll(nodes => nodes.map(node => window.getComputedStyle(node).getPropertyValue('--am-slot').trim()))
-  assert.deepEqual(slots, ['1', '2', '3', '4', '5'])
+  const frames = await headings.evaluateAll(nodes => nodes.map(node => {
+    const style = window.getComputedStyle(node, '::before')
+    return {
+      slot: style.getPropertyValue('--am-slot').trim(),
+      data: style.backgroundImage.match(/data:image\/webp;base64,([^"]+)/)?.[1],
+      width: parseFloat(style.width) / node.getBoundingClientRect().width
+    }
+  }))
+  const art = ['roofs', 'shikai', 'veranda', 'storm', 'persimmon']
+  for (const [index, frame] of frames.entries()) {
+    const file = pack.files[art[index] + '.webp']
+    assert.equal(frame.slot, String(index + 1))
+    assert(frame.data, 'Missing cover ' + frame.slot)
+    assert.equal(createHash('sha256').update(Buffer.from(frame.data, 'base64')).digest('hex'), file.sha256)
+    assert(frame.width > 0 && frame.width < 0.6, 'The old landscape crop is still active')
+  }
+  assert(frames[3].width < frames[0].width && frames[4].width < frames[3].width)
 }
 
 async function useFixture () {
-  const paths = Object.fromEntries([entry.manifest, ...Object.values(pack.files)].map(file => [file.path, join(root, file.path)]))
-  await app.evaluate(({ net }, { entry, paths }) => {
+  const path = 'plugins/' + entry.id + '/1/manifest.json'
+  const first = read(path)
+  const bytes = readFileSync(join(root, path))
+  const previous = {
+    ...entry,
+    revision: first.revision,
+    preview: first.files['preview.png'],
+    manifest: { path, bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex') }
+  }
+  const files = [previous.manifest, entry.manifest, ...Object.values(first.files), ...Object.values(pack.files)]
+  const paths = Object.fromEntries(files.map(file => [file.path, join(root, file.path)]))
+  return app.evaluateHandle(({ net }, { previous, paths }) => {
+    const state = { current: previous }
     const original = net.fetch.bind(net)
     const fs = process.getBuiltinModule('fs')
     net.fetch = async (url, options) => {
       const file = String(url).split('/autumnmark-theme/main/')[1]
       if (!file) return original(url, options)
-      if (file === 'plugins.json') return Response.json({ version: 1, plugins: [entry] })
+      if (file === 'plugins.json') return Response.json({ version: 1, plugins: [state.current] })
       if (file === 'catalog.json') return Response.json({ version: 1, themes: [] })
       return paths[file] ? new Response(fs.readFileSync(paths[file])) : new Response(null, { status: 404 })
     }
-  }, { entry, paths })
+    return state
+  }, { previous, paths })
 }
 
 const host = page.locator('.editor-wrapper').first()
@@ -98,7 +121,7 @@ async function pointer (type, button = 0, buttons = 0) {
 
 try {
   await mockStargazer(app, page)
-  if (!process.argv.includes('--live')) await useFixture()
+  const fixtureServer = process.argv.includes('--live') ? undefined : await useFixture()
   await page.bringToFront()
   const picker = page.locator('.theme-picker')
   await clickMenuById(app, 'previewThemes')
@@ -107,6 +130,15 @@ try {
   const row = picker.locator('[data-theme-key="plugin:rangiku-haineko"]')
   await row.locator('.download-theme').click()
   await row.locator('[data-theme-id="rangiku-haineko"]').waitFor({ timeout: 90000 })
+  const revision = () => page.evaluate(id => window.electron.ipcRenderer.sendSync('mt::theme::plugins')
+    .installed.find(item => item.id === id)?.revision, entry.id)
+  if (fixtureServer) {
+    await expect.poll(revision).toBe(1)
+    await fixtureServer.evaluate((state, latest) => { state.current = latest }, entry)
+    await picker.locator('.refresh-themes').click()
+    await row.locator('.update-theme').click()
+  }
+  await expect.poll(revision, { timeout: 30000 }).toBe(entry.revision)
   await row.locator('.theme-option').click()
   await checkCovers(page.frameLocator('.theme-sample iframe').locator('.mu-container > h1'))
   await row.locator('.apply-theme').click()

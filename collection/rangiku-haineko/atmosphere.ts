@@ -16,7 +16,7 @@ function cover(c: Pen, { art: [x, y, w, h], slot }: Heading, time: number) {
   if (slot === 1 || slot === 3) {
     for (let i = 0; i < 13; i++) {
       const u = (noise(i + 6) + t * (.048 + noise(i) * .055)) % 1
-      const px = .46 + .14 * noise(i + 9) + .033 * Math.cos(6 * u + i)
+      const px = .46 + .114 * noise(i + 9) + .028 * Math.cos(6 * u + i)
       if (slot === 1) {
         shard(c, w * px, h * u, scale * (2 + noise(i + 8) * 6), t + i, i % 2 ? rose : white)
       } else {
@@ -36,8 +36,8 @@ function cover(c: Pen, { art: [x, y, w, h], slot }: Heading, time: number) {
     for (let i = 0; i < 42; i++) {
       const u = (noise(i) + t * (.11 + .087 * noise(i + 3))) % 1
       const a = 7 * u + i
-      const px = slot === 2 ? .47 + .125 * u + .025 * Math.sin(a) : .74 + .274 * Math.sin(a)
-      if (px > .62 && px < .894 && u < .84) continue
+      const px = slot === 2 ? .47 + .09 * u + .019 * Math.sin(a) : .74 + .274 * Math.sin(a)
+      if (slot === 4 && px > .7 && px < .965 && u < .56) continue
       const py = slot === 2 ? 1 - u : u - .06 * Math.cos(a)
       if (i % 8 === 2) flash(c, w * px, h * py, 6 * scale, steel)
       else shard(c, w * px, h * py, scale * (1 + 5 * noise(i + 11)), a / 2, i % 3 ? white : blue)

@@ -72,7 +72,11 @@
   box-shadow: inset 0 -2px #ba3c5b;
 }
 
-.covers-list .thumbnail { background-position: 65% 35%; }
+.covers-list .thumbnail { background-position: center 28%; }
+.covers-list button[data-cover='2'] .thumbnail { background-position: 42% 20%; }
+.covers-list button[data-cover='3'] .thumbnail { background-position: center 42%; }
+.covers-list button[data-cover='4'] .thumbnail { background-position: 70% 11%; }
+.covers-list button[data-cover='5'] .thumbnail { background-position: 45% top; }
 
 .mu-container {
   container-type: inline-size;
@@ -106,7 +110,7 @@
     display: flex;
     align-items: center;
     box-sizing: border-box;
-    min-height: max(136px, 30cqi);
+    min-height: max(136px, var(--hn-height, 32cqi));
     margin: .86em 0 .6em;
     padding: max(48px, 8.5cqi) 55% max(36px, 7cqi) 5.6%;
     font: 700 clamp(20px, var(--am-title-size, 8.3cqi), 76px)/1.24 var(--hn-brush);
@@ -116,9 +120,10 @@
     text-align: start;
     border-radius: 3px;
     background:
-      linear-gradient(103deg, #fae2d400 1.2%, #fffaf4bd 2%, #fffdf6ed 38%, transparent 68%),
+      linear-gradient(103deg, #fff2e9 1%, #fffaf4eb 10%, #fffdf6ed 36%, transparent 71%),
       radial-gradient(circle, #be6a6744 .8px, transparent 1px) 0 0 / 5px 5px,
-      linear-gradient(140deg, #fdf4df, var(--hn-light, #cfe6eb) 64%);
+      linear-gradient(140deg, #fdf4df, color-mix(in srgb, var(--hn-light, #cfe6eb) 64%, transparent) 64%),
+      var(--hn-sky) left bottom / 80% 100% no-repeat;
     box-shadow: 0 1px 0 #c7835a, 0 0 0 1px #e2cfc0, 0 5px 14px #45283e14;
     print-color-adjust: exact;
   }
@@ -126,11 +131,12 @@
   :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
     content: '';
     position: absolute;
-    inset: 0 0 0 18%;
+    inset: 0 0 0 auto;
+    width: var(--hn-frame, 56.5%);
     z-index: -2;
     border-radius: inherit;
-    background: var(--am-picture, var(--am-art-1)) 65% 34% / cover no-repeat;
-    mask-image: linear-gradient(110deg, transparent 23%, #0003 31%, #000 44%);
+    background: var(--am-picture, var(--am-art-1)) var(--hn-focus, 50% 28%) / cover no-repeat;
+    mask-image: linear-gradient(to right, transparent, black var(--hn-fade, 32%));
     pointer-events: none;
   }
 
@@ -211,7 +217,7 @@
 
   @container (width < 500px) {
     :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
-      min-height: max(102px, 35cqi);
+      min-height: max(102px, var(--hn-height, 35cqi));
       padding: 34px 54% 25px 5%;
       font-size: clamp(15px, var(--am-title-size, 8cqi), 36px);
       letter-spacing: .02em;

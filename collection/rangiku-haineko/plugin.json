@@ -3,7 +3,7 @@
     "id": "rangiku-haineko",
     "name": "松本乱菊 · 灰猫轮舞",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf8",
@@ -14,27 +14,27 @@
     "cover": {
       "slots": [
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--hn-ink:#213b59;--hn-light:#bfe6ed;--hn-number:\"01\"}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--hn-ink:#213b59;--hn-light:#bfe6ed;--hn-number:\"01\";--hn-frame:56.5%;--hn-focus:50% 28%;--hn-fade:32%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--hn-ink:#243954;--hn-light:#c4d6e7;--hn-number:\"02\"}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--hn-ink:#243954;--hn-light:#c4d6e7;--hn-number:\"02\";--hn-frame:52%;--hn-focus:42% 20%;--hn-fade:26%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--hn-ink:#873041;--hn-light:#ffd5ae;--hn-number:\"03\"}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--hn-ink:#873041;--hn-light:#ffd5ae;--hn-number:\"03\";--hn-frame:47%;--hn-focus:51% 19%;--hn-fade:24%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--hn-ink:#523362;--hn-light:#e4d5f4;--hn-number:\"04\"}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--hn-ink:#523362;--hn-light:#e4d5f4;--hn-number:\"04\";--hn-frame:49%;--hn-focus:70% 11%;--hn-height:36cqi;--hn-fade:14%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--hn-ink:#254f5a;--hn-light:#cae6df;--hn-number:\"05\"}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--hn-ink:#254f5a;--hn-light:#cae6df;--hn-number:\"05\";--hn-frame:42%;--hn-focus:45% top;--hn-height:38cqi;--hn-fade:22%}",
           "first": "",
           "after": ""
         }
@@ -111,5 +111,13 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "preview.png": "2/preview.png",
+    "roofs.webp": "2/roofs.webp",
+    "shikai.webp": "2/shikai.webp",
+    "veranda.webp": "2/veranda.webp",
+    "storm.webp": "2/storm.webp",
+    "persimmon.webp": "2/persimmon.webp"
+  }
 }
