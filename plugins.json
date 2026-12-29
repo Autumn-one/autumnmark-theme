@@ -2028,6 +2028,27 @@
         "bytes": 704008,
         "sha256": "44f004fbd8f6f8b863fe65815222293fa2eeb79c9667fa183320b848dbb42e0f"
       }
+    },
+    {
+      "id": "qingyi-moonfire",
+      "name": "清漪 · 青月流焰",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#f8fdfc",
+      "keywords": "完美世界 动画 国漫 清漪 月婵次身 天仙书院 青月焰 补天术 神识成刃 元神镜像术 仙道神形 亮色 浅色 完美世界動畫 月嬋 青月焰 補天術 Perfect World Qing Yi Qingyi Azure Moon Flame",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/qingyi-moonfire/1/manifest.json",
+        "bytes": 23992,
+        "sha256": "3c243392794dc92a548e914ff3b5f876cbf0d2dd3b8b8122f5024cfea627f666"
+      },
+      "preview": {
+        "path": "collection/qingyi-moonfire/preview.png",
+        "bytes": 1093560,
+        "sha256": "4fee7e882e3cd81f184459df9acfe7bd21e4eaf0a8dadb20506fc41ec702fc85"
+      }
     }
   ]
 }

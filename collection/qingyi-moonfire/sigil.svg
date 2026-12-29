@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="azure" x2=".35" y2="1">
+      <stop stop-color="#a2fff9"/><stop offset=".43" stop-color="#15c6ca"/><stop offset="1" stop-color="#075479"/>
+    </linearGradient>
+    <linearGradient id="foil" x2=".8" y2="1">
+      <stop stop-color="#91602f"/><stop offset=".4" stop-color="#ffdfa0"/><stop offset="1" stop-color="#ab641b"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 16a29 29 0 1 0 44 0A25 25 0 1 1 14 16Z" fill="url(#foil)"/>
+  <path d="M36 3l3 7-3 5-3-5ZM36 58l3 6-3 6-3-6ZM9 13l2 5 5 2-5 1-2 5-1-5-5-1 5-2ZM63 13l1 5 5 2-5 1-1 5-2-5-5-1 5-2Z" fill="#dfaa56"/>
+  <g fill="url(#azure)" stroke="#dbffff" stroke-width="1.3">
+    <path d="M36 15C35 23 19 32 36 47C53 32 37 23 36 15Z"/>
+    <path d="M36 50C23 48 16 35 19 21C30 28 24 36 36 50ZM36 50C49 48 56 35 53 21C42 28 48 36 36 50Z"/>
+    <path d="M34 51Q16 54 10 32Q15 36 18 36Q21 47 34 51ZM38 51Q56 54 62 32Q57 36 54 36Q51 47 38 51Z"/>
+  </g>
+  <path d="M36 29q-5 7 0 12q5-5 0-12Z" fill="#ffffec"/>
+</svg>

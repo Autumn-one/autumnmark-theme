@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "id": "qingyi-moonfire",
+    "name": "清漪 · 青月流焰",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#f8fdfc",
+    "keywords": "完美世界 动画 国漫 清漪 月婵次身 天仙书院 青月焰 补天术 神识成刃 元神镜像术 仙道神形 亮色 浅色 完美世界動畫 月嬋 青月焰 補天術 Perfect World Qing Yi Qingyi Azure Moon Flame"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--moon-ink:#0c505b;--moon-order:'壹'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--moon-ink:#803e42;--moon-order:'贰'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--moon-ink:#1a4275;--moon-order:'叁'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--moon-ink:#563e78;--moon-order:'肆'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--moon-ink:#185744;--moon-order:'伍'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 88,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#066679",
+      "secondary": "#a46b26"
+    },
+    "cues": {
+      "circle": "altar",
+      "middle": "shatter",
+      "wheel": "drop"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "青月初燃",
+          "2": "天仙书院",
+          "3": "神识成刃",
+          "4": "镜湖双月",
+          "5": "补天回溯"
+        },
+        "hint": "单击点燃青月焰，右键凝出神识刃，中键唤起元神镜像。按住左键聚月，松手落下剑阵。移动指针顺时针画圈引爆青月，逆时针画圈以补天术复原碎镜。点题图右侧可施展本卷宝术。"
+      },
+      "en": {
+        "names": {
+          "1": "Azure Moonfire",
+          "2": "Celestial Academy",
+          "3": "Blade of the Mind",
+          "4": "Twin Reflections",
+          "5": "Mending the Sky"
+        },
+        "hint": "Click to kindle moonfire, right-click for a spirit blade or middle-click for twin reflections. Hold and release to summon falling swords. Trace a clockwise circle to ignite the moon or go counterclockwise to mend the sky. Click the art on each cover for its own technique."
+      }
+    },
+    "samples": {
+      "zh": "# 青月初燃\n\n> 天将破晓，湖上还浮着一弯月。清漪摊开掌心，另一弯在她手里亮了起来。\n\n## 火种\n\n起初只有一点**天青色**。她收拢五指，那簇火竟从指缝里探出头，在袖口留下一圈细小的水纹。\n\n---\n\n<!-- tabs -->\n\n#### | 青月焰\n\n月影悬在身后，眉间的青莲一道道亮起。她把火送上半空，夜色便从湖面退了出去。\n\n#### | 补天术\n\n水滴倒飞回枝头。清漪在花落之前伸出手，接住了那枚将碎的玉簪。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 天仙书院\n\n她在名册上写下「清漪」。笔尖在最后一捺处停了停，窗外正好吹进一朵桃花。\n\n- [ ] 去藏经阁还书\n- [x] 赴湖畔之约\n\n# 神识成刃\n\n风声忽止。她抬眸，眉心一道清光，已将迎面而来的乌云裁成两半。\n\n| 宝术 | 起手 | 余韵 |\n| :--- | :--- | :--- |\n| 青月焰 | 掌中生月 | 万点青芒 |\n| 神识成刃 | 眉心凝光 | 剑气开云 |\n| 补天术 | 逆转时光 | 碎玉复圆 |\n\n# 镜湖双月\n\n水里的那个人也抬起手。两枚指尖之间，只隔着一层薄得看不见的秋水。\n\n# 补天回溯\n\n花瓣回了枝头，玉簪完好如初。只有名册上的那两个字，她又郑重描了一遍。\n",
+      "en": "# Azure Moonfire\n\n> A crescent lingered on the lake at dawn. Qing Yi opened her hand and a second moon rose in her palm.\n\n## The spark\n\nA thread of **azure fire** curled between her fingers and left a ripple on her cuff.\n\n---\n\n<!-- tabs -->\n\n#### | Moonfire\n\nA silver disc rose behind her. As the lotus on her brow lit up, night withdrew from the water.\n\n#### | Mending the Sky\n\nDew flew back up to the branch. This time she caught the jade hairpin before it fell.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Celestial Academy\n\nShe signed the register as Qing Yi. A peach blossom slipped through the window as she finished the last stroke.\n\n- [ ] Return the scrolls\n- [x] Meet at the lake\n\n# Blade of the Mind\n\nThe wind fell silent. A blade of light parted the clouds.\n\n| Art | First sign | Echo |\n| :--- | :--- | :--- |\n| Moonfire | A rising moon | Azure sparks |\n| Spirit blade | A single thought | A rift in the sky |\n| Mending the Sky | Time turns back | Jade made whole |\n\n# Twin Reflections\n\nHer reflection reached out too. Only a film of water lay between their fingertips.\n\n# Mending the Sky\n\nThe petals returned to the branch. The pin was whole. She dipped her brush and traced the two characters of her name once more.\n"
+    }
+  },
+  "media": [
+    "kindling.webp",
+    "academy.webp",
+    "blade.webp",
+    "mirror.webp",
+    "mending.webp",
+    "sigil.svg",
+    "tide.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "altar",
+    "shatter",
+    "drop",
+    "paper",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
