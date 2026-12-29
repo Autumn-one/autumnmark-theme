@@ -2175,6 +2175,27 @@
         "bytes": 600609,
         "sha256": "c4a292f1419cad676d1c685837b90592fc685cf8f9de4c8e8b323f7158eb6649"
       }
+    },
+    {
+      "id": "fang-tian",
+      "name": "方田 · 青绫问剑",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fafdff",
+      "keywords": "一斩苍穹 动画 国漫 方田 玄剑宗 剑痴 蒙眼 三剑之约 人剑合一 谷安 青绫问剑 亮色 浅色 Fang Tian FangTian Yi Zhan Cang Qiong Sword",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/fang-tian/1/manifest.json",
+        "bytes": 24425,
+        "sha256": "de5d70a6664e43f7ed55cd249d9c4e0cce39aeb10ab9df2f8b7ab1f06d46ea2b"
+      },
+      "preview": {
+        "path": "collection/fang-tian/preview.png",
+        "bytes": 420213,
+        "sha256": "e8a653cbed082b72d96ce919c1be64518b458b7c0383734e2dc7c33fd27f48c0"
+      }
     }
   ]
 }

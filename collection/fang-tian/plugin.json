@@ -1,0 +1,123 @@
+{
+  "entry": {
+    "id": "fang-tian",
+    "name": "方田 · 青绫问剑",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fafdff",
+    "keywords": "一斩苍穹 动画 国漫 方田 玄剑宗 剑痴 蒙眼 三剑之约 人剑合一 谷安 青绫问剑 亮色 浅色 Fang Tian FangTian Yi Zhan Cang Qiong Sword"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ft-position:50% 33%;--ft-number:\"壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ft-position:53% 45%;--ft-number:\"贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ft-position:46% 26%;--ft-number:\"叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ft-position:56% 22%;--ft-number:\"肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ft-position:37% 39%;--ft-number:\"伍\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--ft-position:50% 57%;--ft-number:\"陆\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fit": true,
+      "fullWidth": true
+    },
+    "sidebar": 90,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "spark",
+      "primary": "#1365a0",
+      "secondary": "#b88134"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "shatter",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "点击出剑，右键以青绫封识，中键连落三剑。按住左键蓄力，松开斩出剑气。移动鼠标画圈，顺时针万剑归锋，逆时针一斩破月。六幅题图各藏一式，点击右侧画面可触发。",
+        "names": {
+          "1": "青绫问剑",
+          "2": "听风辨刃",
+          "3": "三剑之约",
+          "4": "踏月凌空",
+          "5": "解绫见心",
+          "6": "人剑合一"
+        }
+      },
+      "en": {
+        "hint": "Click to slash, right-click for a silk guard, middle-click for three swords. Hold and release to strike. Trace a circle clockwise to fuse the blades or counterclockwise to split the moon. Click the right side of each cover for a unique move.",
+        "names": {
+          "1": "Silk over Sight",
+          "2": "Listening for Steel",
+          "3": "Three Strikes",
+          "4": "Above the Court",
+          "5": "Eyes Unbound",
+          "6": "One with the Sword"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 青绫问剑\n\n> 蒙了双眼，再封神识。风到剑尖，便知道对手在哪里。\n\n## 玄剑宗的来客\n\n方田把青绫在脑后打了个结。长街上的灯笼、屋脊上的月亮，连同眼前的谷安，一起隐去了。她只想知道一件事，**这人能接几剑？**\n\n---\n\n# 听风辨刃\n\n衣袖擦过瓦面，比刀锋早响了半拍。她没有回头，手腕一转，剑脊恰好迎上了那把菜刀。\n\n| 剑势 | 落点 | 声音 |\n| --- | --- | --- |\n| 横掠 | 檐下 | 风声一断 |\n| 回锋 | 身侧 | 金铁相击 |\n| 直刺 | 方寸间 | 万籁俱寂 |\n\n# 三剑之约\n\n<!-- tabs -->\n\n## | 起剑\n\n鞘口轻响，第一道寒光已经越过了台阶。\n\n## | 交锋\n\n一刀架住第二剑，飞散的火星把青绫映成了金色。\n\n## | 收势\n\n第三剑落空。她站在原地，慢慢笑了。\n\n<!-- /tabs -->\n\n# 踏月凌空\n\n月下的院子只剩几片碎瓦。方田足尖一点，越过了院墙。剑尖拖着一线清光，像有人从天上抽走了一根丝。\n\n# 解绫见心\n\n蒙眼时她只听见剑声。解下青绫，才看清对手手里那把刀，寻常得能拿去切菜。\n\n### 剑痴的功课\n\n- [x] 封住神识，再试一次\n- [ ] 找谷安问个明白\n\n# 人剑合一\n\n剑身映出她的眉眼。这一回，方田没急着出手。她想先听听，谷安打算怎么解释那一刀。\n\n[TOC]\n",
+      "en": "# Silk over Sight\n\n> Close your eyes. Quiet every sense. At the tip of a blade, the wind gives your opponent away.\n\n## A visitor from the Xuanjian Sect\n\nFang Tian knotted the blue silk behind her head. Lanterns, moonlight and Gu An disappeared. One question remained. **How many strikes could he take?**\n\n---\n\n# Listening for Steel\n\nA sleeve brushed the tiles half a beat before the blade arrived. Without turning, she caught the cleaver on the spine of her sword.\n\n| Move | Reach | Sound |\n| --- | --- | --- |\n| Sweep | The eaves | The wind stops |\n| Turn | Her flank | Steel rings |\n| Thrust | A handspan | Silence |\n\n# Three Strikes\n\n<!-- tabs -->\n\n## | Draw\n\nThe first flash crossed the steps before the scabbard fell silent.\n\n## | Parry\n\nA shower of sparks turned her blindfold gold.\n\n## | Rest\n\nHer third stroke met thin air. Slowly, she smiled.\n\n<!-- /tabs -->\n\n# Above the Court\n\nShe vaulted the wall, trailing a thread of moonlight from her sword.\n\n# Eyes Unbound\n\nShe looked at the weapon in his hand. It was an ordinary kitchen cleaver.\n\n### Practice notes\n\n- [x] Silence the senses and try again\n- [ ] Ask Gu An for a rematch\n\n# One with the Sword\n\nHer reflection settled in the blade. This time she waited. How would he explain that last cut?\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "vow.webp",
+    "listen.webp",
+    "cut.webp",
+    "moon.webp",
+    "reveal.webp",
+    "union.webp",
+    "peaks.webp",
+    "jian.svg",
+    "guard.svg",
+    "knot.svg",
+    "clouds.svg"
+  ],
+  "audio": [
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre",
+    "brook",
+    "spark",
+    "wing",
+    "shatter",
+    "skyfall",
+    "paper",
+    "chime"
+  ]
+}
