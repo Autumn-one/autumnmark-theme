@@ -1,0 +1,47 @@
+export type Rect = [number, number, number, number]
+export type Heading = { art: Rect; text: Rect; slot: number }
+export type Pen = CanvasRenderingContext2D
+export type Cue = 'tap' | 'task' | 'circle' | 'middle' | 'wheel' | 'scene' | 'story' | 'heading' | 'milestone' | 'save'
+export interface Input {
+  name: string
+  x: number
+  y: number
+  active: boolean
+  device?: string
+  shift?: boolean
+  modified?: boolean
+  detail?: number
+  button?: number
+  buttons?: number
+  dx?: number
+  dy?: number
+  checked?: boolean
+  kind?: string
+  box?: Rect
+}
+
+type Message =
+  | { type: 'active'; value: boolean | 'hidden' }
+  | { type: 'document'; value: { previous: boolean; slot: number } }
+  | { type: 'event'; value: Input }
+  | { type: 'layout'; value: { headings: Heading[]; editorWidth: string } }
+  | { type: 'selection'; value: { rows: Rect[]; collapsed: boolean } }
+  | { type: 'celebrate'; value: 'save' | 'heading' | 'milestone' }
+  | { type: 'blur' | 'scroll' | 'focus'; value: undefined }
+
+type Flag = 'hover' | 'click' | 'charge' | 'middle' | 'combo' | 'dwell' | 'stroke' | 'flick' | 'scene' |
+  'circle' | 'wheel' | 'arrival' | 'departure' | 'writing' | 'selection' | 'pause' | 'reduce' | 'themeMotionReduce'
+type Level = 'off' | 'gentle' | 'full'
+
+interface Plugin {
+  layer: 'interaction' | 'motion' | 'background' | 'gallery'
+  settings: Record<Flag, boolean> & { level: Level; themeMotion: Level }
+  media: Record<string, string>
+  locale: string
+  slot: number
+  send: (type: 'close' | 'cue', value?: Cue) => void
+  listen: (fn: (event: Message) => void) => void
+}
+
+export const api = (window as Window & typeof globalThis & { themePlugin: Plugin }).themePlugin
+export const reduced = matchMedia('(prefers-reduced-motion: reduce)')

@@ -1,0 +1,117 @@
+{
+  "entry": {
+    "id": "ten-crowns-dawn",
+    "name": "十冠王 · 龙临曙天",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fcfdfd",
+    "keywords": "完美世界 完美世界动画 国漫 十冠王 天子 十世称冠 真龙宝术 龙拳 真龙爪 世界树 幼苗 仙古 三道仙气 死亡之海 龍臨曙天 龍拳 世界樹 明亮 亮色 浅色 银蓝 青金 Perfect World Tianzi Tian Zi Ten Crown King Dragon Fist World Tree Dawn Light"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--tc-chapter:'壹';--tc-ink:#102f58;--tc-face:var(--tc-face-1,none);--tc-mask:var(--tc-mask-1,none)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--tc-chapter:'贰';--tc-ink:#123e69;--tc-face:var(--tc-face-2,none);--tc-mask:var(--tc-mask-2,none)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--tc-chapter:'叁';--tc-ink:#075646;--tc-face:var(--tc-face-3,none);--tc-mask:var(--tc-mask-3,none)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--tc-chapter:'肆';--tc-ink:#403774;--tc-face:var(--tc-face-4,none);--tc-mask:var(--tc-mask-4,none)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--tc-chapter:'伍';--tc-ink:#732f18;--tc-face:var(--tc-face-5,none);--tc-mask:var(--tc-mask-5,none)}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 68,
+    "scene": {
+      "music": "flight",
+      "ambient": "falls",
+      "effects": "spark",
+      "primary": "#1e5886",
+      "secondary": "#ad6920"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "skyfall",
+      "middle": "altar"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "十世称冠",
+          "2": "龙动九天",
+          "3": "一叶一界",
+          "4": "海上三气",
+          "5": "龙拳破晓"
+        },
+        "hint": "单击落下龙拳，右键挥出真龙爪，中键引三道仙气。按住左键，银冠逐枚点亮，松开时真龙贯空。移动鼠标画圈，顺时针双龙逐日，逆时针世界树开枝、叶生小界。点每幅题图右半边可施展本卷宝术。"
+      },
+      "en": {
+        "names": {
+          "1": "Ten Victories",
+          "2": "Nine Heavens",
+          "3": "Worlds in the Leaves",
+          "4": "Three Currents",
+          "5": "Dragon Fist"
+        },
+        "hint": "Click for Dragon Fist, right-click for talons or middle-click for three streams of immortal qi. Hold to light ten crowns, then release to summon a charging dragon. Trace a clockwise circle for twin dragons or counterclockwise for the World Tree. Click the right half of each illustration for its chapter art."
+      }
+    },
+    "samples": {
+      "zh": "# 十世称冠\n\n> 擂台上还留着九道旧拳印。天子掸去银甲上的尘，径直走向第十道。\n\n## 仙古再开\n\n山门初启，众人争着往里看。他却回过头，在上山的人群里找那个能接下他**一拳**的少年。\n\n---\n\n<!-- tabs -->\n\n#### | 真龙宝术\n\n他五指虚握，掌心一声低吟。云层从中裂开，一道金色的脊背浮上天际。\n\n#### | 世界树\n\n幼苗不过一尺，叶上却有山川起伏。风一吹，万千世界在他掌中一齐作响。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 龙动九天\n\n第一声龙吟还在谷底回荡，山顶的云海已被龙角挑开。\n\n| 宝术 | 起势 | 收势 |\n| :--- | :--- | :--- |\n| 龙拳 | 十冠聚光 | 真龙贯空 |\n| 真龙爪 | 五指成钩 | 金痕裂云 |\n| 世界树 | 一芽破土 | 万界垂枝 |\n\n# 一叶一界\n\n天子合上那卷玉书。指间的幼苗伸出一片新叶，叶尖悬着一滴水，水里有座倒映的城。\n\n# 海上三气\n\n死亡之海没有潮声。他在岸边静坐，直到第三道仙气越过肩头，海天之间才亮起一线银白。\n\n# 龙拳破晓\n\n擂台对面，石昊抬了抬下巴。天子终于笑了一声，握紧右拳。两人之间的晨雾猛然向外退去。\n",
+      "en": "# Ten Victories\n\n> Nine fist marks lay in the stone. Tianzi brushed the dust from his silver armor and walked toward the tenth.\n\n## The gates reopen\n\nEveryone looked up the mountain. He turned to search the crowd for the one person who could meet his **fist**.\n\n---\n\n<!-- tabs -->\n\n#### | True Dragon Art\n\nHe curled his fingers. A low growl rose from his palm and a ridge of golden scales broke through the clouds.\n\n#### | World Tree\n\nThe sapling was barely a foot tall. In the wind he could hear whole worlds stirring among its leaves.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Nine Heavens\n\nThe first roar still echoed through the valley as antlers parted the clouds.\n\n| Art | Opening | Finale |\n| :--- | :--- | :--- |\n| Dragon Fist | Ten crowns | A golden dragon |\n| True Dragon Claw | Five talons | Rifts of light |\n| World Tree | A single seed | Worlds in the branches |\n\n# Worlds in the Leaves\n\nTianzi closed the jade book. A drop of dew hung from a new leaf. In it stood an upside-down city.\n\n# Three Currents\n\nHe waited by the silent Sea of Death. When the third strand of immortal qi crossed his shoulder, a silver line appeared on the horizon.\n\n# Dragon Fist\n\nAcross the arena Shi Hao lifted his chin. Tianzi laughed and closed his right hand. The morning mist fled the space between them.\n"
+    }
+  },
+  "media": [
+    "zenith.webp",
+    "dragon.webp",
+    "seed.webp",
+    "horizon.webp",
+    "fist.webp",
+    "zenith-face.webp",
+    "horizon-face.webp",
+    "fist-face.webp",
+    "wyrm.webp",
+    "diadem.svg",
+    "meridian.svg",
+    "scales.svg",
+    "sprig.svg"
+  ],
+  "audio": [
+    "flight",
+    "falls",
+    "spark",
+    "paper",
+    "chime",
+    "rustle",
+    "skyfall",
+    "altar",
+    "pines",
+    "spring",
+    "orbit",
+    "midnight",
+    "theatre"
+  ]
+}

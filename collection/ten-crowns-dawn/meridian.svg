@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 60">
+  <defs>
+    <linearGradient id="tip"><stop stop-color="#1e6487" stop-opacity="0"/><stop offset=".6" stop-color="#287ba1"/><stop offset="1" stop-color="#e7bc65"/></linearGradient>
+    <g id="wing" stroke-linejoin="round">
+      <path d="M0 30H130L151 23L195 30L210 28L202 33L154 28L131 33Z" fill="url(#tip)"/>
+      <path d="M75 39Q118 36 153 37T212 32M118 19C179 7 172 33 196 19S220 14 214 18Q212 15 203 19" fill="none" stroke="#be842d" stroke-width="1.3"/>
+      <path d="M168 16L184 14L176 19ZM191 39L216 35L210 41Z" fill="#328591"/>
+      <g fill="#dfad55" stroke="#945822" stroke-width=".6">
+        <path d="M103 26L109 30L103 34L97 30ZM122 26L128 30L122 34L116 30ZM141 24L147 28L141 32L135 28ZM160 21L166 25L160 29L154 25ZM179 24L185 28L179 32L173 28Z"/>
+      </g>
+      <path d="M240 53Q235 41 229 40T212 21L225 27L219 13Q240 22 240 43Z" fill="#b1d5ec" stroke="#1a5b86" stroke-width="1.6"/>
+      <path d="M216 26L236 42L225 26" fill="#fff" stroke="#1a5b86" stroke-width="1.3"/>
+    </g>
+  </defs>
+  <circle cx="240" cy="30" r="26" stroke="#c8903e" fill="none" stroke-dasharray="3 3"/>
+  <use href="#wing"/><use href="#wing" transform="translate(480) scale(-1 1)"/>
+  <path d="M240 2Q224 20 240 37Q256 20 240 2Z" fill="#1c5886" stroke="#e7b44b" stroke-width="1.6"/>
+  <path d="M240 10L236 23L240 31L244 23ZM240 31L246 42L240 57L234 42Z" fill="#ffe595" stroke="#af7632"/>
+</svg>

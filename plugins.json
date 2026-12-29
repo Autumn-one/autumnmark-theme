@@ -2114,6 +2114,27 @@
       }
     },
     {
+      "id": "ten-crowns-dawn",
+      "name": "十冠王 · 龙临曙天",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fcfdfd",
+      "keywords": "完美世界 完美世界动画 国漫 十冠王 天子 十世称冠 真龙宝术 龙拳 真龙爪 世界树 幼苗 仙古 三道仙气 死亡之海 龍臨曙天 龍拳 世界樹 明亮 亮色 浅色 银蓝 青金 Perfect World Tianzi Tian Zi Ten Crown King Dragon Fist World Tree Dawn Light",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/ten-crowns-dawn/1/manifest.json",
+        "bytes": 29036,
+        "sha256": "74fc726d128e4770ab4dd81a86e570ac3fc523ebd2ddb2a524dafa3eb4a23033"
+      },
+      "preview": {
+        "path": "collection/ten-crowns-dawn/preview.png",
+        "bytes": 700021,
+        "sha256": "e7fdfdb881707b79c2e890968658968e642c401b416ad477b819910f1c267eb2"
+      }
+    },
+    {
       "id": "mikasa-scarf",
       "name": "三笠 · 绯红之翼",
       "author": "AutumnMark",

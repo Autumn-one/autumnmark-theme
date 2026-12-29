@@ -1,0 +1,384 @@
+:root {
+  color-scheme: light;
+  --editorBgColor: #fcfdfd;
+  --editorColor: #203950;
+  --themeColor: #1e5886;
+  --proseAccent: #126275;
+  --selectionColor: #b8e3ef;
+  --highlightColor: #ffdc90;
+  --h1Color: #102f58;
+  --h2Color: #184f7b;
+  --h3Color: #94521c;
+  --h4Color: #126568;
+  --h5Color: #285d82;
+  --h6Color: #566e82;
+  --strongColor: #154f82;
+  --emColor: #8d5119;
+  --blockquoteBorderColor: #cc9547;
+  --blockquoteTextColor: #214362;
+  --codeBgColor: #e8f3f6;
+  --codeColor: #1b5962;
+  --tableBorderColor: #c2d8e2;
+  --sideBarBgColor: #edf5fb;
+  --sideBarBorderColor: #cedfe9;
+  --sideBarColor: #203f5f;
+  --sideBarTextColor: #475f78;
+  --sideBarTitleColor: #183c64;
+  --sideBarIconColor: #466c8d;
+  --sideBarItemHoverBgColor: #daedf6;
+  --itemBgColor: #fafdff;
+  --floatBgColor: #fcfeff;
+  --floatBorderColor: #c9dae6;
+  --floatHoverColor: #e3f2fa;
+  --floatFontColor: #173953;
+  --inputBgColor: #fff;
+  --iconColor: #486b89;
+  --buttonBgColor: #e8f1fa;
+  --buttonPrimaryBgColor: #205b87;
+  --buttonPrimaryBgColorHover: #134671;
+  --buttonPrimaryBgColorActive: #0a3353;
+  --buttonPrimaryFontColor: #fff;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --themeColor04: color-mix(in srgb, var(--themeColor) 4%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+  --tc-brush: STKaiti, KaiTi, 'Kaiti SC', 'Noto Serif CJK SC', 'Songti SC', Georgia, serif;
+  --tc-crown: am-file(diadem.svg);
+  --tc-sprig: am-file(sprig.svg);
+  --tc-divider: am-file(meridian.svg);
+  --tc-scales: am-file(scales.svg);
+  --am-art-1: am-file(zenith.webp);
+  --am-art-2: am-file(dragon.webp);
+  --am-art-3: am-file(seed.webp);
+  --am-art-4: am-file(horizon.webp);
+  --am-art-5: am-file(fist.webp);
+  --cover-art: var(--am-art-1);
+  /* Positions are relative to the 2172 by 724 plates so the eye line stays fixed as the heading wraps. */
+  --tc-face-1: am-file(zenith-face.webp) 98.25% 0% / 59.42% auto no-repeat;
+  --tc-mask-1: radial-gradient(ellipse 7.35% 27.8% at 67.24% 33.6%, #000 66%, transparent 90%),
+    linear-gradient(90deg,transparent 62.35%, #000 63.35%),
+    linear-gradient(transparent 12%, #000 23% 44%, transparent 53%);
+  --tc-face-4: am-file(horizon-face.webp) 94.4% 14.4% / 53.4% auto no-repeat;
+  --tc-mask-4: radial-gradient(ellipse 5.7% 24% at 66.55% 44.2%, #000 59%, transparent 86%),
+    linear-gradient(90deg, transparent 64.5%, #000 65.65%),
+    linear-gradient(transparent 28%, #000 33% 54%, transparent 60%);
+  --tc-face-5: am-file(fist-face.webp) 161.08% 31.58% / 77.76% auto no-repeat;
+  --tc-mask-5: radial-gradient(ellipse 5.1% 17.4% at 70.21% 25.45%, #000 65%, transparent 91%),
+    linear-gradient(transparent 13%, #000 19% 33%, transparent 39%);
+}
+.mu-container {
+  container-type: inline-size;
+  --strong-color: var(--strongColor);
+  --em-color: var(--emColor);
+  --link-color: var(--themeColor);
+  --blockquote-border-color: var(--blockquoteBorderColor);
+  color: var(--editorColor);
+}
+.covers-list [data-cover="1"] { --tc-face: var(--tc-face-1); --tc-mask: var(--tc-mask-1); }
+.covers-list [data-cover="4"] { --tc-face: var(--tc-face-4); --tc-mask: var(--tc-mask-4); }
+.covers-list [data-cover="5"] { --tc-face: var(--tc-face-5); --tc-mask: var(--tc-mask-5); }
+.covers-list .thumbnail { position: relative; }
+.covers-list .thumbnail::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--tc-face, none);
+  mask-image: var(--tc-mask, none);
+  mask-composite: intersect;
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --tc-plate: 100cqi;
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-content: center;
+    grid-template-columns: minmax(0, 1fr);
+    box-sizing: border-box;
+    min-height: calc(var(--tc-plate) / 3);
+    gap: clamp(5px, 1.05cqi, 14px);
+    padding: .38em 55% .55em 6%;
+    margin: 1.15rem 0 1.75rem;
+    font: 700 clamp(18px, var(--am-title-size, 8.1cqi), 84px)/1.2 var(--tc-brush);
+    color: var(--tc-ink, var(--h1Color));
+    text-shadow: 0 1px 3px white, 0 0 15px #ffffffcd;
+    letter-spacing: .07em;
+    text-align: left;
+    overflow-wrap: anywhere;
+    background:
+      linear-gradient(101deg, #fffffbd6, #fffffbc9 21%, #fffdfb80 34%, transparent 49%),
+      var(--am-picture, var(--am-art-1)) 50% 50% / var(--tc-plate) auto no-repeat #edf5fb;
+    border: 0;
+    border-radius: 3px 23px;
+    box-shadow: 0 7px 22px -14px #1747728c, inset 0 0 0 1px #b9874199, inset 0 0 0 5px #fffffb4d;
+    outline: 1px solid #fcdf9ea6;
+    outline-offset: -6px;
+    print-color-adjust: exact;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: var(--tc-plate);
+    aspect-ratio: 3;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--tc-face, var(--tc-face-1));
+    mask-image: var(--tc-mask, var(--tc-mask-1));
+    mask-composite: intersect;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    grid-row: 1;
+    width: fit-content;
+    content: '十冠王　·　卷' var(--tc-chapter, '壹');
+    padding: .3em 4.9em .3em 2.1em;
+    background:
+      var(--tc-crown) left center / 1.6em auto no-repeat,
+      linear-gradient(90deg, #ac731e, #ce9e56 55%, transparent) center right / 4.2em 1px no-repeat;
+    color: #865016;
+    letter-spacing: .13em;
+    white-space: nowrap;
+    font: 600 clamp(11px, 1.95cqi, 23px)/1.45 var(--tc-brush);
+    user-select: none;
+    pointer-events: none;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    --strong-color: currentColor;
+    --link-color: currentColor;
+    min-width: 0;
+    white-space: pre-wrap;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {
+    font-size: clamp(16px, var(--am-title-size, 6cqi), 6cqi);
+  }
+  @container (width < 470px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding-inline: 5% 53%;
+      background-image: linear-gradient(94deg, #fffffbf7 6%, #fffcf2db 34%, transparent 53%),
+        var(--am-picture, var(--am-art-1));
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      content: '卷' var(--tc-chapter, '壹');
+      padding-right: 3em;
+      background-size: 1.4em auto, 2.3em 1px;
+    }
+  }
+  @container (width < 363px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+      padding: calc(var(--tc-plate) / 3 + 13px) 8% 16px;
+      background: var(--am-picture, var(--am-art-1)) center top / 100% auto no-repeat #edf5fb;
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      inset: 0 0 auto;
+      width: 100%;
+      transform: none;
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      content: '十冠王　·　卷' var(--tc-chapter, '壹');
+      max-width: 100%;
+      box-sizing: border-box;
+      padding-right: 1em;
+      background-size: 1.4em auto, 0 0;
+    }
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    margin: 1.1em 0 .55em;
+    padding: .18em 0 .38em 1.5em;
+    font: 700 calc(1.66 * var(--mu-font-size))/1.35 var(--tc-brush);
+    letter-spacing: .09em;
+    color: var(--h2Color);
+    border: 0;
+    text-shadow: none;
+    box-shadow: none;
+    background: var(--tc-crown) left 33% / 1.22em auto no-repeat,
+      linear-gradient(90deg, #c18938, #eabf72 14%, #3d81a0 38%, transparent) left bottom / 100% 1px no-repeat;
+  }
+  :scope h3.mu-atx-heading {
+    color: var(--h3Color);
+    font: 700 calc(1.35 * var(--mu-font-size))/1.4 var(--tc-brush);
+    letter-spacing: .06em;
+    padding: .2em 1.6em .2em .7em;
+    border-radius: 0;
+    box-shadow: inset 3px 0 #cb8d38;
+    background: linear-gradient(95deg, #ffeed4, transparent);
+  }
+  :scope :is(h4,h5,h6).mu-atx-heading { color: var(--h4Color); }
+  :scope .mu-paragraph { color: var(--editorColor); line-height: max(1.82, var(--mu-line-height)); }
+  :scope .mu-content::selection, :scope .mu-content *::selection { background: var(--selectionColor); }
+  :scope strong { color: var(--strong-color); }
+  :scope em { color: var(--em-color); }
+  :scope mark { background: #ffe4ac; color: #773f14; }
+  :scope code.mu-inline-rule { background: var(--codeBgColor); color: var(--codeColor); }
+  :scope .mu-task-list-checkbox::before { border-radius: 48% 48% 3px 48%; box-shadow: inset 0 0 0 1px #38828b; }
+  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {
+    background: linear-gradient(135deg, #127777, #144b6c);
+    box-shadow: 0 0 0 1px #dfb559;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    margin-block: 1.2em;
+    border: 0;
+    border-radius: 2px 18px;
+    background: linear-gradient(110deg, #e7f2fc 25%, #f3fafaec 64%, #e1f5ef60),
+      var(--tc-sprig) right bottom / min(32%, 232px) auto no-repeat;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    width: 3px;
+    background: linear-gradient(#245780, #d5a24e, #f7d591, transparent);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    padding: 1em 1.55em;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {
+    margin-block: .1em;
+    color: var(--blockquoteTextColor);
+    font: 500 calc(1.18 * var(--mu-font-size))/1.7 var(--tc-brush);
+    letter-spacing: .04em;
+  }
+  :scope .mu-thematic-break:not(.mu-active) { margin: 1.4em 0; }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: clamp(26px, 6.5cqi, 62px);
+    border: 0;
+    background: var(--tc-divider) center / min(60%, 480px) auto no-repeat,
+      linear-gradient(90deg, transparent, #4382a2 13%, #c58b3f 25%, transparent 43% 57%, #c58b3f 75%, #4382a2 87%, transparent) center / 100% 1px no-repeat;
+  }
+}
+
+.mu-container .mu-code-block { border-radius: 7px; box-shadow: 0 0 0 1px #91b5ce6b; }
+.mu-container .mu-table-inner {
+  --table-border-color: var(--tableBorderColor);
+  background: #feffff;
+  font-variant-numeric: tabular-nums;
+  box-shadow: inset 0 -2px #c79348;
+}
+.mu-container .mu-table-inner tr > :is(th, td) { color: var(--editorColor); }
+.mu-container .mu-table-inner tr:nth-child(even) > td:not(.mu-table-cell-selected) { background-color: #eef7fb; }
+.mu-container .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) { background-color: #fff2d9; }
+.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {
+  --strong-color: #fff1b6;
+  --link-color: #fff1b6;
+  --table-border-color: #6a95ad;
+  font-weight: 650;
+  letter-spacing: .05em;
+  color: #fffdf2;
+  box-shadow: inset 0 -1px #dab057;
+  background: var(--tc-scales) left bottom / 36px 6px repeat-x, linear-gradient(115deg, #13395f, #215571 55%, #1f6279);
+}
+.mu-container :is(.mu-content-tabs-bar,.mu-export-tablist) {
+  padding: 6px 6px 0;
+  border-radius: 3px 14px 0 0;
+  border-bottom: 1px solid #c48f46;
+  background: linear-gradient(108deg, #dfedf8, #f1f9fb 54%, #fff3d9);
+}
+.mu-container :is(.mu-content-tab,.mu-content-tab-input,.mu-content-tabs-add,.mu-content-tabs-source,.mu-export-tablist > button) {
+  border-radius: 3px 13px 0 0;
+  color: #225473;
+}
+.mu-container :is(.mu-content-tab,.mu-export-tablist > button) { padding-inline: 2.4em 1em; }
+.mu-container :is(.mu-content-tab,.mu-export-tablist > button):hover,
+.mu-container .mu-content-tab-input { background-color: #fffcf4; }
+.mu-container :is(.mu-content-tab,.mu-export-tablist > button)[aria-selected=true] {
+  border-bottom-color: #f2bf60;
+  color: #fff8de;
+  background: var(--tc-crown) .6em center / 1.3em auto no-repeat, linear-gradient(123deg, #143958, #21658a);
+}
+.mu-container .mu-content-tabs-source[aria-pressed=true] { color: #fff; background: #156478; }
+.mu-container :is(.mu-content-tabs-end,.mu-export-tabs) {
+  border: 0;
+  background: var(--tc-divider) center bottom / 96px auto no-repeat,
+    linear-gradient(90deg, #4281a0, #e1b878 31%, transparent 46% 54%, #e1b878 69%, #4281a0) center bottom 6px / 100% 1px no-repeat;
+}
+.mu-container .mu-content-tabs-end { height: 14px; }
+:is(.mu-container,.markdown-body) .toc-container {
+  --toc-paper: #f7fcfb;
+  --toc-ink: #123f63;
+  --toc-text: #1f4254;
+  --toc-accent: #116769;
+  --toc-number: #945319;
+  --toc-rule: #cbdfdf;
+  --toc-twig: #ba8b48;
+  --toc-highlight: #d8f2ec;
+  --toc-heading: var(--tc-brush);
+  --toc-ribbon: var(--tc-crown) center 28% / 1.55em auto no-repeat, linear-gradient(#153e63, #217887);
+  --toc-sky: linear-gradient(95deg,#eaf8f7 8%,#f1fcf9cf 34%,transparent 76%),
+    var(--am-art-3) 55% 39% / 100% auto no-repeat;
+  border-radius: 3px 19px;
+  box-shadow: 0 6px 18px -12px #28577c70;
+}
+.mu-container .toc-container > .toc-title { box-shadow: inset 0 -1px #ca9747; }
+.mu-container .toc-container > .toc-title::after { content: none; }
+.mu-container .toc-container .toc-children .toc-row::before { border-radius: 90% 0; background-color: #2e897b; }
+.mu-container .toc-container .toc-row:has(> [aria-current]) { background-color: var(--toc-highlight); }
+
+.title-bar-editor-bg:not(.full-screen) {
+  background: linear-gradient(109deg, #e8f2fbe8, #f9fcfee0 55%, #f5f6eae0);
+  --editorColor: #1e4266;
+}
+.editor-tabs .tabs-container > li.active { color: #143d65; font-weight: 600; }
+.editor-tabs .tabs-container > li.active::before {
+  background: linear-gradient(110deg, #fff7e7, #e5f3fc);
+  box-shadow: inset 0 -2px #bf8c38;
+}
+.editor-tabs .tabs-container > li.unsaved > .unsaved-dot { background: #b86d1a; }
+.side-bar .side-bar-toc :is(.el-tree-node,.virtual-outline-row).is-current > .el-tree-node__content,
+.side-bar .side-bar-file.active {
+  color: #164366;
+  background: linear-gradient(100deg, #ffe7b7, #fffdf8 44%, #d9effb);
+  box-shadow: inset 3px 0 #bb8032;
+}
+.side-bar .side-bar-toc .el-tree-node__content:hover { background-color: var(--sideBarItemHoverBgColor); }
+.side-bar .outline-heading h2 {
+  padding-left: 24px;
+  letter-spacing: .1em;
+  color: #1d496d;
+  background: var(--tc-crown) left center / 20px no-repeat;
+}
+.theme-sidebar::before {
+  background: var(--tc-sprig) right top / 90% auto no-repeat, var(--am-art-3) 68% bottom / auto 64% no-repeat;
+  mask-image: linear-gradient(#0008, transparent 42%, #000);
+  opacity: .31;
+}
+dialog.plugin-gallery:has(> iframe[data-plugin-layer=gallery]) > button {
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ebc46c;
+  border-radius: 50%;
+  color: #fff7dc;
+  background: #153f68ed;
+  cursor: pointer;
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active):hover::before {
+    animation: tc-crown-rise 850ms ease-out;
+  }
+  [data-decoration-motion]:not([data-motion-paused]) .mu-container :is(.mu-content-tab,.toc-row,.mu-table-inner td) {
+    transition: background-color 150ms;
+  }
+  @keyframes tc-crown-rise {
+    45% { translate: 0 -3px; filter: drop-shadow(0 3px 4px #e9b656); }
+  }
+}
+@media print {
+  .mu-container :is(.mu-table-inner,.toc-container,.mu-thematic-break,.mu-export-tabs) { print-color-adjust: exact; }
+}

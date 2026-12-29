@@ -1,0 +1,7 @@
+[
+  "src/themeInteraction/canvas.ts",
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/ten-crowns/dragon.ts",
+  "src/themeInteraction/ten-crowns/light.ts",
+  "src/themeInteraction/ten-crowns/tree.ts"
+]

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 94">
+  <defs>
+    <g id="leaf">
+      <path d="M0 0Q7-16 27-8Q18 4 0 0" fill="#469e99"/>
+      <path d="M0 0Q11-6 23-7" fill="none" stroke="#ffedb3"/>
+    </g>
+  </defs>
+  <path d="M232 112C193 76 192 31 145 43S77 46 54 23M212 86Q123 21 118 7M158 41Q169 23 194 17M212 92Q150 62 130 76Q92 87 51 68" fill="none" stroke="#b48536" stroke-width="2"/>
+  <g>
+    <use href="#leaf" transform="translate(79 40) rotate(-110)"/>
+    <use href="#leaf" transform="translate(107 46) rotate(173)"/>
+    <use href="#leaf" transform="translate(132 28) rotate(210)"/>
+    <use href="#leaf" transform="translate(162 36) rotate(-60)"/>
+    <use href="#leaf" transform="translate(183 23)"/>
+    <use href="#leaf" transform="translate(110 80) rotate(180)"/>
+    <use href="#leaf" transform="translate(197 62) rotate(-54) scale(1.5)"/>
+    <use href="#leaf" transform="translate(149 73) rotate(192) scale(1.1)"/>
+    <use href="#leaf" transform="translate(56 25) rotate(210) scale(.76)"/>
+  </g>
+  <circle cx="98" cy="47" r="23" stroke="#daa652" fill="none" stroke-dasharray="1 3"/>
+  <path fill="#c07713" d="M63 43L65 49L73 51L65 53L63 59L61 53L54 51L61 49ZM130 53L133 60L130 68L127 60Z"/>
+</svg>
