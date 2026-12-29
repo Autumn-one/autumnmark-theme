@@ -2049,6 +2049,27 @@
         "bytes": 1093560,
         "sha256": "4fee7e882e3cd81f184459df9acfe7bd21e4eaf0a8dadb20506fc41ec702fc85"
       }
+    },
+    {
+      "id": "jujutsu-daylight",
+      "name": "咒术回战 · 晴空结界",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fbfdff",
+      "keywords": "咒術迴戰 呪術廻戦 咒术回战 晴空结界 亮色 浅色 东京咒术高专 五条悟 五條悟 虎杖悠仁 伏黑惠 伏黒恵 钉崎野蔷薇 釘崎野薔薇 两面宿傩 兩面宿儺 领域展开 領域展開 无量空处 伏魔御厨子 嵌合暗翳庭 无下限 六眼 黑闪 芻靈咒法 共鸣 虚式茈 Jujutsu Kaisen JJK Clear Sky Gojo Itadori Fushiguro Kugisaki Sukuna Unlimited Void Malevolent Shrine",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/jujutsu-daylight/1/manifest.json",
+        "bytes": 25473,
+        "sha256": "c2933a150f14661520348ab478403beee6d6fbd9bd2405a14e5b9cd85abfa267"
+      },
+      "preview": {
+        "path": "collection/jujutsu-daylight/preview.png",
+        "bytes": 509119,
+        "sha256": "cdcf3398560af43335b0bcac0fef37bc80bd9493d6014f3ef48713a68da6f741"
+      }
     }
   ]
 }

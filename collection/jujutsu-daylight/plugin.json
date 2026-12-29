@@ -1,0 +1,107 @@
+{
+  "entry": {
+    "id": "jujutsu-daylight",
+    "name": "咒术回战 · 晴空结界",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fbfdff",
+    "keywords": "咒術迴戰 呪術廻戦 咒术回战 晴空结界 亮色 浅色 东京咒术高专 五条悟 五條悟 虎杖悠仁 伏黑惠 伏黒恵 钉崎野蔷薇 釘崎野薔薇 两面宿傩 兩面宿儺 领域展开 領域展開 无量空处 伏魔御厨子 嵌合暗翳庭 无下限 六眼 黑闪 芻靈咒法 共鸣 虚式茈 Jujutsu Kaisen JJK Clear Sky Gojo Itadori Fushiguro Kugisaki Sukuna Unlimited Void Malevolent Shrine"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--jj-record:'01　/　GOJO';--jj-accent:#0060ba}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--jj-record:'02　/　ITADORI';--jj-accent:#bd2442}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--jj-record:'03　/　FUSHIGURO';--jj-accent:#006959}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--jj-record:'04　/　KUGISAKI';--jj-accent:#ad4216}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--jj-record:'05　/　SUKUNA';--jj-accent:#9c1b31}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 78,
+    "scene": {
+      "music": "rift",
+      "ambient": "space",
+      "effects": "spark",
+      "primary": "#1462bb",
+      "secondary": "#c93150"
+    },
+    "cues": {
+      "circle": "altar",
+      "middle": "shatter",
+      "wheel": "rustle"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "五条悟 · 无下限",
+          "2": "虎杖悠仁 · 黑闪",
+          "3": "伏黑惠 · 十种影法术",
+          "4": "钉崎野蔷薇 · 刍灵咒法",
+          "5": "两面宿傩 · 御厨子"
+        },
+        "hint": "左键打出黑闪，右键用咒钉引发共鸣，中键展开嵌合暗翳庭。按住左键让苍与赫靠近，松手释放虚式「茈」。不按键顺时针画圈展开无量空处，逆时针画圈召出伏魔御厨子。点击每幅题图右侧，试试五位角色各自的招式。"
+      },
+      "en": {
+        "names": {
+          "1": "Gojo · Limitless",
+          "2": "Itadori · Black Flash",
+          "3": "Fushiguro · Ten Shadows",
+          "4": "Kugisaki · Straw Doll",
+          "5": "Sukuna · Shrine"
+        },
+        "hint": "Click for Black Flash, right-click for Resonance or middle-click for Chimera Shadow Garden. Hold to merge Blue and Red. Release for Hollow Purple. Circle without pressing a button, clockwise for Unlimited Void or counterclockwise for Malevolent Shrine. Click each cover on the right to try its technique."
+      }
+    },
+    "samples": {
+      "zh": "# 晴空结界\n\n> 风把合照吹上了天。离五条老师的鼻尖还差一毫米时，它停住了。\n\n## 东京咒术高专\n\n虎杖跳起来抓了两次。第三次，五条悟才笑着解开**无下限**。照片落到伏黑手里，背面写着一行小字，*今天全员到齐*。\n\n---\n\n<!-- tabs -->\n\n### | 苍与赫\n\n粉笔灰先向一点收束，又被推向窗外。五条悟把前者叫作「苍」，后者叫作「赫」。\n\n### | 虚式\n\n蓝光与红光交叠，玻璃上掠过一线紫色。虎杖眨了眨眼，粉笔已经不见了。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 拳落一瞬\n\n车门合上前，虎杖先把落单的小孩抱上站台。再回头时，咒力与拳锋几乎同时抵达，黑色的闪电划过白昼。\n\n# 十种影法术\n\n伏黑没有催他。脚边的影子向巷口延伸，直到最后一名乘客也走进了阳光里。\n\n| 术式 | 起手 | 现场残秽 |\n| :--- | :--- | :--- |\n| 十种影法术 | 双手结印 | 逆光流动的影子 |\n| 刍灵咒法 | 铁锤击钉 | 一串蓝色火星 |\n| 御厨子 | 发动斩击 | 瓷砖上笔直的切口 |\n\n# 蔷薇与钉\n\n钉崎抬手敲下最后一颗钉子，收起铁锤，又折回来把橱窗里的红裙子看了一遍。\n\n# 伏魔御厨子\n\n宿傩漫不经心地抬了抬眼。屋脊下的风铃还没来得及响，整条街的影子已被齐齐切断。\n",
+      "en": "# Clear Sky\n\n> The photo stopped a millimetre from Gojo’s nose.\n\n## Tokyo Jujutsu High\n\nGojo laughed and released **Infinity**. Megumi caught the photo. On the back, *Everyone made it today*.\n\n---\n\n<!-- tabs -->\n\n### | Blue and Red\n\nBlue draws dust in. Red sends it flying.\n\n### | Purple\n\nA violet line crosses the glass. The chalk is gone.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Black Flash\n\nYuji sets the child down. Black lightning splits the day.\n\n# Ten Shadows\n\nMegumi holds his ground until the last passenger is safe.\n\n| Technique | First sign | Trace |\n| :--- | :--- | :--- |\n| Ten Shadows | Hand sign | Ink in the light |\n| Straw Doll | Hammer and nail | Blue sparks |\n| Shrine | Slash | A seam in the tiles |\n\n# Nails and Roses\n\nNobara pockets the last nail and turns back to admire a dress.\n\n# Malevolent Shrine\n\nA glance from Sukuna cuts the street’s shadows in two.\n"
+    }
+  },
+  "media": [
+    "gojo.webp",
+    "yuji.webp",
+    "megumi.webp",
+    "nobara.webp",
+    "sukuna.webp",
+    "iris.svg",
+    "meridian.svg",
+    "skyline.svg"
+  ],
+  "audio": [
+    "rift",
+    "space",
+    "spark",
+    "altar",
+    "shatter",
+    "rustle",
+    "paper",
+    "chime"
+  ]
+}
