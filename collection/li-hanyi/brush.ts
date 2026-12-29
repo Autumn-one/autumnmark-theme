@@ -25,8 +25,14 @@ export function stroke(c: Pen, color: Paint, width: number) {
   c.stroke()
 }
 
+const shapes = new Map<string, Path2D>()
+
 export function path(c: Pen, shape: string, fill: Paint, edge?: Paint, weight = .55) {
-  const p = new Path2D(shape)
+  let p = shapes.get(shape)
+  if (!p) {
+    p = new Path2D(shape)
+    shapes.set(shape, p)
+  }
   c.fillStyle = fill
   c.fill(p)
   if (edge) {

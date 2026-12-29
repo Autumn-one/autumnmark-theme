@@ -2369,16 +2369,16 @@
       "id": "li-hanyi",
       "name": "李寒衣 · 雪月剑仙",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fbfdfe",
-      "keywords": "少年歌行 少年歌行动漫 风花雪月篇 雪月城 李寒衣 雪月剑仙 月夕花晨 铁马冰河 听雨 八月飞雪 止水剑法 纸落云烟 赵玉真 雷无桀 青城山 国漫 亮色 Li Hanyi Li Han Yi Shao Nian Ge Xing Great Journey of Teenagers Snow Moon Sword Immortal",
+      "keywords": "少年歌行 少年歌行动漫 风花雪月篇 雪月城 李寒衣 雪月剑仙 月夕花晨 铁马冰河 听雨 八月飞雪 止水剑法 纸落云烟 赵玉真 雷无桀 青城山 国漫 亮色 Li Hanyi Li Han Yi Shao Nian Ge Xing Great Journey of Teenagers Snow Moon Sword Immortal 青城桃信 登天阁 苍山止水 雪月剑谱",
       "api": 1,
       "manifest": {
-        "path": "plugins/li-hanyi/1/manifest.json",
-        "bytes": 32713,
-        "sha256": "1e7a660e9ae1a1801df80aec4a53f3a18c8009a1dbbd7ed8d3d7ea80b895a7a7"
+        "path": "plugins/li-hanyi/2/manifest.json",
+        "bytes": 41582,
+        "sha256": "186b99efbc04e09ad73627efa7b0e647b455d8404ff5a8baf5e5c797a75238e9"
       },
       "preview": {
         "path": "collection/li-hanyi/preview.png",

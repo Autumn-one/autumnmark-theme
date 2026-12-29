@@ -1,7 +1,7 @@
 import { ease, noise, tau, type Pen, type Rect } from './api'
-import { arc, at, blossom, blue, crystal, cut, flake, glow, gold, ink, jade, mist, moon, petal, pink, rose, star, stroke, sword, tint, white } from './brush'
-import { cloudInk, coverArt, mountains, ripples, tower } from './scenery'
-import { augustSnow, bloomStorm, charge, release, twins } from './storms'
+import { arc, at, blossom, blue, crystal, cut, flake, glow, gold, ink, jade, mist, moon, path, petal, pink, rose, star, stroke, sword, tint, white } from './brush'
+import { branch, cloudInk, coverArt, mountains, ripples, tower } from './scenery'
+import { augustSnow, bloomStorm, charge, release, summit, twins } from './storms'
 import type { Action, Cast } from './techniques'
 
 export function underline(c: Pen, rows: Rect[], t: number) {
@@ -27,10 +27,34 @@ export function draw(c: Pen, name: Action, t: number, cast: Cast) {
     case 'middle': return twins(c, t)
     case 'charge': return charge(c, t)
     case 'release': return release(c, t, cast.power ?? 1)
+    case 'summit': return summit(c, t)
     case 'context': return cloudInk(c, t)
     case 'arrival': return tower(c, t)
     case 'milestone': return tower(c, t, true)
     case 'all': return mountains(c, t, false)
+    case 'heading': {
+      const x = -106 + 165 * u
+      arc(c, 0, 1, 114 * u, t * 6, 4.9, blue, 1.2, .22)
+      arc(c, 0, 1, 109 * u, t * 6 + .7, 4.6, gold, .8, .22)
+      cut(c, -.12, 124, t)
+      sword(c, x - 93, 1, 1.45, 159 * u)
+      for (let i = 0; i < 21; i++) {
+        const v = ease(t * 1.94 - i / 28)
+        flake(c, i * 10 - 101, (noise(i) - .55) * 132 * v + 6, v * (4 + 6 * noise(i + 3)), i * 3 + t)
+      }
+      break
+    }
+    case 'quote':
+      at(c, 0, 42 - 28 * u, -.14, u, () => {
+        glow(c, 0, -20, 112, pink)
+        path(c, 'M-77 -41L0 -90L77 -41V46H-77Z', '#f3cdb4', gold, 1.6)
+        at(c, -4, -49, -.07, .86, () => branch(c, t))
+        path(c, 'M-77 -41L0 -2L77 -41V49H-77Z', tint(c, 0, -46, 0, 50, '#fffef5', '#ffe4d3'), gold, 1.3)
+        path(c, 'M-76 48L0 -4L76 48Z', white, '#dea268', .88)
+        blossom(c, 0, 1, 16 + u * 3, -.3)
+        star(c, 0, 1, 15, '#ffe5a1', 2 * t)
+      })
+      break
     case 'click':
       glow(c, 0, 0, 55, pink)
       blossom(c, 0, 0, 21 * u, -t)

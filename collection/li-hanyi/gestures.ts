@@ -2,7 +2,7 @@ import { circleIn, distance, flickFrom, nextCombo, type Sample } from '../../src
 import type { Point } from '../../src/themeInteraction/canvas'
 import { api, clamp, reduced, type Heading, type Input } from './api'
 import { Stage } from './stage'
-import { chapters } from './techniques'
+import { chapters, fullChargeMs } from './techniques'
 import { swordTrail } from './trail'
 
 const center = () => ({ x: innerWidth / 2, y: innerHeight * .46 })
@@ -143,10 +143,16 @@ export function bindGestures() {
     }
     combo = nextCombo(combo, p)
     if (flags.combo && (combo.count === 3 || combo.count === 5)) {
-      stage.stop('double', 'click', 'combo')
+      stage.stop('double', 'click', 'combo', 'heading', 'quote')
       stage.show(combo.count === 3 ? 'combo' : 'cascade', { ...p, radius: fit(combo.count === 3 ? 118 : 154) })
     } else if (flags.click && !selected && (e.detail ?? 1) <= 1) {
-      stage.show('click', { ...p, radius: 72 })
+      if (flags.scene && /^H[2-6]$/.test(e.kind ?? '')) {
+        stage.show('heading', { ...p, radius: fit(118) })
+      } else if (flags.scene && e.kind === 'BLOCKQUOTE') {
+        stage.show('quote', { ...p, radius: fit(102) })
+      } else {
+        stage.show('click', { ...p, radius: 72 })
+      }
       api.send('cue', 'tap')
     }
   }
@@ -158,7 +164,7 @@ export function bindGestures() {
     holdTimer = window.setTimeout(() => {
       if (ready() && press === p && !dragged && !selected) {
         held = true
-        stage.stop('click', 'dwell')
+        stage.stop('click', 'dwell', 'heading', 'quote')
         stage.show('charge', { ...p, radius: fit(130) })
       }
     }, holdDelay)
@@ -177,8 +183,12 @@ export function bindGestures() {
     } else if (charged) {
       combo = undefined
       ignoreClick = p.time + 360
-      const power = clamp((p.time - start.time - holdDelay) / 1400)
-      stage.show('release', { ...p, radius: fit(134 + 160 * power), power })
+      const power = clamp((p.time - start.time - holdDelay) / fullChargeMs)
+      if (power === 1) {
+        stage.show('summit', { ...p, radius: fit(342) })
+      } else {
+        stage.show('release', { ...p, radius: fit(134 + 160 * power), power })
+      }
       api.send('cue', power > .65 ? 'circle' : 'scene')
     }
   }
@@ -254,7 +264,7 @@ export function bindGestures() {
         break
       case 'dblclick':
         if (flags.click && now > ignoreClick) {
-          stage.stop('click')
+          stage.stop('click', 'heading', 'quote')
           stage.show('double', { ...p, radius: fit(92) })
         }
         break

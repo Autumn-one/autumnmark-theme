@@ -14,10 +14,19 @@ const entry = read('plugins.json').plugins.find(p => p.id === 'li-hanyi')
 const pack = read(entry.manifest.path)
 const names = Object.values(pack.options.labels.zh.names)
 const fixture = [
-  '# ' + names[0], '> 一剑引来满城花。', '---',
+  '# ' + names[0], '> 一剑引来满城花。', '## 问剑', '---',
   '| 剑招 | 所见 |\n| --- | --- |\n| 月夕花晨 | 桃花 |',
   '<!-- tabs -->', '## | 铁马冰河', '飞雪', '## | 听雨', '落雨', '<!-- /tabs -->', '[TOC]',
   ...names.slice(1, 5).map(title => '# ' + title), names[5] + '\n=======', '# 又见雪月城'
+].join('\n\n')
+const extensions = [
+  '---\ntitle: 雪月城\n---', '### 听雨', '#### 山门', '##### 霜降', '###### 剑谱',
+  '**苍山** *流水* ~~缓~~ ==止水== H~2~O x^2^ [-雪-] {+花+} `剑` <kbd>Esc</kbd>',
+  '[青城][m] <https://example.org> $r^2$ [^a]', '[m]: https://example.org', '[^a]: 青城山下。', '- [x] 练剑\n- [ ] 下山',
+  ...['NOTE', 'TIP', 'IMPORTANT', 'WARNING', 'CAUTION'].map(type => '> [!' + type + ']\n> 风过雪月城'),
+  '    雪满长空', '```ts title="snow.ts" {1}\nconst snow = true\n```', '$$\nx^2\n$$',
+  '<u data-blank="听雨">＿＿</u>', '```input\n剑名\n```',
+  '<!-- fold open -->', '**听雨传剑**', '师父亦是姐姐。', '<!-- /fold -->'
 ].join('\n\n')
 const { app, page } = await launchWithMarkdown(fixture, {
   env: stargazerEnv,
@@ -28,6 +37,12 @@ const { app, page } = await launchWithMarkdown(fixture, {
     themeMotion: 'full',
     themeMotionReduce: false,
     themeMotionPauseTyping: false,
+    themeMotionPauseBackground: false,
+    footnote: true,
+    superSubScript: true,
+    highlightSyntax: true,
+    inlineDiff: true,
+    githubAlerts: true,
     themeExperiences: [{ id: entry.id, level: 'full' }]
   }
 })
@@ -42,11 +57,18 @@ async function checkCovers (headings, countExpected = 6) {
   await expect(headings).toHaveCount(countExpected, { timeout: 20000 })
   await expect(headings.nth(5)).toHaveCSS('--am-slot', '6')
   if (countExpected === 7) await expect(headings.last()).toHaveCSS('--am-slot', '1')
-  const count = await headings.evaluateAll(nodes => {
-    const pictures = nodes.map(node => window.getComputedStyle(node, '::before').backgroundImage)
-    return new Set(pictures.filter(picture => picture.includes('data:image/webp'))).size
+  const pictures = await headings.evaluateAll(async nodes => {
+    const images = nodes.map(node => window.getComputedStyle(node, '::before').backgroundImage)
+    const sizes = await Promise.all(images.slice(0, 5).map(async url => {
+      const portrait = new Image()
+      portrait.src = url.slice(5, -2)
+      await portrait.decode()
+      return [portrait.naturalWidth, portrait.naturalHeight]
+    }))
+    return { sizes, count: new Set(images.filter(url => url.includes('data:image/webp'))).size }
   })
-  assert.equal(count, 6)
+  assert.equal(pictures.count, 6)
+  assert.deepEqual(pictures.sizes, [[1080, 1920], [1239, 825], [960, 600], [1117, 729], [1267, 720]])
 }
 
 async function useFixture () {
@@ -101,6 +123,18 @@ async function pointer (type, button = 0, buttons = 0) {
   }, { type, button, buttons })
 }
 
+async function tapBlock (selector, effect) {
+  const block = host.locator(selector).first()
+  await block.scrollIntoViewIfNeeded()
+  await block.evaluate(el => {
+    const r = el.getBoundingClientRect()
+    el.dispatchEvent(new window.MouseEvent('click', {
+      bubbles: true, detail: 1, clientX: r.left + r.width * 0.82, clientY: r.top + r.height / 2
+    }))
+  })
+  await painted(effect)
+}
+
 try {
   await mockStargazer(app, page)
   if (!process.argv.includes('--live')) await useFixture()
@@ -115,7 +149,8 @@ try {
   await row.locator('.theme-option').click()
   await checkCovers(page.frameLocator('.theme-sample iframe').locator('.mu-container > h1'))
   const sample = page.frameLocator('.theme-sample iframe')
-  for (const item of ['.mu-fold-block-toggle', '.mu-github-alert', '.mu-code-block', '.mu-task-list-checkbox']) {
+  for (const item of ['.mu-fold-block-toggle', '.mu-github-alert', '.mu-code-block', '.mu-task-list-checkbox',
+    'h2', 'h3', 'h4', 'h5', 'h6', '.mu-input-box', '.mu-code-block-title', '.mu-math-render']) {
     await expect(sample.locator(item).first()).toBeAttached()
   }
   await row.locator('.apply-theme').click()
@@ -134,6 +169,8 @@ try {
   await expect(page.locator('iframe[data-plugin-layer="motion"]').first()).toBeAttached()
   await expect(page.locator('iframe[data-plugin-layer="background"]').first()).toBeAttached()
   await expect(response('arrival')).toHaveCount(0)
+  await tapBlock('blockquote', 'quote')
+  await tapBlock('h2.mu-atx-heading', 'heading')
   await expect(host.locator('.mu-table-inner tr:first-child > :first-child').first()).toHaveCSS('color', 'rgb(245, 253, 255)')
   const tabs = host.locator('.mu-content-tab')
   await tabs.last().click()
@@ -170,6 +207,13 @@ try {
   await expect(response('charge')).toHaveCount(0)
   await pointer('pointerup')
   await expect(response('release')).toHaveCount(0)
+  await pointer('pointerdown', 0, 1)
+  await painted('charge')
+  await page.waitForTimeout(1500)
+  await pointer('pointerup')
+  await pointer('click')
+  await painted('summit')
+  for (const name of ['click', 'charge', 'release']) await expect(response(name)).toHaveCount(0)
   await pointer('contextmenu', 2)
   await painted('context')
   await page.keyboard.press('Escape')
@@ -216,17 +260,38 @@ try {
   await painted('arrival')
   await expect(response('arrival')).toHaveCount(0)
   await expect(response('departure')).toHaveCount(0)
+  await sendIpcToRenderer(app, 'mt::new-untitled-tab', true, extensions)
+  const editor = host.locator('.mu-container')
+  const alerts = editor.locator('.mu-github-alert')
+  await expect(alerts).toHaveCount(5)
+  const colors = await alerts.evaluateAll(nodes => nodes.map(el => getComputedStyle(el).borderInlineStartColor))
+  assert.equal(new Set(colors).size, 5)
+  for (const block of ['.mu-frontmatter', '.mu-indented-code', '.mu-code-block', '.mu-math-preview', '.mu-footnote']) {
+    await expect(editor.locator(block).first()).toHaveCSS('box-shadow', /inset/)
+  }
+  await expect(editor.locator('.mu-code-block-title')).toHaveCSS('background-image', /linear-gradient/)
+  await expect(editor.locator('.mu-input-box [data-input-box]')).toHaveCSS('border-top-style', 'dashed')
+  await expect(editor.locator('.mu-inline-blank')).toHaveCSS('text-decoration-style', 'dotted')
+  await expect(editor.locator('mark')).toHaveCSS('background-image', /linear-gradient/)
+  await expect(editor.locator('kbd')).toHaveCSS('border-bottom-width', '2px')
+  await expect(editor.locator('.mu-auto-link')).toHaveCSS('text-decoration-style', 'dotted')
+  await expect(editor.locator('.mu-reference-link')).toHaveCSS('text-decoration-style', 'dashed')
+  await expect(editor.locator('.mu-inline-diff-addition')).toHaveCSS('box-shadow', /inset/)
+  await expect(editor.locator('.mu-inline-diff-deletion')).toHaveCSS('text-decoration-line', 'line-through')
+  await expect(editor.locator('.mu-checkbox-checked ~ .mu-paragraph')).toHaveCSS('text-decoration-line', 'line-through')
+  const fold = editor.locator('.mu-fold-block-toggle')
+  await fold.click()
+  await expect(editor.locator('.mu-fold-block-open')).toHaveCount(0)
+  await fold.click()
+  await expect(editor.locator('.mu-fold-block-open')).toBeVisible()
+  await isolateGestureInput(app, page)
+  await expect(response('arrival')).toHaveCount(0)
+  await expect(response('departure')).toHaveCount(0)
   await sendIpcToRenderer(app, 'mt::new-untitled-tab', true, '# 问剑\n\n雪满长空。\n')
   await painted('departure')
   await painted('arrival')
-  await expect(page.locator('.tabs-container > li')).toHaveCount(2)
-  await host.locator('.mu-container > h1').first().evaluate(el => {
-    const r = el.getBoundingClientRect()
-    el.dispatchEvent(new window.MouseEvent('click', {
-      bubbles: true, detail: 1, clientX: r.left + r.width * 0.82, clientY: r.top + r.height / 2
-    }))
-  })
-  await painted('moon')
+  await expect(page.locator('.tabs-container > li')).toHaveCount(3)
+  await tapBlock('.mu-container > h1', 'moon')
   await host.evaluate(el => el.dispatchEvent(new window.Event('scroll')))
   await expect(response('moon')).toHaveCount(0)
   await page.locator('.covers-trigger').first().evaluate(el => el.click())
@@ -235,7 +300,7 @@ try {
   const gallery = page.frameLocator('iframe[data-plugin-layer="gallery"]')
   await expect(gallery.locator('nav button')).toHaveCount(6)
   const effects = gallery.locator('.effects button')
-  await expect(effects).toHaveCount(24)
+  await expect(effects).toHaveCount(27)
   const slider = gallery.locator('input[type=range]')
   const frames = new Set()
   for (const btn of await gallery.locator('[data-art]').all()) {
@@ -255,13 +320,13 @@ try {
     assert(!frames.has(image), kind + ' duplicated another scene')
     frames.add(image)
   }
-  assert.equal(frames.size, 30)
+  assert.equal(frames.size, 33)
   await gallery.locator('.speed').click()
   await expect(gallery.locator('.speed')).toHaveText('0.5×')
   await gallery.locator('.play').click()
   await expect.poll(() => slider.inputValue()).not.toBe('480')
   assert.deepEqual(errors, [])
-  console.log('Verified Li Hanyi installation, six covers, ornaments, gestures, tab changes and 30 different gallery frames')
+  console.log('Verified Li Hanyi installation, six covers, ornaments, gestures, tab changes and 33 different gallery frames')
 } finally {
   await app.close()
 }

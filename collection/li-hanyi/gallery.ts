@@ -142,8 +142,9 @@ export function gallery() {
       find('.effects').append(btn)
     } else {
       const thumb = document.createElement('i')
-      thumb.style.backgroundImage = 'url("' + api.media[kind + '.webp'] + '")'
-      thumb.style.backgroundPosition = '75% center'
+      const picture = kind === 'cangshan' ? 'cangshan.webp' : '2/' + kind + '.webp'
+      thumb.style.backgroundImage = 'url("' + api.media[picture] + '")'
+      thumb.style.backgroundPosition = kind === 'moon' ? 'center 27%' : 'center 35%'
       btn.prepend(thumb)
       find('nav').append(btn)
     }

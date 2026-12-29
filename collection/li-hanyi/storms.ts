@@ -1,5 +1,6 @@
 import { clamp, ease, noise, tau, type Pen } from './api'
 import { arc, at, blossom, blue, crystal, cut, disc, flake, glow, gold, ink, mist, moon, path, petal, pink, rose, star, stroke, sword, tint, white } from './brush'
+import { fullChargeMs } from './techniques'
 
 function shockwave(c: Pen, t: number, angle: number, color: string) {
   if (t <= 0 || t >= 1) return
@@ -24,13 +25,35 @@ function shockwave(c: Pen, t: number, angle: number, color: string) {
   c.restore()
 }
 
+function petalsOnTheWind(c: Pen, spin: number, draw: number, burst: number) {
+  for (let i = 0; i < 2; i++) {
+    at(c, 0, 0, -.39 + i * .78, draw, () => {
+      const a = spin * (i === 0 ? 1 : 1.3)
+      const r = 123 + burst * 21
+      const light = tint(c, -r, 0, r, 0, '#a3155c00', '#ea5186', white, '#e05679', '#a3155c00')
+      arc(c, 0, 0, r, a, 5.27, light, 1.4, .39)
+      arc(c, 0, 0, r - 6, a + .72, 4.34, '#ce8a46c9', .63, .41)
+      for (let k = 0; k < 12; k++) {
+        const b = a + k * .44
+        const x = r * Math.cos(b)
+        const y = .39 * r * Math.sin(b)
+        const size = 4 + 3.3 * Math.sin(b)
+        if (k === 0) blossom(c, x, y, size + 6, a)
+        else if (k % 3 === 0) star(c, x, y, size + 1, gold, b)
+        else petal(c, x, y, size + 2, b + 2, Math.cos(b * 3))
+      }
+    })
+  }
+}
+
 export function bloomStorm(c: Pen, t: number, start: number) {
   const draw = ease(t * 3.2)
   const burst = ease((t - .53) * 2.5)
   const spin = start + tau * (t * 1.32 + draw * .25)
   const radius = 96 - 54 * draw + burst * 76
   glow(c, 0, 0, 132 * draw, '#df6487')
-  moon(c, 0, -4, (28 + 23 * burst) * draw)
+  moon(c, 0, -4 - 22 * draw, (46 + 24 * burst) * draw)
+  petalsOnTheWind(c, spin, draw, burst)
   for (let arm = 0; arm < 5; arm++) {
     const a = spin + tau * arm / 5
     // The two edges meet at the head of the spiral and flare as the petals escape.
@@ -63,7 +86,9 @@ export function bloomStorm(c: Pen, t: number, start: number) {
   }
   arc(c, 0, 0, radius, spin, tau * draw, '#fff0a9', 1.1)
   arc(c, 0, 0, radius + 4, spin, 4.6 * draw, rose, .48)
-  blossom(c, 0, 0, 26 * draw * (1 - burst), spin * .47)
+  const tilt = -.82 + .5 * draw + 1.57 * burst
+  sword(c, 57 * Math.sin(tilt), 57 * Math.cos(tilt), -tilt, 145 * draw, true)
+  blossom(c, 0, 0, 21 * draw * (1 - burst), spin * .47)
   if (t > .53) {
     shockwave(c, (t - .53) * 2.8, spin, pink)
     cut(c, -.36, 125, (t - .53) * 2.2, rose)
@@ -99,6 +124,12 @@ export function augustSnow(c: Pen, t: number, origin: number) {
   for (let k = 0; k < 6; k++) {
     const theta = a - k * tau / 6
     branch(c, r, theta, split)
+    at(c, 0, 0, theta + Math.PI / 6, grow, () => {
+      const distance = 123 - 93 * split
+      const size = 60 * (1 - split)
+      sword(c, 0, -distance, Math.PI, size)
+      star(c, 0, -distance + size * .83, 7, white, -theta)
+    })
     const x = Math.cos(theta) * r
     const y = Math.sin(theta) * r
     star(c, x, y, 5, white)
@@ -120,6 +151,7 @@ export function augustSnow(c: Pen, t: number, origin: number) {
   glow(c, 0, 0, 41 + split * 49, '#c3fbff')
   sword(c, 0, -41 * grow + 104 * split, Math.PI, 109 * grow)
   if (t > .55) {
+    fractures(c, split)
     shockwave(c, (t - .55) * 2.5, a, mist)
     cut(c, Math.PI * .5, 134, (t - .55) * 2.2)
     arc(c, 0, 31, 144 * split, 0, tau, ink, .58, .26)
@@ -128,10 +160,22 @@ export function augustSnow(c: Pen, t: number, origin: number) {
 }
 
 export function charge(c: Pen, seconds: number) {
-  const power = clamp(seconds / 1.4)
+  const power = clamp(seconds * 1000 / fullChargeMs)
   const a = seconds * 3
   const r = 52 + 32 * power
   glow(c, 0, 0, r * 1.42, '#54badd')
+  const ready = ease((seconds - fullChargeMs / 1000) * 4)
+  if (ready > 0) {
+    moon(c, 0, -29, ready * 42)
+    for (let k = 0; k < 6; k++) {
+      at(c, 0, 0, a + (k + .5) * tau / 6, ready, () => {
+        crystal(c, 0, -79, 43, 0, 1.2)
+        star(c, 0, -122, 8, gold)
+      })
+    }
+    arc(c, 0, 0, 93, a, tau, gold, 1)
+    arc(c, 0, 0, 97, -a, tau * .86, white, 2.1)
+  }
   for (let i = 0; i < 34; i++) {
     const k = (noise(i) + seconds * .93) % 1
     const angle = tau * noise(i + 22) - k * 1.9
@@ -147,6 +191,67 @@ export function charge(c: Pen, seconds: number) {
   }
   sword(c, 0, 28, 0, 87 + power * 38)
   star(c, 0, -44 - 31.54 * power, 8 + power * (15 + Math.sin(a * 4) * 6), mist)
+}
+
+function fractures(c: Pen, progress: number) {
+  c.save()
+  c.globalAlpha *= 1 - progress ** 3
+  for (let k = 0; k < 13; k++) {
+    const a = k * tau / 13 + .23 * noise(k)
+    const reach = (87 + 56 * noise(k + 53)) * progress
+    at(c, 0, 0, a, reach / 100, () => {
+      c.scale(1, k % 2 ? 1 : -1)
+      const shape = 'M0 -2L31 0L43 -9L62 -4L73 -6L100 0L73 -5L62 -2L43 -6L32 2L0 2Z'
+      path(c, shape, white, blue, .76)
+      path(c, 'M43 -7L48 -25L67 -36L49 -24L45 -7M62 -3L79 9L92 8L79 10Z', ink, mist, .6)
+    })
+  }
+  c.restore()
+}
+
+function snowPeak(c: Pen, opening: number, rise: number) {
+  for (const side of [1, -1]) {
+    at(c, side * opening * 49, 32 + 22 * opening, side * .24 * opening, 1, () => {
+      c.scale(side, rise)
+      const stone = tint(c, 0, -88, 0, 15, '#4d94bb', ink, '#15527be6', '#9feaff00')
+      path(c, 'M0 -101L24 -63L33 -69L61 -29L70 -39L110 0L106 12H0Z', stone)
+      path(c, 'M0 -101L24 -63L33 -69L61 -29L36 -50L37 -43L20 -58L13 -54L4 -79L0 -72Z', white)
+      path(c, 'M0 -93L14 -32L4 -49L11 -12L0 0ZM33 -68L20 -35L31 -48L49 -22ZM70 -39L61 -12L72 -25L95 -12Z', '#75cef2')
+      path(c, 'M0 -88L2 -29L0 4L-3 -43Z', white, mist, 1.4)
+      path(c, 'M4 -8L24 -38L30 -29L43 -47L72 -15L61 -20L85 0H0Z', tint(c, 0, -44, 0, 0, '#f6ffff', '#5096bc4a'))
+    })
+  }
+}
+
+export function summit(c: Pen, t: number) {
+  const rise = ease(t * 4.9)
+  const strike = ease((t - .21) * 5.6)
+  const opening = ease((t - .32) * 1.85)
+  const light = Math.sin(strike * Math.PI)
+  glow(c, 0, -14, 150 * rise, '#1d74bd')
+  moon(c, 0, -36 * rise, rise * (57 + 15 * opening))
+  snowPeak(c, opening, rise)
+  for (let k = 0; k < 4; k++) {
+    const r = (36 + k * 18 + 52 * opening) * rise
+    arc(c, 0, 36 + k * 6, r, -t * 5 + k, 5.8, k % 2 ? mist : blue, 1.5, .18)
+    arc(c, 0, 36 + k * 6, r + 2, t * 8 + k, 4.5, white, .81, .18)
+  }
+  if (strike > 0) {
+    fractures(c, opening)
+    shockwave(c, (t - .31) * 2.23, 1.57, mist)
+    cut(c, Math.PI / 2, 140, (t - .21) * 1.6, ink)
+    glow(c, 0, 0, 69 * light, white)
+  }
+  for (let k = 0; k < 75; k++) {
+    const side = k % 2 ? 1 : -1
+    const h = noise(k + 6)
+    const x = side * (7 + noise(k) * (69 + opening * 67))
+    const y = (h * 138 - 62) * rise - (34 + h * 45) * Math.sin(opening * Math.PI) + opening * 34
+    if (k % 3 === 0) flake(c, x, y, 2.4 + 3 * h, t * 4 + k)
+    else crystal(c, x, y, (3 + 29 * h * strike) * rise, side * (opening * 1.67 + .22))
+  }
+  sword(c, 0, -103 + 64 * strike, Math.PI, (114 + strike * 35) * rise)
+  star(c, 0, -103 + 64 * strike + 124 * rise, 9 + 19 * strike, white)
 }
 
 export function release(c: Pen, t: number, power: number) {

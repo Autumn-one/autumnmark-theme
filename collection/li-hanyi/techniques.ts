@@ -2,6 +2,7 @@ import type { Point } from '../../src/themeInteraction/canvas'
 import type { Rect } from './api'
 
 export const chapters = ['moon', 'ice', 'rain', 'mask', 'court', 'cangshan'] as const
+export const fullChargeMs = 1400
 export const effects = {
   clockwise: [2950, '月夕花晨', '顺时针画圈', 'Moonlit Bloom', 'Circle clockwise'],
   counterclockwise: [2750, '八月飞雪', '逆时针画圈', 'August Snow', 'Circle counterclockwise'],
@@ -10,9 +11,12 @@ export const effects = {
   middle: [2170, '双剑齐鸣', '中键', 'Twin Swords', 'Middle-click'],
   charge: [1860, '霜凝剑心', '按住左键', 'Frost Gathers', 'Hold'],
   release: [1670, '一剑断雪山', '蓄力后松开', 'Cleave the Peak', 'Release'],
+  summit: [2430, '剑开昆仑', '霜环蓄满后松开', 'Part the Kunlun Range', 'Release at full charge'],
   move: [1220, '飞花剑痕', '移动鼠标', 'Petal Trail', 'Move'],
   arrival: [1680, '雪月开城', '进入文档', 'City Gates', 'Enter document'],
   departure: [1250, '归剑入鞘', '离开文档', 'Sheathe the Blade', 'Leave document'],
+  heading: [1160, '横剑拂雪', '点击二至六级标题', 'Sweep the Snow', 'Click a heading (H2–H6)'],
+  quote: [1490, '一枝桃信', '点击引用', 'A Sprig of Peach', 'Click a quote'],
   double: [1070, '听雨两声', '双击', 'Twin Raindrops', 'Double-click'],
   combo: [1310, '三剑之约', '快速三击', 'Three Strokes', 'Triple-click'],
   cascade: [1790, '雪满长空', '快速五击', 'Snowfall', 'Five clicks'],

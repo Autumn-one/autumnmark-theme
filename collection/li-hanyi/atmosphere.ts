@@ -22,8 +22,8 @@ function cover(c: Pen, { art: [x, y, w, h], slot }: Heading, t: number, gentle: 
     }
   } else if (slot === 2 || slot === 5) {
     const frost = slot === 2
-    const px = (frost ? .785 - phase * .66 : .604 - phase * .37) * w
-    const py = (frost ? .855 - .029 * phase : .42 + .21 * phase + .326 * phase ** 2) * h
+    const px = (frost ? .785 - phase * .66 : .623 - phase * .29) * w
+    const py = (frost ? .855 - .029 * phase : .39 + .31 * phase + .26 * phase ** 2) * h
     star(c, px, py, scale * Math.sin(phase * Math.PI) * 17, frost ? mist : '#ffe6a0')
   } else if (slot === 3 || slot === 6) {
     for (let i = 0; i < 4; i++) {
@@ -39,7 +39,7 @@ function cover(c: Pen, { art: [x, y, w, h], slot }: Heading, t: number, gentle: 
     const u = (noise(k + 44) + clock * (.044 + .078 * noise(k))) % 1
     const px = w * (.39 + noise(k + 7) * .61) + Math.sin(u * 7 + k) * 16
     const py = u * h
-    if (slot !== 6 && px > w * .57 && px < w * .89 && u < .84) continue
+    if (slot !== 6 && px > w * .57 && px < w * .9 && u < .96) continue
     const size = scale * (3.2 + 2.4 * noise(k + 17))
     if (slot === 3) {
       c.beginPath()
