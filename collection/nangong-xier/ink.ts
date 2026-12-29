@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, noise, tau, type Pen } from './api'
 
 export const iris = '#6932ab'
@@ -100,26 +101,20 @@ export function sword(c: Pen, x: number, y: number, length: number, angle: numbe
   c.translate(x, y)
   c.rotate(angle)
   c.scale(length / 122, length / 122)
-  const metal = c.createLinearGradient(-22, -3.5, -22, 3.5)
-  for (const [i, color] of [pearl, '#b797ff', '#fefaff', iris, plum, '#e2d0ff'].entries()) metal.addColorStop(i / 5, color)
-  c.fillStyle = metal
-  c.fill(steel)
-  c.strokeStyle = '#593184'
-  c.lineWidth = .6
-  c.stroke(steel)
+  polish(c, steel, {
+    root: [-22, 0], tip: [72, 0], halfWidth: 3.6,
+    shadow: plum, tint: '#9471ce', light: '#f9f2ff'
+  })
   c.lineWidth = .39
   c.strokeStyle = '#f6c873'
   c.stroke(vine)
-  line(c, -21, -.4, 69, 0, '#ffffff', .62)
-  line(c, -49, 0, -25, 0, plum, 4.6)
-  line(c, -49, -.95, -25, -.95, '#ac7ec6', 1.05)
-  for (let i = -46; i < -27; i += 4) line(c, i, -2, i + 2, 2, '#ffda8a', .82)
+  wrappedGrip(c, [-49, 0], [-24, 0], 4.8, plum, '#e3caff')
   c.fillStyle = plum
   c.fill(guard)
-  c.strokeStyle = '#ffc86e'
+  c.strokeStyle = gilt(c, -28, -12, -16, 12)
   c.lineWidth = .93
   c.stroke(guard)
-  c.fillStyle = '#ceb2ff'
+  c.fillStyle = gilt(c, -26, -8, -19, 7)
   c.fill(petals)
   if (tasselled) {
     c.fillStyle = iris
@@ -134,8 +129,10 @@ export function sword(c: Pen, x: number, y: number, length: number, angle: numbe
   if (length > 98) {
     c.font = 'bold 4.8px KaiTi,serif'
     c.fillStyle = plum
+    c.fillRect(-14, -2.7, 11.4, 5.4)
+    c.fillStyle = '#ffe293'
     c.fillText('良人', -13, 1.53)
-    c.fillStyle = pearl
+    c.fillStyle = plum
     c.fillText('南', -51.4, 1.6)
   }
   c.restore()
