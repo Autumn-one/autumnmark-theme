@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 56">
+  <defs>
+    <linearGradient id="steel"><stop stop-color="#b87924"/><stop offset=".28" stop-color="#f8db8b"/><stop offset=".68" stop-color="#f4f6dc"/><stop offset="1" stop-color="#16716b"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#86562c"/><stop offset=".38" stop-color="#3a8b81"/><stop offset="1" stop-color="#0d3639"/></linearGradient>
+    <g id="blade">
+      <path fill="url(#steel)" stroke="#ae7a36" stroke-width=".8" d="M9 28l53-4 120-2 9-4 12 10z"/>
+      <path fill="#136969" d="M60 28l111-3 9 3z"/>
+      <path fill="url(#edge)" d="M205 27 178 4l4 10-10 1 12 5-22 1 20 5-1 2h24z"/>
+      <path fill="#dca347" d="M180 7l25 18-1 3-10-5 2 4-19-10 12 3z"/>
+      <path fill="none" stroke="#c19950" d="M11 19h54l16-4h69l8-4h14M93 19h67l7-3"/>
+      <path fill="#b67c28" d="M75 15l8-2 5 2-5 2zM19 19l-6-2-4 2 4 2zM152 11l7-2 6 2-6 2z"/>
+    </g>
+    <g id="pair"><use href="#blade"/><use href="#blade" transform="translate(410) scale(-1 1)"/></g>
+  </defs>
+  <use href="#pair"/><use href="#pair" transform="translate(0 56) scale(1 -1)"/>
+  <circle cx="205" cy="28" r="22" fill="none" stroke="#c28e40" stroke-dasharray="2 3"/>
+  <path fill="#efc364" stroke="#a67437" d="M205 1 213 17 229 28 213 39 205 55 197 39 181 28 197 17z"/>
+  <path fill="#0a4651" d="M205 6 209 21 223 28 209 35 205 50 201 35 187 28 201 21z"/>
+  <path fill="#fff0a7" d="m205 15 3 10 5 3-5 3-3 10-3-10-5-3 5-3z"/>
+</svg>

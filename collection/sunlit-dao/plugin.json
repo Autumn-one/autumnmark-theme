@@ -1,0 +1,111 @@
+{
+  "entry": {
+    "id": "sunlit-dao",
+    "name": "荒天帝 · 以身为种",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf7",
+    "keywords": "完美世界 动画 国漫 荒天帝 荒 石昊 石村 柳神 以身为种 十洞天 至尊骨 轮回宝术 鲲鹏 雷帝 九叶剑草 草字剑诀 大罗剑胎 他化自在 亮色 浅色 完美世界動畫 荒天帝 以身為種 Perfect World Huang Tiandi Shi Hao"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--dao-volume:'卷一';--dao-title:#204448}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--dao-volume:'卷二';--dao-title:#20543e}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--dao-volume:'卷三';--dao-title:#1e4168}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--dao-volume:'卷四';--dao-title:#355133}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--dao-volume:'卷五';--dao-title:#10486a}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 72,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "spark",
+      "primary": "#11645f",
+      "secondary": "#a15722"
+    },
+    "cues": {
+      "circle": "altar",
+      "middle": "wing",
+      "wheel": "rustle"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "以身为种",
+          "2": "石村问柳",
+          "3": "九天劫光",
+          "4": "草字剑诀",
+          "5": "鲲鹏出海"
+        },
+        "hint": "单击引雷，右键出九叶剑草，中键唤鲲鹏。按住左键聚气，松手落下大罗剑胎。移动鼠标顺时针画圈，十洞天归一。逆时针画圈，至尊骨逆转轮回。点题图右侧，施展本卷宝术。"
+      },
+      "en": {
+        "names": {
+          "1": "The Seed Within",
+          "2": "Willow of Stone Village",
+          "3": "Nine Heavens",
+          "4": "Sword Grass",
+          "5": "Kunpeng Rises"
+        },
+        "hint": "Click for lightning, right-click for sword grass and middle-click for Kunpeng. Hold and release to drop the Daluo sword. Circle clockwise to merge ten heavens or counterclockwise to turn back time. Click the art on each cover for its own technique."
+      }
+    },
+    "samples": {
+      "zh": "# 以身为种\n\n> 那颗种子，他找了很久。后来他低下头，听见了自己的心跳。\n\n## 大荒初照\n\n天还没亮，石昊已经把那口石鼎举过了头顶。村口传来一阵笑声，他赶紧抹去嘴角的**兽奶**，装作什么都没听见。\n\n---\n\n<!-- tabs -->\n\n#### | 洞天\n\n十口洞天在身后次第升起。最后一道金光落进胸口时，四野忽然静了。\n\n#### | 轮回\n\n一片枯叶倒飞回枝头，叶脉里重新流起春水。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 石村问柳\n\n柳枝垂到水面。他蹲下身，替村里的孩子把那只漂远的木船拨了回来。走得再远，也得记着回家的路。\n\n# 九天劫光\n\n雷声压过群山。他把身后的人往山门里一推，自己却迎着劫云往前走了一步。\n\n| 宝术 | 起势 | 落处 |\n| :--- | :--- | :--- |\n| 雷帝指 | 雷聚指尖 | 击碎劫云 |\n| 草字剑诀 | 九叶齐张 | 剑开天门 |\n| 鲲鹏法 | 扶摇出水 | 振翼九霄 |\n\n# 草字剑诀\n\n一株草从石缝里探出头来。石昊俯身看了片刻，忽然并拢两指，朝天一划。\n\n# 鲲鹏出海\n\n北冥的水分成两道。长风托住金翅，他回头看了一眼。极远处的山坳里，石村已升起了炊烟。\n",
+      "en": "# The Seed Within\n\n> He looked everywhere for a seed. Then he bowed his head and heard his own heartbeat.\n\n## First light in the wilderness\n\nBefore sunrise Shi Hao had lifted the stone cauldron above his head. Laughter carried from the village gate. He hastily wiped the **milk** from his lips.\n\n---\n\n<!-- tabs -->\n\n#### | Ten Heavens\n\nTen suns rose behind him. As the last ray sank into his chest, the valley fell still.\n\n#### | Reincarnation\n\nA dead leaf flew back to its branch, green running through its veins once more.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Willow of Stone Village\n\nA willow branch touched the water. He knelt to nudge a little wooden boat back to the children. However far he went, he would remember the way home.\n\n# Nine Heavens\n\nThunder shook the mountains. He pushed the others through the gate and stepped out into the storm.\n\n| Art | First sign | Release |\n| :--- | :--- | :--- |\n| Thunder | A spark | The storm splits |\n| Sword grass | Nine leaves | The sky opens |\n| Kunpeng | A rising tide | Wings unfold |\n\n# Sword Grass\n\nA blade of grass poked through the stone. Shi Hao watched it for a while, then raised two fingers and cut the sky.\n\n# Kunpeng Rises\n\nA great wave broke in two. The wind caught the golden wings. Far behind him, cooking fires were already lit in Stone Village.\n"
+    }
+  },
+  "media": [
+    "dawn.webp",
+    "willow.webp",
+    "thunder.webp",
+    "grass.webp",
+    "kunpeng.webp",
+    "seed.svg",
+    "sword.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "spark",
+    "altar",
+    "wing",
+    "rustle",
+    "paper",
+    "chime",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
