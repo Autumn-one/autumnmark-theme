@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 62">
+  <defs>
+    <g id="blade">
+      <path d="M0 32Q106 22 213 31L248 35 202 37Q179 29 0 32" fill="#ceeff8" stroke="#183b61" stroke-width="1.4"/>
+      <path d="M29 31Q185 24 245 35Q120 27 29 31" fill="#267e9e"/>
+      <path d="M127 17L188 26 157 16Z" fill="#92d1e3"/><path d="M173 44L231 39 200 45Z" fill="#7860af"/>
+      <path d="M212 15L243 26 236 16Z" fill="#317da8"/><path d="M104 30L111 23 118 30 111 37Z" fill="#d89f42"/>
+      <path d="M114 41L128 38 167 40Z" fill="#346285"/>
+    </g>
+  </defs>
+  <use href="#blade"/><use href="#blade" transform="translate(570) scale(-1 1)"/>
+  <ellipse cx="285" cy="52" rx="62" ry="7" fill="none" stroke="#51a9bd"/>
+  <ellipse cx="285" cy="52" rx="41" ry="4" fill="none" stroke="#a597df"/>
+  <g transform="translate(253 -1)">
+  <defs>
+    <radialGradient id="core">
+      <stop stop-color="#070326"/><stop offset=".34" stop-color="#180959"/><stop offset=".42" stop-color="#ffffff"/>
+      <stop offset=".62" stop-color="#60ddff"/><stop offset=".79" stop-color="#7745da"/><stop offset="1" stop-color="#231248"/>
+    </radialGradient>
+    <g id="wing">
+      <path d="M30 35L4 11 10 25 18 33 9 31 17 40 24 42 18 54Z" fill="#e7faff" stroke="#445284" stroke-width="1.5"/>
+      <path d="M29 36L10 25 22 36 17 40 23 39 18 54Z" fill="#847ad9"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(64) scale(-1 1)"/>
+  <circle cx="32" cy="32" r="15.7" fill="url(#core)" stroke="#fff" stroke-width="1.7"/>
+  <path d="M21 27Q24 20 31 20" stroke="white" stroke-width="2.2" fill="none"/>
+  <path d="M32 3L35 13 32 17 29 13Z" fill="#dbad53"/>
+  </g>
+</svg>

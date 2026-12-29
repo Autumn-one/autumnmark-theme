@@ -1,0 +1,133 @@
+{
+  "entry": {
+    "id": "aizen",
+    "name": "蓝染惣右介 · 镜花水月",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fafcff",
+    "keywords": "死神 BLEACH 境界 蓝染惣右介 藍染惣右介 蓝染总右介 藍染 鏡花水月 完全催眠 黑棺 破道之九十 断空 崩玉 虚夜宫 虚圈 破面篇 五番队 斩魄刀 亮色 动漫 Aizen Sosuke Sōsuke Kyoka Suigetsu Hogyoku Las Noches Kurohitsugi"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--az-label:\"01   /   SŌSUKE AIZEN\";--az-ink:#163750;--az-frame:59%;--az-position:center 40%;--az-size:cover;--az-mask:var(--az-fracture);--az-shards:var(--az-prism);}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--az-label:\"02   /   KYŌKA SUIGETSU\";--az-ink:#074a62;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--az-label:\"03   /   SQUAD FIVE\";--az-ink:#453044;--az-frame:57%;--az-position:center 5%;--az-size:cover;--az-mask:var(--az-fracture);--az-shards:var(--az-prism);}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--az-label:\"04   /   LAS NOCHES\";--az-ink:#193b76;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--az-label:\"05   /   THE VACANT THRONE\";--az-ink:#154656;--az-frame:61%;--az-position:50% 2%;--az-size:auto max(100%,49cqi);--az-mask:var(--az-fracture);--az-shards:var(--az-prism);}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--az-label:\"06   /   HŌGYOKU\";--az-ink:#452879;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--az-label:\"07   /   ABOVE HEAVEN\";--az-ink:#20375e;--az-frame:61%;--az-position:center 47%;--az-size:cover;--az-mask:var(--az-fracture);--az-shards:var(--az-prism);}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 12,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "midnight",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#075e78",
+      "secondary": "#644493"
+    },
+    "cues": {
+      "circle": "shatter",
+      "middle": "bell",
+      "wheel": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击碎镜，右键映月，中键展开断空。按住左键让崩玉蓄力，松开释放灵压。不按键在文档内画圈，顺时针展开五感镜阵，逆时针施放黑棺。点击七幅题图的右半边可触发各自的招式。",
+        "names": {
+          "1": "苍穹裂隙",
+          "2": "镜花水月",
+          "3": "五番队长",
+          "4": "虚夜宫",
+          "5": "空悬王座",
+          "6": "崩玉觉醒",
+          "7": "天之上"
+        }
+      },
+      "en": {
+        "hint": "Click to shatter glass, right-click for a moon reflection, middle-click for Dankū. Hold and release to awaken the Hōgyoku. Trace a circle without pressing a button, clockwise for perfect hypnosis or counterclockwise for Black Coffin. Click the right half of each cover for a distinct effect.",
+        "names": {
+          "1": "Rift in the Sky",
+          "2": "Kyōka Suigetsu",
+          "3": "The Fifth Captain",
+          "4": "Las Noches",
+          "5": "Vacant Throne",
+          "6": "Awakening",
+          "7": "Above Heaven"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 蓝染惣右介\n\n> 水面上有两轮月亮。你抬头去看，天上却一轮也没有。\n\n## 五感的偏差\n\n蓝染把茶杯放回原处。**杯底的水痕**还在桌角，隔着半张桌子，恰好围住另一只看不见的杯子。\n\n---\n\n| 所见 | 所闻 | 醒来时 |\n| --- | --- | --- |\n| 刀尖触水 | 一声轻响 | 涟漪向内收拢 |\n| 镜面开裂 | 碎片落地 | 映出完整的月亮 |\n\n# 镜花水月\n\n<!-- tabs -->\n\n## | 镜中\n\n月光沿刀刃滑下来。你记得自己亲眼看过这把刀的始解。\n\n## | 水下\n\n水底的倒影却比刀尖早了一瞬，已经切开了月亮。\n\n<!-- /tabs -->\n\n# 五番队长\n\n### 镜片的反光\n\n- [x] 把眼镜放在书案上\n- [ ] 确认镜中还有谁\n\n他温和地笑了笑。*那道白光*恰好遮住了他的眼神。\n\n# 虚夜宫\n\n[TOC]\n\n白沙尽头，长廊的影子指向宫门。远处的脚步声每隔 `五秒` 就会回到原处。\n\n# 空悬王座\n\n<!-- fold open -->\n\n**扶手上的刻痕**\n\n你循着刻痕数到第五道，才发现王座上空无一人。\n\n<!-- /fold -->\n\n> [!NOTE]\n> 宫殿里听不见回声，除非先有人相信自己说过话。\n\n# 崩玉觉醒\n\n光圈收紧时，==崩玉==深处出现了一点微弱的蓝。\n\n```ts\nconst senses = ['视', '听', '嗅', '味', '触']\nconst reflection = senses.toReversed()\n```\n\n# 天之上\n\n刀已归鞘。只有水面的那轮月亮，还悬在原处。\n",
+      "en": "# Sōsuke Aizen\n\n> Two moons floated on the water. When you looked up, the sky was empty.\n\n## A trick of the senses\n\nAizen put his cup down. A **ring of water** at the other end of the table traced the base of a second, invisible cup.\n\n---\n\n| Sight | Sound | After waking |\n| --- | --- | --- |\n| Steel on water | One drop | Ripples running inward |\n| A broken mirror | Falling glass | A whole moon |\n\n# Kyōka Suigetsu\n\n<!-- tabs -->\n\n## | In the mirror\n\nMoonlight ran down the blade. You remembered witnessing its release.\n\n## | Underwater\n\nIts reflection had already cut the moon in two.\n\n<!-- /tabs -->\n\n# The Fifth Captain\n\n### A glint on the lens\n\n- [x] Lay the glasses on the desk\n- [ ] See who remains in the mirror\n\nHis *gentle smile* was easy to read. The glare concealed his eyes.\n\n# Las Noches\n\n[TOC]\n\nBeyond the dunes the shadows pointed to a gate. Every `five seconds`, the same footsteps returned.\n\n# Vacant Throne\n\n<!-- fold open -->\n\n**Marks on the armrest**\n\nOnly at the fifth mark did you notice the seat was empty.\n\n<!-- /fold -->\n\n> [!NOTE]\n> No echo could return until someone believed they had spoken.\n\n# Awakening\n\nA pinprick of blue stirred within the ==Hōgyoku==.\n\n```ts\nconst senses = ['sight', 'sound', 'smell', 'taste', 'touch']\nconst reflection = senses.toReversed()\n```\n\n# Above Heaven\n\nThe blade returned to its sheath. The moon remained on the water.\n"
+    }
+  },
+  "media": [
+    "sky.webp",
+    "blade.webp",
+    "captain.webp",
+    "palace.webp",
+    "throne.webp",
+    "orb.webp",
+    "blue.webp",
+    "moon.svg",
+    "edge.svg",
+    "jewel.svg",
+    "divider.svg",
+    "fracture.svg",
+    "prism.svg"
+  ],
+  "audio": [
+    "midnight",
+    "waves",
+    "spark",
+    "shatter",
+    "bell",
+    "wing",
+    "paper",
+    "chime",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "theatre",
+    "rift"
+  ]
+}
