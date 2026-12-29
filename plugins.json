@@ -2700,6 +2700,27 @@
         "bytes": 901475,
         "sha256": "dcc6fd0eb35be824890b38879a32cafbe5535b449bf3747a0135716e79150d84"
       }
+    },
+    {
+      "id": "li-changsheng",
+      "name": "李长生 · 大椿春秋",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffdf7",
+      "keywords": "少年白马醉春风 动漫 动画 国漫 李长生 稷下学堂 学堂李先生 昆仑剑仙 南宫春水 姬虎燮 天下第一 天启 逍遥御风门 大椿功 冷暖双剑 绣剑十九式 止水剑法 仙人书 百里东君 春山 风雪 亮色 Li Changsheng Li Chang Sheng Nangong Chunshui The Young Brewmaster’s Adventure Kunlun",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/li-changsheng/1/manifest.json",
+        "bytes": 47421,
+        "sha256": "df260c3ecd49bc7ed012e66aa1db42478d99565b0c33d67f5fab8947a1446265"
+      },
+      "preview": {
+        "path": "collection/li-changsheng/preview.png",
+        "bytes": 1160631,
+        "sha256": "c05d3c9cb3c66efa227e0af85c7db4c7f8bc2584580266e6e19de182764f26f1"
+      }
     }
   ]
 }

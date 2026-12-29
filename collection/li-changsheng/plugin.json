@@ -1,0 +1,139 @@
+{
+  "entry": {
+    "id": "li-changsheng",
+    "name": "李长生 · 大椿春秋",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf7",
+    "keywords": "少年白马醉春风 动漫 动画 国漫 李长生 稷下学堂 学堂李先生 昆仑剑仙 南宫春水 姬虎燮 天下第一 天启 逍遥御风门 大椿功 冷暖双剑 绣剑十九式 止水剑法 仙人书 百里东君 春山 风雪 亮色 Li Changsheng Li Chang Sheng Nangong Chunshui The Young Brewmaster’s Adventure Kunlun"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--cs-ink:#14565b;--cs-mist:#d5eee9;--cs-volume:\"稷下  ·  卷壹\";--cs-frame:46.5cqi 0% / auto 100%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--cs-ink:#484666;--cs-mist:#e0e1f0;--cs-volume:\"天启  ·  卷贰\";--cs-frame:46cqi 0% / auto 100%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--cs-ink:#79324b;--cs-mist:#ffdce5;--cs-volume:\"大椿  ·  卷叁\";--cs-frame:41.5cqi 98% / auto 113%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--cs-ink:#873948;--cs-mist:#ffe3d2;--cs-volume:\"千月  ·  卷肆\";--cs-frame:38.5cqi 53% / auto 125%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--cs-ink:#235840;--cs-mist:#e6edbf;--cs-volume:\"林间  ·  卷伍\";--cs-frame:42.5cqi 98% / auto 113%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--cs-ink:#4a406f;--cs-mist:#eee0ee;--cs-volume:\"月下  ·  卷陆\";--cs-frame:46.5cqi 98% / auto 113%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--cs-ink:#254675;--cs-mist:#dfeaff;--cs-volume:\"神游  ·  卷柒\";--cs-frame:38.5cqi 53% / auto 126%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--cs-ink:#34565a;--cs-mist:#fcf0dc;--cs-volume:\"归隐  ·  卷捌\";--cs-frame:right 0% / auto 100%;}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 23,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#11615d",
+      "secondary": "#b4445a"
+    },
+    "cues": {
+      "circle": "wing",
+      "wheel": "rustle",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击折枝，右键止水，中键引天雷。按住左键聚剑，十九锋点亮后松开。松开按键画圈，顺时针御冷暖双剑，逆时针催动大椿功。也可试试双击、快划、滚轮、勾选任务，或点击引文、小标题和八幅题图右侧。",
+        "names": {
+          "1": "学堂先生",
+          "2": "天启问剑",
+          "3": "大椿回春",
+          "4": "一盏春风",
+          "5": "折枝成剑",
+          "6": "南宫春水",
+          "7": "神游天外",
+          "8": "春山归隐"
+        }
+      },
+      "en": {
+        "hint": "Click for a flowering branch, right-click for Still Water or middle-click for thunder. Hold until all nineteen blades light up and release. With no button held, circle clockwise for the twin swords or counterclockwise to turn back thirty years. Try a flick, a scroll, a task, a quote, a subheading or the right side of a cover.",
+        "names": {
+          "1": "The Master",
+          "2": "In the Capital",
+          "3": "Rebirth",
+          "4": "Spring Wine",
+          "5": "A Branch for a Blade",
+          "6": "Nangong Chunshui",
+          "7": "Beyond the Clouds",
+          "8": "Home to the Hills"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 学堂先生\n\n> 学堂开考，先生却拎着个空酒壶。东君问今日考什么，他把壶往桌上一搁，笑说，「先考考你，能不能叫这壶满上。」\n\n## 一枝便够\n\n院里没有兵器架。先生从袖上拈下一片叶子，向池心一掷。**满池春水**忽然向两岸分开，露出石子间一尾发愣的鱼。\n\n---\n\n| 先生的功课 | 手势 | 看点 |\n| :--- | :--- | :--- |\n| 冷暖双剑 | 顺时针画圈 | 霜火相逐，双剑合璧 |\n| 大椿功 | 逆时针画圈 | 三十年倒转，枯枝生花 |\n| 绣剑十九式 | 长按至满再松开 | 十九锋齐发，一剑开天 |\n\n[TOC]\n\n# 天启问剑\n\n### 朱门前\n\n<!-- tabs -->\n\n## | 朝堂\n\n满朝等着听先生行礼。他掸了掸袖口，倒问起满城的兵甲，要拦他哪一个学生。\n\n## | 学堂\n\n「先生，您方才这一剑叫什么？」\n\n「*下课*。」先生已经走到巷口。\n\n<!-- /tabs -->\n\n# 大椿回春\n\n> [!TIP]\n> 不按键画圈，试试两个方向。按住左键，剑阵亮齐再松开。点题图右半边，每一卷还有一式。\n\n#### 树下记年\n- [x] 拂去旧年积雪\n- [ ] 等第一片新叶落在掌心\n\n# 一盏春风\n\n<!-- fold open -->\n\n### 先生的酒方\n\n1. 汲清泉，投青梅。\n2. 等春雷过了山门。\n3. 叫东君来尝，记得先给自己留一盏。\n\n<!-- /fold -->\n\n每过三十个春秋，树上又多一圈年轮。先生把 $t$ 年后的余数写在酒筹上，`30` 恰好回到起点。\n\n```ts title=\"春秋.ts\" {2}\nconst years = 180\nconst spring = years % 30\n```\n\n# 折枝成剑\n\n##### 过林\n- 剑在手里，是一段枯枝。\n- 剑走以后，枝头留了一朵花。[^spring]\n\n[^spring]: 东君把花夹在账册里，算作先生欠下的酒钱。\n\n# 南宫春水\n\n###### 新名帖\n他在旧名旁边写下~~李先生~~，想了一想，又添了四个字，==南宫春水==。\n\n```input\n写下你下山时要用的名字\n```\n\n# 神游天外\n\n窗外的风把书页吹得哗哗响，直到一滴酒落进杯中，远山才跟着安静下来。\n\n# 春山归隐\n\n隔年开春，东君在树下摆了两个杯子。午后回来看时，另一只已经空了。\n",
+      "en": "# The Master\n\n> The master put an empty flask on the desk. “The first question, Dongjun. Can you fill it?”\n\n## A single branch\n\nThere was no weapon rack in the courtyard. He flicked a leaf from his sleeve. **The pond parted**, leaving one very surprised fish among the pebbles.\n\n---\n\n| Lesson | Gesture | Watch for |\n| :--- | :--- | :--- |\n| Twin swords | Circle clockwise | Frost and fire converge |\n| Great Chun | Circle counterclockwise | Thirty years unwind |\n| Nineteen Stitches | Hold until full and release | Nineteen blades split the sky |\n\n[TOC]\n\n# In the Capital\n\n### At the gate\n\n<!-- tabs -->\n\n## | Court\n\nAn army awaited a bow. The master brushed off his sleeve and asked which of his students the army meant to stop.\n\n## | Academy\n\n“What do you call that stroke, Master?”\n\n“*Class dismissed*.” He was already halfway down the lane.\n\n<!-- /tabs -->\n\n# Rebirth\n\n> [!TIP]\n> Draw a circle in each direction without holding a button. Hold until all the swords shine, then release. Click the right side of any cover for its own effect.\n\n#### Counting rings\n- [x] Brush off the old snow\n- [ ] Catch the first green leaf\n\n# Spring Wine\n\n<!-- fold open -->\n\n### A recipe\n\n1. Add green plums to spring water.\n2. Wait for thunder over the pass.\n3. Invite Dongjun. Save a cup for yourself first.\n\n<!-- /fold -->\n\nEvery thirty years the tree adds another ring. On a tally stick he wrote the remainder after $t$ years. At `30` he was back at the beginning.\n\n```ts title=\"spring.ts\" {2}\nconst years = 180\nconst spring = years % 30\n```\n\n# A Branch for a Blade\n\n##### Through the trees\n- When he drew his sword it was a bare twig.\n- When he put it down it bore a single flower.[^spring]\n\n[^spring]: Dongjun pressed it in the ledger to mark an unpaid wine bill.\n\n# Nangong Chunshui\n\n###### A calling card\nHe crossed out ~~Master Li~~ and wrote ==Nangong Chunshui==.\n\n```input\nChoose your name for the journey\n```\n\n# Beyond the Clouds\n\nWind rattled the pages until a drop of wine fell into the cup. The mountains fell silent too.\n\n# Home to the Hills\n\nIn spring Dongjun left two cups under the tree. By noon the other one was empty.\n"
+    }
+  },
+  "media": [
+    "master.webp",
+    "court.webp",
+    "rebirth.webp",
+    "cup.webp",
+    "twig.webp",
+    "spring.webp",
+    "heaven.webp",
+    "academy.webp",
+    "twin.svg",
+    "twig.svg",
+    "mark.svg",
+    "wine.svg",
+    "mist.svg",
+    "scroll.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "paper",
+    "wing",
+    "rustle",
+    "skyfall",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

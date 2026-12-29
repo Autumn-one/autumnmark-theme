@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 74 78">
+  <defs><linearGradient id="glaze" x2=".8" y2="1"><stop stop-color="#f6ffdc"/><stop offset=".5" stop-color="#7bd4b8"/><stop offset="1" stop-color="#0a6463"/></linearGradient></defs>
+  <g transform="rotate(22 37 39)">
+    <path d="M27 12C27 18 13 27 26 35C-3 50 17 74 33 73S64 52 40 35C52 24 38 19 38 12Z" fill="url(#glaze)" stroke="#125954" stroke-width="2"/>
+    <path d="M28 11V3h9v8" fill="#923f2d"/><path d="M24 11h17v5H24Z" fill="#fdc266" stroke="#8c5334"/>
+    <path d="M23 33Q57 43 59 27C60 21 47 24 42 36Q29 41 24 37M41 36Q53 37 61 51L66 61M41 35Q63 31 68 45" stroke="#ad3446" stroke-width="3.8" fill="none"/>
+    <path d="M23 63Q14 54 25 45" fill="none" stroke="#fffdde" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 41l4 10 10 3-10 3-4 10-3-10-9-3 9-3Z" fill="#ffde8c"/>
+  </g>
+</svg>
