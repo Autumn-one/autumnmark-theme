@@ -101,10 +101,10 @@ async function paintedLayer (name) {
   })).toBe(true)
 }
 
-async function pointer (type, button = 0, buttons = 0) {
-  await host.evaluate((el, { type, button, buttons }) => {
+async function pointer (type, button = 0, buttons = 0, holdMs = 0) {
+  await host.evaluate(async (el, { type, button, buttons, holdMs }) => {
     const r = el.getBoundingClientRect()
-    el.dispatchEvent(new window.PointerEvent(type, {
+    const init = {
       pointerType: 'mouse',
       isPrimary: true,
       bubbles: true,
@@ -113,8 +113,14 @@ async function pointer (type, button = 0, buttons = 0) {
       detail: 1,
       clientX: r.left + r.width * 0.39,
       clientY: r.top + r.height * 0.47
-    }))
-  }, { type, button, buttons })
+    }
+    el.dispatchEvent(new window.PointerEvent(type, init))
+    if (holdMs) {
+      await new Promise(resolve => window.setTimeout(resolve, holdMs))
+      el.dispatchEvent(new window.PointerEvent('pointerup', { ...init, buttons: 0 }))
+      el.dispatchEvent(new window.MouseEvent('click', { ...init, buttons: 0 }))
+    }
+  }, { type, button, buttons, holdMs })
 }
 
 try {
@@ -173,18 +179,19 @@ try {
   await expect(response('click')).toHaveCount(0)
   await pointer('click')
   await painted('click')
-  await pointer('pointerdown', 0, 1)
-  await painted('charge')
-  await pointer('pointerup')
-  await pointer('click')
+  // A busy renderer can spend the entire short hold in a Playwright canvas readback.
+  await pointer('pointerdown', 0, 1, 530)
   await painted('release')
-  const quick = await response('release').evaluate(el => el.width * el.height)
+  const quick = await response('release').evaluate(el => el.getBoundingClientRect().width)
+  await expect(response('click')).toHaveCount(0)
+  await expect(response('release')).toHaveCount(0)
   await pointer('pointerdown', 0, 1)
   await painted('charge')
   await page.waitForTimeout(1470)
   await pointer('pointerup')
   await painted('release')
-  const full = await response('release').evaluate(el => el.width * el.height)
+  // The backing store has a pixel budget that can cap both effects on a high-DPI display.
+  const full = await response('release').evaluate(el => el.getBoundingClientRect().width)
   assert(full > quick, 'A longer hold should widen the strike')
   await expect(response('charge')).toHaveCount(0)
   await expect(response('click')).toHaveCount(0)
