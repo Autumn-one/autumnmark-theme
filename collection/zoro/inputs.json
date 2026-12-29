@@ -4,6 +4,8 @@
   "src/assets/themes/zoro.theme.css",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/reflection.ts",
+  "src/themeInteraction/steel.ts",
   "src/themeInteraction/zoro/api.ts",
   "src/themeInteraction/zoro/blade.ts",
   "src/themeInteraction/zoro/effects.ts",

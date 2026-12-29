@@ -1,3 +1,5 @@
+import { reflection } from '../reflection'
+import { gilt } from '../steel'
 export type Pen = CanvasRenderingContext2D
 
 export const tau = Math.PI * 2
@@ -130,6 +132,7 @@ export function lightning(c: Pen, angle: number, r: number, time: number, color:
 
 const blade = new Path2D('M0 -4 Q93 -3 163 -18 Q155 -9 144 -7 Q75 5 0 5 Z')
 const edge = new Path2D('M0 2 Q76 3 151 -11 L163 -18 Q155 -9 144 -7 Q75 5 0 5Z')
+const temper = new Path2D('M7 -2Q96 -2 158 -16Q88 1 7 -1ZM12 4Q94 2 147 -8Q94 4 12 4Z')
 const hamon = new Path2D('M10 1 Q24 2 30 -2 Q33 0 29 1 Q42 1 49 -3 Q53 -1 48 0 Q60 0 71 -5 Q73 -3 69 -2 L111 -7 Q96 -2 10 1')
 const lobe = new Path2D('M-19 -11 C-31 -45 31 -45 19 -11 C54 -4 24 47 0 23 C-24 47 -54 -4 -19 -11Z')
 
@@ -162,20 +165,36 @@ export function katana(c: Pen, index: number, size: number, sheathed = false) {
   c.save()
   c.scale(size, size)
   const color = steel[index]
-  const paint = c.createLinearGradient(0, -8, 0, 5)
+  const paint = c.createLinearGradient(0, -5, 1, 5)
+  const tone = ['#b4ced7', '#91233e', '#623897'][index]
   paint.addColorStop(0, ink)
-  paint.addColorStop(0.5, index === 0 ? '#b6cbd0' : index === 1 ? '#4d1423' : '#351c56')
-  paint.addColorStop(1, ink)
-  c.fillStyle = sheathed ? ['#eee7d6', '#981e30', '#4c246d'][index] : paint
+  paint.addColorStop(.21, tone)
+  paint.addColorStop(.32, sheathed ? color : '#8daabb')
+  paint.addColorStop(.48, tone)
+  paint.addColorStop(.82, ink)
+  paint.addColorStop(1, tone)
+  c.fillStyle = paint
   c.strokeStyle = color
   c.lineWidth = 1
   c.fill(blade)
   c.stroke(blade)
-  if (!sheathed) {
+  const { a, b } = c.getTransform()
+  const roll = .48 + .25 * b / (Math.hypot(a, b) || 1)
+  if (sheathed) {
+    c.save()
+    c.globalAlpha *= .78
+    c.fillStyle = ['#eee7d6', '#981e30', '#4c246d'][index]
+    c.fill(blade)
+    c.restore()
+    reflection(c, blade, [0, 0], [163, -8], roll, '#1f052640', '#fffaff70')
+  } else {
     c.fillStyle = white
     c.fill(edge)
     c.fillStyle = color
     c.fill(hamon)
+    reflection(c, blade, [0, 0], [163, -8], roll, '#060a2599', color)
+    c.fillStyle = '#edffff'
+    c.fill(temper)
   }
   c.fillStyle = index === 0 ? white : index === 1 ? '#241422' : '#63359e'
   c.fillRect(-53, -4, 52, 8)
@@ -189,7 +208,7 @@ export function katana(c: Pen, index: number, size: number, sheathed = false) {
     c.lineTo(x, 2.4)
     c.fill()
   }
-  c.fillStyle = gold
+  c.fillStyle = gilt(c, -4, -12, 2, 12)
   c.fillRect(-55, -4.5, 5, 9)
   c.fillRect(-6, -5, 14, 10)
   c.scale(0.26, 1)

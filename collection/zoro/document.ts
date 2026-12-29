@@ -1,4 +1,5 @@
-import { accent, at, blade, hills, line, moon, repeat, ring, shard } from '../../src/documentBlocks/drawing'
+import { accent, at, hills, line, moon, repeat, ring, shard } from '../../src/documentBlocks/drawing'
+import { katana as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

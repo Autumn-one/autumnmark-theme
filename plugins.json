@@ -1632,7 +1632,7 @@
     },
     {
       "id": "zoro",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "索隆 · 阎王三刀流",
@@ -1641,9 +1641,9 @@
       "background": "#0b1716",
       "keywords": "海贼王 航海王 海賊王 草帽一伙 罗罗诺亚·索隆 罗罗诺亚·佐罗 卓洛 索隆 索隆十郎 三刀流 九刀流 和道一文字 三代鬼彻 阎魔 閻魔 炼狱鬼斩 黑绳大龙卷 阿修罗 亡者戏 One Piece Roronoa Zoro Zolo Santoryu Enma Asura ロロノア・ゾロ",
       "manifest": {
-        "path": "plugins/zoro/2/manifest.json",
-        "bytes": 45578,
-        "sha256": "047fb2b5bf7e161b52eaff13d6130a8d81a94a1f0c0d3b393dba9dca33b66663"
+        "path": "plugins/zoro/3/manifest.json",
+        "bytes": 45576,
+        "sha256": "5d44fa7b7d508a8fc043c6a17f25136a055bf9dea342a6f1162053da3c77be09"
       },
       "preview": {
         "path": "collection/zoro/preview.png",
