@@ -1317,7 +1317,7 @@
     },
     {
       "id": "fujihana",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "藤花夜行",
@@ -1326,9 +1326,9 @@
       "background": "#0c161f",
       "keywords": "鬼灭之刃 鬼滅之刃 鬼滅の刃 炭治郎 祢豆子 禰豆子 善逸 炼狱 煉獄 蝴蝶忍 紫藤 水之呼吸 无限列车 無限列車 Demon Slayer Kimetsu no Yaiba Wisteria",
       "manifest": {
-        "path": "plugins/fujihana/4/manifest.json",
-        "bytes": 85939,
-        "sha256": "99d12524e3fea7ebfac51790eef136e571f6478c72324450b610bd9d3fba7510"
+        "path": "plugins/fujihana/5/manifest.json",
+        "bytes": 85931,
+        "sha256": "472ed1101bec8d26f43c6b61c6b34a79edf855c2b59b91e210b3df0a746fec35"
       },
       "preview": {
         "path": "collection/fujihana/preview.png",

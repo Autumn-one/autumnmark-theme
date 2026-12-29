@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 22">
+  <defs>
+    <linearGradient id="gilt" x2=".18" y2="1"><stop offset="0.00" stop-color="#814019"/><stop offset="0.17" stop-color="#e69734"/><stop offset="0.33" stop-color="#fff6bc"/><stop offset="0.50" stop-color="#c17a27"/><stop offset="0.67" stop-color="#924720"/><stop offset="0.83" stop-color="#ffd477"/><stop offset="1.00" stop-color="#8b401b"/></linearGradient>
+    <linearGradient id="steel" x2="1" y2=".09"><stop offset="0.00" stop-color="#a7e4f1"/><stop offset="0.17" stop-color="#2a4164"/><stop offset="0.33" stop-color="#f8ffdf"/><stop offset="0.50" stop-color="#4fa1a4"/><stop offset="0.67" stop-color="#122644"/><stop offset="0.83" stop-color="#c2eff1"/><stop offset="1.00" stop-color="#547e95"/></linearGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <path d="M2 5Q24 11 95 8V15Q22 16 2 5Z" fill="url(#steel)" stroke="#b6dedb"/>
+    <path d="M3 6Q24 14 94 11V13Q14 14 3 6" fill="#15192e"/>
+    <path d="M18 11Q36 14 53 11L50 13Q68 14 76 11L75 13L94 12V15Q50 16 18 11" fill="#fff5df"/>
+    <path d="M97 8H132V15H97Z" fill="#182738" stroke="#ca9359"/>
+    <path d="M98 9L103 14L108 9L113 14L118 9L123 14L128 9" fill="none" stroke="#edcfab" stroke-width="1.65"/>
+    <path d="M94 3Q100 9 96 11Q101 15 94 20L91 14H88V8H91ZM129 8H133V15H129Z" fill="url(#gilt)" stroke="#774628" stroke-width=".6"/>
+    <circle cx="94" cy="11" r="2.3" fill="#b1415a" stroke="#ffcc9b"/>
+  </g>
+</svg>
