@@ -1,3 +1,4 @@
 [
-  "src/themeInteraction/pointerPath.ts"
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/reflection.ts"
 ]

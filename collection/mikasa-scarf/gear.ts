@@ -1,3 +1,4 @@
+import { reflection } from '../../src/themeInteraction/reflection'
 import type { Pen } from './api'
 import { clamp, ease, fill, glow, gold, ice, navy, noise, polar, ramp, ring, sparks, star, stroke, tau, wine } from './drawing'
 
@@ -20,15 +21,20 @@ export function reel(c: Pen, t: number, size: number) {
   c.restore()
 }
 
+const segment = new Path2D('M-35 -6H106L83 6H-35Z')
+
 function blade(c: Pen) {
-  const steel = ramp(c, 0, -7, 0, 7, '#1f435c', '#7094a7', '#daeff1', '#ffffff', '#67c0d3')
-  fill(c, 'M-35 -6H106L83 6H-35Z', steel, '#274b63', 1.5)
-  stroke(c, 'M-34 3H88L102-4', 1.9, '#faffff')
+  const steel = ramp(c, 0, -6, 0, 6, '#173249', '#a8e3eb', '#3c748a', '#1b3f58', '#c5f1f6', '#ffffff')
+  fill(c, segment, steel, '#274b63', 1.5)
+  const { a, b } = c.getTransform()
+  reflection(c, segment, [-35, 0], [104, 0], .52 + .33 * b / (Math.hypot(a, b) || 1), '#183450a1', '#c4ffffd1')
+  stroke(c, 'M-34 4H84L101-4', 1.65, '#faffff')
   for (let i = -21; i < 85; i += 15) {
-    stroke(c, 'M' + i + ' -5l-7 10', 1, '#3a5866')
+    stroke(c, 'M' + i + ' -5l-7 10', 1.21, '#18364c')
+    stroke(c, 'M' + (i + 1) + ' -5l-7 10', .62, '#bde9ff')
   }
   fill(c, 'M-42 -9H-28L-31 9H-45L-51 4H-78L-88 9L-92-2H-57Z', '#284056', '#102430', 1.5)
-  fill(c, 'M-83 6H-47L-40 2L-50 19H-75Z', '#89b1be', navy, 2)
+  fill(c, 'M-83 6H-47L-40 2L-50 19H-75Z', ramp(c, -70, 5, -65, 19, '#d4ffff', '#456479', '#a9c6d2'), navy, 2)
   fill(c, 'M-75 9H-51L-55 15H-72Z', '#fffbea')
   stroke(c, 'M-85 0H-57L-44-5H-31M-36-7V6', 2, '#f7c582')
 }
