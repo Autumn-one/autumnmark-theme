@@ -2616,6 +2616,27 @@
         "bytes": 760485,
         "sha256": "dd0af5e4d89267a162794faca06b68e06f36b13a6c21a5bdde57f6b86c1c51dd"
       }
+    },
+    {
+      "id": "tiannu-rui",
+      "name": "天女蕊 · 三刀舞",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffdf9",
+      "keywords": "少年歌行 动漫 国漫 天女蕊 三刀舞 三顾城 美人庄 唐莲 雪月城 生死局 红袖 明珠 亮色 Tian Nü Rui Tian Nu Rui Tiannu Rui Shaonian Gexing Great Journey of Teenagers",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/tiannu-rui/1/manifest.json",
+        "bytes": 46951,
+        "sha256": "a82bba8047a89e6b40c7226ec466edf5f004fbcd05281925f0472870d958bf5c"
+      },
+      "preview": {
+        "path": "collection/tiannu-rui/preview.png",
+        "bytes": 1178650,
+        "sha256": "8a26353fc20272fa28240a0b405d451de2f38db88e6ca940165c52457c6815e1"
+      }
     }
   ]
 }

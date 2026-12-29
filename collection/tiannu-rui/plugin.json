@@ -1,0 +1,141 @@
+{
+  "entry": {
+    "id": "tiannu-rui",
+    "name": "天女蕊 · 三刀舞",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf9",
+    "keywords": "少年歌行 动漫 国漫 天女蕊 三刀舞 三顾城 美人庄 唐莲 雪月城 生死局 红袖 明珠 亮色 Tian Nü Rui Tian Nu Rui Tiannu Rui Shaonian Gexing Great Journey of Teenagers"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--rui-ink:#922039;--rui-paper:#ffe0d2;--rui-seal:\"美人庄  ·  壹\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--rui-ink:#893035;--rui-paper:#ffe9c9;--rui-seal:\"美人庄  ·  贰\";--rui-mist:47%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--rui-ink:#17495b;--rui-paper:#d7f2f6;--rui-seal:\"美人庄  ·  叁\";--rui-mist:46%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--rui-ink:#8e2752;--rui-paper:#ffdfeb;--rui-seal:\"美人庄  ·  肆\";--rui-size:57% auto;--rui-frame:right 44%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--rui-ink:#363674;--rui-paper:#e9e3ff;--rui-seal:\"美人庄  ·  伍\";--rui-mist:43%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--rui-ink:#096356;--rui-paper:#def1da;--rui-seal:\"美人庄  ·  陆\";--rui-size:52% auto;--rui-frame:right 50%;--rui-mist:48%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--rui-ink:#253978;--rui-paper:#dde9ff;--rui-seal:\"美人庄  ·  柒\";--rui-frame:right top;--rui-mist:41%;--rui-solid:56%;}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--rui-ink:#942849;--rui-paper:#ffdee3;--rui-seal:\"美人庄  ·  捌\";--rui-size:53% auto;--rui-frame:right 52%;--rui-mist:47%;}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 24,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "theatre",
+      "ambient": "brook",
+      "effects": "bell",
+      "primary": "#a0173a",
+      "secondary": "#006b62"
+    },
+    "cues": {
+      "circle": "altar",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击出袖刀，右键掷骰，中键击刃。按住左键逐把亮刀，松手出招，三刃齐明再松手破千灯。松开按键画圈，顺时针三刀连舞，逆时针明珠逆局。点击题图右侧、二至六级标题或引用试招。",
+        "names": {
+          "1": "袖底藏锋",
+          "2": "灯下逢莲",
+          "3": "月下惊局",
+          "4": "飞花逐影",
+          "5": "三顾夜宴",
+          "6": "并蒂同心",
+          "7": "风月并肩",
+          "8": "雪落归期"
+        }
+      },
+      "en": {
+        "hint": "Click for a sleeve knife, right-click to roll dice, middle-click to strike the third blade. Hold and release to throw, or wait until all three blades shine. Circle without pressing a button for Three Blades clockwise or Pearls of Fortune counterclockwise. Try the right side of a cover, a subheading or a quote.",
+        "names": {
+          "1": "Hidden Edge",
+          "2": "Lantern Tryst",
+          "3": "Moonlit Feint",
+          "4": "Petal Chase",
+          "5": "Sangu at Dusk",
+          "6": "Twin Lotuses",
+          "7": "Side by Side",
+          "8": "Return in Snow"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 袖底藏锋\n\n> 满堂宾客都盯着她手里的两把刀。只有唐莲抬头，看见第三把刀正从灯影里落下来。\n\n## 美人庄开局\n\n天女蕊把一颗明珠搁在桌上，朝门边那个人招了招手。**莲，你又迟了。** 他低下头，把路上买的糖莲子放到了她手边。\n\n---\n\n| 身法 | 手势 | 变招 |\n| :--- | :--- | :--- |\n| 三刀连舞 | 顺时针画圈 | 双刃相击，第三刀破空 |\n| 明珠逆局 | 逆时针画圈 | 骰盅揭开，群珠倒卷成莲 |\n| 红袖藏锋 | 按住左键 | 亮起三刃再松手，千灯齐裂 |\n\n[TOC]\n\n# 灯下逢莲\n\n### 旧友重逢\n\n<!-- tabs -->\n\n## | 天女蕊\n\n我让人把门口的灯挑高了半尺。三顾城这么多家客栈，万一他走错呢？\n\n## | 唐莲\n\n她问我路好不好走。我说好走，远远地就看见她了。\n\n<!-- /tabs -->\n\n# 月下惊局\n\n#### 只赌一回\n\n> [!TIP]\n> 松开鼠标按键，沿着桌边画一个圆。换个方向，再看一回。\n\n- [x] 点清一筐明珠\n- [x] 撤去酒菜，换上红木长桌\n- [ ] 给晚到的客人留一盏茶\n\n# 飞花逐影\n\n<!-- fold open -->\n\n### 三刀舞谱\n\n1. 长袖一抖，左右手各接一刃。\n2. 足尖轻提，第三把刀自下而上。\n3. 左刃轻磕刀背，刀锋越过酒盏，斩落一片花瓣。\n\n<!-- /fold -->\n\n三把刀若在同一圆周上平分一圈，彼此便相隔 $2\\pi/3$，恰好是 `120°`。\n\n```ts title=\"三刀舞.ts\" {2}\nconst blades = 3\nconst angles = Array.from({ length: blades }, (_, i) => i * 360 / blades)\n```\n\n# 三顾夜宴\n\n##### 庄中规矩\n\n一个客人问，今日收不收银子？蕊一抬手，帘后明珠滚落，满桌都是*小月亮*。[^pearl]\n\n[^pearl]: 三顾城的赌桌上，明珠也能作筹码。\n\n# 并蒂同心\n\n###### 一封短笺\n\n她提笔写下「~~有空再来~~ ==我想见你==」，把纸折进莲花灯里。\n\n```input\n给唐莲留句话\n```\n\n# 风月并肩\n\n- 一人看顾窗前，一人守住身后。\n- 等到刀光散尽，桌上两盏茶都还热着。\n\n# 雪落归期\n\n最后一桌客人也走了。她合上账簿，留着门前那盏灯。远处有人踏雪，脚步比往常急了些。\n",
+      "en": "# Hidden Edge\n\n> Everyone watched the knives in her hands. Only Tang Lian looked up. The third was falling through the lantern light.\n\n## A wager at Beauty Manor\n\nRui rolled a pearl onto the table. **Late again, Lian.** He set a packet of candied lotus seeds beside her.\n\n---\n\n| Art | Gesture | Turn |\n| :--- | :--- | :--- |\n| Three Blades | Circle clockwise | The third knife flies |\n| Pearls of Fortune | Circle counterclockwise | Pearls close into a lotus |\n| Hidden Edge | Hold the left button | Release when all three blades shine |\n\n[TOC]\n\n# Lantern Tryst\n\n### Two accounts\n\n<!-- tabs -->\n\n## | Tian Nü Rui\n\nI had the lanterns hung higher. So many inns in Sangu. What if he missed the door?\n\n## | Tang Lian\n\nShe asked if I had found my way. I said I could see her from the end of the road.\n\n<!-- /tabs -->\n\n# Moonlit Feint\n\n#### One round only\n\n> [!TIP]\n> Draw a circle with no buttons held. Reverse direction for a different scene.\n\n- [x] Count the pearls\n- [x] Bring out the rosewood table\n- [ ] Set aside tea for the last guest\n\n# Petal Chase\n\n<!-- fold open -->\n\n### Three steps\n\n1. Catch a knife in each hand.\n2. Send the third blade up with the toe.\n3. Tap its spine. A petal splits above the cup.\n\n<!-- /fold -->\n\nThree blades evenly spaced around a circle are $2\\pi/3$ radians apart, or `120°`.\n\n```ts title=\"dance.ts\" {2}\nconst blades = 3\nconst angles = Array.from({ length: blades }, (_, i) => i * 360 / blades)\n```\n\n# Sangu at Dusk\n\n##### House rules\n\nDo you take silver? Rui lifted the curtain. A hundred *little moons* rolled across the table.[^pearl]\n\n[^pearl]: The players in Sangu wager pearls.\n\n# Twin Lotuses\n\n###### A note\n\nShe crossed out ~~Come by sometime~~ and wrote ==I miss you==. She tucked the note into a lotus lantern.\n\n```input\nLeave a note for Tang Lian\n```\n\n# Side by Side\n\n- One watched the windows. The other guarded the door.\n- When the blades fell still, both cups of tea were warm.\n\n# Return in Snow\n\nThe last guests had left. She closed the ledger and left one lantern lit. A familiar tread quickened in the snow.\n"
+    }
+  },
+  "media": [
+    "blade.webp",
+    "meeting.webp",
+    "wager.webp",
+    "petals.webp",
+    "sangu.webp",
+    "vow.webp",
+    "guard.webp",
+    "snow.webp",
+    "manor.webp",
+    "coronet.svg",
+    "lotus.svg",
+    "knives.svg",
+    "silk.svg",
+    "dice.svg",
+    "lamp.svg"
+  ],
+  "audio": [
+    "theatre",
+    "brook",
+    "bell",
+    "altar",
+    "wing",
+    "shatter",
+    "paper",
+    "chime",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight"
+  ]
+}

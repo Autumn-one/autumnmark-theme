@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff7ba"/><stop offset=".3" stop-color="#df9635"/><stop offset=".57" stop-color="#fff3a8"/><stop offset="1" stop-color="#a8511c"/></linearGradient>
+    <radialGradient id="ruby" cx=".4" cy=".26" r=".73"><stop stop-color="#ff946d"/><stop offset=".59" stop-color="#dd2240"/><stop offset="1" stop-color="#850e38"/></radialGradient>
+    <radialGradient id="jade" cx=".28" cy=".22" r=".9"><stop stop-color="#92ffe0"/><stop offset=".4" stop-color="#0db19c"/><stop offset="1" stop-color="#034146"/></radialGradient>
+  </defs>
+  <path d="M6 84Q38 96 50 78Q62 96 94 84M50 81Q82 78 96 36Q47 43 50 81M50 81Q18 78 4 36Q53 43 50 81" fill="url(#jade)" stroke="#0b6263" stroke-width="2"/>
+  <g stroke="#c98c43" stroke-width="2">
+    <path fill="#ffc0bc" d="M50 75C22 76 9 45 20 14Q43 23 50 57Q57 23 80 14C91 45 78 76 50 75Z"/>
+    <path d="M50 4Q15 39 50 74Q85 39 50 4Z" fill="url(#ruby)"/>
+    <path d="M50 76Q24 55 4 60Q12 84 50 76Q88 84 96 60Q76 55 50 76" fill="url(#gold)"/>
+  </g>
+  <path d="M50 32Q64 48 50 60Q36 48 50 32" fill="#ffe4aa"/>
+</svg>

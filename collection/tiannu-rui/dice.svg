@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff7ba"/><stop offset=".3" stop-color="#df9635"/><stop offset=".57" stop-color="#fff3a8"/><stop offset="1" stop-color="#a8511c"/></linearGradient>
+    <radialGradient id="ruby" cx=".4" cy=".26" r=".73"><stop stop-color="#ff946d"/><stop offset=".59" stop-color="#dd2240"/><stop offset="1" stop-color="#850e38"/></radialGradient>
+    <radialGradient id="jade" cx=".28" cy=".22" r=".9"><stop stop-color="#92ffe0"/><stop offset=".4" stop-color="#0db19c"/><stop offset="1" stop-color="#034146"/></radialGradient>
+  </defs>
+  <path d="M50 5L94 27V72L50 95L6 72V27Z" fill="#fff7dc" stroke="#955425" stroke-width="4"/>
+  <path d="M6 27L50 49V95L6 72Z" fill="url(#ruby)"/>
+  <path d="M94 27L50 49V95L94 72Z" fill="url(#jade)"/>
+  <path d="M6 27L50 49L94 27M50 49V95" stroke="url(#gold)" stroke-width="4"/>
+  <ellipse cx="50" cy="27" rx="13" ry="8" fill="url(#ruby)"/>
+  <g fill="#fff6d0">
+    <ellipse cx="18" cy="46" rx="5" ry="6"/><ellipse cx="38" cy="56" rx="5" ry="6"/>
+    <ellipse cx="18" cy="64" rx="5" ry="6"/><ellipse cx="38" cy="74" rx="5" ry="6"/>
+    <circle cx="61" cy="77" r="5"/><circle cx="72" cy="60" r="5"/><circle cx="83" cy="43" r="5"/>
+  </g>
+</svg>

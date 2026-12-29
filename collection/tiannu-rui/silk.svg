@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 96" fill="none" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="gold" x2=".3" y2="1"><stop stop-color="#fff7ba"/><stop offset=".3" stop-color="#df9635"/><stop offset=".57" stop-color="#fff3a8"/><stop offset="1" stop-color="#a8511c"/></linearGradient>
+    <radialGradient id="ruby" cx=".4" cy=".26" r=".73"><stop stop-color="#ff946d"/><stop offset=".59" stop-color="#dd2240"/><stop offset="1" stop-color="#850e38"/></radialGradient>
+    <radialGradient id="jade" cx=".28" cy=".22" r=".9"><stop stop-color="#92ffe0"/><stop offset=".4" stop-color="#0db19c"/><stop offset="1" stop-color="#034146"/></radialGradient>
+  </defs>
+  <path d="M1 63C69 10 94 108 159 28C119 105 44 30 1 63" fill="url(#ruby)"/>
+  <path d="M1 65C67 18 111 127 164 14M35 74C91 54 86 5 157 25" stroke="#d9a34c" stroke-width="1.8"/>
+  <path d="M19 88C85 55 72 -6 158 26C84 9 95 55 19 88Z" fill="url(#ruby)"/>
+  <g transform="translate(65 12) scale(.62)"><path d="M50 4C42 18 33 15 30 28Q10 34 2 18Q4 43 18 46Q10 55 2 51Q20 77 34 70L50 96L66 70Q80 77 98 51Q90 55 82 46Q96 43 98 18Q90 34 70 28C67 15 58 18 50 4Z" fill="url(#ruby)" stroke="url(#gold)" stroke-width="5"/>
+  <path d="M8 34C24 54 30 28 50 69C70 28 76 54 92 34M16 55Q29 60 34 70M66 70Q71 60 84 55" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="50" cy="40" r="26" stroke="url(#gold)" stroke-width="5" fill="url(#ruby)"/>
+  <circle cx="50" cy="40" r="19" stroke="#ffdb8f" stroke-dasharray="2 4" stroke-width="3"/>
+  <ellipse cx="50" cy="40" rx="11" ry="14" fill="url(#jade)" stroke="#fff2a1" stroke-width="3"/>
+  <path d="M50 73L55 80L50 90L45 80Z" fill="#ffefac"/></g>
+</svg>
