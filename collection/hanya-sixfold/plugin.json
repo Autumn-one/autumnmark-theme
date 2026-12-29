@@ -1,0 +1,120 @@
+{
+  "entry": {
+    "id": "hanya-sixfold",
+    "name": "寒鸦 · 六欲浮光",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffbf8",
+    "keywords": "一斩苍穹 寒鸦 国漫 动画 裂魂教 雀阴堂 堂主 六欲魔功 谷安 玄扇 赤羽 蓝色光幕 亮色 Han Ya Hanya Gu An Queyin Six Desires Raven Fan"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--hy-ink:#692842;--hy-crop:44% 25%;--hy-chapter:\"壹\";--hy-wash:#f5dce1}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--hy-ink:#773428;--hy-crop:57% 48%;--hy-chapter:\"贰\";--hy-wash:#fbebd0}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--hy-ink:#7c214a;--hy-crop:49% 22%;--hy-chapter:\"叁\";--hy-wash:#f5dce1}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--hy-ink:#802639;--hy-crop:62% 48%;--hy-chapter:\"肆\";--hy-wash:#fbebd0}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--hy-ink:#662849;--hy-crop:48% 15%;--hy-chapter:\"伍\";--hy-wash:#f5dce1}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--hy-ink:#125776;--hy-crop:60% 50%;--hy-chapter:\"陆\";--hy-wash:#def4fb}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 24,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "midnight",
+      "ambient": "rain",
+      "effects": "chime",
+      "primary": "#953456",
+      "secondary": "#147793"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "rift",
+      "middle": "bell"
+    },
+    "labels": {
+      "zh": {
+        "hint": "轻点落下赤翎，右键展开玄扇，中键升起护身光幕。按住左键聚起六颗赤珠，松开迸发扇刃。移动指针顺时针画圈，六欲阵收摄灵光；逆时针画圈，双扇撑开碧色结界。点击六幅题图右侧可分别触发专属特效。",
+        "names": {
+          "1": "雀阴堂主",
+          "2": "玄扇敛光",
+          "3": "笑里藏锋",
+          "4": "六欲入梦",
+          "5": "赤羽临风",
+          "6": "碧幕护心"
+        }
+      },
+      "en": {
+        "hint": "Click for a scarlet quill, right-click to unfold the fan, or middle-click to raise a shield. Hold to gather six rubies and release to send out blades. Circle clockwise to draw light into the seal or counterclockwise to open twin fans around an azure ward. Click the right of each cover for its own effect.",
+        "names": {
+          "1": "Mistress of Queyin",
+          "2": "Under the Fan",
+          "3": "A Knowing Smile",
+          "4": "Six Desires",
+          "5": "Scarlet Plumes",
+          "6": "The Azure Ward"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 雀阴堂主\n\n> 雀阴堂里，最难猜的，是寒鸦什么时候肯说一句真话。\n\n## 帘后听风\n\n来报信的人低着头，只看见她耳畔的碧珠晃了一下。她听完，抬手叫人添茶。谷安面前那一盏，竟是温的。\n\n---\n\n# 玄扇敛光\n\n金线在扇骨上绕了三匝。扇面一合，灯下的笑意就只剩了半分。\n\n| 信物 | 光色 | 暗藏的心思 |\n| --- | --- | --- |\n| 羽扇 | 玄金 | 话留半句，静待回音 |\n| 耳坠 | 湖蓝 | 先听来意，再定进退 |\n| 项坠 | 石榴红 | 六欲易引，真心难测 |\n\n# 笑里藏锋\n\n寒鸦把条件写在纸上，朝谷安推过去。墨迹还没干，他就把纸翻过来，**另写了一行**。\n\n<!-- tabs -->\n\n## | 寒鸦\n\n她笑着把扇尖点在最后一个字上。这个人，倒比传闻里有意思。\n\n## | 谷安\n\n她既肯让我看清扇面，真正的筹码便还在袖中。\n\n<!-- /tabs -->\n\n# 六欲入梦\n\n六盏灯次第亮起。练了这么多年的六欲魔功，偏偏还有一关，谁也替她过不了。\n\n### 掌中一线\n\n红丝从指间滑出，绕过杯沿，停在另一只手边。\n\n# 赤羽临风\n\n窗外风声骤紧。她抖开披肩，玄羽上的一抹红，像灯芯上最后一点火。\n\n- [x] 收好密信\n- [ ] 等一位旧人回来\n\n---\n\n# 碧幕护心\n\n那道蓝光比她的话先到。谷安抬头，只看见一柄扇子，稳稳挡在身前。\n\n[TOC]\n",
+      "en": "# Mistress of Queyin\n\n> In Queyin Hall, nobody knows when Han Ya will choose to tell the truth.\n\n## Behind the curtain\n\nA blue stone swung at her ear. When the messenger finished, she called for more tea. Gu An's cup was already warm.\n\n---\n\n# Under the Fan\n\nThree turns of gold thread bound each rib. The fan folded shut, hiding half a smile.\n\n| Token | Colour | Meaning |\n| --- | --- | --- |\n| Fan | Black and gold | Leave the last word unsaid |\n| Earring | Azure | Hear them out |\n| Pendant | Ruby | A heart is hard to read |\n\n# A Knowing Smile\n\nHan Ya wrote her terms and slid the sheet across the table. Before the ink dried, Gu An turned it over and **added a line**.\n\n<!-- tabs -->\n\n## | Han Ya\n\nShe tapped the last word with the tip of her fan. More interesting than the rumours suggested.\n\n## | Gu An\n\nIf she lets me see the fan, her best card is still up her sleeve.\n\n<!-- /tabs -->\n\n# Six Desires\n\nSix lamps lit one by one. After years studying the Six Desires, one trial remained hers alone.\n\n### A single thread\n\nA silk thread slid over the rim of a cup and came to rest beside his hand.\n\n# Scarlet Plumes\n\nThe wind rose. One red feather glinted like the last spark on a wick.\n\n- [x] Hide the letter\n- [ ] Wait for an old friend\n\n---\n\n# The Azure Ward\n\nBlue light reached him before her voice. Gu An looked up to see a fan holding the blow at bay.\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "mistress.webp",
+    "fan.webp",
+    "smile.webp",
+    "dream.webp",
+    "plumes.webp",
+    "veil.webp",
+    "crown.svg",
+    "feather.svg",
+    "screen.svg"
+  ],
+  "audio": [
+    "midnight",
+    "rain",
+    "chime",
+    "wing",
+    "rift",
+    "bell",
+    "paper",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "theatre"
+  ]
+}

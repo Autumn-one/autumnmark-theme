@@ -2177,6 +2177,27 @@
       }
     },
     {
+      "id": "hanya-sixfold",
+      "name": "寒鸦 · 六欲浮光",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffbf8",
+      "keywords": "一斩苍穹 寒鸦 国漫 动画 裂魂教 雀阴堂 堂主 六欲魔功 谷安 玄扇 赤羽 蓝色光幕 亮色 Han Ya Hanya Gu An Queyin Six Desires Raven Fan",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/hanya-sixfold/1/manifest.json",
+        "bytes": 24314,
+        "sha256": "b3bb184fcf8e1d01dc7ccf9e45122f2f73c1f580ca39da8d853e14b2300e4c8c"
+      },
+      "preview": {
+        "path": "collection/hanya-sixfold/preview.png",
+        "bytes": 421655,
+        "sha256": "155716b95a6561a60f3533e1a36d701579ccc000db2f2137707c460d3add578a"
+      }
+    },
+    {
       "id": "fang-tian",
       "name": "方田 · 青绫问剑",
       "author": "AutumnMark",
