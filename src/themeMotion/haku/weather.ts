@@ -1,4 +1,6 @@
 import type { Frame, Pen } from '../../themeInteraction/arcs/ink'
+import { mirror } from '../../themeInteraction/haku/mirror'
+import { pool, spindrift, volley as iceVolley } from '../../themeInteraction/haku/ice'
 
 interface Pulse {
   age: number
@@ -509,12 +511,12 @@ function ice(c: Pen, t: number, strength: number, bursts: Pulse[]) {
     polygon(c, pts)
     c.clip()
     soft(c, x, y, 66, 102, '#93efff', min(0.66, bright))
-    const sprout = frac(t * 0.158 + 0.24 * i)
+    const sprout = frac(t * 0.117 + 0.24 * i)
     frost(
       c,
-      x - 7,
-      y + 18,
-      18 + i * 2,
+      pts[0],
+      pts[1] - 14,
+      36 + i * 3,
       sprout * 1.43,
       (0.53 + min(0.44, bright * 0.58)) * clamp(5 - 5 * sprout),
       0.18 * i,
@@ -538,43 +540,26 @@ function ice(c: Pen, t: number, strength: number, bursts: Pulse[]) {
   glint(c, 434, 98, 3 + p * 6, 0.73)
 }
 
-function iceWave(c: Pen, age: number) {
-  const f = clamp(age * 5) * clamp((1.94 - age) * 1.36)
-  const q = ease(age * 1.5)
-  soft(c, 435, 100, 49, 54, '#affdff', f * 0.52)
-  for (let i = 0; i < 2; i++) {
-    const u = (age - i * 0.14) / 1.1
-    if (u <= 0 || u >= 1) continue
-    const r = ease(u) * (i ? 75 : 127)
-    const path = []
-    for (let j = 0; j < 6; j++)
-      path.push(435 + cos((j * PI) / 3 + 0.11) * r, 101 + sin((j * PI) / 3 + 0.11) * r)
-    polygon(c, path)
-    c.strokeStyle = '#dbffff'
-    c.lineWidth = 1.25
-    c.globalAlpha = clamp(1.05 - u)
-    c.stroke()
-    for (let j = 0; j < 6; j++) glint(c, path[j * 2], path[j * 2 + 1], 6 * (1 - u), 0.86 * (1 - u))
+function iceWave(c: Pen, age: number, full: boolean) {
+  const order = [0, 4, 2, 5, 3, 1]
+  for (const [i, index] of order.entries()) {
+    const [pts, x, y] = panes[index]
+    const [, toX, toY] = panes[order[(i + 1) % order.length]]
+    const beat = age - i * 0.215
+    if (beat <= 0 || beat >= 1.1) continue
+    c.save()
+    shinePolygon(c, pts, x - 86 + ease(beat * 2) * 142, '#bdfbff', flare(beat, 0.61), 36)
+    polygon(c, pts)
+    c.clip()
+    soft(c, x, y, 58, 85, '#44d6fe', 0.65 * flare(beat, 0.55))
+    frost(c, x, y, 54, beat * 2.5, 0.74 * flare(beat, 0.96), i * 0.54, '#edffff')
+    c.restore()
+    iceVolley(c, x, y, toX, toY, (beat - 0.11) / 0.33, full ? 4 : 2)
+    c.save()
+    c.translate(x, y)
+    spindrift(c, beat / 1.1, 81, full ? 23 : 12, i)
+    c.restore()
   }
-  for (let i = 0; i < 7; i++) {
-    const delay = i * 0.067
-    const s = clamp((age - delay) * 1.82)
-    if (s === 0) continue
-    const x = [319, 361, 547, 234, 274, 571, 199][i],
-      y = [50, 141, 115, 99, 75, 39, 154][i]
-    const r = [34, 29, 42, 23, 26, 32, 27][i]
-    frost(c, x, y, r, s, 0.85 * f, i * 0.53, '#ecffff')
-  }
-  for (let i = 0; i < 27; i++) {
-    const [a, b, d, e, k] = rand[260 + i],
-      v = clamp((age - b * 0.11) / (1.02 + 0.68 * k))
-    const len = (47 + 129 * d) * ease(v)
-    const x = 435 + cos(a * tau) * len,
-      y = 102 + sin(a * tau) * len * 0.74 + 46 * v * v - 22 * v
-    const alpha = (1 - v * v) * clamp(v * 12)
-    shard(c, x, y, (6 + 12 * k) * (1 - 0.65 * v), a * tau + 1.6 + v * 2, alpha, e + v * 6)
-  }
-  glint(c, 435, 101, 18 * (1 - q), 1 - q)
 }
 const senbon: [number, number, number, number][] = [
   [280, 115, 188, 33],
@@ -824,15 +809,29 @@ export function drawWeather(
 export function frostResponse(c: Pen, { slot, kind, t, width, height, origin, full }: Frame): void {
   const age = t * 2.25
   if (kind !== 'scene') {
-    if (kind === 'context') {
-      frost(c, origin.x, origin.y, width * 0.32, t * 2, 1, t * 0.75, '#357c9e')
-    } else if (kind === 'double') {
-      for (let j = 0; j < 12; j++) {
-        const a = j * PI / 6 + t
-        const r = width * 0.34 * ease(t * 2)
-        shard(c, origin.x + cos(a) * r, origin.y + sin(a) * r, width * 0.17, a, 0.96, t * 4 + j)
+    if (kind === 'context' || kind === 'double') {
+      c.save()
+      c.translate(origin.x, origin.y)
+      c.scale(width / 240, width / 240)
+      if (kind === 'context') {
+        pool(c, 0, 66, 66, 11, t)
+        mirror(c, {
+          x: 0, y: 0, height: 128, yaw: sin(t * PI) * 0.56, rise: clamp(t * 3),
+          light: t * 1.4, reflection: ease(t * 2), crack: clamp((t - 0.62) * 4)
+        })
+      } else {
+        for (const side of [-1, 1]) {
+          const p = t - (side > 0 ? 0.09 : 0)
+          mirror(c, {
+            x: side * 62, y: side * 14, height: 85, yaw: -side * 0.72, tilt: side * 0.15,
+            rise: clamp(p * 4), light: p * 1.93, reflection: 0.88,
+            crack: clamp((p - 0.41) * 6), flight: clamp((p - 0.58) * 2.87)
+          })
+          iceVolley(c, side * 62, side * 14, -side * 62, -side * 14, (p - 0.17) * 2.4)
+        }
+        spindrift(c, (t - 0.32) * 1.49, 87, full ? 28 : 16)
       }
-      glint(c, origin.x, origin.y, 24 * sin(PI * t), 0.9, '#4e9fc0')
+      c.restore()
     } else if (kind === 'hover') {
       frost(c, origin.x, origin.y, 9, t * 3, 1, t, '#347e9e')
     } else if (kind === 'save') glint(c, width * t, height / 2, 22, sin(PI * t))
@@ -849,7 +848,7 @@ export function frostResponse(c: Pen, { slot, kind, t, width, height, origin, fu
     glint(c, mx, my, 11 * q, q)
     interaction(c, 250, 162, age, 1, false, 0.71)
   } else if (slot === 2) interaction(c, 395, 86, age, 2, false, 0.92)
-  else if (slot === 3) iceWave(c, age)
+  else if (slot === 3) iceWave(c, age, full)
   else if (slot === 4) volley(c, age)
   else interaction(c, 300, 153, age, 5, false, 0.63)
   protectFaces(c, slot)

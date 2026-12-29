@@ -12,6 +12,9 @@
   "src/themeInteraction/designs/index.ts",
   "src/themeInteraction/designs/motion.ts",
   "src/themeInteraction/designs/winter.ts",
+  "src/themeInteraction/haku/gestures.ts",
+  "src/themeInteraction/haku/ice.ts",
+  "src/themeInteraction/haku/mirror.ts",
   "src/themeInteraction/hoverTrail.ts",
   "src/themeInteraction/index.ts",
   "src/themeInteraction/paint.ts",
@@ -26,5 +29,6 @@
   "src/themeMotion/haku/wind.ts",
   "src/themeMotion/index.ts",
   "src/themeMotion/motion.css",
-  "src/themeMotion/scene.ts"
+  "src/themeMotion/scene.ts",
+  "src/util/featuredPacks.ts"
 ]

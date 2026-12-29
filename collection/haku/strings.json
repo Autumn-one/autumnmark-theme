@@ -1,6 +1,7 @@
 {
   "de": {
     "experience": {
+      "hakuHint": "Im Uhrzeigersinn entsteht ein Kreis aus Eisspiegeln. Gegen den Uhrzeigersinn gefrieren Wassertropfen zu Nadeln. Die mittlere Maustaste zerschmettert einen großen Spiegel.",
       "stop": "Stopp",
       "playAll": "Alle abspielen"
     },
@@ -26,6 +27,7 @@
   },
   "en": {
     "experience": {
+      "hakuHint": "Circle clockwise to raise a ring of ice mirrors. Circle counterclockwise to freeze droplets into a volley of needles. Middle-click to shatter a single mirror.",
       "stop": "Stop preview",
       "playAll": "Play all"
     },
@@ -51,6 +53,7 @@
   },
   "es": {
     "experience": {
+      "hakuHint": "Traza un círculo en sentido horario para alzar espejos de hielo. En sentido antihorario, las gotas se convierten en agujas. Pulsa el botón central para romper un espejo.",
       "stop": "Detener",
       "playAll": "Reproducir todo"
     },
@@ -76,6 +79,7 @@
   },
   "fr": {
     "experience": {
+      "hakuHint": "Tracez un cercle dans le sens horaire pour dresser des miroirs de glace. Dans l’autre sens, les gouttes se figent en aiguilles. Un clic central brise un grand miroir.",
       "stop": "Arrêter",
       "playAll": "Tout lire"
     },
@@ -101,6 +105,7 @@
   },
   "it": {
     "experience": {
+      "hakuHint": "Traccia un cerchio in senso orario per far sorgere specchi di ghiaccio. In senso antiorario, le gocce si trasformano in aghi. Il clic centrale frantuma uno specchio.",
       "stop": "Interrompi",
       "playAll": "Riproduci tutto"
     },
@@ -126,6 +131,7 @@
   },
   "ja": {
     "experience": {
+      "hakuHint": "時計回りに円を描くと魔鏡氷晶、反時計回りなら千殺水翔が発動します。中クリックで一枚の大きな氷鏡が砕けます。",
       "stop": "停止",
       "playAll": "すべて再生"
     },
@@ -151,6 +157,7 @@
   },
   "ko": {
     "experience": {
+      "hakuHint": "시계 방향으로 원을 그리면 얼음 거울이 솟아오릅니다. 반시계 방향으로 그리면 물방울이 얼어 바늘이 되어 날아갑니다. 휠을 누르면 커다란 거울이 깨집니다.",
       "stop": "중지",
       "playAll": "모두 재생"
     },
@@ -176,6 +183,7 @@
   },
   "nl": {
     "experience": {
+      "hakuHint": "Teken een cirkel met de klok mee om ijsspiegels op te roepen. Tegen de klok in bevriezen de druppels tot naalden. Klik met de middelste muisknop om een spiegel te verbrijzelen.",
       "stop": "Stoppen",
       "playAll": "Alles afspelen"
     },
@@ -201,6 +209,7 @@
   },
   "pt": {
     "experience": {
+      "hakuHint": "Desenhe um círculo no sentido horário para erguer espelhos de gelo. No sentido anti-horário, as gotas congelam e viram agulhas. Clique com o botão central para estilhaçar um espelho.",
       "stop": "Parar",
       "playAll": "Reproduzir tudo"
     },
@@ -226,6 +235,7 @@
   },
   "ru": {
     "experience": {
+      "hakuHint": "Нарисуйте круг по часовой стрелке, чтобы поднять ледяные зеркала. Против часовой стрелки капли воды превращаются в иглы. Нажмите на колёсико, чтобы разбить зеркало.",
       "stop": "Остановить",
       "playAll": "Показать всё"
     },
@@ -251,6 +261,7 @@
   },
   "tr": {
     "experience": {
+      "hakuHint": "Saat yönünde bir daire çizerek buz aynalarını yükseltin. Ters yönde çizdiğinizde su damlaları donup iğneye dönüşür. Aynayı parçalamak için orta tuşa basın.",
       "stop": "Durdur",
       "playAll": "Tümünü oynat"
     },
@@ -276,6 +287,7 @@
   },
   "zh-CN": {
     "experience": {
+      "hakuHint": "顺时针画圈施展魔镜冰晶，逆时针画圈施展千杀水翔。按下中键，千本击碎冰镜。按住左键凝镜，松手发射千本。点击第三张封面的右侧，千本在镜间穿梭。",
       "stop": "停止试听",
       "playAll": "全部演示"
     },
@@ -301,6 +313,7 @@
   },
   "zh-TW": {
     "experience": {
+      "hakuHint": "順時針畫圈施展魔鏡冰晶，逆時針畫圈施展千殺水翔。按下中鍵，千本擊碎冰鏡。按住左鍵凝鏡，放開發射千本。點擊第三張封面的右側，千本在鏡間穿梭。",
       "stop": "停止試聽",
       "playAll": "全部播放"
     },

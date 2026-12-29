@@ -29,6 +29,7 @@ import {
 } from './motion'
 import { butterfly, petal } from '../../themeMotion/fujihana'
 import { trace } from '../arcs/ink'
+import { crystals } from '../haku/gestures'
 import { sunwardCombo, trigramGuard } from './sunward'
 
 export { kimimaro } from '../boneSpurs'
@@ -63,29 +64,13 @@ const freeze: Shape = (c, f) => {
 const mirror: Shape = (c, f) => {
   const k = 1 + sin(f.a + f.i) * 0.32
   c.scale(k, 1.52)
-  fill(c, '#95daecad', 'M-6 -7Q0 -12 6 -7V7Q0 10 -6 7Z')
-  stroke(c, '#337d9a', 0.8, 'M-6 -7Q0 -12 6 -7V7Q0 10 -6 7Z')
-  stroke(c, '#fff', 1.3, 'M-5 0L3 -7M-4 5L5 -3')
+  fill(c, '#95daecad', 'M-6 -1Q0 -10 6 -8V2Q0 8 -6 8Z')
+  stroke(c, '#337d9a', 0.8, 'M-6 -1Q0 -10 6 -8V2Q0 8 -6 8Z')
+  stroke(c, '#fff', 1.3, 'M-5 1L3 -6M-4 6L5 -2')
 }
 export const haku: Design = {
-  charge: layers(spiral(snow, 13, -2, 6, true), plant(prism, 21, 0, 0, 0.32)),
-  release: layers(spiral(prism, 18, 0.3, 12), spiral(snow, 10, -1.9, 5)),
-  circle: layers(orbit(mirror, 9, 34, 8, 0.33, 0.66, true), plant(snow, 16, 0, 0, -0.24)),
-  middle: layers(fan(prism, 9, 32, 2.2, 33), drift(snow, 12, 5, 9, 0.82, -18)),
-  combo: layers(orbit(prism, 6, 19, 20, -0.34), plant(snow, 23, 0, 0, 0.66)),
-  wheel: layers(drift(snow, 16, 5, 8, 0.63), drift(prism, 5, 7, 14, -0.3, 13)),
-  flick: layers(flight(prism, 7, 14, -4, false, PI / 2), flight(snow, 3, 7, 10)),
-  stroke: layers(freeze, plant(snow, 8)),
-  arrival: layers(flight(snow, 5, 10, 16), row(mirror, 5, 11, -20)),
-  departure: layers(
-    (c, f) => {
-      for (let i = 0; i < 6; i++) {
-        put(c, f, mirror, (i - 3) * 15, -f.t * i * 4, 10 * (1 - f.t), -f.t * i, i)
-      }
-    },
-    flight(prism, 8, 9, 23, true, -PI / 2)
-  ),
-  dwell: layers(plant(snow, 26, 0, 2, 0.12), orbit(snow, 5, 31, 5, -0.45)),
+  ...crystals,
+  stroke: layers(freeze, (c, f) => put(c, f, mirror, 0, sin(f.i * 7) * 5, 8, f.i * 0.23)),
   selection: freeze
 }
 

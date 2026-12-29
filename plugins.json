@@ -1548,7 +1548,7 @@
     },
     {
       "id": "haku",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "白 · 雾中初雪",
@@ -1557,9 +1557,9 @@
       "background": "#fbfcfc",
       "keywords": "火影忍者 波之国 波之國 雾隐 霧隱 再不斩 再不斬 冰遁 白 ハク Haku Naruto Zabuza Land of Waves",
       "manifest": {
-        "path": "plugins/haku/4/manifest.json",
-        "bytes": 87039,
-        "sha256": "7e3d3118a7e598ace2f4605a8ed2d67e743982fe9398dae3ad0ebfb2ea91eb42"
+        "path": "plugins/haku/5/manifest.json",
+        "bytes": 89755,
+        "sha256": "59b10077ff99421b7da22764696dec8c2a37d299eb65e0703abfaefc5a697d0b"
       },
       "preview": {
         "path": "collection/haku/preview.png",

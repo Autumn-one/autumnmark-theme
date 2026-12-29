@@ -155,6 +155,13 @@ export function attachInteraction(host: HTMLElement, id: string, options: Intera
     selection?.reset()
     clear()
   }
+  if (scene.effect === 'frost') {
+    const windOnly = new MutationObserver(() => {
+      if (host.hasAttribute('data-haku-wind-only')) reset()
+    })
+    windOnly.observe(host, { attributeFilter: ['data-haku-wind-only'] })
+    signal.addEventListener('abort', () => windOnly.disconnect(), { once: true })
+  }
   function clear(keepGate = false) {
     gestures?.clear()
     window.clearTimeout(pending)
@@ -335,7 +342,7 @@ export function attachInteraction(host: HTMLElement, id: string, options: Intera
     brush.draw({ x: event.clientX, y: event.clientY }, response, undefined, 0, 1, artwork)
   }
   function hover(event: PointerEvent) {
-    if (((chapterTimes || gear || bijuu || shisui || shanks || lions || moon || gates || crow || pupils || madara || mulberry || effect === 'jietian' || wind || huang || willow || danxin || effect === 'moonBlade' || effect === 'kiSurge' || effect === 'dragonSeal') && pointer?.suppressTrail()) ||
+    if (((effect === 'frost' || chapterTimes || gear || bijuu || shisui || shanks || lions || moon || gates || crow || pupils || madara || mulberry || effect === 'jietian' || wind || huang || willow || danxin || effect === 'moonBlade' || effect === 'kiSurge' || effect === 'dragonSeal') && pointer?.suppressTrail()) ||
       event.buttons || event.pointerType === 'touch' || !available() || muted() ||
       event.ctrlKey || event.metaKey || event.altKey || event.shiftKey ||
       !(event.target instanceof Element) || event.target.closest(excluded)) {

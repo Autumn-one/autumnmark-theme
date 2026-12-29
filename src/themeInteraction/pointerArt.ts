@@ -511,6 +511,26 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
   }
 
   function burst(kind: 'release' | 'middle' | 'combo', point: Point, strength: number, art: Scene, angle = 0, alternate = false) {
+    if (scene.effect === 'frost') {
+      if (kind === 'middle') {
+        const box = host.getBoundingClientRect()
+        const size = Math.min(1.27, box.width / 416, box.height / 355) * scale
+        const duration = 2150
+        animate(kind, point, size * 304, duration, (c, age) => {
+          c.canvas.style.opacity = String(c.globalAlpha)
+          c.globalAlpha = 1
+          c.scale(size, size)
+          design.middle(c, { t: age / duration, i: 0, a: 0, power: scale, accent: scene.primary })
+        })
+      } else {
+        const radius = kind === 'combo' ? 161 + strength * 59 : 114 + strength * 73
+        animate(kind, point, radius * 1.36 * scale, 1430, (c, age) => {
+          c.scale(radius * scale / 50, radius * scale / 50)
+          design[kind](c, { t: age / 1430, i: 0, a: 0, power: strength, accent: art.primary })
+        })
+      }
+      return
+    }
     if (shanks) {
       shanksStage(kind, point, strength)
       return
@@ -631,6 +651,19 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
   }
 
   function circle(point: Loop) {
+    if (scene.effect === 'frost') {
+      const box = host.getBoundingClientRect()
+      const radius = Math.min(box.width * 0.49, box.height * 0.49, 342, Math.max(223, point.radius * 2.48)) * scale
+      const duration = point.spin > 0 ? 2330 : 2070
+      animate('circle', point, radius * 1.38, duration, (c, age) => {
+        c.canvas.style.opacity = String(c.globalAlpha)
+        c.globalAlpha = 1
+        c.scale(radius / 213, radius / 213)
+        design.circle(c, { t: age / duration, i: point.spin, a: point.origin, power: scale, accent: scene.primary })
+      })
+      if (active) active.canvas.dataset.direction = point.spin > 0 ? 'clockwise' : 'counterclockwise'
+      return
+    }
     if (scene.effect === 'paths') {
       const box = host.getBoundingClientRect()
       const clearance = Math.min(point.x - box.left, box.right - point.x, point.y - box.top, box.bottom - point.y)
@@ -1013,6 +1046,15 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
     const box = host.getBoundingClientRect()
     const x = Math.max(box.left, Math.min(box.right, point.x))
     const y = Math.max(box.top, Math.min(box.bottom, point.y))
+    if (scene.effect === 'frost') {
+      const radius = Math.min(146 * scale, box.width / 2, box.height / 2)
+      const center = {
+        x: Math.max(box.left + radius, Math.min(box.right - radius, x)),
+        y: Math.max(box.top + radius, Math.min(box.bottom - radius, y))
+      }
+      stage(kind, center, radius, kind === 'arrival' ? 1310 : 1010, scene, 1, 0, x > center.x ? -1 : 1)
+      return
+    }
     if (shiYi) {
       const radius = Math.min(268, box.width / 2, box.height / 2) * scale
       const center = {

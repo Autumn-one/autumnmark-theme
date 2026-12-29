@@ -41,6 +41,7 @@ writeFileSync(join(folder, 'installed.json'),JSON.stringify(releases))
 const sixChapters = manifests.has('naruto') || manifests.has('zhetian-empress')
 const extraChapters = manifests.has('phantom') || sixChapters
 const sharedSample = '# Chapter 1\n\nThe paper is ready.\n\n# Chapter 2' +
+  (releases.length === 1 && manifests.has('haku') ? '\n\n# Ice mirrors' : '') +
   (extraChapters ? '\n\n# Chapter 3\n\n# Chapter 4\n\n# Chapter 5' : '') +
   (sixChapters ? '\n\nChapter 6\n=========' : '') +
   '\n\nA paragraph with **leaves**.'.repeat(sixChapters ? 12 : manifests.has('phantom') ? 11 : 20)
@@ -461,6 +462,10 @@ try{
         await expect(frame.locator('[data-response="charge"]')).toHaveCount(0)
       }
       if (name === 'boa-hancock') await checkHancock(frame, manifest)
+      if (name === 'haku') {
+        const { checkMirrors } = await import('./haku.mjs')
+        await checkMirrors(page, frame, expect, releases.length === 1)
+      }
       if (name === 'bibi-dong') await checkBibiDong(page, frame, expect, releases.length === 1)
       if (name === 'esdeath') await checkEsdeath(page, frame, expect, releases.length === 1)
       if (name === 'shao-siming') await checkSiming(app, page, frame, expect, releases.length === 1)

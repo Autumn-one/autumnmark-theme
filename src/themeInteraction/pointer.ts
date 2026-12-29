@@ -84,11 +84,11 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
     prepareTianya(options.circle, options.middle)
   }
   const madara = id === 'madara'
-  const circleWindow = madara || paneTimings ? 2800 : loopWindowMs
+  const circleWindow = scene.effect === 'frost' || madara || paneTimings ? 2800 : loopWindowMs
   const keepTrace = scene.effect === 'paths' || namek || madara
   const jietian = scene.effect === 'jietian'
   if (jietian && options.circle) void prepareBattlefield()
-  const traceCircle = (scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || paneTimings || bijuu || shanks || lions || seven || moon || danxin || wind || madara || fire || sharingan || pupils || mulberry || jietian || namek || gear || gates || tianya || kimimaro || id === 'code-geass' || id === 'berserk' || id === 'shi-yi' || id === 'twin-shi' || id === 'huang-tiandi' || id === 'willow-god') && options.circle
+  const traceCircle = (scene.effect === 'frost' || scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || paneTimings || bijuu || shanks || lions || seven || moon || danxin || wind || madara || fire || sharingan || pupils || mulberry || jietian || namek || gear || gates || tianya || kimimaro || id === 'code-geass' || id === 'berserk' || id === 'shi-yi' || id === 'twin-shi' || id === 'huang-tiandi' || id === 'willow-god') && options.circle
   const capture = { signal, passive: true, capture: true }
   const controls = excluded + ', [draggable="true"], [role="slider"], [role="menu"]'
   const path: Sample[] = []
@@ -303,7 +303,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
         suppressTap = true
         art.burst('combo', end, (combo.count - 1) / 4, artwork)
       } else if (combo.count === 3 || combo.count === 5) {
-        if (paneTimings || gear || bijuu || shanks || lions || moon || danxin || wind || fire || sharingan || pupils || mulberry || jietian || namek || id === 'huang-tiandi' || id === 'willow-god') suppressTap = true
+        if (scene.effect === 'frost' || paneTimings || gear || bijuu || shanks || lions || moon || danxin || wind || fire || sharingan || pupils || mulberry || jietian || namek || id === 'huang-tiandi' || id === 'willow-god') suppressTap = true
         // A three-tap cover story can advance on the same click.
         art.burst('combo', end, combo.count === 5 ? 1 : 0.45, artwork)
       }
@@ -405,8 +405,8 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
           cancelPath()
           // Continuous fast spinning would otherwise restart the animation from frame zero on every loop.
           const playingSameCircle = art.current() === 'circle' && !!lastCircle &&
-            (!(scene.effect === 'paths' || scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || mulberry || seven) || lastCircle.spin === loop.spin) &&
-            (scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || paneTimings || madara || seven || moon || fire || sharingan || pupils || mulberry || namek || gear || gates || jietian || next.time - lastCircle.time < circleRetriggerMs) &&
+            (!(scene.effect === 'paths' || scene.effect === 'frost' || scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || mulberry || seven) || lastCircle.spin === loop.spin) &&
+            (scene.effect === 'frost' || scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || paneTimings || madara || seven || moon || fire || sharingan || pupils || mulberry || namek || gear || gates || jietian || next.time - lastCircle.time < circleRetriggerMs) &&
             distance(loop, lastCircle) < Math.max(loop.radius, lastCircle.radius) * 1.6
           if (!playingSameCircle) {
             lastCircle = { ...loop, time: next.time }
@@ -416,7 +416,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
       }
     }
     const latest = path.at(-1)
-    const casting = (bijuu || lions || danxin || moon || mulberry) && (art.current() === 'middle' || art.current() === 'release')
+    const casting = (scene.effect === 'frost' || bijuu || lions || danxin || moon || mulberry) && (art.current() === 'middle' || art.current() === 'release')
     if (!casting && !triggeredCircle && added && latest && options.flick && framePrevious &&
       framePrevious !== latest && art.current() !== 'circle' &&
       !((seven || wind || tianya) && (edges?.current() === 'arrival' || art.current() === 'middle' || art.current() === 'wheel'))) {
@@ -441,7 +441,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
     const kind = event.type === 'pointerenter' ? 'arrival' : 'departure'
     if (youji) window.clearTimeout(departureTimer)
     // Preserve an active middle-click burst when native autoscroll emits boundary pointer events.
-    if ((paneTimings || gear || bijuu || shanks || lions || shisui) && (art.current() === 'release' || art.current() === 'circle')) return
+    if ((scene.effect === 'frost' || paneTimings || gear || bijuu || shanks || lions || shisui) && (art.current() === 'release' || art.current() === 'circle')) return
     if (art.current() === 'middle' || ((madara || seven || namek || sharingan || pupils || id === 'huang-tiandi') && art.current() === 'circle')) return
     if (kind === 'departure') resetGesture()
     if (!edges || !options[kind] || !activePane() || event.pointerType !== 'mouse' || event.buttons ||
@@ -487,8 +487,8 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
   host.addEventListener('pointerleave', () => {
     tracker?.breakPath()
     if (teng) cancelRest()
-    if ((paneTimings || gear || shanks || lions || shisui) && art.current() === 'release') return
-    if ((paneTimings || madara || gear || shanks || lions || seven || namek || sharingan || pupils) && art.current() === 'circle') {
+    if ((scene.effect === 'frost' || paneTimings || gear || shanks || lions || shisui) && art.current() === 'release') return
+    if ((scene.effect === 'frost' || paneTimings || madara || gear || shanks || lions || seven || namek || sharingan || pupils) && art.current() === 'circle') {
       cancelRest()
       cancelPath()
       return
@@ -509,7 +509,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
     else cancelPress()
   }, { signal })
   // Paper-bound effects follow each pane, including transitions to the toolbar.
-  const boundary = paneTimings || bijuu || shanks || lions || moon || danxin || wind || jietian || madara || tianya || sharingan || pupils || mulberry || namek || gear || gates || id === 'marineford-embers' || id === 'xianni-heaven' || id === 'kimimaro' || id === 'eren' || id === 'berserk' || id === 'shi-yi' || id === 'twin-shi' || id === 'huang-tiandi' || id === 'willow-god' || id === 'sand-bone' || id === 'mar-heaven' || id === 'parasyte' || id === 'tempest' || id === 'code-geass' ? host : document.documentElement
+  const boundary = scene.effect === 'frost' || paneTimings || bijuu || shanks || lions || moon || danxin || wind || jietian || madara || tianya || sharingan || pupils || mulberry || namek || gear || gates || id === 'marineford-embers' || id === 'xianni-heaven' || id === 'kimimaro' || id === 'eren' || id === 'berserk' || id === 'shi-yi' || id === 'twin-shi' || id === 'huang-tiandi' || id === 'willow-god' || id === 'sand-bone' || id === 'mar-heaven' || id === 'parasyte' || id === 'tempest' || id === 'code-geass' ? host : document.documentElement
   boundary.addEventListener('pointerenter', edge, { signal })
   boundary.addEventListener('pointerleave', edge, { signal })
   window.addEventListener('blur', reset, { signal })
@@ -526,7 +526,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
     suppressTap: () => suppressTap,
     suppressTrail: () => art.current() === 'circle' || art.current() === 'flick' ||
       (seven && (art.current() === 'middle' || art.current() === 'wheel')) ||
-      ((paneTimings || shisui || gear || bijuu || shanks || lions || danxin || moon) && (art.current() === 'middle' || art.current() === 'release')) ||
+      ((scene.effect === 'frost' || paneTimings || shisui || gear || bijuu || shanks || lions || danxin || moon) && (art.current() === 'middle' || art.current() === 'release')) ||
       (moon && art.current() === 'combo')
   }
 }
