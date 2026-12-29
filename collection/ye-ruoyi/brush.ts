@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 
 export const jade = '#00826e'
@@ -169,6 +170,7 @@ export function ribbon(c: Pen, r: number, a: number, sweep: number, width: numbe
 }
 
 // The blade points along +x. The guard at the origin doubles as the pivot during a cast.
+const edge = new Path2D('M0 -4.15L70 -2.8L91 0L70 2.8L0 4.15Z')
 const guard = new Path2D('M-6 0L-10-12Q-1-9 1-5L8-3L12 0L8 3L1 5Q-1 9-10 12Z')
 export function sword(c: Pen, x: number, y: number, angle: number, scale: number, crimson = false, beat = 0) {
   place(c, x, y, angle, scale, () => {
@@ -180,30 +182,14 @@ export function sword(c: Pen, x: number, y: number, angle: number, scale: number
     c.quadraticCurveTo(-31, 18, -25, 0)
     fill(c, rose)
     stroke(c, bronze, .38)
-    c.beginPath()
-    c.moveTo(0, -4.15)
-    c.lineTo(70, -2.8)
-    c.lineTo(91, 0)
-    c.lineTo(70, 2.8)
-    c.lineTo(0, 4.15)
-    c.closePath()
-    fill(c, gradient(c, 0, -4, 0, 8, dark, bright, silk, dark, bright))
-    stroke(c, dark, .65)
-    c.beginPath()
-    c.moveTo(2, 0)
-    c.lineTo(89, 0)
-    stroke(c, '#ffffff', 1.1)
-    c.fillStyle = dark
-    c.fillRect(-24, -2.1, 25, 4.2)
-    c.beginPath()
-    for (let i = -23; i < -6; i += 3.8) {
-      c.moveTo(i, 2)
-      c.lineTo(i + 2, -2)
-    }
-    stroke(c, gold, .86)
+    polish(c, edge, {
+      root: [0, 0], tip: [91, 0], halfWidth: 4.15,
+      shadow: dark, tint: crimson ? rose : '#17a386', light: crimson ? '#ffe8c4' : '#d5fff6'
+    })
+    wrappedGrip(c, [-25, 0], [0, 0], 4.5, dark, silk)
     dot(c, -25, 0, 3.5, bronze)
     dot(c, -25, 0, 2, bright)
-    c.fillStyle = gradient(c, -6, -5, 9, 18, bronze, silk, gold, bronze)
+    c.fillStyle = gilt(c, -6, -10, 3, 10)
     c.fill(guard)
     c.lineWidth = .78
     c.strokeStyle = dark

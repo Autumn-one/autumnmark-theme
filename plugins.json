@@ -2411,16 +2411,16 @@
       "id": "ye-ruoyi",
       "name": "叶若依 · 若依剑舞",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf7",
       "keywords": "少年歌行 少年歌行动画 风花雪月篇 雪月城 叶若依 若依剑舞 听雨 百花会 雷无桀 云门 杀阵 钦天监 观星 叶字营 天启 亮色 Ye Ruoyi Ye Ruo Yi Sword Dance Shao Nian Ge Xing Great Journey of Teenagers",
       "api": 1,
       "manifest": {
-        "path": "plugins/ye-ruoyi/1/manifest.json",
-        "bytes": 35845,
-        "sha256": "51c5acec10b7052de93f0be76c9411bbf44e5910d14cf651b7a9f8ea0a760751"
+        "path": "plugins/ye-ruoyi/2/manifest.json",
+        "bytes": 35847,
+        "sha256": "34ea9f4778eae2e23abcaffcb1cc4fd8caf1592fdeed5ccd1310ed39f373fd5a"
       },
       "preview": {
         "path": "collection/ye-ruoyi/preview.png",
