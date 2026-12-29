@@ -1,0 +1,123 @@
+{
+  "entry": {
+    "id": "xianni-situ-nan",
+    "name": "司徒南 · 朱雀归来",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf8",
+    "keywords": "仙逆 仙逆动画 司徒南 司徒老祖 王林 二代朱雀子 朱雀星 天逆珠 寂灭指 黄泉升窍诀 冰焰 元神 亮色 浅色 Situ Nan Situnan Xian Ni Renegade Immortal Vermilion Bird"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--sn-fit:122% auto;--sn-pos:25% 11%;--sn-volume:\"卷壹\";--sn-ink:#782529}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--sn-pos:30% 21%;--sn-volume:\"卷贰\";--sn-ink:#942513}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--sn-fit:114% auto;--sn-pos:10% 23%;--sn-volume:\"卷叁\";--sn-ink:#571f35}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--sn-pos:50% 26%;--sn-volume:\"卷肆\";--sn-ink:#1d4652}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--sn-pos:84% 30%;--sn-volume:\"卷伍\";--sn-ink:#4c3264}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--sn-pos:12% 33%;--sn-fade:32%;--sn-volume:\"卷陆\";--sn-ink:#16444c}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "falls",
+      "effects": "spark",
+      "primary": "#b23623",
+      "secondary": "#16717b"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "altar"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击施展寂灭指，右键凝黄泉冰焰，中键护住双魂。长按左键点亮九窍，松开破空。移动鼠标顺时针画圈唤朱雀展翼，逆时针画圈令三丹与冰焰倒卷入天逆珠。点击每卷题图右侧可看本卷神通。",
+        "names": {
+          "1": "朱雀归来",
+          "2": "寂灭一指",
+          "3": "断臂护魂",
+          "4": "重塑肉身",
+          "5": "问鼎初醒",
+          "6": "并肩远行"
+        }
+      },
+      "en": {
+        "hint": "Click for Extinction, right-click for ice flame, middle-click to shelter two souls. Hold to light nine gates and release to split the sky. Circle clockwise for the Vermilion Bird or counterclockwise to draw the three cores into the pearl. Click the right of a cover for its art.",
+        "names": {
+          "1": "Vermilion Dawn",
+          "2": "Finger of Extinction",
+          "3": "Two Souls",
+          "4": "Reborn",
+          "5": "Awakening",
+          "6": "Side by Side"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 朱雀归来\n\n> 司徒南从前总说，等他有了肉身，头一件事便是去做个逍遥王爷。\n\n## 天逆珠里\n\n王林摊开掌心。**石珠**还是凉的，耳边却响起一声久违的笑。那人嫌他走得慢，自己倒在珠里睡了几百年。[^珠]\n\n---\n\n# 寂灭一指\n\n| 神通 | 所见 | 所守 |\n| :--- | :--- | :--- |\n| 寂灭指 | 长空开裂 | 一条生路 |\n| 黄泉升窍诀 | 三丹凝寒 | 一身修为 |\n| 元神出窍 | 双灯不灭 | 两缕魂魄 |\n\n### 指落长空\n\n他只朝天上指了指。片刻后，云层从正中分开，山头才传来一声闷雷。\n\n# 断臂护魂\n\n<!-- tabs -->\n\n## | 珠外\n\n王林听见有人喊他。那声音隔着风雪，越来越远。\n\n## | 珠内\n\n司徒南将两缕将散的魂护进天逆珠。等王林再来问他，他已经闭上了眼。\n\n<!-- /tabs -->\n\n> [!IMPORTANT]\n> 珠里还有两点灯火。只要这两点光还在，他便能认得回家的路。\n\n# 重塑肉身\n\n<!-- fold open -->\n\n**醒来的第一句话**\n\n先欠下一壶酒。等我们都活着回去，再来算利息。\n\n<!-- /fold -->\n\n他抬起双手，左看右看。那只久违的手，头一次伸出去，便重重拍在老友肩头。\n\n- [x] 寻回故人\n- [x] 重见天日\n- [ ] 备一坛好酒\n\n# 问鼎初醒\n\n风吹过白发。昔日的**二代朱雀子**对着水面看了半天，终于笑了。*这张脸，倒比王林还年轻些。*\n\n#### 寒气入窍\n\n行气九周，每三周结一丹。记下第 $n$ 周的寒丹数 $D_n$。\n\n$$\nD_n = \\left\\lfloor\\frac n3\\right\\rfloor, \\quad 0 \\leq n \\leq 9\n$$\n\n```ts title=\"黄泉升窍诀\" {2}\nconst turns = 9\nconst cores = Math.floor(turns / 3)\n```\n\n# 并肩远行\n\n##### 朱雀星外\n\n他在星图上勾掉了~~王府~~，又把它添了回去。==先陪兄弟走这一程。==\n\n###### 酒钱簿\n\n今日记账，王林欠酒 <u data-blank=\"一\">＿＿</u> 壶。\n\n```input\n等老子当了王爷，给你留个好位子。\n```\n\n[TOC]\n\n[^珠]: 天逆珠曾是司徒南元神的栖身之处。\n",
+      "en": "# Vermilion Dawn\n\n> Once he had a body again, Situ Nan used to say, the first thing he would do was become a prince of leisure.\n\n## Inside the pearl\n\nThe **stone pearl** was cold. Then Wang Lin heard an old friend laugh. How could a man who had slept for centuries complain about being kept waiting?[^pearl]\n\n---\n\n# Finger of Extinction\n\n| Art | Sign | What it kept safe |\n| :--- | :--- | :--- |\n| Extinction | A fissure in the sky | A way out |\n| Underworld art | Three cold cores | A lifetime of training |\n| Spirit ward | Two burning lamps | Two souls |\n\n### An open sky\n\nHe raised one finger. Clouds parted, and a moment later thunder rolled across the ridge.\n\n# Two Souls\n\n<!-- tabs -->\n\n## | Outside\n\nWang Lin heard someone call through the snow. The wind rose and carried the voice away.\n\n## | Inside\n\nSitu Nan drew the two fading souls into the pearl. By the time Wang Lin returned, his friend was asleep.\n\n<!-- /tabs -->\n\n> [!IMPORTANT]\n> Two lights still burned in the pearl. They would guide him home.\n\n# Reborn\n\n<!-- fold open -->\n\n**A debt to collect**\n\nYou owe me a jar of wine. We'll settle the interest when we both get back.\n\n<!-- /fold -->\n\nHe turned his new hands over. The first thing he did with the one he had lost was slap his old friend on the shoulder.\n\n- [x] Find an old friend\n- [x] Step into daylight\n- [ ] Bring wine\n\n# Awakening\n\nWhite hair stirred in the breeze. The **second Vermilion Bird** looked down at his reflection and grinned. *Younger than Wang Lin.*\n\n#### Cold cores\n\nOne core forms every three cycles. After $n$ cycles the count is $D_n$.\n\n$$\nD_n=\\left\\lfloor\\frac n3\\right\\rfloor, \\quad 0 \\leq n \\leq 9\n$$\n\n```ts title=\"Cold cores\" {2}\nconst turns = 9\nconst cores = Math.floor(turns / 3)\n```\n\n# Side by Side\n\n##### Beyond the stars\n\nHe crossed ~~palace~~ off his map, then pencilled it back in. ==My friend comes first.==\n\n###### Wine ledger\n\nWang Lin owes <u data-blank=\"one\">＿＿</u> jar of wine.\n\n```input\nWhen I'm a prince I'll save you the best seat.\n```\n\n[TOC]\n\n[^pearl]: Situ Nan once sheltered his spirit in the Heaven Defying Pearl.\n"
+    }
+  },
+  "media": [
+    "pearl.webp",
+    "void.webp",
+    "oath.webp",
+    "rebirth.webp",
+    "ascend.webp",
+    "companion.webp",
+    "realm.webp",
+    "plume.svg",
+    "pearl.svg",
+    "wing.svg",
+    "rift.svg"
+  ],
+  "audio": [
+    "pines",
+    "falls",
+    "spark",
+    "rift",
+    "wing",
+    "altar",
+    "paper",
+    "chime",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

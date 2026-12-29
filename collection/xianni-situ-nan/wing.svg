@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 524 74">
+  <defs>
+    <linearGradient id="a" x1="0" x2="1" y1="0" y2=".45">
+      <stop stop-color="#ffce74"/><stop offset=".5" stop-color="#ef5d1d"/><stop offset="1" stop-color="#931021"/>
+    </linearGradient>
+    <g id="wing">
+      <path d="M250 37C216 29 231 4 157 8C182 10 198 18 204 25C170 17 136 35 87 10Q105 29 167 32C124 34 79 38 42 27Q82 46 148 39C128 46 119 52 92 53C137 58 165 38 192 43C187 52 169 55 155 58C205 62 207 38 249 47L215 57C234 57 246 50 255 46Z" fill="url(#a)"/>
+      <path fill="none" stroke="#ffdd8a" stroke-width="1.5" d="M248 42C223 40 226 16 185 12M239 41C203 36 201 25 139 28M193 34Q148 34 129 50M208 36Q196 48 184 51"/>
+      <path d="M0 37H81C104 37 130 47 159 39M36 47C84 38 113 72 171 61Q197 56 206 46M226 23Q211 3 182 3" fill="none" stroke="#c88433"/>
+      <path d="m20 32 6 5-6 5-6-5Zm94 21 8 9-8 7-7-7Zm100-33 3 8 9 3-9 2-3 7-2-7-8-2 8-3Z" fill="#ca8731"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(524) scale(-1 1)"/>
+  <circle cx="262" cy="37" r="28" stroke="#bb7322" fill="none"/>
+  <path fill="#af2b1b" stroke="#fab953" d="m262 0 5 10-5 8-5-8Zm0 74-5-10 5-8 5 8Z"/>
+</svg>
