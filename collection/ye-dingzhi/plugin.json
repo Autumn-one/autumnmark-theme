@@ -1,0 +1,133 @@
+{
+  "entry": {
+    "id": "ye-dingzhi",
+    "name": "叶鼎之 · 一剑成魔",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf8",
+    "keywords": "少年白马醉春风 少年白马醉春风2 少白 动漫 动画 国漫 叶鼎之 岭北山人 百里东君 天外天 雨生魔 魔仙剑 玄风剑 虚念功 不动明王 大迦叶掌 幽冥九狱 金刚狱 亮色 Ye Dingzhi Ye Ding Zhi The Young Brewmaster’s Adventure Shaonian Bai Ma Zui Chun Feng"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yd-size:84cqi;--yd-position:3% 0%;--yd-ink:#143960;--yd-chapter:\"青衫　·　壹\";--yd-view:-11.2cqi 53%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yd-size:88cqi;--yd-position:0% 40%;--yd-ink:#154d60;--yd-chapter:\"初会　·　贰\";--yd-view:-12cqi 100%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yd-size:65cqi;--yd-position:30% 78%;--yd-ink:#552741;--yd-chapter:\"问剑　·　叁\";--yd-view:-22cqi 58%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yd-size:83cqi;--yd-position:0% 16%;--yd-ink:#793416;--yd-chapter:\"锋芒　·　肆\";--yd-view:-13cqi 75%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yd-size:89cqi;--yd-position:0% 21%;--yd-ink:#324978;--yd-chapter:\"故人　·　伍\";--yd-view:-38cqi 10%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--yd-size:69cqi;--yd-position:28% 30%;--yd-ink:#891f1d;--yd-chapter:\"明王　·　陆\";--yd-view:-18cqi 100%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--yd-size:65cqi;--yd-position:50% 9.6%;--yd-ink:#154d60;--yd-chapter:\"同游　·　柒\";--yd-view:-31cqi 75%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 10,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "leaves",
+      "effects": "spark",
+      "primary": "#1f5485",
+      "secondary": "#ac3022"
+    },
+    "cues": {
+      "circle": "rift",
+      "middle": "shatter",
+      "wheel": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击拔出玄风，右键打出大迦叶掌，中键落下金刚狱。按住左键约 1.8 秒，等九道气劲亮起后松开，挥出魔仙剑。移动鼠标或在空白处按住左键画圈，顺时针剑阵破空，逆时针虚念归一。点击题图右侧、小标题或引用也能触发招式。",
+        "names": {
+          "1": "岭北山人",
+          "2": "斗笠春风",
+          "3": "学宫问剑",
+          "4": "金焰照夜",
+          "5": "月下故人",
+          "6": "不动明王",
+          "7": "并肩天涯"
+        }
+      },
+      "en": {
+        "hint": "Click to draw Xuanfeng, right-click for Kāśyapa Palm, middle-click for Vajra Prison. Hold for 1.8 seconds until all nine lights ignite, then release. Circle freely or drag on blank space. Clockwise flings swords outward, counterclockwise draws energy inward. Try clicking a cover’s right side, a subheading or a quote.",
+        "names": {
+          "1": "From Lingbei",
+          "2": "A Toast",
+          "3": "The Exam",
+          "4": "Fire on Steel",
+          "5": "By Moonlight",
+          "6": "Wisdom King",
+          "7": "Side by Side"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 叶鼎之\n\n> 东君问他，往后若是走散了，到哪儿寻他？他把酒碗往前一推。哪家店肯让你赊酒，你就去哪家问我。\n\n## 岭北来的剑客\n\n少年摘了斗笠，额间一缕**红蓝编绳**压着乱发。有人问他师承何处。他笑了笑，只报了自己的名字。\n\n---\n\n| 武学 | 起手 | 变化 |\n| :--- | :---: | ---: |\n| 玄风剑 | 轻点 | 锋起一线 |\n| 大迦叶掌 | 右键 | 金焰护掌 |\n| 魔仙剑法 | 顺时针画圈 | 剑阵破空 |\n| 虚念功 | 逆时针画圈 | 九重归一 |\n\n# 斗笠春风\n\n<!-- tabs -->\n\n## | 借酒\n\n掌柜把酒坛抱得紧紧的。少年指了指门外，说自己还有一位朋友没到。\n\n## | 留座\n\n暮色压上窗棂，桌边依旧摆着两只碗。第二只碗下，压着一张写好归期的纸条。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 学宫问剑\n\n### 少年的约定\n\n- [x] 给东君留一碗热汤\n- [ ] 回南诀看望师父\n\n> [!TIP]\n> 试剑时别急着松手。等九道光都亮了，再看这一剑能到多远。\n\n# 金焰照夜\n\n剑锋还在鞘里，雨水已分作了两行。\n\n```ts title=\"夜试玄风\" {2}\nconst pulses = 9\nconst ready = (lights: number) => lights === pulses\n```\n\n# 月下故人\n\n<!-- fold open -->\n\n**一封没寄出去的信**\n\n山下的酒还是苦。下回你来，带一坛自己的。\n\n<!-- /fold -->\n\n# 不动明王\n\n他听见了自己的心跳。第一声想起师父，第二声想起故人。第三声响起时，满街灯笼都往后退了一尺。\n\n# 并肩天涯\n\n风雪止时，两行脚印在山口汇成了一条路。\n",
+      "en": "# Ye Dingzhi\n\n> Dongjun asked where to find him if they ever lost each other. Try the first inn that lets you drink on credit, said Dingzhi.\n\n## A swordsman from Lingbei\n\nHe lifted his hat. A **red and blue cord** held his hair back. Asked who had taught him, he smiled and gave only his name.\n\n---\n\n| Art | Gesture | Result |\n| :--- | :---: | ---: |\n| Xuanfeng | Click | Draw the blade |\n| Kāśyapa Palm | Right-click | A palm of fire |\n| Demon Sword | Clockwise | Blades fly out |\n| Ninefold Void | Counterclockwise | Qi returns |\n\n# A Toast\n\n<!-- tabs -->\n\n## | The wine\n\nThe innkeeper hugged his jar. The young man pointed outside. One more guest was on his way.\n\n## | The empty seat\n\nAt dusk two bowls still stood on the table. Under one lay a note with a date.\n\n<!-- /tabs -->\n\n[TOC]\n\n# The Exam\n\n### A promise\n\n- [x] Save a bowl for Dongjun\n- [ ] Visit my teacher in the south\n\n> [!TIP]\n> Hold until all nine lights shine. Release to see how far the sword can reach.\n\n# Fire on Steel\n\nHis sword was still sheathed when the rain parted.\n\n```ts title=\"Xuanfeng\" {2}\nconst pulses = 9\nconst ready = (lights: number) => lights === pulses\n```\n\n# By Moonlight\n\n<!-- fold open -->\n\n**An unsent letter**\n\nThe wine here is still bitter. Bring a jar of your own next time.\n\n<!-- /fold -->\n\n# Wisdom King\n\nAt his third heartbeat, every lantern on the street swung back.\n\n# Side by Side\n\nWhen the snow stopped, two tracks met at the pass.\n"
+    },
+    "reset": "yd-"
+  },
+  "media": [
+    "pass.webp",
+    "tavern.webp",
+    "trial.webp",
+    "fire.webp",
+    "whisper.webp",
+    "wrath.webp",
+    "oath.webp",
+    "lingbei.webp",
+    "blade.svg",
+    "pendant.svg",
+    "maple.svg",
+    "crest.svg",
+    "divider.svg"
+  ],
+  "audio": [
+    "pines",
+    "leaves",
+    "spark",
+    "chime",
+    "paper",
+    "rift",
+    "shatter",
+    "wing",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

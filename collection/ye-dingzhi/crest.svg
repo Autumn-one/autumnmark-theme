@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <defs>
+    <linearGradient id="dawn" x2=".2" y2="1">
+      <stop stop-color="#111c48"/><stop offset="1" stop-color="#29619c"/>
+    </linearGradient>
+  </defs>
+  <circle cx="36" cy="36" r="32" fill="url(#dawn)" stroke="#b47032" stroke-width="1.5"/>
+  <circle cx="36" cy="36" r="28" fill="none" stroke="#ffda94" stroke-width="1.5" stroke-dasharray="33 3 4 4"/>
+  <path fill="#eb572f" d="M11 42Q26 18 55 21L46 22L52 23Q27 27 11 42"/>
+  <path fill="#95d6f5" d="M13 47L26 31L34 40L45 27L59 46L48 38L51 44L42 37L28 48L24 41Z"/>
+  <path fill="#fff5db" stroke="#e7aa58" stroke-width="1.4" d="M36 0L40 18L38 45L50 41L45 48L39 49L36 55L33 49L27 48L22 41L34 45L32 18Z"/>
+  <path d="M36 12V43L38 19Z" fill="#42769a"/>
+  <path d="M36 50V62" stroke="#f6bd59" stroke-width="3.5"/>
+  <path fill="#db3e1c" stroke="#ffc45f" d="M36 58L41 63L36 70L31 63Z M36 42L40 46L36 50L32 46Z"/>
+</svg>

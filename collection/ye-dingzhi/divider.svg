@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 76">
+  <defs>
+    <linearGradient id="steel" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#163976"/><stop offset=".32" stop-color="#91c7de"/><stop offset=".49" stop-color="#ffffef"/>
+      <stop offset=".52" stop-color="#2b507d"/><stop offset="1" stop-color="#4687bf"/>
+    </linearGradient>
+    <linearGradient id="silk">
+      <stop stop-color="#8a2923" stop-opacity="0"/><stop offset=".28" stop-color="#eb502c"/>
+      <stop offset=".59" stop-color="#9b1821"/><stop offset="1" stop-color="#fa7834"/>
+    </linearGradient>
+    <path id="star" d="M0 -10L2 -2L9 0L2 2L0 10L-2 2L-9 0L-2 -2Z" fill="#ffcf69" stroke="#b57a28" stroke-width=".7"/>
+    <path id="bead" d="M0 -4L5 0L0 4L-5 0Z" fill="#2c6091" stroke="#a36d39"/>
+  </defs>
+  <path d="M0 38H620" stroke="#bf8e44" stroke-width="1"/>
+  <path d="M3 38Q76 38 121 39Q171 40 199 25Q236 7 268 24Q231 12 194 33Q142 54 3 38" fill="url(#silk)"/>
+  <path d="M84 37C127 -12 195 68 261 41C167 62 154 -4 84 37Z" fill="#315c93"/>
+  <circle cx="299" cy="38" r="33" fill="#fff9ed" stroke="#bc8947" stroke-width="1.2"/>
+  <circle cx="299" cy="38" r="28" fill="#21497b" stroke="#d2a462" stroke-width="2"/>
+  <path d="M232 38H300" stroke="#472529" stroke-width="9"/>
+  <path d="M236 34L244 42L252 34L260 42L268 34L276 42L284 34L292 42" fill="none" stroke="#e7ae5d" stroke-width="2"/>
+  <path d="M300 38L326 30L478 32L551 38L478 44L326 46Z" fill="url(#steel)" stroke="#1d3557" stroke-width="1.3"/>
+  <path d="M308 38H538" stroke="#fffded"/>
+  <path d="M299 44Q290 60 314 64Q302 55 315 38Q302 21 314 12Q290 16 299 32L286 38Z" fill="#c98c3c" stroke="#ffe6a6" stroke-width="2"/>
+  <path d="M293 38L303 31L314 38L303 45Z M220 38L234 30L241 38L234 46Z" fill="#bf2920" stroke="#f5b85b" stroke-width="2"/>
+  <path d="M189 62Q219 38 230 41Q204 40 185 56C172 66 142 64 132 59Q162 74 189 62" fill="url(#silk)"/>
+  <use href="#bead" x="570" y="38"/><use href="#bead" x="52" y="38"/>
+  <use href="#star" x="592" y="38"/><use href="#star" x="30" y="38"/><use href="#star" x="400" y="34"/>
+</svg>
