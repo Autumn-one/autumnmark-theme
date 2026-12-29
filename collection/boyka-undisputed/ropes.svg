@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 44" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ropes">
+      <stop stop-color="#ff443c" stop-opacity="0"/><stop offset=".3" stop-color="#fd4d3d"/>
+      <stop offset=".49" stop-color="#ffb361"/><stop offset=".51" stop-color="#c7e6f5"/>
+      <stop offset=".7" stop-color="#78bcdf"/><stop offset="1" stop-color="#568bc0" stop-opacity="0"/>
+    </linearGradient>
+    <g id="corner">
+      <path d="m305 11 29 6v10l-29 6-6-5V16Z" stroke="#d99c60" fill="#372d29"/>
+      <path d="m315 15 14 3v8l-14 3 3-7Z" fill="#ddad72"/>
+      <path d="m304 16 6 6-6 6m-20-14 9 8-9 8m-11-16 9 8-9 8" fill="none" stroke="#fbd29b" stroke-width="2"/>
+    </g>
+  </defs>
+  <path d="M0 16 264 16 320 20M0 22H340M0 28H264L320 24M720 16H456L400 20M720 22H380M720 28H456L400 24" stroke="url(#ropes)" fill="none" stroke-width="1.4"/>
+  <use href="#corner"/><use href="#corner" transform="translate(720 0) scale(-1 1)"/>
+</svg>

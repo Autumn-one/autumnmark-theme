@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64">
+  <defs>
+    <linearGradient id="foil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#fff8dc"/><stop offset=".56" stop-color="#edbd77"/><stop offset="1" stop-color="#ad6939"/>
+    </linearGradient>
+    <g id="point">
+      <path d="M0-30 4.21-10.16 0 0-4.21-10.16Z" fill="#3a2623" stroke="#ffdda0" stroke-width=".8"/>
+      <path d="M0-30V0L-4.21-10.16Z" fill="url(#foil)"/>
+    </g>
+  </defs>
+  <circle r="17" stroke="#e39b5b" stroke-width=".9" fill="#211a19"/>
+  <use href="#point"/><use href="#point" transform="rotate(45)"/>
+  <use href="#point" transform="rotate(90)"/><use href="#point" transform="rotate(135)"/>
+  <use href="#point" transform="rotate(180)"/><use href="#point" transform="rotate(225)"/>
+  <use href="#point" transform="rotate(270)"/><use href="#point" transform="rotate(315)"/>
+  <circle r="3.9" fill="#851813" stroke="#ffe8ba" stroke-width="1.5"/>
+</svg>

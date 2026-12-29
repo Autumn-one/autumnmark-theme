@@ -2196,6 +2196,27 @@
         "bytes": 420213,
         "sha256": "e8a653cbed082b72d96ce919c1be64518b458b7c0383734e2dc7c33fd27f48c0"
       }
+    },
+    {
+      "id": "boyka-undisputed",
+      "name": "终极斗士 · 博伊卡",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": true,
+      "background": "#121418",
+      "keywords": "终极斗士 終極鬥士 终极斗士4 博伊卡 尤里·博伊卡 斯科特·阿金斯 擂台 格斗 黑红 八角星 腾空旋踢 反身腾空踢 俄罗斯 救赎 深色 Yuri Boyka Undisputed Scott Adkins Guyver Kick 540 kick MMA redemption Юрий Бойка",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/boyka-undisputed/1/manifest.json",
+        "bytes": 25672,
+        "sha256": "91b30b9c2db76020131ef6443029f60e7bd8bf25c6089507d95de0757b125646"
+      },
+      "preview": {
+        "path": "collection/boyka-undisputed/preview.png",
+        "bytes": 825809,
+        "sha256": "2657ba8c43effbc200041e76e14fd65a71d22003cbb26775631d1278d53fb224"
+      }
     }
   ]
 }
