@@ -2663,16 +2663,16 @@
       "id": "wushuang",
       "name": "无双 · 一匣十三剑",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf6",
       "keywords": "少年歌行 少歌 动画 动漫 国漫 风花雪月 无双城 无双剑匣 无双小剑仙 少年剑仙 御剑术 十二飞剑 一匣十三剑 大明朱雀 云梭 青霜 凤箫 红叶 蝴蝶 绝影 破劫 杀生 玉如意 绕指柔 苍茫 宋燕回 亮色 Wu Shuang Wushuang The Great Journey of Teenagers Shao Nian Ge Xing",
       "api": 1,
       "manifest": {
-        "path": "plugins/wushuang/1/manifest.json",
-        "bytes": 45151,
-        "sha256": "1d0d615307c2b81d7dceba4b472eb3f6b890015b17c5f59088690e3a83fea255"
+        "path": "plugins/wushuang/2/manifest.json",
+        "bytes": 45156,
+        "sha256": "2a7829924fa772cb15c84f9dbcd695c45b9019155e62e3200a8c28140b17e367"
       },
       "preview": {
         "path": "collection/wushuang/preview.png",

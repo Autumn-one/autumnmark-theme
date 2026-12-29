@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, noise, tau, type Pen } from './api'
 
 export const gold = '#e5a033'
@@ -123,31 +124,37 @@ export function sword(c: Pen, x: number, y: number, angle: number, length: numbe
     c.fillRect(from - tail, -.35, tail, .7)
   }
   c.scale(length / 100, length / 100)
-  const metal = gradient(c, 0, -5, 0, 5, '#8c4b13', '#ffe183', '#fff8b6', '#c16a16', '#582719')
+  const metal = gilt(c, -30, -11, -22, 11)
   const edge = red ? '#981323' : ink
   const body = id === 9 ? wave : [3, 6, 7, 11, 12].includes(id) ? broad : slim
   c.save()
-  c.scale(1, 3.6)
-  c.fillStyle = gradient(c, 0, -5, 0, 5, color + '00', color + '90', color + '00')
-  c.fill(body)
+  c.translate(8, 0)
+  c.scale(1, .34)
+  const glow = c.createRadialGradient(0, 0, 3, 0, 0, 52)
+  glow.addColorStop(0, color + 'c0')
+  glow.addColorStop(.52, color + '52')
+  glow.addColorStop(1, color + '00')
+  c.fillStyle = glow
+  c.fillRect(-52, -52, 104, 104)
   c.restore()
-  c.fillStyle = gradient(c, 0, -4, 0, 4, color, '#ffffff', '#fffcde', color, edge)
-  c.strokeStyle = edge
-  c.lineWidth = .96
-  c.fill(body)
-  c.stroke(body)
-  shape(c, 'M-24 0L-11 -1.8L40 0L-11 1.8Z', red ? '#ed2503' : color)
-  shape(c, 'M-24 0L-11 -.55L35 0L-11 .55Z', '#fffad8')
-  c.fillStyle = edge
-  c.fillRect(-45, -2.15, 21, 4.3)
-  c.fillStyle = metal
-  for (let i = 0; i < 4; i++) c.fillRect(-43 + i * 3.4, -2.1, 1.28, 4.2)
-  shape(c, 'M-50 0L-46 -3L-42 0L-46 3Z', color, '#894116', 1)
+  polish(c, body, {
+    root: [-25, 0], tip: [50, 0], halfWidth: body === broad ? 5 : 3.8,
+    shadow: red ? '#75132e' : ink, tint: color, light: red ? '#fff0a1' : '#edfffd'
+  })
+  wrappedGrip(c, [-45, 0], [-24, 0], 4.7, edge, '#ffdc8c')
+  shape(c, 'M-50 0L-46 -3L-42 0L-46 3Z', metal, '#71381e', .75)
+  disc(c, -46, 0, 1.3, color)
   const guard = id % 2 || id === 12 ? wing : cloud
   c.fillStyle = metal
   c.fill(guard)
   c.strokeStyle = '#743e13'
   c.stroke(guard)
+  if (length > 54) {
+    shape(c, guard === wing
+      ? 'M-32 -9L-22 -3L-18 0L-25 -2ZM-32 9L-22 3L-18 0L-25 2Z'
+      : 'M-24 -9Q-30 0 -24 9L-18 5L-22 0L-18 -5Z', edge)
+    shape(c, 'M-30 0L-24 -4L-11 0L-24 4Z', metal, '#68371d')
+  }
   disc(c, -24, 0, 3.2, edge)
   disc(c, -24, 0, 2, color)
   disc(c, -24, -.78, .8, '#fff')

@@ -3,7 +3,7 @@
     "id": "wushuang",
     "name": "无双 · 一匣十三剑",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf6",
@@ -135,5 +135,9 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "blade.svg": "2/blade.svg",
+    "divider.svg": "2/divider.svg"
+  }
 }
