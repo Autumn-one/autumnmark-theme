@@ -1,3 +1,4 @@
+import { gilt, polish } from '../../src/themeInteraction/steel'
 import { clamp, noise, tau, type Pen } from './api'
 
 export const ink = '#401127'
@@ -94,24 +95,31 @@ export function flame(c: Pen, x: number, y: number, h: number, t: number, cold =
   c.restore()
 }
 
+const flameBlade = new Path2D('M-2 -5C26 -18 63 1 100 -10Q75 7 7 6L0 12Z')
+
 // The hilt sits at the origin. The point is one length along the positive x-axis.
 export function pin(c: Pen, x: number, y: number, angle: number, length: number, sword = false) {
   c.save()
   c.translate(x, y)
   c.rotate(angle)
   c.scale(length / 100, length / 100)
-  const edge = c.createLinearGradient(0, -8, 0, 7)
-  for (const [n, col] of [[0, ink], [.26, red], [.45, orange], [.5, light], [.59, gold], [.66, '#981520'], [1, ink]] as const) edge.addColorStop(n, col)
   if (sword) {
-    path(c, 'M-2 -5C26 -18 63 1 100 -10Q75 7 7 6L0 12Z', edge, gold, 1.1)
+    polish(c, flameBlade, {
+      root: [0, 0], tip: [100, -4], halfWidth: 8, shadow: '#450e32', tint: red, light: '#ffe89c'
+    })
     path(c, 'M4 -5Q42 -26 64 -10Q40 -15 23 -7L52 -9L32 -4Z', orange, light)
     path(c, 'M4 3C35 -1 72 5 100 -10Q85 5 4 5Z', light)
-  } else path(c, 'M-3 -4L60 -1.8L100 0L60 1.8L-3 4Z', edge, orange, .9)
+  } else {
+    const edge = c.createLinearGradient(0, -8, 0, 7)
+    for (const [n, col] of [[0, ink], [.26, red], [.45, orange], [.5, light], [.59, gold], [.66, '#981520'], [1, ink]] as const) edge.addColorStop(n, col)
+    path(c, 'M-3 -4L60 -1.8L100 0L60 1.8L-3 4Z', edge, orange, .9)
+  }
   path(c, 'M-33 0L-22 -5L-23 -2L0 -2V2H-23L-22 5Z', ink, gold, .9)
+  const rim = sword ? gilt(c, -12, -13, 5, 14) : gold
   for (const sign of [-1, 1]) {
     c.save()
     c.scale(1, sign)
-    path(c, 'M-11 0Q-12 12 -27 15Q-14 15 -5 8Q-13 18 -5 22Q-7 10 10 5L22 6L9 1Z', '#8a1123', gold, .85)
+    path(c, 'M-11 0Q-12 12 -27 15Q-14 15 -5 8Q-13 18 -5 22Q-7 10 10 5L22 6L9 1Z', '#8a1123', rim, .85)
     path(c, 'M-5 9Q1 2 11 4L-5 2Z', orange)
     c.restore()
   }

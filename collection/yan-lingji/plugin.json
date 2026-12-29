@@ -3,7 +3,7 @@
     "id": "yan-lingji",
     "name": "焰灵姬 · 百越心火",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffcf7",
@@ -135,5 +135,8 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "pins.svg": "2/pins.svg"
+  }
 }
