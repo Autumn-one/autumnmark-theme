@@ -1,3 +1,4 @@
+import { reflection } from '../reflection'
 import type { Pen } from '../arcs/ink'
 import {
   gold,
@@ -115,6 +116,8 @@ function tassel(c: Pen, t: number, flow: number) {
   })
 }
 
+const iceBevel = new Path2D('M0 -230L8 -202L8 -45L12 -31L5 -29L2 -64ZM0 -230L-8 -202L-8 -45L-11 -32L-6 -33L-1 -95Z')
+
 export function sword(c: Pen, t: number, flow = 1, cord = true) {
   if (cord) tassel(c, t, flow)
   path(c, 'M-7 4 L-5 57 L-8 66 L0 85 L8 66 L5 57 L7 4 Z', lacquer(c, 6), '#142954', 1.9)
@@ -161,6 +164,7 @@ export function sword(c: Pen, t: number, flow = 1, cord = true) {
     'M0 -231 L7 -201 L7 -45 L12 -29 L6 -14 L0 -12 Z',
     linear(c, 0, -227, 0, -10, '#093175', '#1076ba', '#38bfe6', '#0a509e', '#092152')
   )
+  reflection(c, iceBevel, [0, -32], [0, -230], .48 + .31 * sin(t * 4), '#001e6499', '#8ff5ffb8')
   path(c, 'M0 -223 L1.1 -72 L0 -45 L-1.5 -72 Z', snow)
   path(c, 'M0 -215 L3 -180 L2 -95 L4 -56 L5.8 -190 Z', '#dbfcff6b')
   path(c, 'M0 -230 L-8 -202 L-8 -49 L-12 -30 M1 -227 L8 -202 L8 -37', null, '#f9ffff', 1.4)

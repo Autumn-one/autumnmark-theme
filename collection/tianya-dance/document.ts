@@ -1,4 +1,5 @@
-import { accent, arch, at, band, blade, dot, lake, light, line, points, repeat, shard, sword } from '../../src/documentBlocks/drawing'
+import { accent, arch, at, band, dot, lake, light, line, points, repeat, shard } from '../../src/documentBlocks/drawing'
+import { jian as blade, swordSeal as sword } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

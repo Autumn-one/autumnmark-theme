@@ -1,16 +1,22 @@
+import { gilt, polish, wrappedGrip } from '../steel'
 import { coordinates, dot, ease, fill, stroke, trace, turn, unit, wash, type Frame, type Pen } from './ink'
+
+const steel = new Path2D('M0 -50L3 -40V-3H-3V-40Z')
+const guard = new Path2D('M-12 -7Q-8 -2 -4 -4L0 -8L4 -4Q8 -2 12 -7L7 0L0 3L-7 0Z')
 
 function blade(c: Pen, scale: number, swing: number) {
   c.save()
   c.scale(scale, scale)
   c.rotate(swing)
-  const steel = 'M0 -50L3 -40V-3H-3V-40Z'
-  fill(c, '#c9fdff', steel)
-  stroke(c, '#2666a7', 1.1, steel)
-  stroke(c, '#43beec', 1.1, 'M0 -45V-3')
-  stroke(c, '#173f7e', 3.6, 'M0 0V14')
-  fill(c, '#158aca', 'M-12 -6L0 -3L12 -6L6 1H-6Z')
-  dot(c, 0, -2, 2.1, '#ecfcff')
+  polish(c, steel, {
+    root: [0, -3], tip: [0, -50], halfWidth: 3, shadow: '#0c3773', tint: '#24a9e9', light: '#eaffff'
+  })
+  wrappedGrip(c, [0, 0], [0, 14], 3.8, '#173f7e', '#97e7ff')
+  c.fillStyle = gilt(c, -12, -7, 12, 0)
+  c.fill(guard)
+  dot(c, 0, -2, 3.1, '#174796')
+  dot(c, 0, -2, 1.9, '#72ecff')
+  dot(c, -.4, -2.6, .82, '#fff')
   c.translate(0, 14)
   c.rotate(-swing * 0.6)
   stroke(c, '#3266ad', 1, 'M0 0Q6 3 4 10M4 10L2 20M4 10L6 20M4 10L4 21')

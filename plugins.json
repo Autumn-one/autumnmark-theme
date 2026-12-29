@@ -1296,7 +1296,7 @@
     },
     {
       "id": "tianya-dance",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "一舞惊鸿",
@@ -1305,9 +1305,9 @@
       "background": "#f5faff",
       "keywords": "诛仙 誅仙 陆雪琪 陸雪琪 天水寨 天琊 鬼厉 Zhu Xian Jade Dynasty Lu Xueqi",
       "manifest": {
-        "path": "plugins/tianya-dance/4/manifest.json",
-        "bytes": 77110,
-        "sha256": "3a5a507e28d6c255285547e44524373d8f001c34d83ff53630c0f5e74e17261e"
+        "path": "plugins/tianya-dance/5/manifest.json",
+        "bytes": 77121,
+        "sha256": "13344070100d8a68c7e7203a8e214eb72656bea2492082494db9e59dc43e07dd"
       },
       "preview": {
         "path": "collection/tianya-dance/preview.png",

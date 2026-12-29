@@ -146,12 +146,20 @@ const silk: Shape = (c, f) => {
   }
 }
 const dance = layers(plant(silk, 21), plant(sword, 17, 0, -4, 1.3))
-export const tianyaDance: Design = {
-  charge: layers(orbit(silk, 3, 17, 11, 1), plant(sword, 17)),
-  release: dual(sword, sword, 20, 3, -15, true),
-  ...tianyaGestures,
-  combo: layers(spiral(sword, 10, 2, 10), dance),
-  flick: flight(sword, 5, 17, -24, false, PI / 2),
-  dwell: layers(plant(sword, 16, -5, -8), ripple('#8cbdea', 12, 3)),
-  selection: silk
-}
+export const tianyaDance: Design = (() => {
+  const bevel = layers(
+    icon('M0 -11L1.3 3H0Z', '#1e63b0', '#1b5589'),
+    line('M0 -10V4', '#eeffff', .64),
+    line('M-4 2Q0 6 4 2M-1 9H1', '#e6ae59', 1.25)
+  )
+  const inlaid = layers(sword, bevel)
+  return {
+    charge: layers(orbit(silk, 3, 17, 11, 1), plant(inlaid, 17)),
+    release: dual(inlaid, inlaid, 20, 3, -15, true),
+    ...tianyaGestures,
+    combo: layers(spiral(inlaid, 10, 2, 10), dance, plant(bevel, 17, 0, -4, 1.3)),
+    flick: flight(inlaid, 5, 17, -24, false, PI / 2),
+    dwell: layers(plant(inlaid, 16, -5, -8), ripple('#8cbdea', 12, 3)),
+    selection: silk
+  }
+})()

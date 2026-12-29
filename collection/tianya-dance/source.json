@@ -4,7 +4,7 @@
   "dark": false,
   "background": "#f5faff",
   "keywords": "诛仙 誅仙 陆雪琪 陸雪琪 天水寨 天琊 鬼厉 Zhu Xian Jade Dynasty Lu Xueqi",
-  "revision": 4,
+  "revision": 5,
   "author": "AutumnMark",
   "scene": {
     "effect": "moonBlade",
@@ -42,5 +42,8 @@
     "wing"
   ],
   "sidebar": 76,
-  "writing": false
+  "writing": false,
+  "assetOverrides": {
+    "assets/themes/tianya-dance-mark.svg": "5/tianya-dance-mark.svg"
+  }
 }
