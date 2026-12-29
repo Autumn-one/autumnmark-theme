@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 import { amber, dial, jade, pearl, ring, shape, silk, sparks, star, sun, wash } from './ink'
 
@@ -48,21 +49,22 @@ export function thunder(c: Pen, t: number, storm: boolean) {
   star(c, 0, 0, 98, pearl, t * .5)
 }
 
+const embryo = new Path2D('M0 0L-13-164L-20-191L-8-217H8L20-191L13-164Z')
+
 function sword(c: Pen) {
-  shape(c, 'M0 0 L-13 -164 -20 -191 -8 -217 H8 L20 -191 13 -164Z',
-    wash(c, -18, 0, 36, 0, '#0c4750', '#54d5c7', pearl, '#087c77', '#0b343a'), '#b17a29', 2)
-  shape(c, 'M0 -8L-4 -171 -12 -194H12L4 -171Z', jade, '#ffdf84', 1.2)
+  polish(c, embryo, {
+    root: [0, -210], tip: [0, 0], halfWidth: 14,
+    shadow: '#063739', tint: '#159b90', light: '#e7ffe6'
+  })
+  shape(c, 'M0 -8L-4 -171 -12 -194H12L4 -171Z', '#064545', '#ffdf84', 1.2)
   for (let i = 0; i < 7; i++) star(c, 0, -177 + i * 15, 5, '#fdda81')
   shape(c, 'M-7 -203V-265L0 -282 7 -265V-203Z', jade, amber, 3)
-  for (let i = 0; i < 6; i++) {
-    c.fillStyle = i % 2 ? '#d79027' : '#fff6be'
-    c.fillRect(-7, -256 + i * 7, 14, 2)
-  }
+  wrappedGrip(c, [0, -217], [0, -263], 13, jade, '#ffe5a0')
   for (const side of [1, -1]) {
     c.save()
     c.scale(side, 1)
     shape(c, 'M0 -181L-27 -197 -53 -231 -29 -215 -37 -229 -12 -215 0 -224Z',
-      wash(c, 0, -225, 0, 42, '#8c4218', '#ffee93', '#c47314', '#693a1c'), silk, 1.7)
+      gilt(c, -24, -229, -9, -184), silk, 1.7)
     shape(c, 'M-39 -216L-16 -202 -8 -207 -10 -190Z', jade)
     c.restore()
   }

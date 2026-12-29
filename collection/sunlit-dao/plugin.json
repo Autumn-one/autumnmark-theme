@@ -3,7 +3,7 @@
     "id": "sunlit-dao",
     "name": "荒天帝 · 以身为种",
     "author": "AutumnMark",
-    "revision": 2,
+    "revision": 3,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf7",
@@ -107,5 +107,8 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "sword.svg": "3/sword.svg"
+  }
 }
