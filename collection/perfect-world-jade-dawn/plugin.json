@@ -1,0 +1,106 @@
+{
+  "entry": {
+    "id": "perfect-world-jade-dawn",
+    "name": "柳神 · 万界逢春",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fcfdf8",
+    "keywords": "完美世界 完美世界动画 完美世界动漫 柳神 祖祭灵 祖祭靈 柳神法 石村 石昊 三千世界 万界逢春 一叶之约 亮色 浅色 Perfect World Liu Shen Liushen Willow Deity Jade Dawn"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--jade-scroll:0.5%;--jade-face:50%;--jade-volume:'卷一';--jade-ink:#104e3e}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--jade-scroll:25.25%;--jade-face:38%;--jade-volume:'卷二';--jade-ink:#124956}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--jade-scroll:50%;--jade-face:50%;--jade-volume:'卷三';--jade-ink:#714920}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--jade-scroll:74.75%;--jade-face:49%;--jade-volume:'卷四';--jade-ink:#064936}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--jade-scroll:99.5%;--jade-face:28%;--jade-inset:56%;--jade-mask:linear-gradient(90deg,transparent,#000 24% 57%,transparent);--jade-volume:'卷五';--jade-ink:#663a50}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 76,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#0a6c57",
+      "secondary": "#ae712b"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "altar",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "点击生柳，右键结界，中键唤出黄金神链。按住左键聚光，松手放出柳枝。顺时针画圈展开三千神国，逆时针画圈看雷击木重生。点击五幅封面的右侧可施展各卷术法。",
+        "names": {
+          "1": "石村初曦",
+          "2": "雷木抽青",
+          "3": "三千神国",
+          "4": "一枝镇界",
+          "5": "一叶之约"
+        }
+      },
+      "en": {
+        "hint": "Click to sprout a willow, right-click to raise a ward and middle-click for golden chains. Hold to gather light, then release a volley of branches. Trace clockwise for the worlds or counterclockwise for rebirth. Click the right half of each cover for its scene.",
+        "names": {
+          "1": "First Light",
+          "2": "From the Ashes",
+          "3": "Three Thousand Worlds",
+          "4": "A Single Branch",
+          "5": "The Promise"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 石村初曦\n\n天还没亮，石昊就在村口练拳了。最后一拳打偏，惊落一滴露水。那滴露水在他鼻尖上悬了一会儿，才轻轻落下。\n\n> 大荒的夜那么长，村口却总亮着一枝柳。\n\n## 柳下问道\n\n他问，走出这片大山，还要走多远？柳枝拨开晨雾，把路指给他看。\n\n---\n\n[TOC]\n\n# 雷木抽青\n\n雷火烧了一夜。第二天，孩子们围住焦黑的树桩，踮起脚，数那一抹**新绿**上有几片叶子。\n\n<!-- tabs -->\n\n## | 旧木\n\n树皮上的裂痕已经很深，细雨顺着纹路，一直流到根须。\n\n## | 新生\n\n一枝嫩柳垂进水里。风过时，水底也有一株完整的树。\n\n<!-- /tabs -->\n\n# 三千神国\n\n枝头缀满晶莹的光。凑近看，每一团光里都有山河，也有等人回家的灯火。\n\n| 所见 | 所闻 | 柳枝所至 |\n| :--- | :--- | :--- |\n| 石村 | 炊烟下的笑声 | 守一方安宁 |\n| 大荒 | 群山间的雷鸣 | 唤枯木逢春 |\n| 界海 | 岁月深处的潮声 | 照万家灯火 |\n\n# 一枝镇界\n\n又有人要动她的弟子。柳神抬手，枝条越过天穹，金色的光从远处折回。四野忽然静了。\n\n# 一叶之约\n\n石昊摊开掌心。多年前落在手中的那片柳叶，叶脉深处，仍有春天。\n",
+      "en": "# First Light\n\nShi Hao was practicing before dawn. His last punch shook a drop of dew from the willow. It hung just above his nose before falling.\n\n> However long the night, one branch kept watch at the gate.\n\n## Beneath the Willow\n\nHow far did the road go beyond the peaks? A branch parted the mist to show him.\n\n---\n\n[TOC]\n\n# From the Ashes\n\nLightning burned all night. In the morning the children stood on tiptoe to count the **new leaves**.\n\n<!-- tabs -->\n\n## | Old wood\n\nRain traced the cracks in the blackened bark all the way down to the roots.\n\n## | New life\n\nA single shoot touched the pond. A whole tree stirred in its reflection.\n\n<!-- /tabs -->\n\n# Three Thousand Worlds\n\nEach drop held a country of its own. Beyond the mountains, someone had left a light burning.\n\n| Place | Sound | Gift |\n| :--- | :--- | :--- |\n| Stone Village | Laughter | Shelter |\n| Wilderness | Thunder | Renewal |\n| Boundary Sea | The tide | Light |\n\n# A Single Branch\n\nThey had come for her student. One branch swept across the heavens. The valley fell silent.\n\n# The Promise\n\nShi Hao opened his hand. Spring still ran through the veins of the leaf she had given him.\n"
+    }
+  },
+  "media": [
+    "daybreak.webp",
+    "rain.webp",
+    "worlds.webp",
+    "branch.webp",
+    "parting.webp",
+    "scroll.webp",
+    "crest.svg",
+    "bough.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "paper",
+    "rustle",
+    "altar",
+    "shatter"
+  ]
+}

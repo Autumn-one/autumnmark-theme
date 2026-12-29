@@ -1860,6 +1860,27 @@
         "bytes": 1465965,
         "sha256": "c0f2b32dc7d7f8b88a0533a54b44e637ef981240bf545b6f2822bfa0210a8c5e"
       }
+    },
+    {
+      "id": "perfect-world-jade-dawn",
+      "name": "柳神 · 万界逢春",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fcfdf8",
+      "keywords": "完美世界 完美世界动画 完美世界动漫 柳神 祖祭灵 祖祭靈 柳神法 石村 石昊 三千世界 万界逢春 一叶之约 亮色 浅色 Perfect World Liu Shen Liushen Willow Deity Jade Dawn",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/perfect-world-jade-dawn/1/manifest.json",
+        "bytes": 22619,
+        "sha256": "c67335efc40e0e0bfa662f4510a460e2a8caf244fb0a81b3a839ef88a4436651"
+      },
+      "preview": {
+        "path": "collection/perfect-world-jade-dawn/preview.png",
+        "bytes": 666398,
+        "sha256": "ffc8dd57e11dba3ff131eaae2ba758afe447c3078ab6503bd1fc915ef39310c1"
+      }
     }
   ]
 }

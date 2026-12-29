@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 50" fill="none">
+  <defs>
+    <linearGradient id="gold"><stop stop-color="#ac8026" stop-opacity="0"/><stop offset=".7" stop-color="#cfa04a"/><stop offset="1" stop-color="#967027"/></linearGradient>
+    <linearGradient id="jade" x2=".6" y2="1"><stop stop-color="#89c788"/><stop offset=".6" stop-color="#188265"/><stop offset="1" stop-color="#015244"/></linearGradient>
+    <g id="spray">
+      <path d="M0 25Q35 28 101 25T195 25M82 28Q153 38 188 23M77 24Q120 18 134 25" stroke="url(#gold)" stroke-width="1.4"/>
+      <path d="M105 6Q127 22 157 22Q129 9 105 6M144 10Q163 22 182 23Q161 7 144 10M99 41Q136 33 147 26Q135 39 99 41M154 43Q164 32 186 26Q173 39 154 43" fill="url(#jade)"/>
+      <path d="M66 24l7 -3 7 3-7 3Z M181 14l3 -4 3 4-3 4Z" fill="#b17d2c"/>
+      <circle cx="137" cy="36" r="1.7" fill="#c88c30"/>
+    </g>
+  </defs>
+  <use href="#spray"/><use href="#spray" transform="translate(420) scale(-1 1)"/>
+  <path d="M210 1Q212 15 232 25Q215 31 210 49Q205 31 188 25Q208 15 210 1Z" fill="#fffbde" stroke="#c7943b" stroke-width="1.5"/>
+  <path d="M210 7Q194 29 210 41Q226 29 210 7Z" fill="url(#jade)"/>
+  <path d="M210 9L212 24 210 39 208 24Z" fill="#b3ffce"/>
+</svg>

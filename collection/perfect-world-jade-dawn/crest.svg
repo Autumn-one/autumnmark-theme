@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="leaf" x2="0.72" y2="1"><stop stop-color="#00a678"/><stop offset="1" stop-color="#004437"/></linearGradient>
+    <linearGradient id="wire" x2="0" y2="1"><stop stop-color="#ab701b"/><stop offset=".48" stop-color="#f1d088"/><stop offset="1" stop-color="#996321"/></linearGradient>
+    <g id="wing">
+      <path d="M48 81C45 57 11 71 4 29Q20 44 33 45Q20 31 21 15C31 33 46 30 48 81Z" fill="url(#leaf)" stroke="url(#wire)" stroke-width="2"/>
+      <path d="M8 36Q18 52 33 53T49 80Q43 46 28 32" stroke="#e5efc3" stroke-width="1.7"/>
+      <path d="M9 62Q29 57 48 83Q23 64 9 62" fill="#bb883c"/>
+    </g>
+  </defs>
+  <circle cx="50" cy="46" r="34" stroke="url(#wire)" stroke-width="2"/>
+  <use href="#wing"/><use href="#wing" transform="translate(100) scale(-1 1)"/>
+  <path d="M50 3C48 18 23 42 50 70C77 42 52 18 50 3Z" stroke="url(#wire)" stroke-width="2.5" fill="#fff8d7"/>
+  <path d="M50 17Q31 43 50 62Q69 43 50 17Z" fill="url(#leaf)"/>
+  <path d="M50 21L53 42L50 62L47 42Z" fill="#c3ffe4"/>
+  <path d="M50 74L56 85L50 98L44 85Z" fill="url(#wire)"/>
+</svg>
