@@ -3,7 +3,7 @@
     "id": "zhao-yuzhen",
     "name": "赵玉真 · 道剑仙",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf8",
@@ -135,5 +135,8 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "jian.svg": "2/jian.svg"
+  }
 }

@@ -2642,16 +2642,16 @@
       "id": "zhao-yuzhen",
       "name": "赵玉真 · 道剑仙",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf8",
       "keywords": "少年歌行 风花雪月篇 动画 动漫 国漫 赵玉真 道剑仙 青城山 无量剑阵 青霄剑 离火阵心诀 大龙象力 太乙狮子诀 桃花剑 一剑入神游 李寒衣 雪月剑仙 亮色 Zhao Yuzhen Zhao Yu Zhen Shao Nian Ge Xing Great Journey of Teenagers",
       "api": 1,
       "manifest": {
-        "path": "plugins/zhao-yuzhen/1/manifest.json",
-        "bytes": 45613,
-        "sha256": "8116026c0352218af2fe615c6afc677205d80488bb65dfc8ab639826098fb766"
+        "path": "plugins/zhao-yuzhen/2/manifest.json",
+        "bytes": 45615,
+        "sha256": "5201d4df568337e6fa71b0fa345e31f62315ddff987198543e6ff4f17e234c6c"
       },
       "preview": {
         "path": "collection/zhao-yuzhen/preview.png",

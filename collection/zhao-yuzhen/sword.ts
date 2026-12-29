@@ -1,6 +1,9 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 import { deep, disc, flare, gold, gradient, halo, ivory, jade, mint, path, pink, ring, rose, scatter, star, stroke } from './brush'
 import { fullChargeMs } from './techniques'
+
+const edgePath = new Path2D('M0-62L3-50L4 12L0 19L-4 12L-3-50Z')
 
 type Blade = 'jade' | 'wood' | 'sun'
 const blades = {
@@ -16,17 +19,20 @@ export function sword(c: Pen, x: number, y: number, size: number, a: number, typ
   c.translate(x, y)
   c.rotate(a)
   c.scale(size, size)
-  const steel = gradient(c, -4, 0, 4, 0, ivory, edge, '#ffffff', tone, shade)
-  path(c, 'M0-62L3-50L4 12L0 19L-4 12L-3-50Z', steel, shade, .77)
-  path(c, 'M0-60V10M0-24L2-17L0-10L-2-17Z', null, ivory, .6)
-  path(c, 'M-2 14H2L2.25 35L0 39L-2.25 35Z', shade, gold)
-  const brass = gradient(c, -13, 0, 13, 0, '#875021', '#ffdc7c', ivory, '#c38328', '#ffe58a')
+  polish(c, edgePath, {
+    root: [0, 14], tip: [0, -62], halfWidth: 4, shadow: shade, tint: tone,
+    light: type === 'wood' ? '#ffbc87' : type === 'sun' ? '#fff6a8' : '#e0fff8',
+    grain: type === 'wood'
+  })
+  wrappedGrip(c, [0, 16], [0, 36], 4.7, shade, '#ffdc9a')
+  const brass = gilt(c, -13, -1, 13, 6)
   path(c, 'M0 4L5 13Q11 14 15 9Q14 17 5 18L0 23L-5 18Q-14 17-15 9Q-11 14-5 13Z', brass, shade)
   path(c, 'M0 7L5 15L0 20L-5 15ZM0 31L4 36L0 41L-4 36Z', shade, gold)
-  disc(c, 0, 15, 2, edge)
+  disc(c, 0, 15, 2.6, edge)
+  disc(c, -.75, 14.3, .83, ivory)
   disc(c, 0, 36, 1.6, ivory)
   if (size > .46) {
-    path(c, 'M-2 22L2 25L-2 28L2 31M-1-6L1-5L-1-2L1 0L0 5', null, gold, .8)
+    path(c, 'M-1-6L1-5L-1-2L1 0L0 5', null, gold, .8)
     c.translate(0, 40)
     c.rotate(wind)
     path(c, 'M0 0Q-2 7 2 10Q6 16 1 24Q3 17-1 15Q-6 12 0 0', rose)
