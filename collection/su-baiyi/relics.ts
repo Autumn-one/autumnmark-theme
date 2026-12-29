@@ -1,5 +1,8 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, noise, tau, type Pen } from './api'
 import { blue, brush, cyan, flare, glow, gold, ivory, line, night, poly, ramp, red, stroke } from './brush'
+
+const kunlun = new Path2D('M-4.3 25L-3 -42L0 -57L3 -42L4.3 25Z')
 
 export function sword(c: Pen, x: number, y: number, size: number, angle: number, warm = false) {
   if (size < .1) return
@@ -9,13 +12,12 @@ export function sword(c: Pen, x: number, y: number, size: number, angle: number,
   c.scale(size / 100, size / 100)
   const edge = warm ? '#e33a1a' : blue
   const light = warm ? '#fcde88' : cyan
-  const steel = ramp(c, -4, 0, 4, 0, night, edge, '#ffffff', '#f1ffff', edge, night)
-  poly(c, steel, -4.3, 25, -3, -42, 0, -57, 3, -42, 4.3, 25)
-  stroke(c, night, .62)
-  poly(c, light, -1.9, 19, 0, -51, 1.7, 17, 0, 21)
-  line(c, 0, -53, 0, 18, '#fff', .96)
-  poly(c, night, -2.8, 24, 2.8, 24, 2.2, 43, 0, 46, -2.2, 43)
-  for (let i = 0; i < 5; i++) line(c, -2.4, 28 + 3 * i, 2.4, 26 + 3 * i, gold, 1)
+  polish(c, kunlun, {
+    root: [0, 25], tip: [0, -57], halfWidth: 4.3,
+    shadow: warm ? '#6d2231' : night, tint: edge, light: warm ? '#ffefbb' : '#dbffff'
+  })
+  wrappedGrip(c, [0, 23], [0, 44], 5.3, night, light)
+  const bronze = gilt(c, -5, 18, 5, 21)
   for (const sign of [-1, 1]) {
     c.save()
     c.scale(sign, 1)
@@ -24,10 +26,11 @@ export function sword(c: Pen, x: number, y: number, size: number, angle: number,
     poly(c, ivory, 3, 20, 10, 20, 13, 16, 11, 21, 5, 23)
     c.restore()
   }
-  poly(c, gold, 0, 14, 5.1, 21, 0, 29, -5.1, 21)
+  poly(c, bronze, 0, 14, 5.1, 21, 0, 29, -5.1, 21)
   poly(c, night, 0, 16, 3.4, 21, 0, 27, -3.4, 21)
   flare(c, 0, 21, 4, light)
-  poly(c, gold, 0, 40, 4, 43, 0, 48, -4, 43)
+  poly(c, gilt(c, -4, 41, 4, 44), 0, 39, 4, 43, 0, 48, -4, 43)
+  poly(c, night, 0, 41, 2, 43, 0, 45, -2, 43)
   c.restore()
 }
 

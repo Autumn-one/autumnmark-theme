@@ -3,7 +3,7 @@
     "id": "su-baiyi",
     "name": "苏白衣 · 天凝入梦",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#f9fcff",
@@ -136,5 +136,9 @@
     "midnight",
     "theatre",
     "reunion"
-  ]
+  ],
+  "assetOverrides": {
+    "sword.svg": "2/sword.svg",
+    "divide.svg": "2/divide.svg"
+  }
 }
