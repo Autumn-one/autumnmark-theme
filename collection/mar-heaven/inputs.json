@@ -22,6 +22,7 @@
   "src/themeInteraction/pointerArt.ts",
   "src/themeInteraction/pointerPath.ts",
   "src/themeInteraction/selection.ts",
+  "src/themeInteraction/steel.ts",
   "src/themeMotion/coverMotion.ts",
   "src/themeMotion/index.ts",
   "src/themeMotion/motion.css",

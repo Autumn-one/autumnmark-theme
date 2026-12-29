@@ -1422,7 +1422,7 @@
     },
     {
       "id": "mar-heaven",
-      "revision": 5,
+      "revision": 6,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "魔兵传奇 · 童话之门",
@@ -1431,9 +1431,9 @@
       "background": "#fffcf3",
       "keywords": "魔兵傳奇 魔法世界 魔兵天界 童話之門 虎水银太 銀太 百宝 百寶 巴波 多洛丝 魔石 棋兵 メルヘヴン MÄR Heaven MAR Heaven Märchen Awakens Romance Ginta Babbo ÄRM",
       "manifest": {
-        "path": "plugins/mar-heaven/5/manifest.json",
+        "path": "plugins/mar-heaven/6/manifest.json",
         "bytes": 89776,
-        "sha256": "34765bc69a259f22421ff8ffb96fa4685ca89caa600af2cb74cf7628086dffed"
+        "sha256": "bf720a7e7f7f80dae44c7c93a00c1ee0a56a6f341c8bee319b14e8f0d3ffe07c"
       },
       "preview": {
         "path": "collection/mar-heaven/preview.png",

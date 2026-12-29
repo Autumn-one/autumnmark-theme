@@ -1,3 +1,4 @@
+import { polish, wrappedGrip } from '../steel'
 import { unit as clamp, ease as out, type Pen } from '../arcs/ink'
 import type { Point } from '../canvas'
 
@@ -713,6 +714,8 @@ export function streak(c: Pen, points: Point[], weight = 1) {
   spark(c, p.x, p.y, 8 * weight, '#3faeff')
 }
 
+const shortSword = new Path2D('M-29 -8L14 -11L70 0L14 11L-29 8Z')
+
 export function blade(c: Pen, t: number) {
   const u = out(t / 0.58)
   group(c, 0, 0, -0.4, 1, () => {
@@ -723,9 +726,12 @@ export function blade(c: Pen, t: number) {
       grad(c, -129, 0, x, 0, '#4190f400', '#1ab3eb', '#eefeff')
     )
     group(c, x, 0, 0, 0.93, () => {
-      shape(c, [-29, -8, 14, -11, 70, 0, 14, 11, -29, 8], metal(c), '#102750', 1.8)
-      shape(c, [-29, 0, 67, 0, 13, -7], '#f5ffff')
-      shape(c, [-75, 6, -75, -6, -31, -6, -31, 6], metal(c), '#102750', 2)
+      polish(c, shortSword, {
+        root: [-29, 0], tip: [70, 0], halfWidth: 10,
+        shadow: '#162754', tint: '#489cd5', light: '#e9ffff'
+      })
+      wrappedGrip(c, [-75, 0], [-28, 0], 11, '#1d4073', '#90fff6')
+      gem(c, -74, 0, 6, ruby)
       shape(c, [-33, -19, -25, -26, -25, 26, -33, 19], gold(c, -22, 22), '#7c4112', 1.4)
       gem(c, -30, 0, 7, ruby)
       spark(c, 51, -2, 11, '#a5ffff')
