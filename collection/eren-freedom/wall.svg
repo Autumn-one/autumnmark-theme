@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 124" fill="none">
+  <defs>
+    <linearGradient id="stone" x2=".1" y2="1">
+      <stop stop-color="#619494"/><stop offset=".13" stop-color="#9ec1b5"/><stop offset="1" stop-color="#d3e0c7"/>
+    </linearGradient>
+    <pattern id="blocks" width="38" height="17" patternUnits="userSpaceOnUse">
+      <path d="M0 0H38M0 8H38M0 0V8M18 8V17" stroke="#416d6f" opacity=".43"/>
+    </pattern>
+    <path id="wall" d="M0 99C111 81 240 95 362 64Q469 38 520 25V124H0Z"/>
+    <g id="tower" stroke="#517c77">
+      <path d="M0 104L3 6H21L27 104" fill="#b9d1c2"/>
+      <path d="M17 104L13 7H21L27 104" fill="#81a89e"/>
+      <path d="M0 6V0H23V6ZM5 12H9V19H5Z" fill="#f4d799"/>
+    </g>
+  </defs>
+  <circle cx="360" cy="69" r="45" fill="#f2cc83"/>
+  <circle cx="360" cy="69" r="52" stroke="#cd9859"/>
+  <path d="M90 91L195 66L231 73L278 52L301 60L341 47L433 78V104H90Z" fill="#a3c8c6"/>
+  <path d="M194 58Q219 49 263 47L301 49ZM317 42Q353 36 398 40ZM344 17L473 14L433 18Z" fill="#fffdf4"/>
+  <use href="#wall" fill="url(#stone)"/>
+  <use href="#wall" fill="url(#blocks)"/>
+  <path d="M20 100C130 82 240 95 362 64Q469 38 520 25" stroke="#527f7a" stroke-width="4"/>
+  <use href="#tower" transform="translate(241 74) scale(.54)"/>
+  <use href="#tower" transform="translate(305 66) scale(.69)"/>
+  <use href="#tower" transform="translate(386 47) scale(.83)"/>
+  <use href="#tower" transform="translate(478 21) scale(1.05)"/>
+  <path d="M414 124V94Q427 66 442 88V124" stroke="#678e85" stroke-width="6" fill="#466f6f"/>
+  <path d="M0 103Q145 90 227 106T390 104L459 94L520 104V124H0" fill="#669b90"/>
+  <path d="M40 109Q164 96 247 114T447 107L520 90V124H0Z" fill="#377577"/>
+  <path d="M240 18Q255 17 262 25Q267 14 282 10Q266 19 263 30Q253 21 240 18M302 25Q312 27 317 34Q321 26 329 26Q319 32 318 38Q313 31 302 25M191 43Q200 40 207 45Q210 38 220 37Q211 41 208 49Z" fill="#184d5c"/>
+</svg>

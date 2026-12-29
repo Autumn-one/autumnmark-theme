@@ -1,0 +1,112 @@
+{
+  "entry": {
+    "id": "eren-freedom",
+    "name": "艾伦·耶格尔 · 自由之海",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fcfcf7",
+    "keywords": "进击的巨人 進撃の巨人 進擊的巨人 艾伦耶格尔 艾伦·耶格尔 艾連·葉卡 艾倫·耶格爾 エレン・イェーガー 调查兵团 自由之翼 战锤巨人 始祖巨人 进击巨人 硬质化 地鸣 道路 立体机动装置 动漫 精选 浅色 亮色 Attack on Titan Eren Yeager Eren Jaeger AOT Sea of Freedom The Rumbling Paths"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yeager-folio:'01';--yeager-ink:#124454}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yeager-folio:'02';--yeager-ink:#284e3c}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yeager-folio:'03';--yeager-ink:#792c17}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yeager-folio:'04';--yeager-ink:#224379}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yeager-folio:'05';--yeager-ink:#6b3320}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 78,
+    "scene": {
+      "music": "flight",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#146165",
+      "secondary": "#b16a27"
+    },
+    "cues": {
+      "circle": "skyfall",
+      "middle": "wing",
+      "wheel": "rustle"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "自由之海",
+          "2": "越过高墙",
+          "3": "进击之雷",
+          "4": "道路尽头",
+          "5": "山丘的树"
+        },
+        "hint": "单击落雷，右键升起战锤晶刺，中键射出双钩。按住左键聚雷，松开引爆。松开鼠标按键画圈，顺时针发动地鸣，逆时针让记忆回流至道路之树。点击每幅题图右半边，重放这一章的特效。"
+      },
+      "en": {
+        "names": {
+          "1": "Sea of Freedom",
+          "2": "Beyond the Walls",
+          "3": "Lightning Strike",
+          "4": "Where Paths Meet",
+          "5": "The Tree on the Hill"
+        },
+        "hint": "Click for lightning, right-click for War Hammer spikes or middle-click to fire both grapples. Hold and release to unleash a thunderclap. Circle without pressing a button. Clockwise starts the Rumbling and counterclockwise rewinds memories along the Paths. Click the right side of each cover for a chapter effect."
+      }
+    },
+    "samples": {
+      "zh": "# 自由之海\n\n> 浪花漫过靴尖的时候，艾伦还在看着海平线。风把那只白鸟托得很高，高过了他记忆里所有的墙。\n\n## 墙外来信\n\n小时候，阿尔敏把一本书摊在他面前。那一页画着**无边的海**，旁边用小字写着，水里全是盐。\n\n---\n\n<!-- tabs -->\n\n#### | 调查兵团\n\n越过城门，沿着白色的烟柱向南走。马鞍上绑着两筒瓦斯，还有一张空白的地图。\n\n#### | 地下室\n\n黄铜钥匙打开了书桌的抽屉。夹在书页里的那张照片，背面还有父亲的字迹。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 越过高墙\n\n钢索钩住钟楼的外沿。脚下的瓦片连成一片赤红，远处的麦田却是绿的。小时候，他以为站上墙头就能看见整个世界。\n\n# 进击之雷\n\n金色闪电劈开云层，碎石落在屋脊上。白汽散去，城门的缺口被一整块晶体封住了。\n\n| 力量 | 印记 | 试试看 |\n| :--- | :--- | :--- |\n| 进击 | 未来的记忆 | 按住左键再松开 |\n| 战锤 | 硬质化 | 点击右键 |\n| 始祖 | 道路与地鸣 | 向两个方向画圈 |\n\n# 道路尽头\n\n一粒沙升到半空，接着是第二粒。无数道细光从沙地尽头延伸过来，穿过昨天，也穿过明天。\n\n# 山丘的树\n\n风从山坡上吹下来，翻过最后一页。草叶间躺着一根白羽，羽尖还挂着海盐。\n",
+      "en": "# Sea of Freedom\n\n> A wave washed over the toes of his boots. Eren was still looking at the horizon. A white bird rose higher than any wall he remembered.\n\n## A letter from beyond\n\nAs children they had shared a book. Armin had pointed to a picture of **an endless sea**. A note in the margin said the water was full of salt.\n\n---\n\n<!-- tabs -->\n\n#### | Scouts\n\nRide south from the gate toward the flare. Two gas canisters and a blank map are strapped to the saddle.\n\n#### | The basement\n\nThe brass key fit a desk drawer. On the back of a photograph between two pages, he found his father’s handwriting.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Beyond the Walls\n\nThe cable caught the lip of the bell tower. Red tiles below, green fields in the distance. Once he thought he could see the whole world from the top of the wall.\n\n# Lightning Strike\n\nLightning split the clouds. Stones rattled down the roofs. When the steam cleared, a single crystal sealed the breach.\n\n| Power | Trace | Gesture |\n| :--- | :--- | :--- |\n| Attack | Future memories | Hold and release |\n| War Hammer | Hardening | Right-click |\n| Founder | Paths and the Rumbling | Circle either way |\n\n# Where Paths Meet\n\nOne grain of sand rose, then another. Countless threads stretched across the dunes, passing through yesterday and tomorrow.\n\n# The Tree on the Hill\n\nThe breeze turned the last page. A white feather lay in the grass, a grain of sea salt still caught at its tip.\n"
+    }
+  },
+  "media": [
+    "freedom.webp",
+    "scout.webp",
+    "breach.webp",
+    "paths.webp",
+    "tree.webp",
+    "wings.svg",
+    "key.svg",
+    "wall.svg"
+  ],
+  "audio": [
+    "flight",
+    "waves",
+    "spark",
+    "skyfall",
+    "wing",
+    "rustle",
+    "paper",
+    "chime",
+    "pines",
+    "spring",
+    "orbit",
+    "midnight",
+    "theatre"
+  ]
+}

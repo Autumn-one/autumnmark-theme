@@ -1,0 +1,333 @@
+:root {
+  color-scheme: light;
+  --editorBgColor: #fcfcf7;
+  --editorColor: #233c42;
+  --themeColor: #146165;
+  --proseAccent: #0b5c61;
+  --strongColor: #105858;
+  --emColor: #944820;
+  --selectionColor: #bfe1db;
+  --highlightColor: #ffe39e;
+  --sideBarBgColor: #e9f1ee;
+  --sideBarBorderColor: #c8d6ce;
+  --sideBarColor: #284650;
+  --sideBarTextColor: #425e63;
+  --sideBarTitleColor: #133e4c;
+  --sideBarIconColor: #366468;
+  --sideBarItemHoverBgColor: #d7e6de;
+  --itemBgColor: #fafbf6;
+  --floatBgColor: #fffef8;
+  --floatBorderColor: #bbcfc8;
+  --floatHoverColor: #dfefe9;
+  --floatFontColor: #153943;
+  --inputBgColor: #fffefa;
+  --iconColor: #396268;
+  --buttonBgColor: #dbebe6;
+  --buttonPrimaryBgColor: #12565b;
+  --buttonPrimaryBgColorHover: #136d72;
+  --buttonPrimaryBgColorActive: #0e4148;
+  --buttonPrimaryFontColor: #fffef7;
+  --blockquoteTextColor: #224d54;
+  --blockquoteBorderColor: #ad7536;
+  --codeBgColor: #efe9da;
+  --codeColor: #79421c;
+  --tableBorderColor: #bbcec6;
+  --h1Color: #124454;
+  --h2Color: #164855;
+  --h3Color: #8d421d;
+  --h4Color: #165960;
+  --h5Color: #61513b;
+  --h6Color: #436366;
+  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);
+  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);
+  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);
+  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);
+  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);
+  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);
+  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);
+  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);
+  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);
+  --themeColor04: color-mix(in srgb, var(--themeColor) 4%, transparent);
+  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);
+  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);
+  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);
+  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);
+  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);
+  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);
+  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);
+  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);
+  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);
+  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);
+
+  --yeager-display: Georgia, 'STZhongsong', 'Songti SC', 'Noto Serif CJK SC', SimSun, serif;
+  --yeager-badge: am-file(wings.svg);
+  --yeager-key: am-file(key.svg);
+  --yeager-wall: am-file(wall.svg);
+  --am-art-1: am-file(freedom.webp);
+  --am-art-2: am-file(scout.webp);
+  --am-art-3: am-file(breach.webp);
+  --am-art-4: am-file(paths.webp);
+  --am-art-5: am-file(tree.webp);
+  --cover-art: var(--am-art-1);
+}
+
+.mu-container {
+  --link-color: var(--themeColor);
+  --strong-color: var(--strongColor);
+  --em-color: var(--emColor);
+  --blockquote-border-color: var(--blockquoteBorderColor);
+}
+
+@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
+    --am-height: clamp(118px, 33.333cqi, 630px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: center;
+    position: relative;
+    isolation: isolate;
+    gap: clamp(6px, 1.8cqi, 22px);
+    box-sizing: border-box;
+    min-height: var(--am-height);
+    margin: 1.3rem 0 1.65rem;
+    padding: .4em 52% .62em 5.6%;
+    border: none;
+    color: var(--yeager-ink, var(--h1Color));
+    font: bold clamp(18px, var(--am-title-size, 8.4cqi), 84px)/1.18 var(--yeager-display);
+    letter-spacing: .04em;
+    text-shadow: 0 2px 1px #fffbe9, 0 0 15px #fffdf3;
+    text-align: left;
+    overflow-wrap: anywhere;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    border-radius: 3px;
+    background:
+      linear-gradient(90deg, #995c25, #c79149 70%, transparent) 6.8% 78% / 17% 2px no-repeat,
+      linear-gradient(90deg, #fffcf0a8, #fffcf091 25%, transparent 52%),
+      var(--am-picture, var(--cover-art)) 68% 38% / cover no-repeat #faf2dc;
+    box-shadow: inset 0 0 0 1px #80532140, 0 7px 17px -10px #123b47a1;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+    grid-row: 1;
+    content: 'EREN YEAGER　⁄　' var(--yeager-folio, '01');
+    width: fit-content;
+    padding-left: 2.5em;
+    background: var(--yeager-badge) left center / 1.9em auto no-repeat;
+    font: bold clamp(9px, 1.55cqi, 18px)/2.2 Georgia, serif;
+    letter-spacing: .16em;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+  }
+  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {
+    --strong-color: currentColor;
+    --link-color: currentColor;
+    min-width: 0;
+    white-space: pre-wrap;
+  }
+  :scope > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {
+    font-size: max(16px, min(var(--am-title-size, 8cqi), 5.8cqi));
+  }
+  @container (width < 430px) {
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {
+      background:
+        linear-gradient(90deg, #fffcf4fa, #fffcf4d6 33%, transparent 60%),
+        var(--am-picture, var(--cover-art)) 66% 38% / cover no-repeat #f6efda;
+    }
+    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {
+      content: 'EREN　⁄　' var(--yeager-folio, '01');
+    }
+  }
+  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {
+    font: bold calc(var(--mu-font-size) * 1.6)/1.35 var(--yeager-display);
+    letter-spacing: .055em;
+    color: var(--h2Color);
+    margin: 1.2em 0 .58em;
+    padding: .12em 0 .31em 1.61em;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+    background:
+      var(--yeager-badge) left 24% / 1.27em auto no-repeat,
+      linear-gradient(90deg, #175a61 0 7%, #ca913f 7% 10%, #bacfc6 10%, transparent) bottom / 100% 2px no-repeat;
+  }
+  :scope h3.mu-atx-heading {
+    border: none;
+    border-radius: 0;
+    border-left: 4px double #ba833e;
+    padding: .13em .6em;
+    background: linear-gradient(90deg,#f8ebd3,transparent 72%);
+    color: var(--h3Color);
+    font: bold calc(var(--mu-font-size) * 1.33)/1.42 var(--yeager-display);
+    box-shadow: none;
+  }
+  :scope h4.mu-atx-heading { color: var(--h4Color); }
+  :scope h5.mu-atx-heading { color: var(--h5Color); }
+  :scope h6.mu-atx-heading { color: var(--h6Color); }
+  :scope .mu-paragraph {
+    --strong-color: var(--strongColor);
+    line-height: max(1.78, var(--mu-line-height));
+    color: var(--editorColor);
+  }
+  :scope em { color: var(--emColor); }
+  :scope strong { color: var(--strong-color); }
+  :scope mark { color: #522909; background: #ffdf91; }
+  :scope code.mu-inline-rule { color: var(--codeColor); background-color: var(--codeBgColor); }
+  :scope :is(.mu-link, a.mu-inline-rule) { color: #075b7a; text-decoration: underline #599da3; text-underline-offset: .2em; }
+  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker { color: #a65c1c; }
+  :scope .mu-block-quote:not(.mu-github-alert) {
+    margin: 1.3em 0;
+    border: none;
+    border-radius: 2px;
+    background:
+      linear-gradient(90deg, #edf4ec 32%, #edf4ecdc 68%, #edf4ec66),
+      var(--yeager-wall) right bottom / auto 100% no-repeat #edf4ec;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert)::before {
+    width: 4px;
+    background: linear-gradient(#145762 68%, #daac60 68% 83%, #145762 83%);
+  }
+  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {
+    padding: .96em 13% .96em 1.25em;
+  }
+  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {
+    margin: 0;
+    color: var(--blockquoteTextColor);
+    font: 500 calc(var(--mu-font-size) * 1.15)/1.73 var(--yeager-display);
+  }
+  :scope .mu-github-alert { background: #edf3ee; border-radius: 3px; }
+  :scope .mu-thematic-break:not(.mu-active) { margin: 1em 0; }
+  :scope .mu-thematic-break:not(.mu-active)::before {
+    height: clamp(24px, 6cqi, 48px);
+    border: 0;
+    background:
+      var(--yeager-key) center / min(75%, 400px) auto no-repeat,
+      linear-gradient(90deg, transparent, #b8854c 17%, transparent 42% 58%, #b8854c 83%, transparent) center / 100% 1px no-repeat;
+  }
+}
+
+.mu-container .mu-table-inner {
+  --table-border-color: var(--tableBorderColor);
+  background: #fffef9;
+}
+.mu-container .mu-table-inner tr > :is(td, th) {
+  color: #183d44;
+  padding: .55em .85em;
+}
+.mu-container .mu-table-inner tr:nth-child(even) td { background-color: #edf4ef; }
+.mu-container .mu-table-inner tr:hover td { background-color: #faeac7; }
+.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {
+  --strong-color: #ffe4ab;
+  --link-color: #ffedac;
+  --table-border-color: #60858b;
+  color: #fff9e8;
+  background: linear-gradient(112deg, #144552, #1b5f62);
+  box-shadow: inset 0 -2px #e6bb68;
+  font-weight: 600;
+  letter-spacing: .05em;
+}
+.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td):first-child {
+  padding-left: 2.6em;
+  background: var(--yeager-badge) .58em center / 1.6em no-repeat, linear-gradient(112deg, #113c49, #184452);
+}
+.mu-container .mu-code-block { border-radius: 5px; box-shadow: 0 0 0 1px #90aba8; }
+
+.mu-container .mu-content-tabs-bar {
+  background:
+    linear-gradient(100deg, #e9f1ea 45%, #ecf2eaa0 80%, transparent),
+    var(--yeager-wall) right / auto 105% no-repeat #f2f2e6;
+  border-bottom: 1px solid #bf873b;
+  border-radius: 3px 3px 0 0;
+  padding: 5px 7px 0;
+}
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-source, .mu-content-tab-input, .mu-content-tabs-add) {
+  border-radius: 3px 3px 0 0;
+  color: #244650;
+  font-size: .96em;
+  background-color: #fffff5b0;
+}
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab:hover, .mu-content-tab-input) { background: #fffef7; }
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
+  color: #fffcde;
+  padding-left: 2.32em;
+  background: var(--yeager-badge) .5em center / 1.48em no-repeat, linear-gradient(113deg, #134957, #196361);
+  border-bottom-color: #e7ae55;
+  box-shadow: inset 0 2px #ce9c4d;
+}
+.mu-container .mu-content-tabs-end {
+  border: 0;
+  height: 10px;
+  background: linear-gradient(90deg, #105462, #b98747 35%, transparent 95%) left center / 100% 1px no-repeat;
+}
+.mu-container .mu-paragraph.toc-container {
+  --toc-paper: #fffcf3;
+  --toc-ink: #173e4e;
+  --toc-text: #253e41;
+  --toc-accent: #155f6a;
+  --toc-number: #82471b;
+  --toc-rule: #c7d8cf;
+  --toc-twig: #bd8b46;
+  --toc-highlight: #e4f1e9;
+  --toc-heading: var(--yeager-display);
+  --toc-ribbon: var(--yeager-badge) center 36% / 1.72em no-repeat, linear-gradient(115deg, #134b52, #206e71);
+  --toc-sky: linear-gradient(90deg, #f6efd9 7%, #f6efd99e 58%, transparent), var(--yeager-wall) right center / auto 110% no-repeat #fcf6e6;
+  border-radius: 3px 3px 4px 4px;
+  box-shadow: 0 5px 15px -11px #22455469;
+}
+.mu-container .toc-container > .toc-title { box-shadow: inset 0 -1px #c29156; border-radius: 3px 3px 0 0; }
+.mu-container .toc-container > .toc-title::after { content: none; }
+.mu-container .toc-container .toc-list > .toc-item { border-color: var(--toc-rule); }
+.mu-container .toc-container .toc-row [role='link']:hover { color: #105e63; }
+
+.title-bar-editor-bg:not(.full-screen) > .title-bar:is(.has-menubar, .native-menubar) {
+  --editorColor: var(--sideBarColor);
+  color: var(--sideBarColor);
+  background: linear-gradient(95deg, #e2eee8, #fcfcf7 54%, #f6edd9);
+}
+.title-bar .application-menubar__item:not(:disabled):hover { background: var(--sideBarItemHoverBgColor); }
+.editor-tabs .tabs-container > li.active { color: #113f4f; font-weight: 600; }
+.editor-tabs .tabs-container > li.active::before {
+  background: linear-gradient(115deg, #d2ebe1, #f5f2e7 62%, #dcece7);
+  box-shadow: inset 0 -2px #146165;
+}
+.editor-tabs .tabs-container > li.unsaved > .unsaved-dot { background: #b56123; }
+.side-bar .side-bar-file.active,
+.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content {
+  color: #103b40;
+  background: linear-gradient(90deg, #c7ded7, #e4efdf 68%, #f4ecd5);
+  box-shadow: inset 3px 0 #aa712e;
+}
+.side-bar .side-bar-toc .el-tree-node__content:hover { background-color: #d9ebe4; }
+.side-bar .outline-heading { color: #114953; letter-spacing: .06em; }
+.theme-sidebar::before {
+  background: var(--am-art-5) 73% 40% / cover no-repeat;
+  mask-image: linear-gradient(transparent, #000 47%);
+  opacity: .21;
+}
+.theme-sidebar:has(:is(.side-bar-file, .opened-file, .virtual-outline-row):nth-child(n + 10))::before {
+  opacity: .13;
+}
+dialog.plugin-gallery:has(> iframe[data-plugin-layer='gallery']) > button {
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 50%;
+  color: #fffbed;
+  background: #114652ed;
+  cursor: pointer;
+}
+dialog.plugin-gallery:has(> iframe[data-plugin-layer='gallery']) > button:hover { background: #146165; }
+
+@media print {
+  .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading),
+  .mu-container .toc-container,
+  .mu-container .mu-table-inner { print-color-adjust: exact; }
+}
