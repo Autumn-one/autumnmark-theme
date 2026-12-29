@@ -3,7 +3,7 @@
     "id": "xianni-zhou-yi",
     "name": "周佚 · 雨之剑魂",
     "author": "AutumnMark",
-    "revision": 3,
+    "revision": 4,
     "minAppVersion": "0.32.16",
     "dark": true,
     "background": "#0b1820",
@@ -89,7 +89,8 @@
     "rain.webp": "2/rain.webp",
     "vow.webp": "2/vow.webp",
     "ascension.webp": "2/ascension.webp",
-    "pursuit.webp": "2/pursuit.webp"
+    "pursuit.webp": "2/pursuit.webp",
+    "jian.svg": "4/jian.svg"
   },
   "media": [
     "rain.webp",

@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 export type Pen = CanvasRenderingContext2D
 export const tau = Math.PI * 2
 export const ice = '#63edff'
@@ -84,7 +85,6 @@ export function wake(c: Pen, color: string, width: number, arc: (t: number) => n
 }
 
 const blade = new Path2D('M-26 -4 L33 -2.7 54 0 33 2.7 -26 4Z')
-const fuller = new Path2D('M-25 0 L31 0 49 0 27 1.8 -22 3Z')
 const guard = new Path2D('M-24 -3 Q-23 -10 -13 -14 Q-25 -13 -28 -5 L-31 -3 -31 3 -28 5 Q-25 13 -13 14 Q-23 10 -24 3 L-19 0 Z')
 const knot = new Path2D('M-26 -5 L-19 0 -26 5 -32 0Z M-49 0 L-46 -3 -43 0 -46 3Z')
 export function sword(c: Pen, x: number, y: number, direction: number, length: number, color: string, wind = 0) {
@@ -94,27 +94,13 @@ export function sword(c: Pen, x: number, y: number, direction: number, length: n
   c.rotate(direction)
   c.scale(length / 100, length / 100)
   glow(c, 0, 0, 66, color, .6, .23)
-  const metal = c.createLinearGradient(0, -4, 0, 4)
-  metal.addColorStop(0, white)
-  metal.addColorStop(.35, color)
-  metal.addColorStop(.52, '#f5ffff')
-  metal.addColorStop(.68, '#18465c')
-  metal.addColorStop(1, color)
-  c.fillStyle = metal
-  c.fill(blade)
-  c.fillStyle = tint(color, .58)
-  c.fill(fuller)
-  c.lineWidth = .5
+  polish(c, blade, {
+    root: [-26, 0], tip: [54, 0], halfWidth: 4, shadow: '#14365a', tint: color, light: '#edfffa'
+  })
+  wrappedGrip(c, [-46, 0], [-28, 0], 4.6, '#14405e', gold)
   c.strokeStyle = white
-  c.stroke(blade)
-  line(c, '#155060', 4, -46, 0, -28, 0)
-  for (let i = -44; i < -29; i += 3) line(c, gold, .8, i, -1.9, i + 1.5, 1.9)
-  const bronze = c.createLinearGradient(0, -11, 0, 13)
-  bronze.addColorStop(0, '#fff9d2')
-  bronze.addColorStop(.36, '#c57e31')
-  bronze.addColorStop(.57, '#fff4b6')
-  bronze.addColorStop(1, '#b96725')
-  c.fillStyle = bronze
+  c.lineWidth = .52
+  c.fillStyle = gilt(c, -26, -14, -23, 14)
   c.fill(guard)
   c.stroke(guard)
   c.fillStyle = '#154763'

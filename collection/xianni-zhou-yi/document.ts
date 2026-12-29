@@ -1,4 +1,5 @@
-import { at, blade, dot, drop, gate, hills, line, radial, rain, sword, tower } from '../../src/documentBlocks/drawing'
+import { at, dot, drop, gate, hills, line, radial, rain, tower } from '../../src/documentBlocks/drawing'
+import { jian as blade, swordSeal as sword } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 
