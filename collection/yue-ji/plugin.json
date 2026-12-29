@@ -1,0 +1,140 @@
+{
+  "entry": {
+    "id": "yue-ji",
+    "name": "月姬 · 月影随形",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fdfbff",
+    "keywords": "少年歌行 动画 国漫 月姬 月影随形 月姬笑送帖 冥侯 束衣剑 月影剑 仿影术 金巨刀 金帖 亮色 Yue Ji Yueji Moonshadow Shao Nian Ge Xing The Great Journey of Teenagers"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yj-ink:#583178;--yj-mist:#f3e6ff;--yj-width:51%;--yj-focus:38%;--yj-mark:\"月 影  ·  壹\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yj-ink:#373578;--yj-mist:#e1e7ff;--yj-width:47%;--yj-focus:50%;--yj-mark:\"月 影  ·  贰\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yj-ink:#63355f;--yj-mist:#f9e7f4;--yj-width:66%;--yj-shift:7cqi;--yj-focus:50%;--yj-mark:\"月 影  ·  叁\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yj-ink:#394d87;--yj-mist:#e2eeff;--yj-width:48%;--yj-focus:6%;--yj-mark:\"月 影  ·  肆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yj-ink:#135375;--yj-mist:#e1f5ff;--yj-width:50%;--yj-focus:39%;--yj-mark:\"月 影  ·  伍\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--yj-ink:#3b3476;--yj-mist:#eae6fa;--yj-width:52%;--yj-focus:42%;--yj-mark:\"月 影  ·  陆\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--yj-ink:#62324f;--yj-mist:#f7e7ef;--yj-width:54%;--yj-focus:36%;--yj-mark:\"月 影  ·  柒\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--yj-ink:#643977;--yj-mist:#fce8ec;--yj-width:48%;--yj-focus:36%;--yj-mark:\"月 影  ·  捌\";}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 25,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "bell",
+      "primary": "#704191",
+      "secondary": "#306389"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击挥出束衣剑，右键送金帖，中键刀剑交锋。按住左键蓄月，提前松开出剑，满月后松开破雪。松开鼠标按键画圈，顺时针施展月影剑，逆时针施展仿影术。点击题图右侧、各级小标题或引文可触发其他招式。",
+        "names": {
+          "1": "花下初逢",
+          "2": "束衣出鞘",
+          "3": "月照银冠",
+          "4": "仿影流光",
+          "5": "雪夜回眸",
+          "6": "一线月光",
+          "7": "刀剑同行",
+          "8": "笑送金帖"
+        }
+      },
+      "en": {
+        "hint": "Click for a sword cut, right-click for a gilded card and middle-click to cross blades. Hold to fill the moon. Release early for a thrust or at full charge for Snowbreak. With buttons up, circle clockwise for Moonshadow Sword or counterclockwise for Shadow Mimicry. Try the right half of a cover, a subheading or a quote.",
+        "names": {
+          "1": "First Bloom",
+          "2": "Unbound Blade",
+          "3": "Silver Diadem",
+          "4": "Phantom Light",
+          "5": "Through Snow",
+          "6": "A Sliver of Light",
+          "7": "Side by Side",
+          "8": "Gilded Invitation"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 花下初逢\n\n> 她站在寺门外，笑了一下。雪地里多了一张金帖，门内的火光也跟着一晃。\n\n## 月下试剑\n\n银带平日缠在腰间，抽出来便是**束衣剑**。剑尖挑到月亮底下，满院的雪都泛起了紫光。\n\n---\n\n| 招式 | 怎么出手 | 看哪里 |\n| :--- | :--- | :--- |\n| 月影剑 | 顺时针画圈 | 银刃追月，剑光向外散开 |\n| 仿影术 | 逆时针画圈 | 紫影分身，从四周合刺 |\n| 满月破雪 | 长按左键，等月轮合拢再松开 | 银带绷直，破开雪幕 |\n\n[TOC]\n\n# 束衣出鞘\n\n### 银带的两面\n\n<!-- tabs -->\n\n## | 束衣\n\n走过山门时，她把银带往腰间一收。两个守夜人只听见一声轻响。\n\n## | 出剑\n\n檐上的雪落下来，先断成两截。隔了一瞬，剑身才映出灯火。\n\n<!-- /tabs -->\n\n# 月照银冠\n\n> [!TIP]\n> 单击试剑，右键送帖，中键让金巨刀与束衣剑相交。松开鼠标按键画圈。再试试点题图右半边、小标题和引文。\n\n#### 风过檐下\n\n- [x] 拂去剑上的雪\n- [ ] 等冥侯回来，一起赶路\n\n# 仿影流光\n\n<!-- fold open -->\n\n### 影子藏在哪里\n\n1. 抬眼看月，银光落在剑上。\n2. 低头看雪，地上的影子已不在原处。\n3. 回身时，剑锋刚好抵到衣角。\n\n<!-- /fold -->\n\n每隔 $\\pi/4$ 又生出一道剑影。数到 `8`，恰好一周。\n\n```ts title=\"月影.ts\" {2}\nconst shadows = 8\nconst angle = Math.PI * 2 / shadows\n```\n\n# 雪夜回眸\n\n##### 山路\n\n她走得很慢。同行的人从来话少，她却总能听出*脚步声*里那一点迟疑。[^snow]\n\n[^snow]: 十里雪路上，两行足印一直并排。\n\n# 一线月光\n\n###### 留白\n\n纸上原有两个字。她把「~~追杀~~」划去，改成「==等你==」。\n\n```input\n写下你想留在金帖上的字\n```\n\n# 刀剑同行\n\n- 他的刀很重，落在地上，雪会震下整整一树。\n- 她的剑很轻，接住一瓣花，花上还有雪。\n\n# 笑送金帖\n\n天快亮时，她把最后一张金帖折成小舟，放进了刚刚解冻的溪水里。\n",
+      "en": "# First Bloom\n\n> She smiled at the temple gate. A gold card landed in the snow. Inside, a candle stirred.\n\n## Under the moon\n\nThe silver sash at her waist springs into a **sword**. As the tip catches the moon, the snow turns violet.\n\n---\n\n| Art | Gesture | Watch for |\n| :--- | :--- | :--- |\n| Moonshadow Sword | Circle clockwise | Silver blades sweep outward |\n| Shadow Mimicry | Circle counterclockwise | Violet echoes strike inward |\n| Snowbreak | Hold until the moon is full and release | The sash snaps straight |\n\n[TOC]\n\n# Unbound Blade\n\n### Two faces of silver\n\n<!-- tabs -->\n\n## | Sash\n\nAt the gate she wrapped the belt around her waist. The guards heard just a chime.\n\n## | Sword\n\nThe snow slid off the eaves in two halves. Then the blade caught the light.\n\n<!-- /tabs -->\n\n# Silver Diadem\n\n> [!TIP]\n> Click to draw, right-click to send a card, or middle-click to cross blades. Trace a circle with all buttons up. Try a subheading, a quote or the right half of a cover.\n\n#### Under the eaves\n\n- [x] Brush the snow from the blade\n- [ ] Wait for Ming Hou\n\n# Phantom Light\n\n<!-- fold open -->\n\n### Where does a shadow hide?\n\n1. Look up at the moon.\n2. Look down at the empty snow.\n3. Turn around and find a sword at your sleeve.\n\n<!-- /fold -->\n\nEach step of $\\pi/4$ makes another shadow. Count to `8` for a full turn.\n\n```ts title=\"moon.ts\" {2}\nconst shadows = 8\nconst angle = Math.PI * 2 / shadows\n```\n\n# Through Snow\n\n##### The mountain path\n\nHe hardly ever spoke. She heard the hesitation in his *footsteps*.[^snow]\n\n[^snow]: Two trails of footprints ran side by side for miles.\n\n# A Sliver of Light\n\n###### A note\n\nShe crossed out ~~pursue~~ and wrote ==wait==.\n\n```input\nLeave a word on the card\n```\n\n# Side by Side\n\n- When his heavy blade falls, a tree sheds all its snow.\n- Her sword catches a petal with the snow still on it.\n\n# Gilded Invitation\n\nAt dawn she folded the last card into a boat and set it on the thawing stream.\n"
+    }
+  },
+  "media": [
+    "blossom.webp",
+    "draw.webp",
+    "crown.webp",
+    "mirage.webp",
+    "snow.webp",
+    "edge.webp",
+    "vow.webp",
+    "letter.webp",
+    "temple.webp",
+    "diadem.svg",
+    "seal.svg",
+    "sword.svg",
+    "sash.svg",
+    "petal.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "bell",
+    "rift",
+    "wing",
+    "shatter",
+    "paper",
+    "chime",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="purple" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#eedcf9"/><stop offset="1" stop-color="#8a4599"/>
+    </linearGradient>
+    <path id="p" d="M24 23C15 15 13 3 21 3L24 6L27 3C35 3 33 15 24 23Z" stroke="#995eab" fill="url(#purple)"/>
+  </defs>
+  <use href="#p"/><use href="#p" transform="rotate(72 24 24)"/><use href="#p" transform="rotate(144 24 24)"/>
+  <use href="#p" transform="rotate(216 24 24)"/><use href="#p" transform="rotate(288 24 24)"/>
+  <circle cx="24" cy="24" r="4" fill="#ffdd8e" stroke="#a4652e"/>
+</svg>
