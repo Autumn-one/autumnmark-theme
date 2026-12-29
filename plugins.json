@@ -2343,6 +2343,27 @@
         "bytes": 587007,
         "sha256": "2a34b40017c80f2435646450570b01c3fcd111e951910b57411e283f93cf45b2"
       }
+    },
+    {
+      "id": "moyi-penglai",
+      "name": "莫衣 · 蓬莱一念",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffefa",
+      "keywords": "少年歌行 少年歌行海外仙山篇 动漫 国漫 莫衣 白衣仙人 蓬莱仙岛 小绿儿 萧瑟 神游玄境 八卦心门 鬼门阵 引雷 亮色 Mo Yi Moyi Penglai Great Journey of Teenagers Shaonian Gexing",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/moyi-penglai/1/manifest.json",
+        "bytes": 35803,
+        "sha256": "7f959a577f6622ca2cd82b50401c355df3a483c53e31502f28adfd1827519d6d"
+      },
+      "preview": {
+        "path": "collection/moyi-penglai/preview.png",
+        "bytes": 544538,
+        "sha256": "1a245c10057f458c3e182afa72c1b34fbef0a79c97390d26e4da047c7509847e"
+      }
     }
   ]
 }

@@ -1,0 +1,124 @@
+{
+  "entry": {
+    "id": "moyi-penglai",
+    "name": "莫衣 · 蓬莱一念",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffefa",
+    "keywords": "少年歌行 少年歌行海外仙山篇 动漫 国漫 莫衣 白衣仙人 蓬莱仙岛 小绿儿 萧瑟 神游玄境 八卦心门 鬼门阵 引雷 亮色 Mo Yi Moyi Penglai Great Journey of Teenagers Shaonian Gexing"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--mo-frame:64%;--mo-focus:39%;--mo-ink:#133f5a;--mo-seal:\"卷一\";--mo-blend:44%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--mo-frame:47%;--mo-focus:48%;--mo-ink:#115349;--mo-seal:\"卷二\";--mo-blend:16%;--mo-x:0%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--mo-frame:62%;--mo-focus:27%;--mo-ink:#253e6c;--mo-seal:\"卷三\";--mo-blend:44%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--mo-frame:58%;--mo-focus:15%;--mo-ink:#195161;--mo-seal:\"卷四\";--mo-blend:31%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--mo-frame:59%;--mo-focus:12%;--mo-ink:#802533;--mo-seal:\"卷五\";--mo-blend:44%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--mo-frame:62%;--mo-focus:26%;--mo-ink:#67411f;--mo-seal:\"卷六\";--mo-blend:44%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 24,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "waves",
+      "effects": "drop",
+      "primary": "#126864",
+      "secondary": "#aa3737"
+    },
+    "cues": {
+      "circle": "altar",
+      "wheel": "wing",
+      "middle": "rift"
+    },
+    "labels": {
+      "zh": {
+        "hint": "轻点落下金色真气，右键运八卦心门，中键移石成阵。按住左键聚雷，松开引雷。移动鼠标顺时针画圈，青金八卦托起蓬莱，逆时针画圈，鬼门洞开。点击六幅题图右侧，逐卷看莫衣由执念到释然。",
+        "names": {
+          "1": "临水见仙",
+          "2": "白衣听风",
+          "3": "长夜独念",
+          "4": "移石列阵",
+          "5": "一念鬼仙",
+          "6": "一指续脉"
+        }
+      },
+      "en": {
+        "hint": "Click for a healing spark, right-click for the Eight Trigrams, or middle-click to lift the stones. Hold and release to call down lightning. Trace a clockwise circle to raise Penglai or a counterclockwise one to open the Ghost Gate. Click the right of a cover to play its effect.",
+        "names": {
+          "1": "By the Water",
+          "2": "In the Wind",
+          "3": "Longing",
+          "4": "Rising Stones",
+          "5": "The Ghost Immortal",
+          "6": "Healing Touch"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 临水见仙\n\n> 海上无路。等风停了，水里倒映出一道白衣。\n\n## 仙山来客\n\n萧瑟登岛求医，莫衣却只问起了一件事。若能改命，**已逝之人**能否再见？\n\n---\n\n# 白衣听风\n\n### 山中旧事\n\n他在山间坐了很久。松针落在肩上，像小时候小绿儿踮着脚，悄悄在他身后拍了一下。\n\n| 岛上所见 | 指下所动 | 心中所念 |\n| :--- | :--- | :--- |\n| 一池秋水 | 清风过袖 | 同行的旧路 |\n| 半山浮石 | 八方成阵 | 未了的心愿 |\n| 远天雷光 | 一指引雷 | 想再见的人 |\n\n# 长夜独念\n\n<!-- tabs -->\n\n## | 海上\n\n潮声往复，庭前的灯点了又熄。几经寒暑，莫衣的容颜始终未变。\n\n## | 人间\n\n他记得那只牵过自己的小手，也记得自己答应过，要带她走得更远。\n\n<!-- /tabs -->\n\n# 移石列阵\n\n> [!IMPORTANT]\n> 指尖一抬，山石悬空。再往前一步，整座岛都会成为阵眼。\n\n```ts title=\"八方\" {2}\nconst gates = 8\nconst step = Math.PI * 2 / gates\n```\n\n# 一念鬼仙\n\n<!-- fold open -->\n\n**鬼门将开**\n\n莫衣以为自己想要的是逆转生死。直到梦里再听见那声哥哥，他才肯松手。\n\n<!-- /fold -->\n\n# 一指续脉\n\n金光散去，萧瑟睁开双眼。莫衣站在风里，白袖轻轻一动。\n\n- [x] 为萧瑟续脉\n- [x] 赠若依一缕真气\n- [ ] 枕着潮声，好好睡一觉\n\n[TOC]\n",
+      "en": "# By the Water\n\n> The wind fell still. A white robe appeared in the reflection.\n\n## A visitor to the island\n\nXiao Se had come for a cure. Mo Yi had a question of his own. Could a change of fate bring back **someone long gone**?\n\n---\n\n# In the Wind\n\n### An old memory\n\nA pine needle touched his shoulder. For a moment he could feel his little sister tapping him on the back.\n\n| Sight | Gesture | Memory |\n| :--- | :--- | :--- |\n| Still water | A passing sleeve | A road shared |\n| Floating stones | Eight gates | A promise |\n| Lightning | One raised finger | A lost voice |\n\n# Longing\n\n<!-- tabs -->\n\n## | At sea\n\nThe tide came and went. In the courtyard, the lamps burned out one by one.\n\n## | On land\n\nHe remembered her small hand in his, and his promise to take her farther.\n\n<!-- /tabs -->\n\n# Rising Stones\n\n> [!IMPORTANT]\n> With one lift of his hand, the rocks rose. The entire island was becoming a seal.\n\n```ts title=\"Eight gates\" {2}\nconst gates = 8\nconst step = Math.PI * 2 / gates\n```\n\n# The Ghost Immortal\n\n<!-- fold open -->\n\n**At the gate**\n\nHe thought he wanted to turn back death. In a dream his sister called to him once more, and he let go.\n\n<!-- /fold -->\n\n# Healing Touch\n\nThe light faded. Xiao Se opened his eyes. Wind stirred the white sleeve.\n\n- [x] Heal Xiao Se\n- [x] Give Ruoyi a breath of life\n- [ ] Sleep to the sound of the sea\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "lake.webp",
+    "wind.webp",
+    "night.webp",
+    "stone.webp",
+    "gate.webp",
+    "meridian.webp",
+    "island.webp",
+    "bagua.svg",
+    "tide.svg",
+    "crane.svg",
+    "cloud.svg",
+    "leaf.svg"
+  ],
+  "audio": [
+    "pines",
+    "waves",
+    "drop",
+    "altar",
+    "wing",
+    "rift",
+    "chime",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

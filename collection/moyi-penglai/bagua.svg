@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-27 -27 54 54">
+  <circle r="26" fill="#184e54" stroke="#d6aa62" stroke-width="1.5"/>
+  <circle r="13.7" fill="#fffae6" stroke="#dbab56"/>
+  <path d="M0 -13A13 13 0 0 0 0 13A6.5 6.5 0 0 0 0 0A6.5 6.5 0 0 1 0 -13" fill="#176565"/>
+  <circle cy="-6.5" r="2" fill="#aa292e"/>
+  <circle cy="6.5" r="2" fill="#fff2bf"/>
+  <g stroke="#ffe8a3" stroke-width="1.8" fill="none">
+    <path transform="rotate(0)" d="M-4.8 -17h9.6M-4.8 -19.9h9.6M-4.8 -22.8h9.6"/>
+    <path transform="rotate(45)" d="M-4.8 -17h9.6M-4.8 -19.9h9.6M-4.8 -22.8h3.8m2 0h3.8"/>
+    <path transform="rotate(90)" d="M-4.8 -17h9.6M-4.8 -19.9h3.8m2 0h3.8M-4.8 -22.8h9.6"/>
+    <path transform="rotate(135)" d="M-4.8 -17h9.6M-4.8 -19.9h3.8m2 0h3.8M-4.8 -22.8h3.8m2 0h3.8"/>
+    <path transform="rotate(180)" d="M-4.8 -17h3.8m2 0h3.8M-4.8 -19.9h3.8m2 0h3.8M-4.8 -22.8h3.8m2 0h3.8"/>
+    <path transform="rotate(225)" d="M-4.8 -17h3.8m2 0h3.8M-4.8 -19.9h3.8m2 0h3.8M-4.8 -22.8h9.6"/>
+    <path transform="rotate(270)" d="M-4.8 -17h3.8m2 0h3.8M-4.8 -19.9h9.6M-4.8 -22.8h3.8m2 0h3.8"/>
+    <path transform="rotate(315)" d="M-4.8 -17h3.8m2 0h3.8M-4.8 -19.9h9.6M-4.8 -22.8h9.6"/>
+  </g>
+</svg>

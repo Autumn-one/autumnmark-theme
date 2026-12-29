@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-180 -25 360 50">
+  <defs>
+    <g id="wave" fill="none" stroke-linecap="round">
+      <path d="M21 9C47 6 60 -30 86 -8C92 -2 79 7 74 0Q73 -6 80 -5C67 -10 61 10 44 12C72 10 95 -4 118 1Q135 7 178 0M38 17C68 17 102 -5 144 7" stroke="#17616a" stroke-width="1.6"/>
+      <path d="M21 3C39 -4 64 -25 81 -15M58 14C97 6 106 -1 138 9M93 -6Q107 -8 118 -2M22 16L37 12" stroke="#c59446" stroke-width="1.3"/>
+      <path d="M24 -4Q38 -18 53 -12Q45 -11 24 -4M108 9Q135 14 146 11Q126 17 108 9" fill="#54a093"/>
+      <circle cx="105" cy="-13" r="3" fill="#af3731"/>
+      <path d="M146 0L156 -4L166 0L156 2Z" fill="#cf9d54"/>
+    </g>
+  </defs>
+  <use href="#wave"/>
+  <use href="#wave" transform="scale(-1 1)"/>
+  <circle r="23" stroke="#c08b44" fill="none"/>
+  <path d="M-35 0L-21 -3L-21 3ZM35 0L21 -3L21 3Z" fill="#ad3537"/>
+</svg>
