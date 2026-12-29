@@ -2112,6 +2112,27 @@
         "bytes": 444331,
         "sha256": "d76badd5dc6da1613c62501f59c07e5e20924ef9cd509a670a584066aa2be71c"
       }
+    },
+    {
+      "id": "mikasa-scarf",
+      "name": "三笠 · 绯红之翼",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffdf8",
+      "keywords": "进击的巨人 進擊的巨人 進撃の巨人 三笠·阿克曼 米卡莎·阿卡曼 米卡莎·艾卡曼 ミカサ・アッカーマン 红围巾 调查兵团 自由之翼 立体机动装置 双刀 雷枪 希干希纳 亮色 浅色 Mikasa Ackerman Attack on Titan Shingeki no Kyojin AOT Scarlet Wings Survey Corps ODM Thunder Spear",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/mikasa-scarf/1/manifest.json",
+        "bytes": 24395,
+        "sha256": "e392e5a50247d1f90704d283b83622d8cf0ce976bfcf77caba2d895344179c95"
+      },
+      "preview": {
+        "path": "collection/mikasa-scarf/preview.png",
+        "bytes": 687454,
+        "sha256": "b4ca634dd8a36f9beb3444e7b0cb907d8d9de06cd9433cbe41f0fb7c99274989"
+      }
     }
   ]
 }

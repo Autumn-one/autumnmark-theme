@@ -1,0 +1,113 @@
+{
+  "entry": {
+    "id": "mikasa-scarf",
+    "name": "三笠 · 绯红之翼",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf8",
+    "keywords": "进击的巨人 進擊的巨人 進撃の巨人 三笠·阿克曼 米卡莎·阿卡曼 米卡莎·艾卡曼 ミカサ・アッカーマン 红围巾 调查兵团 自由之翼 立体机动装置 双刀 雷枪 希干希纳 亮色 浅色 Mikasa Ackerman Attack on Titan Shingeki no Kyojin AOT Scarlet Wings Survey Corps ODM Thunder Spear"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--scout-ink:#173b4a;--scout-no:'01'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--scout-ink:#224f3f;--scout-no:'02'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--scout-ink:#78261d;--scout-no:'03'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--scout-ink:#433956;--scout-no:'04'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--scout-ink:#174a61;--scout-no:'05'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "sidebar": 70,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "flight",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#9e263c",
+      "secondary": "#27576a"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "shatter",
+      "middle": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击交叉斩，右键射出双锚，中键展开自由之翼。按住左键卷紧钢索，松手发射雷枪。松开鼠标按键，顺时针画圈发动双刃回旋，逆时针画圈引爆雷枪阵。移动鼠标牵出红围巾。点击题图右半边可触发各章特效。",
+        "names": {
+          "1": "城墙破晓",
+          "2": "巨木突围",
+          "3": "雷枪破甲",
+          "4": "初雪围巾",
+          "5": "墙外之海"
+        }
+      },
+      "en": {
+        "hint": "Click for a crosscut, right-click for twin grapples, or middle-click to spread the Wings of Freedom. Hold the left button to wind the cables and release to launch a Thunder Spear. With no buttons down, circle clockwise for a spinning blade strike or counterclockwise for a Thunder Spear salvo. Move to trail the scarf. Click the right half of each cover for its own effect.",
+        "names": {
+          "1": "Wall at Dawn",
+          "2": "The Giant Forest",
+          "3": "Thunder Spears",
+          "4": "First Snow",
+          "5": "Beyond the Walls"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 城墙破晓\n\n城门还没有开，三笠已经把两侧的钢索检查了两遍。她抬头看了看风向，把**红围巾**往上拉了一点。\n\n> 身后的马蹄声少了一道。她勒住缰绳，等那个人赶上来。\n\n## 出发之前\n\n---\n\n| 装备 | 出发前检查 | 用途 |\n| :--- | :--- | :--- |\n| 立体机动装置 | 试收两侧钢索 | 借力转向 |\n| 超硬质钢刀 | 确认备用刀片 | 近身斩击 |\n| 雷枪 | 检查引线 | 破开硬甲 |\n\n# 巨木突围\n\n<!-- tabs -->\n\n#### | 入林\n\n树影里闪过一粒银光，左锚咬住树干。她松开右索，贴着一截横枝荡了过去。\n\n#### | 接应\n\n林下升起信号弹。三笠压低肩膀，在半空换了刀片，朝烟柱折返。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 雷枪破甲\n\n雷枪钉入甲片的缝隙。她借着另一根钢索荡出屋檐，拉断引线。瓦片从靴底下飞了过去。\n\n# 初雪围巾\n\n那天也是这样的雪。她还记得冷得失去知觉的手指，和下巴忽然触到的那一点暖。\n\n# 墙外之海\n\n她把靴子拎在手里，试着向前走了几步。浪花退去，脚下的沙子也跟着往海里跑。\n\n> 鸟飞得那么低，翅尖几乎碰到了水。",
+      "en": "# First Light\n\nThe gate is still closed. Mikasa has already checked both cables twice. She looks up to judge the wind and tucks her chin into her **red scarf**.\n\n> One set of hoofbeats is missing. She reins in her horse and waits.\n\n## Before departure\n\n---\n\n| Equipment | Check | Purpose |\n| :--- | :--- | :--- |\n| Maneuver gear | Reel in both cables | Turn in midair |\n| Steel blades | Count the spares | Strike up close |\n| Thunder Spear | Inspect the fuse | Pierce armor |\n\n# Into the Forest\n\n<!-- tabs -->\n\n#### | Approach\n\nA glint in the trees. The left hook bites into the trunk. She releases the other line and swings under a branch.\n\n#### | Return\n\nA flare rises from the forest floor. Mikasa dips a shoulder, changes blades in midair and doubles back.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Thunder Spear\n\nThe spear catches in a seam between the plates. She swings clear of the roof and pulls the wire. Broken tiles fly past her boots.\n\n# First Snow\n\nIt snowed that day, too. She remembers her numb fingers and the sudden warmth beneath her chin.\n\n# The Sea\n\nBoots in hand, she takes a few steps into the shallows. As the wave retreats, the sand runs out to sea under her feet.\n\n> A bird flies so low its wings almost touch the water."
+    }
+  },
+  "media": [
+    "wall.webp",
+    "forest.webp",
+    "spear.webp",
+    "snow.webp",
+    "sea.webp",
+    "wings.svg",
+    "blades.svg",
+    "spool.svg",
+    "scarf.svg"
+  ],
+  "audio": [
+    "flight",
+    "waves",
+    "spark",
+    "rustle",
+    "shatter",
+    "wing",
+    "paper",
+    "chime",
+    "pines",
+    "spring",
+    "orbit",
+    "midnight",
+    "theatre"
+  ]
+}
