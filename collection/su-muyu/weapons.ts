@@ -1,8 +1,8 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { tau, type Pen } from './api'
 import { arc, at, bamboo, dot, gold, ink, line, pearl, ribs, sector, silver, star, stroke, vermilion } from './ink'
 
 const edge = new Path2D('M0 0 6 -3 41 -2.4 57 0 41 2.4 6 3Z')
-const bevel = new Path2D('M2 0 6 -3 41 -2.4 57 0Z')
 const guard = new Path2D('M-3 0 -6 -13 -2 -16 -2 -12 4 -6 4 6 -2 12 -2 16 -6 13Z')
 const trim = new Path2D('M0 0 Q19 -10 37 -4 L56 0 40 -2 Q16 -4 0 3Z')
 
@@ -18,28 +18,20 @@ function lacquer(c: Pen, path: Path2D, color: string | CanvasGradient, border: s
 export function blade(c: Pen, x: number, y: number, length: number, angle: number, main = false) {
   at(c, x, y, length / 57, angle, () => {
     if (main) {
-      line(c, -20, 0, 0, 0, ink, 5)
-      for (let i = -19; i < -4; i += 3) line(c, i, -1.8, i + 2, 1.8, '#d9a258', .9)
+      wrappedGrip(c, [-21, 0], [0, 0], 4.8, ink, '#edb773')
       dot(c, -21, 0, 3.3, ink)
       dot(c, -21, 0, 2, gold)
-      lacquer(c, guard, '#cb8a3b', '#543123', .87)
+      lacquer(c, guard, gilt(c, -4, -14, -1, 14), '#543123', .87)
       line(c, -3, -11, -1, -7, pearl, 1.3)
       line(c, -3, 11, -1, 7, pearl, 1.3)
       line(c, -20, 0, -31, 8, vermilion, 1.4)
       for (let k = 0; k < 4; k++) line(c, -31, 8, -41 + k * 1.6, 7 + k, vermilion, 1.4)
       dot(c, -31, 8, 1.82, gold)
     }
-    const g = c.createLinearGradient(0, 0, 55, 0)
-    g.addColorStop(0, '#154659')
-    g.addColorStop(.4, '#338692')
-    g.addColorStop(.64, silver)
-    g.addColorStop(.8, '#4c959d')
-    g.addColorStop(1, pearl)
-    lacquer(c, edge, g, ink, main ? .68 : 1.04)
-    c.fillStyle = '#ebffff'
-    c.fill(bevel)
-    line(c, 7, 0, 54, 0, '#466877', .5)
-    line(c, 8, -2.33, 41, -1.95, '#ffffff', .8)
+    polish(c, edge, {
+      root: [0, 0], tip: [57, 0], halfWidth: 3, shadow: ink,
+      tint: main ? '#31989d' : '#668aa3', light: main ? silver : '#e8ffff'
+    })
     if (main) {
       line(c, 4, 0, 11, -1.9, '#d79d3d', .92)
       line(c, 4, 0, 11, 1.9, '#d79d3d', .92)
