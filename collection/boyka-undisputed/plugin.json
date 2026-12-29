@@ -1,0 +1,114 @@
+{
+  "entry": {
+    "id": "boyka-undisputed",
+    "name": "终极斗士 · 博伊卡",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": true,
+    "background": "#121418",
+    "keywords": "终极斗士 終極鬥士 终极斗士4 博伊卡 尤里·博伊卡 斯科特·阿金斯 擂台 格斗 黑红 八角星 腾空旋踢 反身腾空踢 俄罗斯 救赎 深色 Yuri Boyka Undisputed Scott Adkins Guyver Kick 540 kick MMA redemption Юрий Бойка"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--bk-round:'01';--bk-corner:#ff735a}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--bk-round:'02';--bk-corner:#90d6ff}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--bk-round:'03';--bk-corner:#ff6556}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--bk-round:'04';--bk-corner:#ffc578}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--bk-round:'05';--bk-corner:#ffe2a5}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 74,
+    "scene": {
+      "music": "rift",
+      "ambient": "space",
+      "effects": "boyka-jab",
+      "primary": "#ff735a",
+      "secondary": "#f1ba70"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "boyka-spin",
+      "middle": "bell"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "红角迎战",
+          "2": "铁网寒夜",
+          "3": "凌空破阵",
+          "4": "烛光誓言",
+          "5": "终场怒吼"
+        },
+        "hint": "左键刺拳，右键反身扫踢，中键敲响擂台钟。按住左键收紧拳绷带，松手打出重拳，蓄力越久冲击越强。松开按键移动鼠标画圈，顺时针使出 540° 腾空旋踢，逆时针触发博伊卡踢（Guyver Kick）。点击五张题图的右半边，分别体验红角、铁网、侧踢、祈祷和终场的特效。"
+      },
+      "en": {
+        "names": {
+          "1": "Red Corner",
+          "2": "The Yard",
+          "3": "High Kick",
+          "4": "The Vow",
+          "5": "Final Roar"
+        },
+        "hint": "Click for a jab, right-click for a spinning back kick or middle-click to ring the bell. Hold to tighten the wraps, then release a heavy cross. Circle without pressing a button, clockwise for the 540° kick or counterclockwise for the Guyver Kick. Click the right half of each chapter cover for its own effect."
+      }
+    },
+    "samples": {
+      "zh": "# 终极斗士\n\n> 他把绷带的末端塞进掌心，握了两次拳。第三次，钟响了。\n\n## 红角备战\n\n膝盖受过伤以后，博伊卡每天都从最慢的动作练起。脚跟离地，转髋，收腿。等到**落地没有声音**，他才肯加速。\n\n---\n\n<!-- tabs -->\n\n#### | 腾空旋踢\n\n顺时针画一个圈。红色足迹绕过擂台，在升到最高点时扫出最后半圈。\n\n#### | 博伊卡踢\n\n逆时针画圈。冷白的弧线先向后折，再从下方翻起，落地时震开一片碎屑。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 铁网寒夜\n\n灯照到铁网上，雪一粒一粒地亮起来。别人的脚步声都远了，他还在原地练那条伤腿。\n\n| 回合 | 招式 | 落点 |\n| :--- | :--- | :--- |\n| 01 | 前手刺拳 | 试探距离，收拳护颌 |\n| 02 | 反身后踢 | 视线先越过肩头 |\n| 03 | 腾空旋踢 | 起跳转髋，单腿落地 |\n\n# 凌空破阵\n\n半步，足够了。博伊卡从绳边腾起，脚跟扫过灯下的粉尘。对手刚转过肩，他已经落回原位。\n\n# 烛光誓言\n\n他在长椅上坐了很久。烛芯轻轻地响了一下，他才把那枚小十字攥进掌心。\n\n# 终场怒吼\n\n最后一声钟响过去，博伊卡伸出手，把倒在垫子上的人拉了起来。\n",
+      "en": "# Undisputed\n\n> He tucked the loose end of the wrap into his palm. Two practice fists. On the third, the bell.\n\n## Red corner\n\nAfter the knee injury, Boyka started each morning slowly. Heel up, turn, recover. He only picked up speed when he could **land in silence**.\n\n---\n\n<!-- tabs -->\n\n#### | The 540° kick\n\nTrace a clockwise circle. A red arc climbs above the ropes and sweeps through its final half turn.\n\n#### | The Guyver Kick\n\nCircle counterclockwise. Two cold white arcs fold back, kick upward and hit the canvas in a spray of grit.\n\n<!-- /tabs -->\n\n[TOC]\n\n# The Yard\n\nSnow caught in the wire under the floodlights. The other footsteps had faded. He was still working the weaker leg.\n\n| Round | Technique | Detail |\n| :--- | :--- | :--- |\n| 01 | Jab | Find the distance |\n| 02 | Spinning back kick | Look over the shoulder |\n| 03 | 540° kick | Land on one foot |\n\n# High Kick\n\nHalf a step was enough. He rose above the ropes, his heel cutting through the chalk. By the time his opponent turned, Boyka was back on his feet.\n\n# The Vow\n\nHe sat in the chapel until the wick crackled. Then he closed his fingers around the little cross.\n\n# Final Roar\n\nWhen the last bell faded, Boyka reached down and helped his opponent to his feet.\n"
+    }
+  },
+  "media": [
+    "guard.webp",
+    "yard.webp",
+    "strike.webp",
+    "prayer.webp",
+    "victory.webp",
+    "star.svg",
+    "ropes.svg",
+    "belt.svg"
+  ],
+  "audio": [
+    "boyka-jab",
+    "boyka-spin",
+    "bell",
+    "wing",
+    "space",
+    "rift",
+    "paper",
+    "chime",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre",
+    "reunion"
+  ]
+}
