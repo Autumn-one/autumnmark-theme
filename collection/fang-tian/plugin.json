@@ -3,7 +3,7 @@
     "id": "fang-tian",
     "name": "方田 · 青绫问剑",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fafdff",
@@ -119,5 +119,8 @@
     "skyfall",
     "paper",
     "chime"
-  ]
+  ],
+  "assetOverrides": {
+    "jian.svg": "2/jian.svg"
+  }
 }

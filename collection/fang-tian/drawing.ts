@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 export type Pen = CanvasRenderingContext2D
 export const tau = Math.PI * 2
 export const gold = '#efb853'
@@ -74,29 +75,15 @@ export function sword(c: Pen, x: number, y: number, size: number, a = 0, gilded 
   c.translate(x, y)
   c.rotate(a)
   c.scale(size / 169, size / 169)
-  c.fillStyle = gilded
-    ? ramp(c.createLinearGradient(-6, 0, 6, 0), '#ffec9d', '#cc6f21', ivory, '#fffef1', gold)
-    : ramp(c.createLinearGradient(-6, 0, 6, 0), ice, '#0a66a5', '#4eafd5', '#f5ffff', '#85e3ff')
-  c.fill(blade)
-  c.strokeStyle = '#174574'
-  c.lineWidth = 1.2
-  c.stroke(blade)
-  c.strokeStyle = '#ffffff'
-  c.beginPath()
-  c.moveTo(0, -82)
-  c.lineTo(0, 32)
-  c.stroke()
+  polish(c, blade, {
+    root: [0, 36], tip: [0, -84], halfWidth: 6,
+    shadow: gilded ? '#8b4716' : '#0a3968', tint: gilded ? '#ee9f28' : '#1b91c6',
+    light: gilded ? '#fff5bd' : ice
+  })
+  wrappedGrip(c, [0, 43], [0, 79], 7.6, ink, '#ffdc97')
   c.fillStyle = ink
-  c.fillRect(-3.8, 44, 7.6, 34)
-  c.strokeStyle = gold
-  for (let i = 0; i < 5; i++) {
-    c.beginPath()
-    c.moveTo(-3.5, 50 + i * 5)
-    c.lineTo(3.5, 54 + i * 5)
-    c.stroke()
-  }
   c.fill(wave)
-  c.strokeStyle = '#efb75e'
+  c.strokeStyle = gilt(c, -22, 32, 21, 44)
   c.lineWidth = 1.65
   c.stroke(wave)
   c.fillStyle = '#17bdda'
