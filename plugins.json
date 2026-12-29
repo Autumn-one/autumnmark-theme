@@ -476,6 +476,27 @@
       }
     },
     {
+      "id": "xianni-xixue-dawn",
+      "name": "姚惜雪 · 血玉朝曦",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffcf7",
+      "keywords": "仙逆 仙逆动画 动漫 姚惜雪 血祖之女 姚星海 血魂丹 血色罗盘 血色玉符 血衣封印 仙府 妖灵之地 血蝶 还魂 亮色 浅色 Renegade Immortal Xian Ni Xianni Yao Xixue Yao Xi Xue Blood Jade Dawn Light",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-xixue-dawn/1/manifest.json",
+        "bytes": 25318,
+        "sha256": "62228cd217ab563463f2a478b5460753cdc7d2ee7e5f3f56fe5e7cb8660b0339"
+      },
+      "preview": {
+        "path": "collection/xianni-xixue-dawn/preview.png",
+        "bytes": 964409,
+        "sha256": "e4ce346d5eb6fcc689e38d9d9ee2efeaf9572896d69b4ec16bf7aa425b23a74d"
+      }
+    },
+    {
       "id": "xianni-teng",
       "revision": 3,
       "api": 1,

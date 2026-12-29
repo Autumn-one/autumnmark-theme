@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "id": "xianni-xixue-dawn",
+    "name": "姚惜雪 · 血玉朝曦",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffcf7",
+    "keywords": "仙逆 仙逆动画 动漫 姚惜雪 血祖之女 姚星海 血魂丹 血色罗盘 血色玉符 血衣封印 仙府 妖灵之地 血蝶 还魂 亮色 浅色 Renegade Immortal Xian Ni Xianni Yao Xixue Yao Xi Xue Blood Jade Dawn Light"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yx-ink:#7e1e36;--yx-mark:'壹'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yx-ink:#234961;--yx-mark:'贰'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yx-ink:#8d2436;--yx-mark:'叁'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yx-ink:#24496a;--yx-mark:'肆'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yx-ink:#793350;--yx-mark:'伍'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 73,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "wing",
+      "primary": "#a62442",
+      "secondary": "#236680"
+    },
+    "cues": {
+      "wheel": "chime",
+      "middle": "shatter",
+      "circle": "altar"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击放出血蝶，右键碎符封禁，中键唤起血晶座。按住左键点亮七枚玉符，松手齐发。在编辑区移动鼠标画圈，无需按键。顺时针以罗盘开启仙府，逆时针令红蓝双血融丹还魂。点击五张题图的右侧可分别触发专属特效。",
+        "names": {
+          "1": "血玉朝曦",
+          "2": "罗盘引渡",
+          "3": "血衣封禁",
+          "4": "一真一假",
+          "5": "还魂之地"
+        }
+      },
+      "en": {
+        "hint": "Click for a scarlet butterfly. Right-click to bind with jade or middle-click for the crystal throne. Hold the left button to charge seven seals and release to cast them. Trace a circle without pressing a button. Clockwise opens the palace with the compass. Counterclockwise unites two drops in the Soul Pill. Click the right side of each cover for its own effect.",
+        "names": {
+          "1": "Jade at Dawn",
+          "2": "The Blood Compass",
+          "3": "Scarlet Binding",
+          "4": "True and False",
+          "5": "The Point of Return"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 血玉朝曦\n\n天刚亮，殿外便有人来问，入仙府的路，姚姑娘可肯带他走一趟。姚惜雪垂着眼，让一只血蝶停在指尖。直到那人第三次开口，她才把手从袖中伸出来。\n\n> 去倒是容易。道友想过，怎么回来么？\n\n## 袖中有数\n\n三次去，三次折在同一处。她还剩**六粒血魂丹**。这一次，她要先替自己留好归路。\n\n[TOC]\n\n# 罗盘引渡\n\n天边的月色渐渐转紫。她将罗盘托在掌心，耐心地等着盘针与月影重合。针尖轻轻一颤。云海之上，一条石阶露了出来。\n\n| 随身之物 | 用处 | 手势 |\n| --- | --- | --- |\n| 血色罗盘 | 循阵入府 | 顺时针画圈 |\n| 血色玉符 | 碎玉成衣 | 右键单击 |\n| 血魂丹 | 重聚魂光 | 逆时针画圈 |\n\n# 血衣封禁\n\n石像刚抬起脚，一枚玉符便在它胸前碎了。血光一缕缕绕过石甲的缝隙，将那一步封在半空。她从石像脚下走过，一眼也没回头。\n\n# 一真一假\n\n两枚白蜡丸，并排放在掌心。连细密的符纹都一模一样。\n\n<!-- tabs -->\n\n#### | 真丹\n\n她闭上眼，摸到蜡壳内微弱的搏动。一息，又一息。\n\n#### | 假丹\n\n她将另一枚握在掌心里，暖了很久。那枚丹，始终和石案一样凉。\n\n<!-- /tabs -->\n\n---\n\n# 还魂之地\n\n蓝色的血珠从蜡壳里滚出来，与她指尖的一滴红相融。她为自己选的归处很小。窗下有一方石案，案上搁着父亲临行前替她斟的茶。\n",
+      "en": "# Jade at Dawn\n\nAt first light a visitor asked Yao Xixue to show him the way to the immortal palace. She watched a crimson butterfly settle on her fingertip. Only when he asked a third time did she draw her hand from her sleeve.\n\n> Getting there is easy. Have you thought about getting back?\n\n## A Private Count\n\nThree trips. Three defeats at the same gate. **Six Soul Pills** remained. This time she would choose her way home first.\n\n[TOC]\n\n# The Blood Compass\n\nThe moon turned violet. She waited for the needle to meet its reflection. A tremor at the tip. A flight of steps emerged above the clouds.\n\n| Treasure | Purpose | Gesture |\n| --- | --- | --- |\n| Compass | Open the gate | Circle clockwise |\n| Jade | Bind the guardian | Right-click |\n| Soul Pill | Return to life | Circle counterclockwise |\n\n# Scarlet Binding\n\nThe stone guardian lifted a foot. A jade tablet shattered against its chest and scarlet threads slipped into the seams of its armor, binding it in mid-stride. She passed beneath it without looking back.\n\n# True and False\n\nTwo white wax pearls lay side by side. Even their tiny inscriptions matched.\n\n<!-- tabs -->\n\n#### | True\n\nShe closed her eyes. Under the wax she felt a faint pulse, then another.\n\n#### | False\n\nShe held the other in her palm for a long time. It stayed as cold as the stone table.\n\n<!-- /tabs -->\n\n---\n\n# The Point of Return\n\nA blue drop rolled out of the broken wax and met a red one on her fingertip. She had chosen a small place to return to. By the window stood a stone table. On it was the tea her father had poured before she left.\n"
+    }
+  },
+  "media": [
+    "court.webp",
+    "compass.webp",
+    "ward.webp",
+    "elixir.webp",
+    "return.webp",
+    "pendant.svg",
+    "pond.webp"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "chime",
+    "paper",
+    "wing",
+    "altar",
+    "shatter",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
