@@ -498,7 +498,7 @@
     },
     {
       "id": "xianni-teng",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "藤家人头堡",
@@ -507,9 +507,9 @@
       "background": "#171416",
       "keywords": "仙逆 Xian Ni Renegade Immortal",
       "manifest": {
-        "path": "plugins/xianni-teng/4/manifest.json",
-        "bytes": 80313,
-        "sha256": "880b80ff4e9fa627be5c021c25e4020de19d33776343655c50b73c8dd2ffaaac"
+        "path": "plugins/xianni-teng/5/manifest.json",
+        "bytes": 80314,
+        "sha256": "2157d1b1ecde42784ce743e9d5714424d88258ccf7edf30e92fa6c95496df6b8"
       },
       "preview": {
         "path": "collection/xianni-teng/preview.png",

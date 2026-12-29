@@ -1,4 +1,5 @@
-import { accent, at, blade, bolt, dot, fill, gate, line, shard, tree, wall } from '../../src/documentBlocks/drawing'
+import { accent, at, bolt, dot, fill, gate, line, shard, tree, wall } from '../../src/documentBlocks/drawing'
+import { broadsword as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

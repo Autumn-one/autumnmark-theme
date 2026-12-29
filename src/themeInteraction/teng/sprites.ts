@@ -1,6 +1,10 @@
+import { reflection } from '../reflection'
 import type { Pen } from '../arcs/ink'
 
 type Region = readonly [number, number, number, number]
+
+const bronze = new Path2D('M120 229L133 533L160 641L187 533L200 229L183 244L173 490L160 566L147 490L137 244Z')
+const bevels = new Path2D('M138 250L147 490L160 566L173 490L182 250M122 244L135 532L160 637')
 
 const regions = {
   smoke: [1840, 0, 196, 196],
@@ -66,4 +70,14 @@ export function sprite(
   if (!image) return
   const [left, top, w, h] = typeof part === 'string' ? regions[part] : part
   c.drawImage(image, left, top, w, h, x, y, width, height)
+  if (part === 'sword') {
+    c.save()
+    c.translate(x, y)
+    c.scale(width / w, height / h)
+    reflection(c, bronze, [160, 228], [160, 640], .52, '#350e198a', '#ffe4a7a8')
+    c.lineWidth = 2
+    c.strokeStyle = '#fff6c7'
+    c.stroke(bevels)
+    c.restore()
+  }
 }

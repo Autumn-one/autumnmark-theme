@@ -1,12 +1,21 @@
+import { gilt, polish, wrappedGrip } from '../steel'
 import { dot, ease, fill, focus, glint, oval, stroke, trace, turn, unit, wash, type Frame, type Pen } from './ink'
 
+const edge = new Path2D('M0 -37L3.6 -25L4 12H-4L-3.6 -25Z')
+const wings = new Path2D('M-11 6Q-8 11 -4 9L0 6L4 9Q8 11 11 6L9 13L0 17L-9 13Z')
+
 function blade(c: Pen, color: string) {
-  const edge = 'M0 -37L4 -24V12H-4V-24Z'
-  fill(c, color, edge)
-  stroke(c, '#ffffff', 1, edge)
-  stroke(c, '#345575', 1, 'M0 -29V10')
-  stroke(c, '#a77642', 3, 'M-10 9L0 14L10 9M0 13V28')
-  dot(c, 0, 13, 3, color)
+  polish(c, edge, {
+    root: [0, 12], tip: [0, -37], halfWidth: 4,
+    shadow: '#381831', tint: color, light: '#fff9cf'
+  })
+  wrappedGrip(c, [0, 13], [0, 28], 4, '#451936', '#ffdd91')
+  c.fillStyle = gilt(c, -11, 7, 11, 14)
+  c.fill(wings)
+  dot(c, 0, 12, 3.1, '#743521')
+  dot(c, 0, 12, 2.1, color)
+  dot(c, -.5, 11.5, .85, '#fff')
+  dot(c, 0, 28, 1.9, '#ffbf72')
 }
 
 function pearl(c: Pen, radius: number, color: string) {
