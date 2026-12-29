@@ -49,11 +49,14 @@ const circles = new Map([
   ['bibi-dong', ['circle', 'reverseCircle']],
   ['esdeath', ['circle', 'reverseCircle']],
   ['shao-siming', ['circle', 'reverseCircle']],
+  ['nagato-rain-vow', ['clockwise', 'counterclockwise']],
   ['chrollo', ['clockwise', 'counterclockwise']]
 ])
-const markdown = releases.length === 1 && circles.has(releases[0].id)
+const story = releases.length === 1 && circles.has(releases[0].id)
   ? manifests.get(releases[0].id).options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
   : sharedSample
+const rainOnly = releases.length === 1 && manifests.has('nagato-rain-vow')
+const markdown = rainOnly ? manifests.get('nagato-rain-vow').options.samples.zh : story
 const sandOnly = releases.length === 1 && manifests.has('sand-bone')
 const marOnly = releases.length === 1 && manifests.has('mar-heaven')
 const { app, page } = await launchWithMarkdown(markdown, {
@@ -382,6 +385,10 @@ try{
         const { checkCoverGestures } = await import('./cover-gestures.mjs')
         await checkCoverGestures(page, frame, expect, releases.length === 1, circles.get(name), release.dark)
       }
+      if (rainOnly) {
+        const { checkRainVow } = await import('./rain-vow.mjs')
+        await checkRainVow(page, frame, expect)
+      }
       if (name === 'chrollo') {
         const { checkChrollo } = await import('./chrollo.mjs')
         await checkChrollo(page, frame, expect, releases.length === 1)
@@ -477,6 +484,10 @@ try{
           await expect(gallery.locator('[data-effect]')).toHaveCount(24)
           await expect(gallery.locator('[data-effect="scene"]')).toHaveCount(5)
         }
+        if (name === 'nagato-rain-vow') {
+          const { checkRainGallery } = await import('./rain-vow.mjs')
+          await checkRainGallery(gallery, expect)
+        }
         if (name === 'phantom') await checkPhantomGallery(gallery, expect)
         if (name === 'sand-bone' || name === 'huo-linger' || name === 'seven-gods') await checkDirections(gallery, expect)
         if (name === 'bibi-dong') await checkBibiDongGallery(gallery, expect)
@@ -493,6 +504,11 @@ try{
       if (name === 'xianni-yao-xixue') {
         const { checkXixue } = await import('./yao-xixue.mjs')
         await checkXixue(page, frame, manifest, expect)
+      }
+      if (rainOnly) {
+        await sendIpcToRenderer(app, 'mt::new-untitled-tab', true, '# A new chapter')
+        await expect(frame.locator('canvas[data-response="departure"]')).toBeAttached()
+        await expect(frame.locator('canvas[data-response="arrival"]')).toBeAttached()
       }
       if (sandOnly) await checkSandPages(app, frame, expect, sendIpcToRenderer)
       console.log(name,'ok')

@@ -1778,6 +1778,27 @@
       }
     },
     {
+      "id": "nagato-rain-vow",
+      "name": "长门 · 雨尽天明",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fbfcff",
+      "keywords": "火影忍者 疾风传 漩涡长门 長門 雨隐村 雨隱村 晓 弥彦 小南 轮回眼 輪迴眼 佩恩六道 神罗天征 万象天引 地爆天星 外道轮回天生 Naruto Shippuden Uzumaki Nagato Rinnegan Yahiko Konan Akatsuki Amegakure Pain Rain Vow",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/nagato-rain-vow/1/manifest.json",
+        "bytes": 22555,
+        "sha256": "f70dc98dd68a1fd1a3263370ad9ede4f0049b5db377f1477bb5e8b92234245a7"
+      },
+      "preview": {
+        "path": "collection/nagato-rain-vow/preview.png",
+        "bytes": 634174,
+        "sha256": "94c3dfa70eaf7bb999ae2e641e9af711490ee9a2470a1915a0af2b7e52d300cb"
+      }
+    },
+    {
       "id": "kuja-reverie",
       "name": "九蛇绮梦 · 汉库克",
       "author": "AutumnMark",

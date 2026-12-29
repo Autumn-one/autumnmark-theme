@@ -1,0 +1,117 @@
+{
+  "entry": {
+    "id": "nagato-rain-vow",
+    "name": "长门 · 雨尽天明",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fbfcff",
+    "keywords": "火影忍者 疾风传 漩涡长门 長門 雨隐村 雨隱村 晓 弥彦 小南 轮回眼 輪迴眼 佩恩六道 神罗天征 万象天引 地爆天星 外道轮回天生 Naruto Shippuden Uzumaki Nagato Rinnegan Yahiko Konan Akatsuki Amegakure Pain Rain Vow"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ame-chapter:'01';--ame-accent:#883852}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ame-chapter:'02';--ame-accent:#a34228}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ame-chapter:'03';--ame-accent:#58408a}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ame-chapter:'04';--ame-accent:#146172}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ame-chapter:'05';--ame-accent:#975033}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "sidebar": 85,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "reunion",
+      "ambient": "rain",
+      "effects": "drop",
+      "primary": "#654694",
+      "secondary": "#a23850"
+    },
+    "cues": {
+      "wheel": "drop",
+      "circle": "altar",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击以神罗天征弹开雨幕，右键发动万象天引，中键投下黑棒。长按待六环聚齐再松开。移动鼠标顺时针画圈凝成地爆天星，逆时针画圈施展轮回天生。五幅题图各有一种招式。",
+        "names": {
+          "1": "雨隐听雨",
+          "2": "晓之初愿",
+          "3": "地爆天星",
+          "4": "神罗天征",
+          "5": "轮回天生"
+        },
+        "scores": {
+          "reunion": "雨后重逢"
+        }
+      },
+      "en": {
+        "hint": "Click to repel the rain, right-click to pull it in or middle-click to cast black receivers. Hold until six rings form, then release. Trace a clockwise circle for Planetary Devastation or a counterclockwise one for Rinne Rebirth. Click the artwork of each chapter for its own technique.",
+        "names": {
+          "1": "Rain over Ame",
+          "2": "The First Dawn",
+          "3": "Planetary Devastation",
+          "4": "Almighty Push",
+          "5": "Rinne Rebirth"
+        },
+        "scores": {
+          "reunion": "Reunion"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 雨尽天明\n\n雨点落在铁管上，一声紧过一声。长门抬起头，听见屋檐下还有两个人的脚步。\n\n> 三个人曾在同一张纸上，画过一座不用打仗的村子。\n\n---\n\n## 雨隐手记\n\n| 手势 | 招式 | 轨迹 |\n| --- | --- | --- |\n| 单击 | 神罗天征 | 雨幕向外推开 |\n| 右键 | 万象天引 | 碎石向掌心汇聚 |\n| 长按松开 | 超·神罗天征 | 六重震波越过屋脊 |\n\n[TOC]\n\n# 晓之初愿\n\n弥彦说要给这个国家带来晴天。小南把没写完的信折成了一只鸟。\n\n<!-- tabs -->\n\n## | 雨中\n\n最先跟着弥彦走出山洞的，是一个总躲在红发后面的孩子。\n\n## | 天晴\n\n三双鞋留在门边。炉火烘着一件件滴水的斗篷。\n\n<!-- /tabs -->\n\n# 地爆天星\n\n**顺时针画圈**，看黑核牵起碎岩，在空中结成一颗星。\n\n# 神罗天征\n\n长按，等六道波纹合拢。松开时，水面会向四周退去。\n\n# 轮回天生\n\n**逆时针画圈**，光沿着相反的方向回到人间。\n\n- [x] 把那本书交还给他\n- [ ] 等雨停了，去看一眼天空",
+      "en": "# After the Rain\n\nBeyond the clatter of rain on iron pipes, Nagato heard two familiar sets of footsteps.\n\n> Three friends once drew a village without war on the same sheet of paper.\n\n---\n\n## Notes from Ame\n\n| Gesture | Technique | Motion |\n| --- | --- | --- |\n| Click | Almighty Push | Rain breaks outward |\n| Right-click | Universal Pull | Shards rush inward |\n| Hold and release | Great Almighty Push | Six waves cross the rooftops |\n\n[TOC]\n\n# First Light\n\nYahiko spoke of sunshine. Konan folded her unfinished letter into a bird.\n\n<!-- tabs -->\n\n## | In the rain\n\nThe first to follow Yahiko out of the cave was a boy who hid behind his red hair.\n\n## | At dawn\n\nThree pairs of shoes dried by the door.\n\n<!-- /tabs -->\n\n# Gravity\n\nTrace a **clockwise** circle to bind broken stone into a new moon.\n\n# Repulsion\n\nHold until the six rings gather. Release to drive the water back.\n\n# Rebirth\n\nTrace a **counterclockwise** circle to bring the lights home.\n\n- [x] Return the book\n- [ ] Look up when the rain stops"
+    }
+  },
+  "media": [
+    "rain.webp",
+    "dawn.webp",
+    "gravity.webp",
+    "repulsion.webp",
+    "rebirth.webp",
+    "seal.svg",
+    "rainmark.svg"
+  ],
+  "audio": [
+    "reunion",
+    "rain",
+    "drop",
+    "paper",
+    "chime",
+    "shatter",
+    "altar",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

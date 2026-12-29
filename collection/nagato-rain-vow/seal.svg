@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40">
+  <defs>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#5e4784"/>
+      <stop offset=".65" stop-color="#c5afed"/>
+      <stop offset="1" stop-color="#f2edff"/>
+    </linearGradient>
+    <g id="rod">
+      <path fill="#443b60" d="M1 20l42-1 16-3 12 2h10v4H71l-12 2-16-3z"/>
+      <path fill="#ab4360" d="M57 11l12 2 9-1-9 3zM57 29l12-2 9 1-9-3z"/>
+      <path fill="#cba468" d="M44 20l6-3 5 3-5 3zm31 0 4-4 4 4-4 4z"/>
+    </g>
+  </defs>
+  <use href="#rod"/>
+  <use href="#rod" transform="translate(200 0) scale(-1 1)"/>
+  <g transform="translate(100 20)" fill="none" stroke="#3b305a">
+    <circle r="17.5" stroke="#9979b6" stroke-width=".7" stroke-dasharray="13 5.326"/>
+    <circle r="15" fill="url(#rim)" stroke-width="1.5"/>
+    <circle r="12"/>
+    <circle r="9"/>
+    <circle r="6"/>
+    <circle r="2.65" fill="#231638"/>
+  </g>
+</svg>
