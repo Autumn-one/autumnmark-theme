@@ -1,4 +1,4 @@
-import { featuredPack, onFeaturedUpdate } from '../../util/featuredPacks'
+import { featuredPack } from '../../util/featuredPacks'
 import { prepareSprite } from '../sprite'
 
 const resources = {
@@ -16,7 +16,7 @@ let loading: Promise<void> | undefined
 
 export function prepareShanks() {
   if (loading) return loading
-  const request = featuredPack('shanks')
+  const request = featuredPack()
     .then(async(pack) => {
       const images: Artwork = {}
       const keys = Object.keys(resources) as (keyof Artwork)[]
@@ -39,9 +39,3 @@ export function prepareShanks() {
   loading = request
   return request
 }
-
-onFeaturedUpdate((id) => {
-  if (id !== 'shanks' || !loading) return
-  loading = undefined
-  void prepareShanks()
-})

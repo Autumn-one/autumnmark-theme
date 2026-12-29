@@ -17,6 +17,7 @@
   "src/themeInteraction/pointer.ts",
   "src/themeInteraction/pointerArt.ts",
   "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/reflection.ts",
   "src/themeInteraction/selection.ts",
   "src/themeInteraction/shanks/art.ts",
   "src/themeInteraction/shanks/effects.ts",

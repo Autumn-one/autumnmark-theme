@@ -1,3 +1,4 @@
+import { reflection } from '../reflection'
 import type { Pen } from '../arcs/ink'
 import { art } from './art'
 
@@ -344,6 +345,8 @@ export function cut(
   ctx.restore()
 }
 
+const griffin = new Path2D('M0 -10Q286 1 516 -38Q408 18 0 15Z')
+
 export function saber(ctx: Pen, x: number, y: number, angle: number, scale: number) {
   transform(ctx, x, y, angle, scale)
   const steel = ctx.createLinearGradient(0, -14, 0, 18)
@@ -358,9 +361,14 @@ export function saber(ctx: Pen, x: number, y: number, angle: number, scale: numb
     steel.addColorStop(p, c)
   }
   path(ctx, 'M-2 -12Q285 0 526 -42Q420 21 -2 16Z', coal)
-  path(ctx, 'M0 -10Q286 1 516 -38Q408 18 0 15Z', steel)
+  ctx.fillStyle = steel
+  ctx.fill(griffin)
+  path(ctx, 'M2 -5Q246 7 496 -33Q286 10 2 0Z', '#ae7860')
+  path(ctx, 'M0 -5Q235 6 476 -29Q252 7 0 -3Z', '#ffeec4')
+  reflection(ctx, griffin, [0, 0], [516, -24], .53 + .31 * sin(angle), '#1b0614bb', '#ffce83ce')
   path(ctx, 'M0 11Q369 10 516 -38Q407 21 0 16Z', white)
   path(ctx, 'M0 -10Q315 -1 511 -38Q314 4 0 -8Z', gold)
+  path(ctx, 'M40 10Q330 11 511 -36Q365 12 40 12Z', '#e7914c')
   const hilt = ctx.createLinearGradient(0, -14, 0, 14)
   for (const [p, c] of [
     [0, '#375445'],

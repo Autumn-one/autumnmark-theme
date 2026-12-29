@@ -1737,7 +1737,7 @@
     },
     {
       "id": "shanks",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "红发香克斯",
@@ -1746,9 +1746,9 @@
       "background": "#121011",
       "keywords": "海贼王 航海王 海賊王 红发海贼团 紅髮傑克 紅髮香克斯 四皇 神避 霸王色霸气 格里芬 赤髪のシャンクス One Piece Red-Haired Shanks Kamusari Divine Departure Gryphon",
       "manifest": {
-        "path": "plugins/shanks/4/manifest.json",
-        "bytes": 77396,
-        "sha256": "6d4469422a3e34d56e81541faff1bec9afb4c8e5ce02647882df9f228c003e35"
+        "path": "plugins/shanks/5/manifest.json",
+        "bytes": 77393,
+        "sha256": "3df7f3045d08f795239dd7f773c453ce4a03f1f482c671a6e6353691c7e46fad"
       },
       "preview": {
         "path": "collection/shanks/preview.png",

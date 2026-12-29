@@ -1,4 +1,5 @@
-import { accent, at, blade, boat, bolt, fill, hat, house, lake, line, points, radial, repeat } from '../../src/documentBlocks/drawing'
+import { accent, at, boat, bolt, fill, hat, house, lake, line, points, radial, repeat } from '../../src/documentBlocks/drawing'
+import { katana as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 
