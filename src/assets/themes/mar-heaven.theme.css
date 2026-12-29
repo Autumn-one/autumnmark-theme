@@ -3,7 +3,12 @@
   --editorBgColor: #fffcf3;
   --editorColor: #253853;
   --themeColor: #a43624;
-  --sideBarBgColor: #0d2346;
+  --sideBarBgColor: var(--folio-tint);
+  --sideBarTextColor: #435979;
+  --sideBarIconColor: var(--folio-print);
+  --sideBarBorderColor: #cbd8e9;
+  --sideBarItemHoverBgColor: #dce8f6;
+  --itemBgColor: var(--folio-mark);
   --folio-ink: #102e5b;
   --folio-soft: #586782;
   --folio-rule: #dcd5c3;
@@ -45,31 +50,31 @@ body.picker-preview {
   --line: var(--sideBarBorderColor);
   --secondary: var(--sideBarTextColor);
   --wash: var(--sideBarItemHoverBgColor);
-  --gold: #ffca65;
+  --gold: var(--folio-second);
 }
-.theme-sidebar,
-#preview-tab {
-  --sideBarColor: #d5e2f4;
-  --sideBarTitleColor: #fff3d5;
-  --sideBarTextColor: #c6d6ed;
-  --sideBarIconColor: #b6c8e2;
-  --sideBarItemHoverBgColor: #ffffff14;
-  --sideBarBorderColor: #274366;
-  --itemBgColor: #235791aa;
-  --themeColor: #ffe1a3;
-  --editorColor: var(--sideBarColor);
+.title-bar-editor-bg .title-bar:is(.has-menubar, .native-menubar) {
+  background: var(--sideBarBgColor);
   color: var(--sideBarColor);
+}
+.title-bar .application-menubar__item:not(:disabled):hover {
+  background: var(--sideBarItemHoverBgColor);
+}
+.theme-sidebar .opened-file.active,
+.title-bar .application-menubar__item:not(:disabled):is(:active, .is-open) {
+  background: var(--itemBgColor);
+  color: var(--folio-ink);
 }
 .theme-sidebar::before {
   aspect-ratio: 1 / 2.2;
   max-height: 62%;
   background-size: 100% auto;
   background-repeat: no-repeat;
-  mask-image: linear-gradient(transparent, black 40%);
-  opacity: 0.94;
+  mask-image: linear-gradient(transparent 12%, black 65%, black 80%, #0004);
+  opacity: 0.35;
 }
+.theme-picker .theme-sidebar::before,
 .theme-sidebar:has(:is(.side-bar-file, .opened-file, .virtual-outline-row):nth-child(n + 12))::before {
-  opacity: 0.32;
+  opacity: 0.12;
 }
 
 @scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {

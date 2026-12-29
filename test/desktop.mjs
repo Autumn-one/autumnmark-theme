@@ -55,8 +55,9 @@ const markdown = releases.length === 1 && circles.has(releases[0].id)
   ? manifests.get(releases[0].id).options.samples.zh.match(/^# .+$/gm).map(title => title + '\n\nThe paper is ready.').join('\n\n')
   : sharedSample
 const sandOnly = releases.length === 1 && manifests.has('sand-bone')
+const marOnly = releases.length === 1 && manifests.has('mar-heaven')
 const { app, page } = await launchWithMarkdown(markdown, {
-  windowLayout: sandOnly ? { showSideBar: true } : undefined,
+  windowLayout: sandOnly || marOnly ? { showSideBar: true } : undefined,
   env: stargazerEnv,
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
     themeMotion:'full',themeMotionReduce:false,themeMotionPauseTyping:false}
@@ -323,6 +324,20 @@ try{
         await expect(click).toHaveCount(0)
       }
       await checkCrossing(frame, name)
+      if (marOnly) {
+        const sidebar = page.locator('.side-bar-pane:visible').first()
+        await expect(sidebar).toHaveCSS('background-color', 'rgb(238, 242, 248)')
+        await expect(sidebar).toHaveCSS('color', 'rgb(37, 56, 83)')
+        await expect(sidebar.locator('.opened-file.active')).toHaveCSS('background-color', 'rgb(255, 232, 164)')
+        if (process.platform !== 'darwin') {
+          const menu = page.locator('.title-bar:has(.application-menubar)')
+          await expect(menu).toHaveCSS('background-color', 'rgb(238, 242, 248)')
+          const item = menu.locator('.application-menubar__item:enabled').first()
+          await expect(item).toHaveCSS('color', 'rgb(37, 56, 83)')
+          await item.hover()
+          await expect(item).toHaveCSS('background-color', 'rgb(220, 232, 246)')
+        }
+      }
       if (name === 'akatsuki-night') await checkAkatsukiNight(page, frame, expect)
       if (name === 'sand-bone') await checkSandBone(page, frame, expect, sandOnly)
       if (name === 'xianni-hongdie') await checkHongdie(frame, motion, background)
