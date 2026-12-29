@@ -1,0 +1,122 @@
+{
+  "entry": {
+    "id": "nangong-xier",
+    "name": "南宫夕儿 · 逝水剑意",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fdfbff",
+    "keywords": "君有云 君有云动画 南宫夕儿 学宫 师姐 苏白衣 良人剑 逝水剑意 天子垂首 天语通 万道心门 天门圣宗 国漫 武侠 亮色 Nangong Xi’er Nangong Xier Nan Gong Xi Er Jun You Yun Word of Honor"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--xi-ink:#412661;--xi-chapter:\"君有云  ·  执剑\";--xi-pos:calc(68% + 9.5cqi) 34%;--xi-size:auto max(100%,46cqi);--xi-mask:linear-gradient(96deg,transparent 56%,#000 69%);--xi-paper:var(--am-art-2)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--xi-ink:#3f3669;--xi-chapter:\"君有云  ·  学宫\";--xi-pos:74% 48%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--xi-ink:#42406b;--xi-chapter:\"君有云  ·  聆风\";--xi-pos:calc(42% + 38.5cqi) 41%;--xi-size:auto max(100%,42cqi);--xi-mask:linear-gradient(91deg,transparent 53.5%,#000 68%);--xi-paper:var(--am-art-6)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--xi-ink:#175068;--xi-chapter:\"君有云  ·  逝水\";--xi-pos:72% 50%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--xi-ink:#752d58;--xi-chapter:\"君有云  ·  帘影\";--xi-pos:calc(56% + 22cqi) 36%;--xi-size:auto max(100%,41cqi);--xi-mask:linear-gradient(90deg,transparent 66.15%,#000 71.4%);--xi-paper:var(--am-art-6);--xi-sheet:0% 48% / auto max(100%,49cqi)}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--xi-ink:#55336d;--xi-chapter:\"君有云  ·  天语\";--xi-pos:75% 45%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 10,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "drop",
+      "primary": "#7445aa",
+      "secondary": "#137689"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "rift",
+      "middle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击以良人剑点水，右键唤燕，中键落剑雨。按住左键聚雨，松手开潮。松开按键移动鼠标画圈，顺时针引大河东去，逆时针施展天子垂首。点题图右半边可试本卷招式。",
+        "names": {
+          "1": "执剑护行",
+          "2": "学宫春晓",
+          "3": "静听万籁",
+          "4": "良人破浪",
+          "5": "掀帘望月",
+          "6": "暮蝶传书"
+        }
+      },
+      "en": {
+        "hint": "Click to touch water with Liangren, right-click to call swallows or middle-click for sword rain. Hold to gather rain, then release to split the tide. Trace a circle without pressing a button. Clockwise summons a river, counterclockwise casts the sovereign domain. Click the right side of each cover for a different technique.",
+        "names": {
+          "1": "Standing guard",
+          "2": "Academy dawn",
+          "3": "Listening",
+          "4": "Parting the waves",
+          "5": "Moon behind silk",
+          "6": "Dusk messenger"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 南宫夕儿\n\n> 山门外的雨大了。她只说了声「跟上」，却把剑移到左手，右手替身后的人挑开了垂枝。\n\n## 师姐下山\n\n十里琅珰的石阶尽头，**良人剑**轻轻一响。一只紫蝶落在剑穗上，跟着她下了山。\n\n---\n\n| 剑谱 | 起势 | 收势 |\n| --- | --- | --- |\n| 逝水剑意 | 钱塘春雨 | 大河入海 |\n| 天子垂首 | 凝气成域 | 万籁俱寂 |\n\n# 学宫春晓\n\n<!-- tabs -->\n\n## | 山门\n\n晨课的钟声还没响，夕儿已经把师弟们的木剑一把把摆齐了。\n\n## | 山外\n\n她走过最后一级石阶，停下来，听了听风里的燕声。\n\n<!-- /tabs -->\n\n# 静听万籁\n\n### 天语通\n\n檐下的小燕忽然改了调。她回身按住剑柄，示意众人噤声。\n\n[TOC]\n\n# 良人破浪\n\n空尽楼上，江水一去千里。她终于知道，剑锋落下时该有多重。\n\n- [x] 登楼观河\n- [ ] 等潮声过了石桥，再走一遍剑\n\n# 掀帘望月\n\n灯火隔着一层帘子。她看见了熟悉的白衣，手里的剑也就收了回去。\n\n```ts title=\"river.ts\"\nconst tide = (rain: number[]) => rain.reduce((sum, drop) => sum + drop, 0)\n```\n\n# 暮蝶传书\n\n她在信笺上写下「平安」二字。墨还未干，紫蝶已先一步飞向学宫。\n",
+      "en": "# Nangong Xi’er\n\n> The rain grew heavier. “Keep up,” she said, switching her sword to her left hand so she could lift a branch out of the way.\n\n## Leaving the academy\n\nAt the foot of the steps, **Liangren** rang softly. A violet butterfly settled on the sword tassel and came along.\n\n---\n\n| Technique | Opening | Close |\n| --- | --- | --- |\n| Flowing water | Spring drizzle | River to sea |\n| Sovereign domain | Gather breath | Silence |\n\n# Academy dawn\n\n<!-- tabs -->\n\n## | Inside\n\nBefore the morning bell she had lined up the wooden swords for her juniors.\n\n## | Outside\n\nAt the last step, she stopped to listen to the swallows.\n\n<!-- /tabs -->\n\n# Listening\n\n### Tongue of beasts\n\nA swallow changed its tune. She put a hand on the hilt and signalled for silence.\n\n[TOC]\n\n# Parting the waves\n\nHigh above the river she finally understood how much weight to give the stroke.\n\n- [x] Watch the river from the tower\n- [ ] Practise again after the tide turns\n\n# Moon behind silk\n\nA familiar white sleeve caught the light behind the curtain. She sheathed her sword.\n\n```ts title=\"river.ts\"\nconst tide = (rain: number[]) => rain.reduce((sum, drop) => sum + drop, 0)\n```\n\n# Dusk messenger\n\nShe wrote that they were safe. Before the ink dried, a butterfly had flown on ahead.\n"
+    }
+  },
+  "media": [
+    "guard.webp",
+    "academy.webp",
+    "resolve.webp",
+    "river.webp",
+    "curtain.webp",
+    "wings.webp",
+    "butterfly.svg",
+    "liangren.svg",
+    "orchid.svg",
+    "divider.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "drop",
+    "rift",
+    "wing",
+    "skyfall",
+    "chime",
+    "paper",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

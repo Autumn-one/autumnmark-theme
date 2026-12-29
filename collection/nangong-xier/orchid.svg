@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="silk" x2=".5" y2="1">
+      <stop stop-color="#fbf0ff"/><stop offset=".5" stop-color="#cda5fd"/><stop offset="1" stop-color="#74399f"/>
+    </linearGradient>
+    <g id="petal">
+      <path d="M32 32C13 19 31 7 32 2Q51 16 32 32Z" fill="url(#silk)" stroke="#bf8b46" stroke-width="1.5"/>
+      <path d="M32 29Q26 22 31 11Q30 23 32 29" fill="#fff5c1"/>
+    </g>
+  </defs>
+  <use href="#petal"/><use href="#petal" transform="rotate(72 32 32)"/>
+  <use href="#petal" transform="rotate(144 32 32)"/><use href="#petal" transform="rotate(216 32 32)"/>
+  <use href="#petal" transform="rotate(288 32 32)"/>
+  <circle cx="32" cy="32" r="6" fill="#592477" stroke="#ffe099" stroke-width="2"/>
+  <circle cx="32" cy="32" r="2.5" fill="#fff8cc"/>
+</svg>

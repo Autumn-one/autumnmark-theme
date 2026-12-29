@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 73">
+  <defs>
+    <linearGradient id="wave">
+      <stop stop-color="#a992ce" stop-opacity=".08"/><stop offset=".55" stop-color="#7d56af"/>
+      <stop offset="1" stop-color="#4bbed0"/>
+    </linearGradient>
+    <g id="current">
+      <path d="M1 35Q69 45 158 29T300 45Q212 24 152 34T1 35" fill="url(#wave)"/>
+      <path d="M78 26Q134 55 214 39T298 40M174 48Q261 18 293 36" fill="none" stroke="#a66d39" stroke-width="1.2"/>
+      <path d="M124 18Q124 29 135 30Q124 31 124 42Q123 31 113 30Q123 29 124 18M251 19L255 26L251 33L247 26Z" fill="#d29a4e"/>
+      <path d="M185 38C172 20 163 9 154 14Q160 31 185 38C179 28 182 17 190 13Q194 26 185 38M210 38Q217 23 233 22Q221 38 210 38" fill="#ac7ed6"/>
+      <circle cx="222" cy="46" r="3" fill="#72b4bf"/>
+      <circle cx="143" cy="21" r="2.5" fill="#79509f"/>
+    </g>
+  </defs>
+  <use href="#current"/><use href="#current" transform="translate(640) scale(-1 1)"/>
+  <ellipse cx="320" cy="58" rx="73" ry="7" fill="none" stroke="#9ed6da"/>
+  <ellipse cx="320" cy="58" rx="45" ry="4" fill="none" stroke="#a588c9"/>
+  <path d="M320 60Q309 46 320 36Q331 46 320 60" fill="#7a4dac" stroke="#cb853f"/>
+  <circle cx="320" cy="50" r="2.5" fill="#fff7bf"/>
+<svg x="281" y="-3" width="78" height="62" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 68">
+  <defs>
+    <linearGradient id="violet" x1=".12" y1=".5" x2=".9" y2=".16">
+      <stop stop-color="#3d2374"/><stop offset=".48" stop-color="#9b63d4"/>
+      <stop offset=".78" stop-color="#dfc2f9"/><stop offset="1" stop-color="#805aa6"/>
+    </linearGradient>
+    <g id="wing" stroke-linejoin="round">
+      <path d="M40 34Q44 13 75 5Q78 30 58 34Q71 42 59 46Q52 47 59 61Q44 55 41 39Z" fill="url(#violet)" stroke="#986632" stroke-width="1.45"/>
+      <path d="M41 34Q54 29 74 7M41 35Q59 33 73 22M44 36Q57 37 61 42M42 37Q52 42 57 56M49 19Q50 27 61 26M58 13Q63 16 68 14" fill="none" stroke="#ffe9ac" stroke-width="1.2"/>
+      <path d="M40 32Q41 21 48 17" fill="none" stroke="#4f307a" stroke-width="1.6"/>
+      <path d="M63 13Q63 19 68 20Q63 20 62 26Q62 20 56 19Q62 19 63 13" fill="#fff8dc"/>
+      <circle cx="52" cy="40" r="2.3" fill="#e4bd64"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(80) scale(-1 1)"/>
+  <ellipse cx="40" cy="37" rx="2.4" ry="11.5" fill="#45216c" stroke="#edc475" stroke-width="1.2"/>
+</svg>
+</svg>

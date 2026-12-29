@@ -2490,6 +2490,27 @@
         "bytes": 787493,
         "sha256": "abbc89aea370c6ea3392f87ec2a8e71e78352b29cfbcfd5c093a61c016fb121a"
       }
+    },
+    {
+      "id": "nangong-xier",
+      "name": "南宫夕儿 · 逝水剑意",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fdfbff",
+      "keywords": "君有云 君有云动画 南宫夕儿 学宫 师姐 苏白衣 良人剑 逝水剑意 天子垂首 天语通 万道心门 天门圣宗 国漫 武侠 亮色 Nangong Xi’er Nangong Xier Nan Gong Xi Er Jun You Yun Word of Honor",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/nangong-xier/1/manifest.json",
+        "bytes": 38300,
+        "sha256": "1486f9ec87f8397d1cde9d15a78ef9ceb7c1d208b9f44ee73acc8fba53450ed6"
+      },
+      "preview": {
+        "path": "collection/nangong-xier/preview.png",
+        "bytes": 397157,
+        "sha256": "6ae58fc072b7216acbdc2cf098dc5dbe3718e6a9a4cfeaf7a6aa6192c062efb6"
+      }
     }
   ]
 }
