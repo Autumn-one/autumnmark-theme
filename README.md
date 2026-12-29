@@ -11,7 +11,7 @@ accents. Its sample shows headings, quotes, tables, and code in AutumnMark.
 
 ![Moss Trail in AutumnMark](themes/moss-trail/1/preview.png)
 
-[Download the theme](themes/moss-trail/1/theme.theme.json) ·
+[Download the theme](themes/moss-trail/2/theme.theme.json) ·
 [Example Markdown](themes/moss-trail/1/example.md)
 
 ## Contributing

@@ -11,6 +11,8 @@ const json = file => JSON.parse(read(file))
 const hash = data => createHash('sha256').update(data).digest('hex')
 const check = process.argv.includes('--check')
 const ids = json('collection.json')
+assert.equal(new Set(ids).size, ids.length)
+for (const id of ids) assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id))
 const plugins = []
 const output = (path, value) => {
   const bytes = typeof value === 'string' ? Buffer.from(value) : Buffer.from(JSON.stringify(value, null, 2) + '\n')
@@ -37,6 +39,40 @@ const result = usesTemplates ? await build({
   } }], loader: { '.css': 'text' }
 }) : null
 const templates = result && await import('data:text/javascript;base64,' + Buffer.from(result.outputFiles[0].contents).toString('base64'))
+
+// Document drawings are build inputs only. An installed plugin needs just its own CSS and revisioned SVGs.
+const illustrated = ids.filter(id => existsSync(`collection/${id}/document.ts`))
+const documents = new Map()
+if (illustrated.length) {
+  const compiled = await build({
+    absWorkingDir: import.meta.dirname, write: false, bundle: true, format: 'esm',
+    stdin: {
+      resolveDir: import.meta.dirname,
+      contents: [
+        "export { renderDocument } from './src/documentBlocks/render.ts'",
+        ...illustrated.map((id, i) => `export { default as art${i} } from './collection/${id}/document.ts'`)
+      ].join('\n')
+    }
+  })
+  const drawings = await import('data:text/javascript;base64,' + Buffer.from(compiled.outputFiles[0].contents).toString('base64'))
+  const blocks = read('src/documentBlocks/blocks.css')
+  const feedback = read('src/documentBlocks/feedback.css')
+  illustrated.forEach((id, i) => {
+    documents.set(id, write => drawings.renderDocument(drawings['art' + i], write, blocks, feedback))
+  })
+}
+
+function addDocument(id, directory, files, styles) {
+  const render = documents.get(id)
+  if (!render) return
+  const layer = render((key, svg) => {
+    assert(/^document\/[a-z]+\.svg$/.test(key) && !files[key], key)
+    files[key] = output(directory + '/' + key, svg)
+  })
+  assert(layer.length <= 65536 && !/url\(|@import|<\/style|https?:|undefined/i.test(layer), id)
+  for (const [, key] of layer.matchAll(/am-file\(([\w./-]+)\)/g)) assert(files[key], id + ': ' + key)
+  styles.push(layer)
+}
 
 function covers(id, { fullWidth = id === 'monv', rotateAll = id === 'bijuu', fitTitles }) {
   if (!templates.hasCovers(id)) return
@@ -124,6 +160,7 @@ async function publish(id) {
   output(home + '/inputs.json', [...inputs].sort())
   files['main.js'] = output(directory + '/main.js', code.js)
   for (const text of code.styles) style(text)
+  addDocument(id, directory, files, styles)
   const strings = json(home + '/strings.json')
   const labels = Object.fromEntries(Object.entries(strings).map(([lang, data]) => [lang, {
     scores: data.scores, hint: data.experience[hint], names: data.covers[id], compare: data.experience.bijuu?.compare
@@ -137,9 +174,7 @@ async function publish(id) {
   assert(Object.values(files).reduce((size, item) => size + item.bytes, manifest.bytes) <= 32 * 1024 ** 2)
   return { ...entry, manifest, preview }
 }
-assert.equal(new Set(ids).size, ids.length)
 for (const id of ids) {
-  assert(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(id))
   const home = 'collection/' + id
   if (existsSync(home + '/plugin.json')) {
     const { entry, styles, options, media, audio = [], assetOverrides } = json(home + '/plugin.json')
@@ -158,6 +193,7 @@ for (const id of ids) {
       output(home + '/inputs.json', inputs.sort())
     }
     if (!styles.length && existsSync(home + '/theme.css')) styles.push(read(home + '/theme.css'))
+    addDocument(id, directory, files, styles)
     for (const track of audio) {
       const key = 'themeAudio/sounds/' + track + '.ogg'
       files[key] = fileInfo('src/' + key)

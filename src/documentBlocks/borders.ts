@@ -1,0 +1,86 @@
+import { accent, dot, fill, line, mirror, points, repeat } from './drawing'
+
+// The repeat unit is 32 × 6. The table's native cell padding keeps the band clear of text.
+export const borders = {
+  brush: fill('M0 5L13 2 28 3 32 5Z') + line('M2 1H15M21 1H30', accent),
+  thread: line('M0 1H32M0 5H32') + line('M6 1V5M26 1V5', accent),
+  post: fill('M0 6L6 0H14L8 6Z') + fill('M16 6L22 0H30L24 6Z', accent),
+  rail: line('M0 3H32') + dot(8, 3, 2.3) + dot(24, 3, 1.3, 'currentColor'),
+  wave: line('M0 3Q4 -1 8 3T16 3T24 3T32 3') + line('M0 5H32', accent, 0.8),
+  scale: repeat(8, (i) => line(`M${2 + 4 * i} 6v-${i % 4 ? 2 : 5}`)),
+  stitch: line('M0 3H11M15 3H28', 'currentColor', 1.6),
+  signal: line('M0 4H9L11 1L13 4H20M24 4H32') + dot(22, 4, 1),
+  fan: line('M0 6Q8 -5 16 6Q24 -5 32 6M5 2L8 6 11 2M21 2L24 6 27 2') + dot(16, 4),
+  ridge: fill('M0 6L8 2 16 4 24 0 32 6Z') + line('M0 5L10 5 23 3 28 5', accent),
+  stars: dot(2, 3, 1, 'currentColor') + dot(17, 4, 1.6) + dot(22, 1, 0.8),
+  film: fill('M1 1H7V5H1ZM12 1H18V5H12ZM23 1H29V5H23Z'),
+  scales: line('M0 1Q4 9 8 1Q12 9 16 1Q20 9 24 1Q28 9 32 1') + line('M0 1H32', accent),
+  stones: fill('M0 4Q2 -1 7 2L8 5H0ZM11 5Q11 1 17 1L22 5Z') + fill('M25 5Q26 0 31 4Z', accent),
+  planks: line('M0 2H10L12 4H22L24 2H32M2 5H8M26 5H30') + dot(17, 2),
+  seal: line('M0 4H32') + fill('M2 0H5V6H2ZM7 0H10V6H7Z', accent),
+  blaze: fill('M0 6L7 2 5 5 17 0 14 5 23 2 22 4 28 2 26 5 32 6Z'),
+  armour: line('M0 1H11L16 5 21 1H32M9 1L16 5 23 1') + dot(16, 2, 1),
+  rain: repeat(4, (i) => line(`M${i * 8 + 5} 0l-3 6`)),
+  flare: line('M0 3H9M23 3H32') + fill('M10 3L16 1 22 3 16 5Z', accent),
+  current: line('M0 5L13 2H21M18 5L26 2H32') + line('M0 2H9', accent),
+  rivets: line('M0 1H32M0 5H32') + dot(7, 3) + dot(25, 3),
+  split: line('M0 4H12L15 0M17 6L20 2H32', 'currentColor', 1.6),
+  mist: fill('M0 5Q7 0 16 3T32 3V6H0Z', 'currentColor', 0.6),
+  frost: line('M0 1H32M5 0L10 5 18 0 23 5 27 0M10 5L16 4 20 2'),
+  bone: line('M0 3H32') + fill('M9 3L16 0 23 3 16 6Z') + dot(16, 3, 1, accent),
+  trigrams: line('M1 1H14M18 1H31M1 5H7M9 5H14M18 5H31', 'currentColor', 2),
+  silk: line('M0 5L16 1 32 5M0 1L16 5 32 1', 'currentColor', 1),
+  key: line('M0 5H3V1H11V5H7V3M13 1H19V5H13ZM21 5H29V1H24V3M29 5H32'),
+  wall: fill('M0 6V3H5V0H12V3H20V0H27V3H32V6Z'),
+  fracture: line('M0 4H10L18 1 14 5 21 4 23 1H32', accent),
+  tassel: line('M0 1H32M3 1V5M7 1V3M25 1V3M29 1V5') + dot(16, 3),
+  reed: line('M0 5H32M8 0L4 4M24 0L20 4') + dot(12, 2),
+  links: line(
+    'M0 3H5M11 3H21M27 3H32M2 3Q2 0 8 1Q14 0 14 3Q14 6 8 5Q2 6 2 3M18 3Q18 0 24 1Q30 0 30 3Q30 6 24 5Q18 6 18 3'
+  ),
+  stair: line('M0 5H8V3H12V1H20V3H24V5H32'),
+  braid: line('M0 3L4 1 12 5 20 1 28 5 32 3M0 3L4 5 12 1 20 5 28 1 32 3'),
+  diamonds: fill('M0 3L8 0 16 3 8 6ZM16 3L24 0 32 3 24 6Z'),
+  zip: repeat(8, (i) => fill(`M${4 * i} ${i % 2 ? 2 : 0}h3v4h-3Z`)),
+  chess: repeat(8, (i) => fill(`M${4 * i} ${i % 2 ? 3 : 0}h4v3h-4Z`)),
+  tiles: line('M0 5Q8 5 8 0Q8 5 16 5Q24 5 24 0Q24 5 32 5'),
+  wire: line('M0 5H32', 'currentColor', 1.4)
+}
+
+export const tabs = {
+  bound: '2px 8px 0 0',
+  petal: '14px 3px 10px 2px',
+  wing: '2px 17px 2px 6px',
+  arch: '50% 50% 0 0 / 12px 12px 0 0',
+  soft: '12px 12px 3px 3px',
+  frame: '3px',
+  stone: '18px 11px 16px 8px',
+  capsule: '2em',
+  slab: '0',
+  shield: '3px 3px 45% 45% / 3px 3px 9px 9px',
+  banner: '2px 2px 11px 11px',
+  ticket: '6px',
+  stamp: '1px',
+  veil: '15px 2px 2px 2px',
+  blade: '0 14px 0 0',
+  fold: '1px 10px 1px 1px',
+  facet: '7px 7px 0 0',
+  peak: '50% 50% 0 0 / 6px 6px 0 0',
+  step: '0'
+}
+
+export const ends = {
+  double: line('M-26 -2H26M-15 2H15', accent),
+  split: mirror(line('M3 2L6 -2H28')),
+  dots: points(5, 9),
+  ripple: mirror(line('M0 0Q8 5 15 0T30 0')),
+  fold: line('M-29 -2L0 3 29 -2'),
+  dash: line('M-27 0h8m5 0h3m5 0h12m5 0h3m5 0h8'),
+  arc: line('M-28 -2Q0 7 28 -2'),
+  rail: repeat(9, (i) => line(`M${(i - 4) * 6} -2V2`)),
+  leaf: fill('M-21 1Q-13 -6 -7 0Q-16 4 -21 1M4 -1Q12 -3 18 2Q8 4 4 -1'),
+  still: line('M-28 1h5l2 -3 3 4 2 -2h32l2 -2 3 4 2 -3h5'),
+  blade: fill('M-30 1L18 -1 30 1Z'),
+  knot: line('M-20 0H-8C-8 -9 8 9 8 0S-8 9 -8 0M8 0H20'),
+  lightning: fill('M-27 2L3 -3 -2 1 27 -2 -5 3 -1 0Z')
+}

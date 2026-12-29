@@ -20,6 +20,12 @@ pnpm test
 
 在本机有已安装依赖并已构建的桌面仓库时，可运行 `node test/desktop.mjs ../autumnmark`。追加主题 ID 可以缩小检查范围。该测试使用一次性用户目录，加载本地插件，检查编辑器、封面、点击和画廊。`test/legacy` 保留原客户端内置主题时期的测试用例，供核对历史交互细节。它们依赖旧的桌面目录和 DOM，当前测试命令不会直接执行它们。
 
+## 文档区装饰
+
+每款主题可以在自己的 `collection/<id>/document.ts` 中定义分割线、表格、文内选项卡和目录的样式。已有完整样式的主题可以继续只用 `theme.css`。需要点缀原画时，参考 `collection/xianni-qing-shui/document.ts`。需要四个区域的整套样式时，参考 `collection/kimimaro/document.ts`。
+
+构建时，`src/documentBlocks/` 将每款主题的图案写到该修订版下的 `document/*.svg`，再把样式追加到当前清单。每个包只引用自己的文件。桌面端通过插件 API 1 加载，安装后可离线使用。修改共用绘制代码时，请先检查哪些已发布的图案或样式会变化，并为受影响的主题提高修订号。原有修订的清单和文件需继续可用。
+
 ## 独立编写新插件
 
 沿用 `source.json`、封面轮换和素材打包的主题也可以直接使用 API 1。在 `source.json` 中设置 `"standalone": true`，从 `src/themeInteraction/<id>/main.ts` 导出 `mount(api)`。该入口接管背景、封面、交互和画廊四层。深色主题应让各层的 `color-scheme` 与编辑器一致，避免透明画布遮住正文。可参考清漪插件，在桌面仓库构建后运行 `node test/qingyi.mjs ../autumnmark` 验证封面、双向画圈和特效画廊。

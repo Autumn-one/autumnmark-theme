@@ -1,0 +1,70 @@
+.side-bar-toc .el-tree-node.is-current > .el-tree-node__content {
+  position: relative;
+}
+
+.side-bar-toc
+  .el-tree-node.is-current
+  > .el-tree-node__content:not(:has(.toc-drop-before, .toc-drop-after))::after {
+  position: absolute;
+  bottom: 1px;
+  inset-inline-end: 4px;
+  content: '';
+  width: 24px;
+  height: 4px;
+  background: var(--am-doc-band) center / contain no-repeat;
+  pointer-events: none;
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  @keyframes am-doc-reveal {
+    from {
+      transform: var(--am-doc-shift);
+      opacity: 0.45;
+    }
+    to {
+      transform: none;
+      opacity: 1;
+    }
+  }
+  @keyframes am-doc-reply {
+    42% {
+      transform: var(--am-doc-shift);
+      opacity: 0.72;
+    }
+  }
+  :root [data-decoration-motion='full'] .mu-container .mu-thematic-break:not(.mu-active)::after {
+    animation: am-doc-reveal var(--am-doc-duration) ease-out;
+  }
+  :root
+    [data-motion-theme]
+    .mu-container
+    .mu-thematic-break:not(.mu-active):hover::after {
+    animation: am-doc-reply var(--am-doc-duration) ease-in-out;
+  }
+  :root
+    [data-decoration-motion='full']
+    .mu-container
+    .mu-thematic-break:not(.mu-active):hover::after {
+    animation-name: am-doc-reveal, am-doc-reply;
+  }
+  :root
+    [data-motion-theme][data-motion-paused]
+    .mu-container
+    .mu-thematic-break:not(.mu-active)::after {
+    animation-play-state: paused;
+  }
+  :root
+    [data-motion-theme]:not([data-motion-paused])
+    .mu-container
+    :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-table-inner td) {
+    transition: background-color 140ms ease-out;
+  }
+  :root
+    [data-motion-theme]:not([data-motion-paused])
+    .mu-container
+    .toc-container:hover
+    > .toc-title::before {
+    box-shadow: inset 0 0 0 1px var(--am-doc-ink, var(--themeColor));
+    transition: box-shadow 180ms ease-out;
+  }
+}
