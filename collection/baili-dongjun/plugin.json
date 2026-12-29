@@ -3,7 +3,7 @@
     "id": "baili-dongjun",
     "name": "百里东君 · 酒剑成仙",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf6",
@@ -119,5 +119,9 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "jian.svg": "2/jian.svg",
+    "divider.svg": "2/divider.svg"
+  }
 }

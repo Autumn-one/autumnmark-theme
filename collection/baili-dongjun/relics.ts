@@ -1,5 +1,9 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, type Pen } from './api'
 import { foam, glow, gold, ink, jade, line, oval, pearl, pink, rose, shape, star, wash, wine } from './ink'
+
+const sabreEdge = new Path2D('M-5 0Q-2 -54 -15 -76Q8 -65 6 -1L0 4Z')
+const swordEdge = new Path2D('M-4 1L-3 -61L0 -76L3 -61L4 1Z')
 
 export function sword(c: Pen, x: number, y: number, length: number, angle = 0, sabre = false) {
   c.save()
@@ -8,20 +12,22 @@ export function sword(c: Pen, x: number, y: number, length: number, angle = 0, s
   c.scale(length / 100, length / 100)
   const edge = sabre ? wine : ink
   const light = sabre ? gold : foam
-  const metal = wash(c, -5, 0, 6, 0, edge, light, pearl, '#d7ffff', edge)
   if (sabre) {
-    shape(c, 'M-5 0Q-2 -54 -15 -76Q8 -65 6 -1L0 4Z', metal, edge, .87)
+    polish(c, sabreEdge, {
+      root: [0, 0], tip: [-3, -76], halfWidth: 5.5,
+      shadow: '#651128', tint: '#be512c', light: '#ffedb4'
+    })
     shape(c, 'M-1 0Q1 -47 -12 -71Q4 -55 2 -2L0 2Z', wine)
     shape(c, 'M-13 -73Q5 -56 4 -2Q10 -54 -13 -73', pearl)
   } else {
-    shape(c, 'M-4 1L-3 -61L0 -76L3 -61L4 1Z', metal, edge, .8)
-    shape(c, 'M0 -75L-.1 1L-3 1L-2.3 -60Z', '#ffffffc7')
-    shape(c, 'M0 -5L0 -65L1.6 -13L0 -5', jade)
+    polish(c, swordEdge, {
+      root: [0, 0], tip: [0, -76], halfWidth: 4,
+      shadow: ink, tint: jade, light: '#dcfffa'
+    })
     shape(c, 'M-3 -2L-2 -19L0 -13L2 -19L3 -2Z', '#9ee9df', edge, .6)
   }
-  line(c, 0, 1, 0, 21, ink, 5.7)
-  for (let i = 0; i < 4; i++) line(c, -2.4, i * 3.6 + 4, 2.4, i * 3.6 + 6, gold, .83)
-  const brass = wash(c, 0, -9, 0, 5, '#b67127', '#ffe9a2', '#b86921', '#fff4bc')
+  wrappedGrip(c, [0, 0], [0, 20], 5.4, edge, '#ffeab2')
+  const brass = gilt(c, -14, -8, 14, 3)
   shape(c, 'M0 5Q-4 -1 -9 0Q-15 -2 -16 -11L-11 -6Q-5 -7 0 -2Q5 -7 11 -6L16 -11Q15 -2 9 0Q4 -1 0 5Z', brass, '#703b30', .8)
   for (const side of [-1, 1]) {
     c.save()
