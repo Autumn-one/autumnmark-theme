@@ -1,4 +1,5 @@
-import { accent, arch, at, blade, butterfly, city, fill, lake, light, line, moon, rain, slash } from '../../src/documentBlocks/drawing'
+import { accent, arch, at, butterfly, city, fill, lake, light, line, moon, rain, slash } from '../../src/documentBlocks/drawing'
+import { broadsword as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

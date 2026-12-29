@@ -1338,7 +1338,7 @@
     },
     {
       "id": "bleach",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "月牙天冲",
@@ -1347,9 +1347,9 @@
       "background": "#17181b",
       "keywords": "死神 境界 月牙天衝 斩月 斬月 黑崎一护 黑崎一護 卍解 Bleach Getsuga Tensho Ichigo",
       "manifest": {
-        "path": "plugins/bleach/4/manifest.json",
-        "bytes": 79265,
-        "sha256": "c3e3942dad115365c83dd8bdac1e0b28f4ce1a2a14f69ebea53c8ae398daaf37"
+        "path": "plugins/bleach/5/manifest.json",
+        "bytes": 79263,
+        "sha256": "718af0480022826989b5ac2549589624b64dbea2c38f46d7300781af5c8f3227"
       },
       "preview": {
         "path": "collection/bleach/preview.png",
