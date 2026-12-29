@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { noise, tau, type Pen } from './api'
 import { beam, dot, flare, frost, glint, glow, gold, indigo, ink, ivory, lilac, line, pearl, ring, violet, wash } from './light'
 
@@ -186,17 +187,17 @@ export function sword(c: Pen, x: number, y: number, span: number, angle: number,
   c.scale(span / 168, span / 168)
   const shade = heavy ? '#733920' : indigo
   const bright = heavy ? gold : frost
-  const radius = heavy ? 14 : 5
-  const blade = heavy ? giant : edge
-  c.fillStyle = wash(c, -radius, 2 * radius, shade, bright, pearl, shade, bright, ivory)
-  c.fill(blade)
-  c.strokeStyle = shade
-  c.lineWidth = 1.25
-  c.stroke(blade)
-  c.beginPath()
-  c.moveTo(-42, 0)
-  c.lineTo(heavy ? 66 : 84, 0)
-  line(c, heavy ? ivory : pearl, 1.12)
+  polish(c, heavy ? giant : edge, {
+    root: [-39, 0], tip: heavy ? [74, 0] : [88, 0], halfWidth: heavy ? 14 : 4.3,
+    shadow: heavy ? '#4d231e' : indigo, tint: heavy ? '#be7731' : '#9673dc',
+    light: heavy ? ivory : '#e2fdff'
+  })
+  if (!heavy) {
+    c.beginPath()
+    c.moveTo(-32, -2)
+    c.bezierCurveTo(5, 3, 22, -3, 61, 0)
+    line(c, '#fff9b1', .56)
+  }
   if (heavy) {
     for (let i = 0; i < 6; i++) {
       const a = -22 + 12 * i
@@ -209,15 +210,10 @@ export function sword(c: Pen, x: number, y: number, span: number, angle: number,
       line(c, '#7d4020', 1.25)
     }
   }
-  c.fillStyle = ink
-  c.fillRect(-79, -3, 35, 6)
-  for (let i = 0; i < 6; i++) {
-    c.beginPath()
-    c.moveTo(-77 + 4.6 * i, -3)
-    c.lineTo(-74 + 4.6 * i, 3)
-    line(c, i % 2 ? ivory : gold, 1.6)
-  }
-  c.fillStyle = wash(c, -16, 32, shade, ivory, bright, pearl, shade)
+  wrappedGrip(c, [-79, 0], [-45, 0], 6, ink, heavy ? gold : frost)
+  c.fillStyle = heavy ? gilt(c, -43, -15, -33, 15) : wash(c, -16, 32, shade, frost, pearl, violet, shade)
+  c.lineWidth = 1
+  c.strokeStyle = heavy ? shade : gold
   c.fill(hilt)
   c.stroke(hilt)
   if (!heavy) crescent(c, -36, 0, 18, Math.PI)

@@ -1,4 +1,5 @@
 [
   "src/themeInteraction/canvas.ts",
-  "src/themeInteraction/pointerPath.ts"
+  "src/themeInteraction/pointerPath.ts",
+  "src/themeInteraction/steel.ts"
 ]

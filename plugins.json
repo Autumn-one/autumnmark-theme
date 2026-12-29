@@ -2600,16 +2600,16 @@
       "id": "yue-ji",
       "name": "月姬 · 月影随形",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fdfbff",
       "keywords": "少年歌行 动画 国漫 月姬 月影随形 月姬笑送帖 冥侯 束衣剑 月影剑 仿影术 金巨刀 金帖 亮色 Yue Ji Yueji Moonshadow Shao Nian Ge Xing The Great Journey of Teenagers",
       "api": 1,
       "manifest": {
-        "path": "plugins/yue-ji/1/manifest.json",
-        "bytes": 46746,
-        "sha256": "a659db4a75a33ce985e95253c9eaca7548481fd2b2a97c13f46e729bf3651e06"
+        "path": "plugins/yue-ji/2/manifest.json",
+        "bytes": 46748,
+        "sha256": "d044db1b8173f16ad8adef45f79571f702ddf6d80080b0bc2df32787cebb9f69"
       },
       "preview": {
         "path": "collection/yue-ji/preview.png",

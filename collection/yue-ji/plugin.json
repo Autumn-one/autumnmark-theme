@@ -3,7 +3,7 @@
     "id": "yue-ji",
     "name": "月姬 · 月影随形",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fdfbff",
@@ -136,5 +136,8 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "sword.svg": "2/sword.svg"
+  }
 }
