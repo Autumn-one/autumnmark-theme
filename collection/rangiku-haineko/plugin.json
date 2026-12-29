@@ -3,7 +3,7 @@
     "id": "rangiku-haineko",
     "name": "松本乱菊 · 灰猫轮舞",
     "author": "AutumnMark",
-    "revision": 2,
+    "revision": 3,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf8",
@@ -14,27 +14,47 @@
     "cover": {
       "slots": [
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--hn-ink:#213b59;--hn-light:#bfe6ed;--hn-number:\"01\";--hn-frame:56.5%;--hn-focus:50% 28%;--hn-fade:32%}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--hn-ink:#783450;--hn-light:#fce2c6;--hn-number:\"01\";--hn-frame:57%;--hn-focus:43% 29%;--hn-height:32cqi;--hn-fade:30%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--hn-ink:#243954;--hn-light:#c4d6e7;--hn-number:\"02\";--hn-frame:52%;--hn-focus:42% 20%;--hn-fade:26%}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--hn-ink:#223f51;--hn-light:#bcdae0;--hn-number:\"02\";--hn-frame:58%;--hn-focus:41% 28%;--hn-height:33cqi;--hn-fade:22%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--hn-ink:#873041;--hn-light:#ffd5ae;--hn-number:\"03\";--hn-frame:47%;--hn-focus:51% 19%;--hn-fade:24%}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--hn-ink:#873041;--hn-light:#ffd5ae;--hn-number:\"03\";--hn-frame:59%;--hn-focus:38% 33%;--hn-height:33cqi;--hn-fade:19%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--hn-ink:#523362;--hn-light:#e4d5f4;--hn-number:\"04\";--hn-frame:49%;--hn-focus:70% 11%;--hn-height:36cqi;--hn-fade:14%}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--hn-ink:#523362;--hn-light:#e4d5f4;--hn-number:\"04\";--hn-frame:64%;--hn-focus:60% 13%;--hn-height:36cqi;--hn-fade:29%}",
           "first": "",
           "after": ""
         },
         {
-          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--hn-ink:#254f5a;--hn-light:#cae6df;--hn-number:\"05\";--hn-frame:42%;--hn-focus:45% top;--hn-height:38cqi;--hn-fade:22%}",
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--hn-ink:#354571;--hn-light:#cecef7;--hn-number:\"05\";--hn-frame:58%;--hn-focus:42% 29%;--hn-height:33cqi;--hn-fade:19%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--hn-ink:#913946;--hn-light:#f8c3c0;--hn-number:\"06\";--hn-frame:64%;--hn-focus:57% 15%;--hn-height:36cqi;--hn-fade:28%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--hn-ink:#822f42;--hn-light:#e8b7b4;--hn-number:\"07\";--hn-frame:57%;--hn-focus:32% 28%;--hn-height:32cqi;--hn-fade:17%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--hn-ink:#315341;--hn-light:#c9e3cd;--hn-number:\"08\";--hn-frame:59%;--hn-focus:60% 27%;--hn-height:33cqi;--hn-fade:29%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:9;--am-picture:var(--am-art-9);--hn-ink:#3c4667;--hn-light:#c3dfef;--hn-number:\"09\";--hn-frame:59%;--hn-focus:61% 30%;--hn-height:33cqi;--hn-fade:28%}",
           "first": "",
           "after": ""
         }
@@ -66,7 +86,11 @@
           "2": "低吟吧，灰猫",
           "3": "廊下一盏",
           "4": "猫轮舞",
-          "5": "柿影留月"
+          "5": "柿影留月",
+          "6": "绯带临风",
+          "7": "赤火映瞳",
+          "8": "水仙花信",
+          "9": "檐下狸奴"
         }
       },
       "en": {
@@ -76,13 +100,17 @@
           "2": "Growl, Haineko",
           "3": "One More Cup",
           "4": "Cat Round Dance",
-          "5": "A Silver Moon"
+          "5": "A Silver Moon",
+          "6": "Silk in the Wind",
+          "7": "Scarlet Reflection",
+          "8": "Division Flowers",
+          "9": "The Little Visitor"
         }
       }
     },
     "samples": {
-      "zh": "# 晴昼十番\n\n> 纸门一开，满屋子都是风。队长压住公文的那一刻，乱菊已经翻上了屋顶。\n\n## 午后的值勤簿\n\n午后的静灵廷亮得晃眼。乱菊用发带束起那摞没批完的文书，却把新队士的巡逻路线记得一清二楚。\n\n---\n\n# 低吟吧，灰猫\n\n刀尖先消失了。紧接着，**整把刀化作银灰**，从狭窄的巷口钻了进去。她的手里只剩刀柄。\n\n| 动作 | 灰猫 | 鼠标手势 |\n| --- | --- | --- |\n| 挥柄 | 落灰成刃 | 单击 |\n| 围合 | 猫轮舞 | 顺时针画圈 |\n| 收束 | 聚灰还刃 | 逆时针画圈 |\n\n# 廊下一盏\n\n<!-- tabs -->\n\n## | 值勤中\n\n墙头露出一角粉色的披巾。乱菊已经等在那里，伸手把掉队的新人拉了上来。\n\n## | 收工后\n\n檐下的酒还温着。她又添了一只小杯，把靠风的位置让了出来。\n\n<!-- /tabs -->\n\n# 猫轮舞\n\n### 风起之处\n\n一粒灰轻得托不住光。千千万万粒灰一起升起时，巷口的风也有了刃。\n\n- [x] 确认队士全部撤离\n- [ ] 把巡逻记录交给队长\n\n# 柿影留月\n\n树梢还挂着最后一枚柿子。她将它摘下来，把另一半放在身边的石阶上。河面上的银光，久久没有散去。\n\n[TOC]\n",
-      "en": "# Sunlit Eaves\n\n> A gust swept through the office. By the time her captain caught the papers, Rangiku was on the roof.\n\n## The afternoon watch\n\nShe had tied up the unfinished reports with a ribbon. She knew every turn of the new recruit’s patrol by heart.\n\n---\n\n# Growl, Haineko\n\nThe point disappeared first. Then **the steel became ash** and poured down the narrow street. Only the hilt remained.\n\n| Motion | Haineko | Gesture |\n| --- | --- | --- |\n| Cut | Ash edge | Click |\n| Enclose | Cat Round Dance | Clockwise circle |\n| Recall | Reforge the blade | Counterclockwise circle |\n\n# One More Cup\n\n<!-- tabs -->\n\n## | On patrol\n\nA pink scarf fluttered over the wall. Rangiku reached down to help the last recruit climb up.\n\n## | Off duty\n\nThe sake was still warm. She set out another cup and offered her friend the seat by the breeze.\n\n<!-- /tabs -->\n\n# Cat Round Dance\n\n### Where the wind rises\n\nA single flake was too light to catch the sun. When ten thousand rose together, even the wind had an edge.\n\n- [x] Account for the last patrol\n- [ ] Deliver the report to the captain\n\n# A Silver Moon\n\nOne persimmon still hung from the tree. She picked it and left half on the empty step beside her. Silver lingered on the water.\n\n[TOC]\n"
+      "zh": "# 晴昼十番\n\n> 纸门一开，满屋子都是风。队长压住公文的那一刻，乱菊已经翻上了屋顶。\n\n## 午后的值勤簿\n\n午后的静灵廷亮得晃眼。乱菊用发带束起那摞没批完的文书，却把新队士的巡逻路线记得一清二楚。\n\n---\n\n# 低吟吧，灰猫\n\n刀尖先消失了。紧接着，**整把刀化作银灰**，从狭窄的巷口钻了进去。她的手里只剩刀柄。\n\n| 动作 | 灰猫 | 鼠标手势 |\n| --- | --- | --- |\n| 挥柄 | 落灰成刃 | 单击 |\n| 围合 | 猫轮舞 | 顺时针画圈 |\n| 收束 | 聚灰还刃 | 逆时针画圈 |\n\n# 廊下一盏\n\n<!-- tabs -->\n\n## | 值勤中\n\n墙头露出一角粉色的披巾。乱菊已经等在那里，伸手把掉队的新人拉了上来。\n\n## | 收工后\n\n檐下的酒还温着。她又添了一只小杯，把靠风的位置让了出来。\n\n<!-- /tabs -->\n\n# 猫轮舞\n\n### 风起之处\n\n一粒灰轻得托不住光。千千万万粒灰一起升起时，巷口的风也有了刃。\n\n- [x] 确认队士全部撤离\n- [ ] 把巡逻记录交给队长\n\n# 柿影留月\n\n树梢还挂着最后一枚柿子。她将它摘下来，把另一半放在身边的石阶上。河面上的银光，久久没有散去。\n\n# 绯带临风\n\n日头落到屋脊后面，风把披巾的一角送到了巡逻队的眼前。乱菊朝他们挥手，指了指回队舍的路。\n\n# 赤火映瞳\n\n暗巷里，有什么踩碎了瓦片。一点火光在掌心亮起，映红了她的双眼。\n\n# 水仙花信\n\n第二天清早，十番队的花圃里开了第一朵水仙。她挑了枝最精神的，插在队长桌边的空瓶里。\n\n# 檐下狸奴\n\n一只灰色小猫顺着披巾爬上肩头。乱菊侧过脸，轻声嘱咐它，今天可别把我的藏身处告诉队长。\n\n[TOC]\n",
+      "en": "# Sunlit Eaves\n\n> A gust swept through the office. By the time her captain caught the papers, Rangiku was on the roof.\n\n## The afternoon watch\n\nShe had tied up the unfinished reports with a ribbon. She knew every turn of the new recruit’s patrol by heart.\n\n---\n\n# Growl, Haineko\n\nThe point disappeared first. Then **the steel became ash** and poured down the narrow street. Only the hilt remained.\n\n| Motion | Haineko | Gesture |\n| --- | --- | --- |\n| Cut | Ash edge | Click |\n| Enclose | Cat Round Dance | Clockwise circle |\n| Recall | Reforge the blade | Counterclockwise circle |\n\n# One More Cup\n\n<!-- tabs -->\n\n## | On patrol\n\nA pink scarf fluttered over the wall. Rangiku reached down to help the last recruit climb up.\n\n## | Off duty\n\nThe sake was still warm. She set out another cup and offered her friend the seat by the breeze.\n\n<!-- /tabs -->\n\n# Cat Round Dance\n\n### Where the wind rises\n\nA single flake was too light to catch the sun. When ten thousand rose together, even the wind had an edge.\n\n- [x] Account for the last patrol\n- [ ] Deliver the report to the captain\n\n# A Silver Moon\n\nOne persimmon still hung from the tree. She picked it and left half on the empty step beside her. Silver lingered on the water.\n\n# Silk in the Wind\n\nThe sun slipped behind the tiles. A loose end of her scarf caught the patrol’s eye. Rangiku waved and pointed the way home.\n\n# Scarlet Reflection\n\nA roof tile cracked in the dark alley. A spark in her palm lit her eyes red.\n\n# Division Flowers\n\nThe first daffodils opened the next morning. She put the brightest one in an empty bottle on her captain’s desk.\n\n# The Little Visitor\n\nA grey kitten climbed her scarf and settled on her shoulder. She leaned close. “Don’t tell the captain where I’m hiding.”\n\n[TOC]\n"
     }
   },
   "media": [
@@ -91,6 +119,10 @@
     "veranda.webp",
     "storm.webp",
     "persimmon.webp",
+    "silk.webp",
+    "ember.webp",
+    "narcissus.webp",
+    "kitten.webp",
     "guard.svg",
     "division.svg",
     "edge.svg",
@@ -113,11 +145,15 @@
     "theatre"
   ],
   "assetOverrides": {
-    "preview.png": "2/preview.png",
-    "roofs.webp": "2/roofs.webp",
-    "shikai.webp": "2/shikai.webp",
-    "veranda.webp": "2/veranda.webp",
-    "storm.webp": "2/storm.webp",
-    "persimmon.webp": "2/persimmon.webp"
+    "preview.png": "3/preview.png",
+    "roofs.webp": "3/roofs.webp",
+    "shikai.webp": "3/shikai.webp",
+    "veranda.webp": "3/veranda.webp",
+    "storm.webp": "3/storm.webp",
+    "persimmon.webp": "3/persimmon.webp",
+    "silk.webp": "3/silk.webp",
+    "ember.webp": "3/ember.webp",
+    "narcissus.webp": "3/narcissus.webp",
+    "kitten.webp": "3/kitten.webp"
   }
 }

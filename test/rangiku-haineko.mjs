@@ -13,6 +13,7 @@ const { expect } = require('@playwright/test')
 const read = file => JSON.parse(readFileSync(join(root, file), 'utf8'))
 const entry = read('plugins.json').plugins.find(p => p.id === 'rangiku-haineko')
 const pack = read(entry.manifest.path)
+const art = ['roofs', 'shikai', 'veranda', 'storm', 'persimmon', 'silk', 'ember', 'narcissus', 'kitten']
 const fixture = pack.options.samples.zh.replace('# 柿影留月', '柿影留月\n=======')
 const { app, page } = await launchWithMarkdown(fixture, {
   env: stargazerEnv,
@@ -34,29 +35,30 @@ page.on('console', msg => {
 })
 
 async function checkCovers (headings) {
-  await expect(headings).toHaveCount(5, { timeout: 20000 })
-  await expect(headings.last()).toHaveCSS('--am-slot', '5')
-  const frames = await headings.evaluateAll(nodes => nodes.map(node => {
-    const style = window.getComputedStyle(node, '::before')
-    return {
-      slot: style.getPropertyValue('--am-slot').trim(),
-      data: style.backgroundImage.match(/data:image\/webp;base64,([^"]+)/)?.[1],
-      width: parseFloat(style.width) / node.getBoundingClientRect().width
-    }
-  }))
-  const art = ['roofs', 'shikai', 'veranda', 'storm', 'persimmon']
-  for (const [index, frame] of frames.entries()) {
-    const file = pack.files[art[index] + '.webp']
-    assert.equal(frame.slot, String(index + 1))
-    assert(frame.data, 'Missing cover ' + frame.slot)
+  const hashes = new Set()
+  for (const [index, key] of art.entries()) {
+    const slot = String(index + 1)
+    const heading = headings.filter({ hasText: pack.options.labels.zh.names[slot] })
+    await heading.scrollIntoViewIfNeeded()
+    await expect(heading).toHaveCSS('--am-slot', slot)
+    const frame = await heading.evaluate(node => {
+      const style = window.getComputedStyle(node, '::before')
+      return {
+        data: style.backgroundImage.match(/data:image\/webp;base64,([^"]+)/)?.[1],
+        width: parseFloat(style.width) / node.getBoundingClientRect().width
+      }
+    })
+    const file = pack.files[key + '.webp']
+    assert(frame.data, 'Missing cover ' + slot)
     assert.equal(createHash('sha256').update(Buffer.from(frame.data, 'base64')).digest('hex'), file.sha256)
-    assert(frame.width > 0 && frame.width < 0.6, 'The old landscape crop is still active')
+    assert(frame.width > 0.54 && frame.width < 0.67, 'Unexpected portrait frame for ' + key)
+    hashes.add(file.sha256)
   }
-  assert(frames[3].width < frames[0].width && frames[4].width < frames[3].width)
+  assert.equal(hashes.size, art.length)
 }
 
 async function useFixture () {
-  const path = 'plugins/' + entry.id + '/1/manifest.json'
+  const path = 'plugins/' + entry.id + '/2/manifest.json'
   const first = read(path)
   const bytes = readFileSync(join(root, path))
   const previous = {
@@ -133,7 +135,7 @@ try {
   const revision = () => page.evaluate(id => window.electron.ipcRenderer.sendSync('mt::theme::plugins')
     .installed.find(item => item.id === id)?.revision, entry.id)
   if (fixtureServer) {
-    await expect.poll(revision).toBe(1)
+    await expect.poll(revision).toBe(2)
     await fixtureServer.evaluate((state, latest) => { state.current = latest }, entry)
     await picker.locator('.refresh-themes').click()
     await row.locator('.update-theme').click()
@@ -150,12 +152,12 @@ try {
   await expect(layer.locator('html')).toHaveCSS('color-scheme', 'light')
   const ornament = (selector, pseudo = null) => host.locator(selector).first().evaluate((el, p) =>
     window.getComputedStyle(el, p).backgroundImage.includes('data:image'), pseudo)
+  assert(await ornament('.toc-container .toc-title'))
+  await host.locator('.editor-component').first().evaluate(el => { el.scrollTop = 0 })
+  await expect(host.locator('.mu-container > h1').first()).toHaveCSS('--am-slot', '1')
   assert(await ornament('.mu-thematic-break:not(.mu-active)', '::before'))
   assert(await ornament('.mu-table-inner tr:first-child > :first-child'))
   assert(await ornament('.mu-content-tab[aria-selected="true"]'))
-  await host.locator('.mu-container > h1').last().scrollIntoViewIfNeeded()
-  assert(await ornament('.toc-container .toc-title'))
-  await host.locator('.mu-container > h1').first().scrollIntoViewIfNeeded()
   await expect(page.locator('iframe[data-plugin-layer="motion"]').first()).toBeAttached()
   await expect(page.locator('iframe[data-plugin-layer="background"]').first()).toBeAttached()
   await expect(response('arrival')).toHaveCount(0)
@@ -263,10 +265,11 @@ try {
   })
   await painted('roofs')
   await page.locator('.covers-trigger').first().evaluate(el => el.click())
-  await expect(page.locator('.covers-list button')).toHaveCount(5)
+  await expect(page.locator('.covers-list button')).toHaveCount(art.length)
   await page.locator('.covers-menu .effects-trigger').click()
   const gallery = page.frameLocator('iframe[data-plugin-layer="gallery"]')
-  await expect(gallery.locator('nav button')).toHaveCount(5)
+  await expect(gallery.locator('nav button')).toHaveCount(art.length)
+  assert.deepEqual(await gallery.locator('nav button').evaluateAll(buttons => buttons.map(btn => btn.dataset.art)), art)
   const effects = gallery.locator('.effects button')
   await expect(effects).toHaveCount(24)
   const slider = gallery.locator('input[type=range]')
@@ -288,13 +291,13 @@ try {
     assert(!frames.has(image), kind + ' duplicated another scene')
     frames.add(image)
   }
-  assert.equal(frames.size, 29)
+  assert.equal(frames.size, 24 + art.length)
   await gallery.locator('.speed').click()
   await expect(gallery.locator('.speed')).toHaveText('0.5×')
   await gallery.locator('.play').click()
   await expect.poll(() => slider.inputValue()).not.toBe('480')
   assert.deepEqual(errors, [])
-  console.log('Verified Rangiku installation, five covers, ornaments, gestures, tab changes and 29 different gallery frames')
+  console.log('Verified Rangiku installation, nine covers, ornaments, gestures, tab changes and 33 different gallery frames')
 } finally {
   await app.close()
 }

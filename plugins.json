@@ -2264,21 +2264,21 @@
       "id": "rangiku-haineko",
       "name": "松本乱菊 · 灰猫轮舞",
       "author": "AutumnMark",
-      "revision": 2,
+      "revision": 3,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf8",
       "keywords": "死神 境·界 境界 松本乱菊 松本亂菊 灰猫 灰貓 猫轮舞 猫輪舞 护廷十三队 十番队 副队长 斩魄刀 始解 亮色 浅色 动漫 BLEACH Matsumoto Rangiku Haineko Neko Rinbu Shikai",
       "api": 1,
       "manifest": {
-        "path": "plugins/rangiku-haineko/2/manifest.json",
-        "bytes": 24943,
-        "sha256": "f4c728f292aa72e5d8b0216524b1d17efe52c37c26a7f596fb64199f99dcc8c9"
+        "path": "plugins/rangiku-haineko/3/manifest.json",
+        "bytes": 29120,
+        "sha256": "6130393839a1fc9b8367eb8f7f0dac3e5ef766aa7d2157fb9792a9c803d669ac"
       },
       "preview": {
-        "path": "collection/rangiku-haineko/2/preview.png",
-        "bytes": 415242,
-        "sha256": "62d58acae4e083c317fab4748ae975411bf15fd022a65c6419988f015bbdc7b5"
+        "path": "collection/rangiku-haineko/3/preview.png",
+        "bytes": 606152,
+        "sha256": "60c8ea69d79cf5dc03639e515a13cd96b1a491564568ee2dbd79097d0146dfc8"
       }
     },
     {

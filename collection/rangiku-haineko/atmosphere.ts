@@ -1,5 +1,33 @@
 import { api, noise, reduced, tau, type Heading, type Pen } from './api'
-import { at, blue, crescent, flash, gold, palette, rose, shard, steel, white } from './ink'
+import { at, blue, crescent, flash, gold, halo, palette, rose, shard, steel, white } from './ink'
+
+function emberDrift(c: Pen, w: number, h: number, t: number, scale: number) {
+  const x = w * .498
+  const y = h * .866
+  halo(c, x, y, (12 + 4 * Math.sin(5 * t)) * scale, gold)
+  for (let i = 0; i < 22; i++) {
+    const u = (noise(i) + t * (.29 + .12 * noise(i + 7))) % 1
+    const px = x + scale * u * (26 * Math.sin(6 * u + i) + 37 * noise(i + 13))
+    const py = y - h * u * .71
+    shard(c, px, py, scale * 4 * Math.sin(u * Math.PI), -1.3 + .55 * Math.cos(i + u * 6), i % 2 ? gold : '#ff5037')
+  }
+}
+
+function glidingPetals(c: Pen, w: number, h: number, t: number, scale: number, sunset: boolean) {
+  for (let i = 0; i < 15; i++) {
+    const u = (noise(i) + t * (.064 + .051 * noise(i + 7))) % 1
+    const x = w * (.42 + .172 * u)
+    const y = h * (.08 + .8 * noise(i + 6) + .094 * Math.sin(i + u * 6))
+    const color = sunset ? rose : i % 3 ? white : gold
+    at(c, x, y, scale * Math.sin(Math.PI * u), t + i, () => {
+      c.beginPath()
+      c.ellipse(0, 0, 4.9, 2.1, 0, 0, tau)
+      c.fillStyle = color
+      c.fill()
+      if (i % 5 === 0) flash(c, -4, 0, 4)
+    })
+  }
+}
 
 function cover(c: Pen, { art: [x, y, w, h], slot }: Heading, time: number) {
   if (w < 44 || h < 22 || y > innerHeight || y + h < 0) return
@@ -23,6 +51,21 @@ function cover(c: Pen, { art: [x, y, w, h], slot }: Heading, time: number) {
         flash(c, w * (i % 2 ? px : px + .45), h * (1 - u), scale * (4 + 3 * Math.cos(t * 1.9 + i)), gold)
       }
     }
+  } else if (slot === 6 || slot === 8) {
+    glidingPetals(c, w, h, t, scale, slot === 6)
+  } else if (slot === 7) {
+    emberDrift(c, w, h, t, scale)
+  } else if (slot === 9) {
+    at(c, w * .943, h * .196, scale, -.15, () => {
+      for (let i = 0; i < 3; i++) {
+        const u = (t * .44 + i / 3) % 1
+        c.save()
+        c.globalAlpha *= 1 - u
+        crescent(c, 13 + u * 32, 1.77, 1.85, 1.5, white)
+        c.restore()
+      }
+      flash(c, -6, 0, 5 + Math.cos(t * 2.7) * 3, steel)
+    })
   } else if (slot === 5) {
     at(c, w * .536, h * .904, scale, -.07, () => {
       c.scale(1, .18)

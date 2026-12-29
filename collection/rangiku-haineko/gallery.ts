@@ -30,17 +30,19 @@ input { flex:1; min-width:20px; accent-color:#aa3245; }
 .controls button { font-weight:600; }
 .play { color:#fffaf2; background:#30374f; padding:6px 17px; border-radius:18px; min-width:5em; }
 .speed { min-width:3em; }
-nav { display:grid; gap:10px; grid-template-columns:repeat(5,minmax(0,1fr)); margin-top:15px; }
-nav button { display:grid; gap:4px; place-items:center; font-size:12px; font-weight:600; line-height:1.3; }
-nav i { width:100%; height:clamp(32px,7.2vh,72px); border-radius:2px; background: center / cover;
+nav { display:grid; gap:7px; grid-template-columns:repeat(9,minmax(0,1fr)); margin-top:15px; }
+nav button { display:grid; grid-template-columns:minmax(0,1fr); gap:4px; align-content:start;
+  font-size:12px; font-weight:600; line-height:1.3; text-wrap:balance; }
+nav i { width:100%; height:clamp(38px,7.2vh,74px); border-radius:2px; background: 53% 32% / cover;
   border:1px solid #fffaed; }
-nav [data-art=roofs] i { background-position: center 28%; }
-nav [data-art=shikai] i { background-position: 42% 20%; }
-nav [data-art=veranda] i { background-position: center 42%; }
-nav [data-art=storm] i { background-position: 70% 11%; }
-nav [data-art=persimmon] i { background-position: 45% top; }
+nav :is([data-art=silk], [data-art=storm]) i { background-position: center 14%; }
 nav button:is([aria-pressed=true],:hover) i { box-shadow:0 0 0 2px #b72c49; }
 nav button[aria-pressed=true] { color:#98243a; }
+@media (max-width:1060px) {
+  nav { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px 12px; }
+  nav button { grid-template-columns:38% minmax(0,1fr); align-items:center; text-align:left; font-size:11px; }
+  nav i { height:clamp(30px,5vh,46px); }
+}
 @media (max-width:690px) {
   #gallery { grid-template:minmax(0,63vh) minmax(0,1fr) / 1fr; }
   header { padding:10px 16px; }
@@ -81,6 +83,8 @@ export function gallery() {
   const pen = canvas.getContext('2d')
   if (!pen) return
   const slider = find<HTMLInputElement>('input')
+  const header = find('header')
+  const footer = find('footer')
   const speed = find('.speed')
   const play = find('.play')
   const buttons = new Map<Action, HTMLButtonElement>()
@@ -96,7 +100,8 @@ export function gallery() {
     pen.clearRect(0, 0, w, h)
     canvas.dataset.response = selected
     slider.value = String(Math.round(cursor * 1000))
-    const position = { x: w / 2, y: h * .435, radius: Math.min(w * .306, h * .213, 240) }
+    const available = Math.max(0, footer.offsetTop - header.offsetHeight)
+    const position = { x: w / 2, y: header.offsetHeight + available / 2, radius: Math.min(w * .31, available * .35, 240) }
     render(pen, selected, position, cursor * effects[selected][0])
   }
   function resize() {

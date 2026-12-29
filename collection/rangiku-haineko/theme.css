@@ -38,6 +38,10 @@
   --am-art-3: am-file(veranda.webp);
   --am-art-4: am-file(storm.webp);
   --am-art-5: am-file(persimmon.webp);
+  --am-art-6: am-file(silk.webp);
+  --am-art-7: am-file(ember.webp);
+  --am-art-8: am-file(narcissus.webp);
+  --am-art-9: am-file(kitten.webp);
   --cover-art: var(--am-art-1);
 }
 
@@ -72,11 +76,8 @@
   box-shadow: inset 0 -2px #ba3c5b;
 }
 
-.covers-list .thumbnail { background-position: center 28%; }
-.covers-list button[data-cover='2'] .thumbnail { background-position: 42% 20%; }
-.covers-list button[data-cover='3'] .thumbnail { background-position: center 42%; }
-.covers-list button[data-cover='4'] .thumbnail { background-position: 70% 11%; }
-.covers-list button[data-cover='5'] .thumbnail { background-position: 45% top; }
+.covers-list .thumbnail { background-position: center 32%; }
+.covers-list button:is([data-cover='4'], [data-cover='6']) .thumbnail { background-position: center 14%; }
 
 .mu-container {
   container-type: inline-size;

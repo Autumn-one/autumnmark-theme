@@ -49,6 +49,94 @@ function insignia(c: Pen, t: number, saved: boolean) {
   burst(c, t, 110, 65, [rose, gold, ink])
 }
 
+function eveningWind(c: Pen, t: number) {
+  const u = ease(3 * t)
+  at(c, 0, 0, u, 0, () => {
+    at(c, 0, -10, 1, 0, () => {
+      halo(c, 0, 0, 100, gold)
+      disc(c, 0, 0, 49, '#f79557')
+      disc(c, 0, -4, 45, '#fff0bb')
+    })
+    for (let i = 0; i < 3; i++) {
+      const a = i * tau / 3 + t * 3
+      crescent(c, 96 - 9 * i, a, 2.35, 6, i === 1 ? wine : rose)
+      flash(c, Math.cos(a) * (96 - 9 * i), Math.sin(a) * (96 - 9 * i), 10)
+    }
+    at(c, -4, -17, 1.04, .12, () => silk(c, t))
+    at(c, 6, 25, .91, -.4, () => silk(c, t + .48))
+    burst(c, t, 132, 61, [wine, gold, rose])
+  })
+}
+
+function scarletReflection(c: Pen, t: number) {
+  const u = ease(t * 3.8)
+  at(c, 0, 0, u, -.15, () => {
+    for (let i = 0; i < 2; i++) {
+      at(c, 0, i ? -96 : 96, 1, i ? Math.PI : 0, () => {
+        crescent(c, 153, -2.5, 1.86, 16, ink)
+        crescent(c, 148, -2.47, 1.8, 8, '#dd293f')
+        crescent(c, 143, -2.39, 1.63, 3, gold)
+      })
+    }
+    disc(c, 0, 0, 40, wine)
+    for (let i = 0; i < 10; i++) {
+      const a = i * tau / 10 - 7 * t
+      crescent(c, 45 + 8 * Math.cos(i + 16 * t), a, 1.5, 12, i % 2 ? gold : '#ff4322')
+    }
+    halo(c, 0, 0, 49, '#ff5321')
+    flash(c, 0, 0, 26 + 9 * Math.sin(15 * t), gold)
+    burst(c, t, 135, 83, ['#cf2d39', '#ff661c', gold])
+  })
+  slash(c, (t - .52) * 2, -.15, 1.17)
+}
+
+function flowerDrift(c: Pen, t: number) {
+  for (let i = 0; i < 6; i++) {
+    const a = tau * i / 6 + 2.4 * t
+    const growth = ease(4 * t - .18 * i)
+    const radius = (69 + 18 * (i % 2)) * growth
+    at(c, Math.cos(a) * radius, Math.sin(a) * radius, growth * (i % 2 ? .31 : .43), a, () => {
+      narcissus(c, t)
+    })
+  }
+  at(c, 0, 0, .73 * ease(t * 3), -t * 1.5, () => narcissus(c, t))
+  burst(c, t, 127, 46, [gold, '#659780', white])
+}
+
+function paw(c: Pen) {
+  c.beginPath()
+  c.moveTo(0, -2)
+  c.bezierCurveTo(-10, -2, -18, 19, -6, 15)
+  c.quadraticCurveTo(0, 12, 6, 15)
+  c.bezierCurveTo(18, 19, 10, -2, 0, -2)
+  c.fillStyle = rose
+  c.fill()
+  line(c, wine, 1.6)
+  for (const x of [-14, -5, 5, 14]) {
+    c.beginPath()
+    c.ellipse(x, Math.abs(x) > 10 ? -5 : -12, 3.6, 5.1, x * .038, 0, tau)
+    c.fill()
+    line(c, wine, 1.5)
+  }
+}
+
+function pawprints(c: Pen, t: number) {
+  for (let i = 0; i < 5; i++) {
+    const step = clamp(t * 5 - i * .65)
+    if (!step) continue
+    at(c, -95 + i * 40, 65 - i * 30 + 13 * (i % 2), ease(step * 2), .72 + (i % 2) * .34, () => {
+      c.globalAlpha *= 1 - .58 * step
+      paw(c)
+      flash(c, 0, 0, 11 * (1 - step))
+    })
+  }
+  at(c, 64, -48, 1.14 * ease(t * 4 - 1.62), .12 * Math.sin(t * 14), () => {
+    guard(c)
+    flash(c, -13, -4, 8)
+    burst(c, clamp(t * 2 - .85), 64, 32)
+  })
+}
+
 export function underline(c: Pen, rows: Rect[], t: number) {
   const u = ease(t * 2.9)
   for (const [x, y, w, h] of rows) {
@@ -208,6 +296,18 @@ export function draw(c: Pen, kind: Action, t: number, { angle = 0 }: Cast) {
     case 'persimmon':
       at(c, 27, -12, .92, 0, () => moon(c, t))
       at(c, -18, 18, rise, 0, () => persimmons(c, t))
+      break
+    case 'silk':
+      eveningWind(c, t)
+      break
+    case 'ember':
+      scarletReflection(c, t)
+      break
+    case 'narcissus':
+      flowerDrift(c, t)
+      break
+    case 'kitten':
+      pawprints(c, t)
       break
   }
 }

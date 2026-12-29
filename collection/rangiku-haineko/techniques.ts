@@ -1,7 +1,7 @@
 import type { Point } from '../../src/themeInteraction/canvas'
 import type { Rect } from './api'
 
-export const chapters = ['roofs', 'shikai', 'veranda', 'storm', 'persimmon'] as const
+export const chapters = ['roofs', 'shikai', 'veranda', 'storm', 'persimmon', 'silk', 'ember', 'narcissus', 'kitten'] as const
 export const effects = {
   clockwise: [2680, '猫轮舞', '顺时针画圈', 'Cat Round Dance', 'Circle clockwise'],
   counterclockwise: [2430, '聚灰还刃', '逆时针画圈', 'Reforge the blade', 'Circle counterclockwise'],
@@ -31,7 +31,11 @@ export const effects = {
   shikai: [1890, '低吟吧，灰猫', '', 'Growl, Haineko', ''],
   veranda: [1680, '廊下一盏', '', 'One More Cup', ''],
   storm: [2170, '猫轮舞', '', 'Cat Round Dance', ''],
-  persimmon: [2140, '柿影留月', '', 'A Silver Moon', '']
+  persimmon: [2140, '柿影留月', '', 'A Silver Moon', ''],
+  silk: [1930, '绯带临风', '', 'Silk in the Wind', ''],
+  ember: [2030, '赤火映瞳', '', 'Scarlet Reflection', ''],
+  narcissus: [2050, '水仙花信', '', 'Division Flowers', ''],
+  kitten: [1880, '檐下狸奴', '', 'The Little Visitor', '']
 } as const
 
 export type Action = keyof typeof effects
