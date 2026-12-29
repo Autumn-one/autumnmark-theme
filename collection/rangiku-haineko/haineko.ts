@@ -1,3 +1,5 @@
+import { reflection } from '../../src/themeInteraction/reflection'
+import { gilt } from '../../src/themeInteraction/steel'
 import { clamp, ease, noise, tau, type Pen } from './api'
 import {
   at, blue, burst, crescent, disc, fill, flash, gold, guard, halo, ink, line, palette, rose,
@@ -85,7 +87,7 @@ export function sword(c: Pen, steelLeft: number, t: number) {
   c.lineWidth = 1.5
   c.strokeRect(-95, -5, 50, 10)
   for (let i = 0; i < 5; i++) shard(c, -87 + i * 9, 0, 4.6, 0, white)
-  c.fillStyle = '#f8bd6e'
+  c.fillStyle = gilt(c, -46, -7, -43, 7)
   c.fillRect(-99, -6, 6, 12)
   c.fillRect(-48, -7, 12, 14)
   at(c, -46, 0, .68, -.11, () => {
@@ -94,16 +96,26 @@ export function sword(c: Pen, steelLeft: number, t: number) {
   })
   const tip = -36 + length
   if (length > 2) {
+    const blade = new Path2D()
+    blade.moveTo(-36, -6)
+    blade.lineTo(tip, -7)
+    blade.quadraticCurveTo(tip - length * .06, 4, tip - length * .2, 5)
+    blade.lineTo(-36, 6)
+    blade.closePath()
     const gradient = c.createLinearGradient(0, -6, 0, 5)
-    for (const [i, color] of [ink, blue, steel, white, '#ffffff'].entries()) gradient.addColorStop(i / 4, color)
+    for (const [i, color] of [ink, steel, blue, ink, steel, white].entries()) gradient.addColorStop(i / 5, color)
+    c.fillStyle = gradient
+    c.fill(blade)
+    c.strokeStyle = ink
+    c.lineWidth = 1.2
+    c.stroke(blade)
+    reflection(c, blade, [-36, 0], [tip, -1], .47 + .28 * Math.sin(5 * t), '#28153398', '#ffebe7cf')
     c.beginPath()
-    c.moveTo(-36, -6)
-    c.lineTo(tip, -7)
-    c.quadraticCurveTo(tip - length * .06, 4, tip - length * .2, 5)
-    c.lineTo(-36, 6)
-    c.closePath()
-    fill(c, gradient)
-    line(c, ink, 1.2)
+    c.moveTo(-36, 3)
+    c.quadraticCurveTo(tip - length * .13, 4, tip - length * .02, -5)
+    c.quadraticCurveTo(tip - length * .07, 3, tip - length * .21, 4)
+    c.lineTo(-36, 5)
+    fill(c, white)
   }
   flash(c, tip - 2, -4, 9 + 4 * Math.cos(t * 13), steel)
 }

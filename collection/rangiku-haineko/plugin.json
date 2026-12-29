@@ -3,7 +3,7 @@
     "id": "rangiku-haineko",
     "name": "松本乱菊 · 灰猫轮舞",
     "author": "AutumnMark",
-    "revision": 3,
+    "revision": 4,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf8",
@@ -154,6 +154,7 @@
     "silk.webp": "3/silk.webp",
     "ember.webp": "3/ember.webp",
     "narcissus.webp": "3/narcissus.webp",
-    "kitten.webp": "3/kitten.webp"
+    "kitten.webp": "3/kitten.webp",
+    "edge.svg": "4/edge.svg"
   }
 }
