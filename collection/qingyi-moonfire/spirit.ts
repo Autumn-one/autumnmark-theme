@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import type { Pen } from './api'
 import { clamp, crescent, disc, flash, glow, lotus, out, place, ring, ripples, seed, smooth, sparks, star, tau, tint } from './jade'
 import { clock, flame } from './moonfire'
@@ -12,11 +13,10 @@ export function sword(c: Pen, scale: number, rotation: number, energy = 1) {
   c.globalAlpha *= energy
   c.lineJoin = 'round'
   c.lineWidth = 1.6
-  c.strokeStyle = '#2279ae'
-  c.fillStyle = tint(c.createLinearGradient(-13, 0, 13, 0), '#007ba5', '#83fbff', '#fff', '#4899e6', '#095a96')
-  c.fill(edge)
-  c.stroke(edge)
-  c.fillStyle = '#2fbadc'
+  polish(c, edge, {
+    root: [0, -160], tip: [0, 0], halfWidth: 12, shadow: '#00346a', tint: '#199aca', light: '#dbfffa'
+  })
+  c.fillStyle = tint(c.createLinearGradient(0, -156, 0, -4), '#033d73', '#5effff', '#0fa5cc', '#ebffff')
   c.fill(fuller)
   c.strokeStyle = '#f4ffff'
   c.lineWidth = 1
@@ -25,8 +25,8 @@ export function sword(c: Pen, scale: number, rotation: number, energy = 1) {
   c.strokeStyle = '#b97522'
   c.fill(hilt)
   c.stroke(hilt)
-  c.fillStyle = tint(c.createLinearGradient(-36, 0, 35, 0), '#a55d1f', '#ffe08c', '#fffedc', '#ffe08c', '#ab551a')
-  for (let i = 0; i < 4; i++) c.fillRect(-5, -204 + i * 9, 10, 2)
+  wrappedGrip(c, [0, -204], [0, -164], 8.4, '#063c60', '#bae9ee')
+  c.fillStyle = gilt(c, -36, -168, 35, -152)
   c.fill(guard)
   c.stroke(guard)
   disc(c, 0, -162, 8, '#028fad')
