@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 90">
+  <defs>
+    <linearGradient id="jade" x2=".3" y2="1"><stop stop-color="#94efcc"/><stop offset=".5" stop-color="#16977a"/><stop offset="1" stop-color="#054433"/></linearGradient>
+    <linearGradient id="silk"><stop stop-color="#9b2443"/><stop offset=".6" stop-color="#ec695b"/><stop offset="1" stop-color="#ae3343"/></linearGradient>
+    <g id="wing">
+      <path fill="url(#jade)" stroke="#af7931" stroke-width="2.1" d="M44 17C32 2 23 12 11 10Q0 20 15 31C12 51 34 54 45 48L46 17Z"/>
+      <path stroke="#fee6a0" stroke-width="2" fill="none" d="M40 24C30 5 7 21 19 27S33 16 25 20M17 29Q27 30 30 42L40 39M38 36Q31 27 37 18"/>
+      <circle cx="29" cy="35" r="5" fill="#ff9f62" stroke="#a44731" stroke-width="2"/>
+    </g>
+  </defs>
+  <path d="M36 55L32 80L39 84L42 65L42 86H49L48 67L52 85L59 81L53 54Z" fill="url(#silk)"/>
+  <rect x="35" y="49" width="20" height="10" rx="4" fill="#ecb856" stroke="#9d5c23" stroke-width="2"/>
+  <use href="#wing"/><use href="#wing" transform="translate(90) scale(-1 1)"/>
+  <path fill="url(#jade)" stroke="#e8ba66" stroke-width="3" d="M45 3L56 27L45 50L34 27Z"/>
+  <path fill="#fff5c4" d="M45 16L49 28L45 38L41 28Z"/>
+</svg>

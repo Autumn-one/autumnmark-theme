@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <defs>
+    <linearGradient id="b" x2="0" y2="1">
+      <stop stop-color="#ffe6cf"/><stop offset=".36" stop-color="#ffae9e"/><stop offset=".87" stop-color="#d74961"/><stop offset="1" stop-color="#98354e"/>
+    </linearGradient>
+    <g id="petal">
+      <path fill="url(#b)" stroke="#ad4648" stroke-width="1.3" d="M0 0C-13-6-20-26-7-30Q-3-31 0-27Q6-35 13-25Q18-13 0 0Z"/>
+      <path d="M0-3L-5-21M1-4L4-18" stroke="#fff6c9" stroke-width="1.3"/>
+      <circle cy="-12" r="2" fill="#ffec99"/>
+    </g>
+  </defs>
+  <path fill="#167869" stroke="#a08043" stroke-width="1.3" d="M43 38Q60 5 78 6Q75 25 43 38M41 44Q29 72 2 71Q6 51 41 44M44 46Q69 44 74 66Q57 63 44 46"/>
+  <path stroke="#ffe5a2" fill="none" d="M6 69L73 10M50 49L70 62"/>
+  <g transform="translate(39 39) rotate(-14)">
+    <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+    <circle r="7" fill="#ffe298" stroke="#b57c37"/><circle r="3" fill="#8d412b"/>
+  </g>
+</svg>

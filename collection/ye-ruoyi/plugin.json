@@ -1,0 +1,124 @@
+{
+  "entry": {
+    "id": "ye-ruoyi",
+    "name": "叶若依 · 若依剑舞",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf7",
+    "keywords": "少年歌行 少年歌行动画 风花雪月篇 雪月城 叶若依 若依剑舞 听雨 百花会 雷无桀 云门 杀阵 钦天监 观星 叶字营 天启 亮色 Ye Ruoyi Ye Ruo Yi Sword Dance Shao Nian Ge Xing Great Journey of Teenagers"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yr-frame:41%;--yr-pos:50% 20%;--yr-size:auto 290%;--yr-title:#115747}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yr-frame:57%;--yr-pos:45% 35%;--yr-size:cover;--yr-title:#324a45;--yr-light:#caf4db59;--yr-zoom:93%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yr-frame:58%;--yr-pos:53% 38%;--yr-size:cover;--yr-title:#892f47;--yr-light:#ffc9c174;--yr-zoom:101%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yr-frame:61%;--yr-pos:62% 49%;--yr-size:auto 130%;--yr-title:#105456;--yr-light:#d9fff94a;--yr-zoom:86%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yr-frame:57%;--yr-pos:41% 14%;--yr-size:auto 131%;--yr-title:#264c69;--yr-light:#a9d9ff7d;--yr-zoom:106%}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--yr-frame:41%;--yr-pos:50% 21%;--yr-size:auto 246%;--yr-title:#295438;--yr-light:#f9dc8461;--yr-zoom:90%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 22,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "leaf",
+      "primary": "#12675c",
+      "secondary": "#b44358"
+    },
+    "cues": {
+      "circle": "rift",
+      "middle": "altar",
+      "wheel": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击开花，右键落子布阵，中键观星定向。长按左键聚起剑气，松开引剑穿花。移动鼠标画圈，顺时针舞上谱「云门」，逆时针启下谱「杀阵」。单击题图右侧，可试六卷各自的招式。",
+        "names": {
+          "1": "春庭听雨",
+          "2": "弈定山河",
+          "3": "百花夜宴",
+          "4": "云门引剑",
+          "5": "浮海观星",
+          "6": "天启归心"
+        }
+      },
+      "en": {
+        "hint": "Click to bloom, right-click to lay a strategy, middle-click to chart the stars. Hold to gather sword energy and release to cut through the petals. Trace a clockwise circle for Cloud Gate or a counterclockwise one for Battle Array. Click the right side of each cover for its own effect.",
+        "names": {
+          "1": "Spring Rain",
+          "2": "Quiet Strategy",
+          "3": "Lantern Feast",
+          "4": "The Sword Dance",
+          "5": "Stars at Sea",
+          "6": "Tianqi at Dawn"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 春庭听雨\n\n> 伞沿的雨珠落到掌心。若依听见院外有两个脚步声，一个轻，一个急。\n\n## 雪月初逢\n\n廊下的少年一身红衣，手里捏着一朵小花。见她回头，连自己要问什么都忘了。\n\n---\n\n# 弈定山河\n\n若依把茶盏挪开，在水痕里点了三座城。**最远的那一座，留给了故人。**\n\n| 落子 | 所见 | 用意 |\n| :--- | :--- | :--- |\n| 东南 | 竹影动 | 请君入局 |\n| 西北 | 灯火稀 | 留一条归路 |\n| 天元 | 满城春 | 等人来 |\n\n# 百花夜宴\n\n满庭的花忽然离了枝。雷无桀握紧了听雨，剑势却再也停不下来。\n\n# 云门引剑\n\n若依踏过满阶落红，两指轻轻搭上他的手腕。少年跟着她的步子慢下来。\n\n<!-- tabs -->\n\n## | 上谱 · 云门\n\n绿袖引风，剑随花转。一朵海棠打着旋，稳稳停在剑尖。\n\n## | 下谱 · 杀阵\n\n叶家军中，鼓声一止，万刃齐出。\n\n<!-- /tabs -->\n\n# 浮海观星\n\n### 以星定向\n\n船一摇，满天星辰都落在水里。她指给众人看，哪一颗星能领他们回家。\n\n- [x] 辨北辰，校航向\n- [ ] 等东风，挂满帆\n\n# 天启归心\n\n她收起舆图，推开窗。街角传来一声熟悉的招呼，接着便是那一抹红。\n\n[TOC]\n",
+      "en": "# Spring Rain\n\n> Two sets of footsteps crossed the courtyard. One light, the other in a hurry.\n\n## A first meeting\n\nA boy in red held out a small flower. When Ruoyi turned, he forgot what he meant to ask.\n\n---\n\n# Quiet Strategy\n\nShe moved her cup and traced three cities in the ring of tea. **The farthest was for an old friend.**\n\n| Move | Sign | Aim |\n| :--- | :--- | :--- |\n| Southeast | Swaying bamboo | Invite a move |\n| Northwest | A lone light | Keep a path open |\n| Centre | Spring | Wait |\n\n# Lantern Feast\n\nFlowers lifted from every branch. Lei Wujie tightened his grip on the sword, but the blade would not stop.\n\n# The Sword Dance\n\nRuoyi laid two fingers on his wrist. He matched his steps to hers.\n\n<!-- tabs -->\n\n## | Cloud Gate\n\nA petal took one last turn and settled on the tip of the blade.\n\n## | Battle Array\n\nThe drums fell silent. A thousand blades flashed at once.\n\n<!-- /tabs -->\n\n# Stars at Sea\n\n### Finding north\n\nThe ship rolled and the stars spilled into the sea. She pointed out the one that would lead them home.\n\n- [x] Find the North Star\n- [ ] Raise the sails\n\n# Tianqi at Dawn\n\nShe folded her map and opened the window. A familiar voice called from below. A flash of red followed.\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "parasol.webp",
+    "strategy.webp",
+    "lantern.webp",
+    "sleeve.webp",
+    "stars.webp",
+    "home.webp",
+    "lake.webp",
+    "blossom.svg",
+    "jade.svg",
+    "blade.svg",
+    "dipper.svg",
+    "sash.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "leaf",
+    "rift",
+    "altar",
+    "wing",
+    "chime",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
