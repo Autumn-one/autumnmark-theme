@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-240 -32 480 64">
+  <defs>
+    <linearGradient id="p" x1=".2" x2=".8" y1=".9" y2=".1">
+      <stop stop-color="#8b1329"/><stop offset=".54" stop-color="#e63235"/><stop offset="1" stop-color="#ff9972"/>
+    </linearGradient>
+    <g id="petal">
+      <path d="M0 0C-3-4-14-10-10-20Q-8-26 0-23Q7-27 10-21C15-12 2-6 0 0" fill="url(#p)" stroke="#f9c379" stroke-width="1"/>
+      <path d="M0 0Q-5-8-3-16L0-7L4-17Q5-7 0 0" fill="#ffc275"/>
+      <circle cy="-12" r="1.1" fill="#fff2ba"/>
+    </g>
+    <g id="bloom">
+      <use href="#petal" transform="rotate(0)"/>
+      <use href="#petal" transform="rotate(72)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216)"/>
+      <use href="#petal" transform="rotate(288)"/>
+      <circle r="5.3" fill="#ffdf8f"/><path d="M0-5Q1-1 5 0Q1 1 0 5Q-1 1-5 0Q-1-1 0-5" fill="#bd281d"/>
+    </g>
+  </defs>
+  <defs>
+    <linearGradient id="feather">
+      <stop stop-color="#b51f32"/><stop offset=".55" stop-color="#f3693e"/><stop offset="1" stop-color="#f5b950"/>
+    </linearGradient>
+    <g id="wing">
+      <g fill="url(#feather)" stroke="#ca8033" stroke-width=".6">
+        <path d="M20 10C54-27 86 8 147-21C102 12 77-3 58 4Q35 6 20 10Z"/>
+        <path d="M21 11C44 4 65 3 100 9C55 9 61 23 21 11Z"/>
+        <path d="M19-3C41-26 57-16 88-22C67-11 55-20 19-3Z"/>
+      </g>
+      <path fill="none" stroke="#ffe6a4" stroke-width="1.4" d="M22 10Q46-4 73-3T139-17M30 11Q45 14 79 9"/>
+      <g stroke="#bc7224" fill="none">
+        <path d="M9 28C79-14 90 2 181 0H240M75 16Q129-6 170-4M89 13L112 11"/>
+        <path d="M191 0l9-4 9 4-9 4z" fill="#fff2cc"/>
+      </g>
+      <circle cx="200" r="2.5" fill="#b92332"/><circle cx="176" r="2.5" fill="#dd9737"/>
+      <path d="M149-9Q156-11 162-18Q157-9 149-9" fill="#dc433d"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="scale(-1 1)"/>
+  <use href="#bloom" transform="scale(1.14)"/>
+</svg>

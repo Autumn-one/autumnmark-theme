@@ -2007,6 +2007,27 @@
         "bytes": 696941,
         "sha256": "5a38a79e9fa1f56113f26e7e8f63ee17cb663d8f183cae0eba1ef2485e43cd12"
       }
+    },
+    {
+      "id": "vermilion-bloom",
+      "name": "火灵儿 · 朱雀照桑",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffaf5",
+      "keywords": "完美世界 动漫 国漫 火灵儿 火灵 火国公主 火之灰烬 火桑女 火桑花 火桑林 朱雀宝术 朱雀真血 圣皇经 祈福 离火城 浅色 亮色 精选 完美世界動畫 火靈兒 朱雀照桑 Huo Ling’er Huo Linger Huolinger Perfect World Vermilion Bird",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/vermilion-bloom/1/manifest.json",
+        "bytes": 24839,
+        "sha256": "078d71229e441a399bd95bcd926281c6ac5f20b0d9fe6bf5dc259cee2fa482bd"
+      },
+      "preview": {
+        "path": "collection/vermilion-bloom/preview.png",
+        "bytes": 704008,
+        "sha256": "44f004fbd8f6f8b863fe65815222293fa2eeb79c9667fa183320b848dbb42e0f"
+      }
     }
   ]
 }

@@ -1,0 +1,112 @@
+{
+  "entry": {
+    "id": "vermilion-bloom",
+    "name": "火灵儿 · 朱雀照桑",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffaf5",
+    "keywords": "完美世界 动漫 国漫 火灵儿 火灵 火国公主 火之灰烬 火桑女 火桑花 火桑林 朱雀宝术 朱雀真血 圣皇经 祈福 离火城 浅色 亮色 精选 完美世界動畫 火靈兒 朱雀照桑 Huo Ling’er Huo Linger Huolinger Perfect World Vermilion Bird"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ling-scroll:'第一卷';--ling-title:#811b28}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ling-scroll:'第二卷';--ling-title:#942639}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ling-scroll:'第三卷';--ling-title:#a33018}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ling-scroll:'第四卷';--ling-title:#623047}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ling-scroll:'第五卷';--ling-title:#6a3158}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 74,
+    "scene": {
+      "music": "spring",
+      "ambient": "leaves",
+      "effects": "spark",
+      "primary": "#ad2634",
+      "secondary": "#b86521"
+    },
+    "cues": {
+      "circle": "wing",
+      "middle": "altar",
+      "wheel": "rustle"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "火国祈春",
+          "2": "桑林有信",
+          "3": "朱雀真血",
+          "4": "离火长明",
+          "5": "花开又逢"
+        },
+        "hint": "单击绽开火桑，右键结朱羽护印，中键展开圣皇经。按住左键聚起真血，松手降下天火。移动鼠标顺时针画圈唤出朱雀，逆时针令落花归枝。点击五幅题图右侧，各有一景。"
+      },
+      "en": {
+        "names": {
+          "1": "A Spring Prayer",
+          "2": "A Letter in Red",
+          "3": "Vermilion Blood",
+          "4": "Lights of Lihuo",
+          "5": "In Bloom Again"
+        },
+        "hint": "Click for blossoms, right-click for a feather ward or middle-click for the sacred scroll. Hold and release to rain fire. Trace a clockwise circle to call the Vermilion Bird or go counterclockwise to bring the blossoms back. Click the picture on each cover for its own scene."
+      }
+    },
+    "samples": {
+      "zh": "# 火国祈春\n\n> 她把最长的一缕红绸系在了殿前。风一来，满城的人抬头都能看见。\n\n## 凤冠初戴\n\n火灵儿试着走了两步，金穗碰得叮当响。她笑着问侍女，戴上这顶冠，还能不能**骑马追风**？\n\n---\n\n<!-- tabs -->\n\n#### | 火桑林\n\n她挑了一朵开得正好的火桑花，夹进给石昊的信里。\n\n#### | 离火城\n\n一盏又一盏灯越过城墙。她站在风口，数到最后一扇窗亮了才肯走。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 桑林有信\n\n风从林子那头吹来，红花落了一肩。她没回头，先听了一会儿，笑了。那人走路，还是爱踩最响的枯枝。\n\n# 朱雀真血\n\n圣皇宫里，古卷无风自展。她伸出手，指尖那一点火光映出了两扇金红的翼。\n\n| 印记 | 起势 | 化形 |\n| :--- | :--- | :--- |\n| 朱雀 | 真血凝珠 | 赤翼凌空 |\n| 火桑 | 落英回旋 | 一树花开 |\n| 圣皇经 | 金轴对开 | 符文成阵 |\n\n# 离火长明\n\n她提着灯沿城墙走了一圈。身后有孩子隔着门喊她，公主，明天还放灯吗？\n\n# 花开又逢\n\n她把手里的花藏到身后。等那人走到跟前，才踮起脚，轻轻插到他发间。\n",
+      "en": "# A Spring Prayer\n\n> She tied the longest strip of red silk to the palace gate. When the wind rose, the whole city could see it.\n\n## The phoenix crown\n\nThe gold tassels chimed at every step. Huo Ling’er laughed. Could she still **race the wind** on horseback with this thing on her head?\n\n---\n\n<!-- tabs -->\n\n#### | The grove\n\nShe tucked one perfect scarlet flower into her letter to Shi Hao.\n\n#### | Lihuo\n\nLanterns drifted over the walls. She waited until the last window lit up.\n\n<!-- /tabs -->\n\n[TOC]\n\n# A Letter in Red\n\nPetals brushed her shoulder. She smiled before she turned. He still stepped on the loudest twigs in the grove.\n\n# Vermilion Blood\n\nIn the still air of the hall, the scroll unfurled. A pair of golden wings appeared in the flame on her fingertip.\n\n| Sign | First light | Revelation |\n| :--- | :--- | :--- |\n| Vermilion Bird | A drop of blood | Wings of fire |\n| Mulberry | Petals rise | The tree blooms |\n| Scripture | The scroll opens | Golden runes |\n\n# Lights of Lihuo\n\nA child called to her from behind a door. Would there be lanterns again tomorrow?\n\n# In Bloom Again\n\nShe hid the flower behind her back. When he drew close, she stood on tiptoe and tucked it into his hair.\n"
+    }
+  },
+  "media": [
+    "prayer.webp",
+    "grove.webp",
+    "wings.webp",
+    "lanterns.webp",
+    "promise.webp",
+    "blossom.svg",
+    "wings.svg",
+    "bough.svg"
+  ],
+  "audio": [
+    "spring",
+    "leaves",
+    "spark",
+    "wing",
+    "altar",
+    "rustle",
+    "paper",
+    "chime",
+    "pines",
+    "flight",
+    "midnight",
+    "orbit",
+    "theatre"
+  ]
+}
