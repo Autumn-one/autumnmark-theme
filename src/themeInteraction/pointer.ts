@@ -85,7 +85,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
   }
   const madara = id === 'madara'
   const circleWindow = madara || paneTimings ? 2800 : loopWindowMs
-  const keepTrace = namek || madara
+  const keepTrace = scene.effect === 'paths' || namek || madara
   const jietian = scene.effect === 'jietian'
   if (jietian && options.circle) void prepareBattlefield()
   const traceCircle = (scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || paneTimings || bijuu || shanks || lions || seven || moon || danxin || wind || madara || fire || sharingan || pupils || mulberry || jietian || namek || gear || gates || tianya || kimimaro || id === 'code-geass' || id === 'berserk' || id === 'shi-yi' || id === 'twin-shi' || id === 'huang-tiandi' || id === 'willow-god') && options.circle
@@ -405,7 +405,7 @@ export function pointerGestures(host: HTMLElement, id: string, scene: Scene, opt
           cancelPath()
           // Continuous fast spinning would otherwise restart the animation from frame zero on every loop.
           const playingSameCircle = art.current() === 'circle' && !!lastCircle &&
-            (!(scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || mulberry || seven) || lastCircle.spin === loop.spin) &&
+            (!(scene.effect === 'paths' || scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || mulberry || seven) || lastCircle.spin === loop.spin) &&
             (scene.effect === 'ravenFlight' || scene.effect === 'sandBone' || paneTimings || madara || seven || moon || fire || sharingan || pupils || mulberry || namek || gear || gates || jietian || next.time - lastCircle.time < circleRetriggerMs) &&
             distance(loop, lastCircle) < Math.max(loop.radius, lastCircle.radius) * 1.6
           if (!playingSameCircle) {

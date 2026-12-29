@@ -1401,7 +1401,7 @@
     },
     {
       "id": "eren",
-      "revision": 3,
+      "revision": 4,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "艾伦 · 向前",
@@ -1410,9 +1410,9 @@
       "background": "#11191c",
       "keywords": "艾伦·耶格尔 艾伦耶格尔 艾連·葉卡 艾倫·耶格爾 エレン・イェーガー 进击的巨人 進撃の巨人 進擊的巨人 始祖 道路 Eren Yeager Eren Jaeger Attack on Titan AOT",
       "manifest": {
-        "path": "plugins/eren/3/manifest.json",
-        "bytes": 76704,
-        "sha256": "1896d86eac09d84cdd1fd1f014a7a5d79820be14b94cae9bbbb876c96b21f76b"
+        "path": "plugins/eren/4/manifest.json",
+        "bytes": 77969,
+        "sha256": "9f2e3088f8938405d6a6a7d99e3ba849cce950ce7254ffe4ecb6564d58b315df"
       },
       "preview": {
         "path": "collection/eren/preview.png",

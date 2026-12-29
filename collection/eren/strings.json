@@ -1,7 +1,7 @@
 {
   "de": {
     "experience": {
-      "erenHint": "Gedrückt halten und loslassen für Blitze. Ein Kreis ohne Tastendruck zeigt den Baum der Pfade, ein Mittelklick die Haken und ein Rechtsklick den Schlüssel.",
+      "erenHint": "Gedrückt halten und loslassen für Blitze. Kreise ohne Tastendruck lassen den Baum der Pfade leuchten. Im Uhrzeigersinn steigt blaues Licht auf, gegen den Uhrzeigersinn fließt goldenes Licht zurück. Mittelklick für die Haken, Rechtsklick für den Schlüssel.",
       "stop": "Stopp",
       "playAll": "Alle abspielen"
     },
@@ -26,7 +26,7 @@
   },
   "en": {
     "experience": {
-      "erenHint": "Hold and release to call down lightning. Circle without pressing for the Paths tree, middle-click for twin hooks or right-click for the key.",
+      "erenHint": "Hold and release to call down lightning. Circle without pressing a button. Clockwise, blue light climbs the Paths tree. Counterclockwise, gold flows back to its roots. Middle-click for twin hooks or right-click for the key.",
       "stop": "Stop preview",
       "playAll": "Play all"
     },
@@ -51,7 +51,7 @@
   },
   "es": {
     "experience": {
-      "erenHint": "Mantén pulsado y suelta para invocar rayos. Traza un círculo sin pulsar para ver el árbol de los Caminos. El botón central lanza los ganchos y el derecho gira la llave.",
+      "erenHint": "Mantén pulsado y suelta para invocar rayos. Dibuja un círculo sin pulsar. En sentido horario, la luz azul sube por el árbol de los Caminos. En sentido contrario, la luz dorada vuelve a las raíces. El botón central lanza los ganchos y el derecho gira la llave.",
       "stop": "Detener",
       "playAll": "Reproducir todo"
     },
@@ -76,7 +76,7 @@
   },
   "fr": {
     "experience": {
-      "erenHint": "Maintenez puis relâchez pour déclencher la foudre. Tracez un cercle sans cliquer pour voir l’arbre des Chemins. Le clic du milieu lance les grappins, le clic droit tourne la clé.",
+      "erenHint": "Maintenez puis relâchez pour déclencher la foudre. Tracez un cercle sans cliquer. Dans le sens des aiguilles d’une montre, la lumière bleue monte dans l’arbre des Chemins. En sens inverse, la lumière dorée rejoint les racines. Le clic du milieu lance les grappins, le clic droit tourne la clé.",
       "stop": "Arrêter",
       "playAll": "Tout lire"
     },
@@ -101,7 +101,7 @@
   },
   "it": {
     "experience": {
-      "erenHint": "Tieni premuto e rilascia per i fulmini. Traccia un cerchio senza premere per vedere l’albero dei Sentieri. Il clic centrale lancia i rampini e il destro gira la chiave.",
+      "erenHint": "Tieni premuto e rilascia per i fulmini. Traccia un cerchio senza premere. In senso orario la luce azzurra risale l’albero dei Sentieri, in senso antiorario la luce dorata torna alle radici. Il clic centrale lancia i rampini e il destro gira la chiave.",
       "stop": "Interrompi",
       "playAll": "Riproduci tutto"
     },
@@ -126,7 +126,7 @@
   },
   "ja": {
     "experience": {
-      "erenHint": "左ボタンを長押しして離すと落雷。ボタンを押さずに円を描くと道の光の木が現れます。中クリックで双鉤、右クリックで鍵が回ります。",
+      "erenHint": "左ボタンを長押しして離すと落雷。ボタンを押さずに円を描くと、時計回りでは「道」の木を青い光が上り、反時計回りでは金色の光が根に戻ります。中クリックで双鉤、右クリックで鍵が回ります。",
       "stop": "停止",
       "playAll": "すべて再生"
     },
@@ -151,7 +151,7 @@
   },
   "ko": {
     "experience": {
-      "erenHint": "길게 눌렀다 놓으면 번개가 칩니다. 버튼을 누르지 않고 원을 그리면 길의 나무가 나타납니다. 가운데 클릭으로 갈고리를 쏘고 우클릭으로 열쇠를 돌립니다.",
+      "erenHint": "길게 눌렀다 놓으면 번개가 칩니다. 버튼을 누르지 않고 시계 방향으로 원을 그리면 푸른빛이 길의 나무를 타고 올라가고, 반대 방향으로 그리면 금빛이 뿌리로 돌아갑니다. 가운데 클릭으로 갈고리를 쏘고 우클릭으로 열쇠를 돌립니다.",
       "stop": "중지",
       "playAll": "모두 재생"
     },
@@ -176,7 +176,7 @@
   },
   "nl": {
     "experience": {
-      "erenHint": "Houd ingedrukt en laat los voor bliksem. Teken zonder te klikken een cirkel voor de boom van de Paden. De middelste knop lanceert twee haken en de rechter draait de sleutel.",
+      "erenHint": "Houd ingedrukt en laat los voor bliksem. Teken een cirkel zonder te klikken. Met de klok mee stijgt blauw licht op in de boom van de Paden. Tegen de klok in stroomt goud licht terug naar de wortels. De middelste knop lanceert twee haken en de rechter draait de sleutel.",
       "stop": "Stoppen",
       "playAll": "Alles afspelen"
     },
@@ -201,7 +201,7 @@
   },
   "pt": {
     "experience": {
-      "erenHint": "Mantenha pressionado e solte para criar raios. Desenhe um círculo sem pressionar para ver a árvore dos Caminhos. O botão central lança os ganchos e o direito gira a chave.",
+      "erenHint": "Mantenha pressionado e solte para criar raios. Desenhe um círculo sem clicar. No sentido horário, a luz azul sobe pela árvore dos Caminhos. No sentido anti-horário, a luz dourada volta às raízes. O botão central lança os ganchos e o direito gira a chave.",
       "stop": "Parar",
       "playAll": "Reproduzir tudo"
     },
@@ -226,7 +226,7 @@
   },
   "ru": {
     "experience": {
-      "erenHint": "Зажмите и отпустите левую кнопку для удара молнии. Опишите круг без нажатия для дерева Путей. Средняя кнопка выпускает крюки, правая поворачивает ключ.",
+      "erenHint": "Зажмите и отпустите левую кнопку для удара молнии. Нарисуйте круг без нажатия. По часовой стрелке синий свет поднимается по дереву Путей, против часовой — золотой свет возвращается к корням. Средняя кнопка выпускает крюки, правая поворачивает ключ.",
       "stop": "Остановить",
       "playAll": "Показать всё"
     },
@@ -251,7 +251,7 @@
   },
   "tr": {
     "experience": {
-      "erenHint": "Yıldırım için basılı tutup bırakın. Yollar ağacı için basmadan daire çizin. Orta tık kancaları fırlatır, sağ tık anahtarı çevirir.",
+      "erenHint": "Yıldırım için basılı tutup bırakın. Tıklamadan daire çizin. Saat yönünde mavi ışık Yollar ağacında yükselir, ters yönde altın ışık köklere döner. Orta tık kancaları fırlatır, sağ tık anahtarı çevirir.",
       "stop": "Durdur",
       "playAll": "Tümünü oynat"
     },
@@ -276,7 +276,7 @@
   },
   "zh-CN": {
     "experience": {
-      "erenHint": "按住左键聚雷，松开触发巨人化。不按键画圈可唤出道路光树，中键发射双锚，右键转动钥匙。",
+      "erenHint": "按住左键聚雷，松开触发巨人化。不按键画圈唤出道路光树。顺时针，蓝光沿树干升起。逆时针，金光从枝梢回到树根。中键发射双锚，右键转动钥匙。",
       "stop": "停止试听",
       "playAll": "全部演示"
     },
@@ -301,7 +301,7 @@
   },
   "zh-TW": {
     "experience": {
-      "erenHint": "按住左鍵蓄雷，放開觸發巨人化。不按鍵畫圈可喚出道路光樹，中鍵發射雙錨，右鍵轉動鑰匙。",
+      "erenHint": "按住左鍵蓄雷，放開觸發巨人化。不按鍵畫圈喚出道路光樹。順時針，藍光沿樹幹升起。逆時針，金光從枝梢回到樹根。中鍵發射雙錨，右鍵轉動鑰匙。",
       "stop": "停止試聽",
       "playAll": "全部播放"
     },

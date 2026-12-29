@@ -406,6 +406,10 @@ try{
       await expect.poll(() => editor.evaluate(el => el.scrollTop)).toBe(0)
       await expect(wheel).toBeAttached({timeout:1500})
       if (name === 'ten-crowns') await checkTenCrowns(frame, motion, manifest)
+      if (name === 'eren') {
+        const { checkPaths } = await import('./eren.mjs')
+        await checkPaths(page, frame, expect)
+      }
       if (name === 'sasuke') await checkSasuke(frame)
       if (name === 'orochimaru') {
         const { checkOrochimaru } = await import('./orochimaru.mjs')

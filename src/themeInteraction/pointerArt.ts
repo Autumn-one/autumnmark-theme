@@ -631,6 +631,23 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
   }
 
   function circle(point: Loop) {
+    if (scene.effect === 'paths') {
+      const box = host.getBoundingClientRect()
+      const clearance = Math.min(point.x - box.left, box.right - point.x, point.y - box.top, box.bottom - point.y)
+      const radius = Math.min(292, box.width * 0.48, box.height * 0.48,
+        Math.max(86, clearance * 1.25), Math.max(142, point.radius * 1.94)) * scale
+      const size = radius / 50
+      const path = point.trace?.map(p => ({ x: (p.x - point.x) / size, y: (p.y - point.y) / size }))
+      const duration = 2300
+      animate('circle', point, radius * 1.22, duration, (c, age) => {
+        c.canvas.style.opacity = String(c.globalAlpha)
+        c.globalAlpha = 1
+        c.scale(size, size)
+        design.circle(c, { path, t: age / duration, a: point.origin, i: point.spin, power: scale, accent: scene.primary })
+      })
+      if (active) active.canvas.dataset.direction = point.spin > 0 ? 'clockwise' : 'counterclockwise'
+      return
+    }
     if (scene.effect === 'ravenFlight') {
       const box = host.getBoundingClientRect()
       const clearance = Math.min(point.x - box.left, box.right - point.x, point.y - box.top, box.bottom - point.y)
@@ -859,6 +876,10 @@ export function pointerArt(host: HTMLElement, design: Design, scene: Scene, full
 
   function stroke(points: Point[], art: Scene) {
     animate('stroke', { x: 0, y: 0 }, Infinity, Infinity, (c, age, remaining) => {
+      if (scene.effect === 'paths') {
+        design.stroke(c, { path: points, t: 1 - unit(remaining / 540), a: age / 260, power: scale, i: 0, accent: art.primary })
+        return
+      }
       if (tianya) {
         swordTrail(c, points, age / 1000, scale)
         return

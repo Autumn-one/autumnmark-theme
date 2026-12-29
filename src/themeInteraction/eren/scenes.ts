@@ -1,71 +1,67 @@
-import { dot, ease, fill, oval, stroke, trace, turn, wash, type Frame, type Pen } from '../arcs/ink'
-import { bird, crest, fire, flare, gold, ice, lightning, noise, sparks, wall, white } from './ink'
-import { coordinate, steamBurst, tide } from './gestures'
+import { dot, ease, trace, unit, wash, type Frame, type Pen } from '../arcs/ink'
+import { bird, fire, flare, gold, haze, ice, noise, sparks, water, white } from './ink'
+import { bolt, strike } from './impact'
+import { gate, key, memory, wings } from './keepsakes'
+import { coordinate } from './tree'
+import { tide } from './wind'
 
-function sunset(c: Pen, t: number) {
-  wash(c, 0, 9, 56, '#d96235aa')
-  wash(c, 0, 9, 31, fire)
-  dot(c, 0, 7, 8, '#ffe7a4')
-  for (let i = 0; i < 9; i++) {
-    const x = (noise(i) - 0.5) * 94
-    c.beginPath()
-    c.moveTo(0, 7)
-    c.lineTo(x, -18)
-    c.lineTo(x + 4, -18)
-    c.fillStyle = '#ffcd821c'
-    c.fill()
-  }
-  wall(c, 19)
-  for (let i = 0; i < 5; i++) bird(c, -33 + i * 12 + t * 17, -i * 3 + 3 * Math.sin(i), 0.24, t * 7 + i, '#201e22')
-  sparks(c, t, 29, 42)
-}
-
-function memory(c: Pen, t: number) {
-  const spread = ease(2.2 * t)
-  for (let i = 0; i < 7; i++) {
-    c.save()
-    const angle = turn * i / 7 + 0.48 * t
-    c.rotate(angle)
-    c.translate((21 + 11 * noise(i)) * spread, 0)
-    const edge = 'M-2 -12L10 -4 6 2 -9 10 -6 -8Z'
-    const reflection = c.createLinearGradient(0, -12, 0, 10)
-    const colors = i % 2 ? ['#332435', '#d26b4c', '#fff1a3', '#723f35'] : ['#122341', '#4294bb', '#ebf9fc', '#278cae']
-    colors.forEach((color, j) => reflection.addColorStop(j / 3, color))
-    c.fillStyle = reflection
-    c.fill(new Path2D(edge))
-    stroke(c, i % 2 ? gold : ice, 0.46, edge)
-    dot(c, 2, 0, 1.8, white)
-    bird(c, -1, -4, 0.17, t, '#102436')
-    flare(c, -2, -12, 2.4, ice)
-    c.restore()
-  }
-  sparks(c, t, 28, 46, ice)
-}
-
-function key(c: Pen, t: number) {
-  wash(c, 0, 0, 45, '#ff962e61')
-  sparks(c, t, 31, 43)
-  c.rotate(-1.13 + (1 - ease(t * 2.4)) * Math.PI)
-  for (let i = 0; i < 3; i++) oval(c, 0, -20, 11 - 2 * i, 11 - 2 * i, i === 1 ? '#a46531' : gold, 1.5)
-  const brass = c.createLinearGradient(-3, 0, 4, 0)
-  brass.addColorStop(0, '#8f4c23')
-  brass.addColorStop(0.48, white)
-  brass.addColorStop(1, '#c47d3e')
-  c.fillStyle = brass
-  c.fillRect(-2.5, -10, 5, 40)
-  fill(c, gold, 'M2 19H12V22H9V26H12V30H2Z')
-  for (const y of [-11, -8, -5, 15, 17, 29]) c.fillRect(-4, y, 8, 1.7)
-  flare(c, -7, -28, 6)
-  flare(c, 3, 28, 4)
-}
+const { sin, cos, PI } = Math
 
 export function writeEmbers(c: Pen, width: number, height: number, t: number) {
-  c.translate(width / 2, height / 2 - 6)
-  flare(c, 0, 0, 6, fire)
-  for (let i = 0; i < 9; i++) {
-    const x = Math.sin(i * 23 + t) * (5 + 19 * t)
-    const y = -(4 + noise(i) * 19) * t
-    dot(c, x, y, 0.45 + noise(i + 8), i % 2 ? gold : fire)
+  c.translate(width / 2 + 2, height / 2 - 5)
+  haze(c, 0, 0, 8 * (1 - t), 2, '#ffb963ab')
+  for (let i = 0; i < 6; i++) {
+    const x = t * (noise(i) * 19 - 8) + 2 * sin(i + t * 4)
+    const y = -ease(t) * (4 + noise(i + 4) * 17) + 5 * t * t
+    c.beginPath()
+    c.moveTo(x, y)
+    c.lineTo(x - 2 * (1 - t), y + (1 - t) * 3)
+    trace(c, i % 3 ? gold : fire, 0.65 + noise(i + 3) * (1 - t))
+  }
+}
+
+function leaves(c: Pen, time: number, count: number) {
+  const opacity = c.globalAlpha
+  for (let i = 0; i < count; i++) {
+    const u = (noise(i + 17) + time * (0.14 + noise(i) * 0.08)) % 1
+    const x = 52 - 108 * u
+    const y = (noise(i + 4) - 0.54) * 47 + u * 19 + 5 * sin(11 * u + i)
+    c.globalAlpha = opacity * sin(PI * u)
+    c.beginPath()
+    c.ellipse(x, y, 0.43 + noise(i + 21) * 1.57, 0.61 * Math.abs(sin(i + 19 * u)), 3 * u + i, 0, 2 * PI)
+    c.fillStyle = i % 2 ? '#de9b4e' : '#feea98'
+    c.fill()
+  }
+  c.globalAlpha = opacity
+}
+
+function chapter(c: Pen, slot: number, t: number, span: number) {
+  const x = [0.52, 0.59, 0.46, 0.76, 0.62][slot - 1] ?? 0.52
+  c.translate(span * x, 50)
+  switch (slot) {
+    case 2:
+      tide(c, t)
+      break
+    case 3:
+      c.translate(0, 2)
+      strike(c, t, 1)
+      break
+    case 4:
+      coordinate(c, t)
+      break
+    case 5:
+      leaves(c, t * 3.8, 29)
+      for (let i = 0; i < 5; i++) {
+        bird(c, 32 + 15 * i - 132 * t, -23 * t + 18 * sin(i * 1.9), 0.43 - i * 0.052, t * 10 + 2.3 * i, '#2a262a')
+      }
+      break
+    default:
+      haze(c, 10, 12, 56, 33, '#ffbb5f69')
+      for (let i = 0; i < 7; i++) {
+        bird(c, -66 + t * 116 - 9 * i, 28 - 57 * t + 20 * noise(i), 0.21 + noise(i + 12) * 0.26,
+          t * 11 + i, '#25242a')
+      }
+      sparks(c, t, 35, 50)
   }
 }
 
@@ -76,27 +72,17 @@ export function paths(c: Pen, frame: Frame) {
   c.lineCap = 'round'
   c.lineJoin = 'round'
   if (kind === 'scene') {
-    c.translate(slot === 4 ? 226 : 155, 51)
-    switch (slot) {
-      case 2:
-        tide(c, t)
-        break
-      case 3:
-        steamBurst(c, t, 1)
-        break
-      case 4:
-        coordinate(c, t)
-        break
-      case 5:
-        for (let i = 0; i < 6; i++) bird(c, i * 18 - 68 + t * 86, 20 - 54 * t + Math.cos(i * 3) * 11, 0.42, t * 7 + i)
-        break
-      default:
-        lightning(c, 62, -1.21, t * 25, 0.66)
-        sparks(c, t, 46, 53)
+    chapter(c, slot, t, width / scale)
+    return
+  }
+  if (kind === 'save') {
+    c.translate(width / scale * t, 52 - 16 * sin(PI * t))
+    for (let i = 0; i < 3; i++) {
+      bird(c, -i * 53, i * 6 + 7 * sin(i + t * 4), 1.29 - i * 0.29, 10 * t + i * 0.8)
     }
     return
   }
-  c.translate(width / scale * (kind === 'save' ? t : 0.5), 50)
+  c.translate(width / scale / 2, 50)
   switch (kind) {
     case 'context':
       key(c, t)
@@ -105,22 +91,19 @@ export function paths(c: Pen, frame: Frame) {
       memory(c, t)
       break
     case 'reward':
-      crest(c, t)
-      break
-    case 'save':
-      bird(c, 0, 0, 1.64, t * 9)
-      sparks(c, t, 11, 34)
+      wings(c, t)
       break
     case 'hover':
-      flare(c, 0, 0, 12, ice)
+      flare(c, 0, 0, 8 * (1 - t), ice)
       break
     case 'click':
-      wash(c, 0, 0, 35, '#ff8d3170')
-      for (let i = 0; i < 7; i++) {
-        lightning(c, (22 + noise(i) * 21) * ease(t * 2.5), i * turn / 7, 30 * t + i, 0.62)
-      }
-      sparks(c, t, 32, 48)
-      flare(c, 0, 0, 8)
+      c.save()
+      c.globalAlpha *= unit(1.33 - 2.3 * t)
+      bolt(c, -32, 18, 32, -18, 7, 0.54, t * 9)
+      bolt(c, 0, 0, 23, -36, 22, 0.84, t * 9 - 0.64)
+      flare(c, 0, 0, 12 * (1 - t))
+      c.restore()
+      sparks(c, t, 28, 44)
   }
 }
 
@@ -128,70 +111,68 @@ export function turnPage(c: Pen, opening: boolean, width: number, height: number
   c.translate(width / 2, height / 2)
   c.scale(width / 144, height / 74)
   if (opening) {
-    sunset(c, t)
-    const gap = ease(t * 1.85) * 41
-    for (const side of [-1, 1]) {
-      c.save()
-      c.scale(side, 1)
-      c.translate(gap, 0)
-      const shade = c.createLinearGradient(0, 0, 24, 0)
-      shade.addColorStop(0, '#86472f')
-      shade.addColorStop(0.42, '#382625')
-      shade.addColorStop(1, '#131a1d00')
-      c.fillStyle = shade
-      c.fillRect(0, -28, 25, 56)
-      c.fillStyle = gold
-      c.fillRect(0, -28, 0.6, 56)
-      oval(c, 5, 0, 2, 2, gold, 0.7)
-      c.restore()
-    }
-  } else {
-    for (let i = 0; i < 10; i++) {
-      const y = 8 + i
-      c.beginPath()
-      c.moveTo(-58, y)
-      c.bezierCurveTo(-19, y - 2.2 * i, 17, y + 2 * i, 58, y)
-      trace(c, '#90dbff73', 0.35)
-    }
-    for (let i = 0; i < 128; i++) {
-      const x = (noise(i) - 0.5) * 102 + t * 9
-      const y = 12 - noise(i + 5) ** 2 * 40 * Math.sin(Math.PI * t)
-      dot(c, x, y, 0.34, ice)
-      if (i % 11 === 0) flare(c, x, y, 1.9, ice)
-    }
+    gate(c, t)
+    return
+  }
+  water(c, t * 2.6, 8, ice, 1 - t ** 3)
+  haze(c, 0, 8, 48, 11, '#71dcff47')
+  for (let i = 0; i < 88; i++) {
+    const u = unit(1.48 * t - noise(i) * 0.48)
+    const x = (noise(i + 4) - 0.5) * 94 + u * u * 17
+    const y = 8 - u * (11 + 31 * noise(i + 5)) + 2 * sin(i + u * 7)
+    dot(c, x, y, sin(u * PI) * (0.22 + noise(i + 7) * 0.31), i % 4 ? ice : white)
   }
 }
 
 export function drawHorizon(c: Pen, slot: number, time: number, full: boolean, width: number, height: number, text: DOMRect) {
   c.clearRect(0, 0, width, height)
   c.save()
-  const scale = height / 300
-  c.scale(scale, scale)
-  const pale = slot === 2 || slot === 4
-  const glow = pale ? ice : gold
-  const horizon = [174, 166, 221, 229, 124][slot - 1] ?? 174
-  const x = [518, 520, 384, 680, 703][slot - 1] ?? 518
-  c.globalAlpha = 0.23 + 0.12 * Math.sin(time * 1.7)
-  flare(c, x, horizon, 34, glow)
-  for (let i = 0; i < (full ? 34 : 18); i++) {
-    const u = (time * (0.033 + 0.042 * noise(i + 9)) + noise(i + 5)) % 1
-    const px = (slot === 4 ? 730 : 510) * noise(i) + 23 * Math.sin(3 * i + time)
-    const py = slot === 2 ? 176 + noise(i + 3) * 110 : 300 * (1 - u)
-    if (px * scale < text.right + 9 && py * scale > text.top - 24 && py * scale < text.bottom + 26) continue
-    c.globalAlpha = Math.sin(u * Math.PI) * 0.79
-    if (slot === 2) {
-      c.fillStyle = white
-      c.fillRect(px, py, 8 * Math.sin(u * Math.PI), 1.3)
-    } else {
-      wash(c, px, py, 5, glow + '77')
-      dot(c, px, py, 0.75 + noise(i + 3) * 0.9, glow)
+  // Covers crop at different widths. Keep the light sources tied to the horizon and the title clear.
+  c.beginPath()
+  c.rect(0, 0, width, height)
+  c.rect(text.left - 7, text.top - 12, text.width + 14, text.height + 24)
+  c.clip('evenodd')
+  c.scale(width / 300, height / 100)
+  const x = [172, 181, 135, 228, 235][slot - 1] ?? 172
+  const y = [61, 55, 70, 76, 41][slot - 1] ?? 61
+  const color = slot === 2 || slot === 4 ? ice : gold
+  c.globalAlpha = 0.31 + 0.12 * sin(time * 1.6)
+  flare(c, x, y, slot === 3 ? 18 : 9, color)
+  if (slot === 2) {
+    c.translate(x, y)
+    c.globalAlpha = full ? 0.78 : 0.46
+    c.scale(1.15, 1.84)
+    water(c, time * 0.64, 0, '#fffde7')
+  } else if (slot === 5) {
+    c.translate(190, 36)
+    c.globalAlpha = 0.62
+    leaves(c, time * 0.62, full ? 14 : 7)
+  } else {
+    const count = full ? 32 : 15
+    for (let i = 0; i < count; i++) {
+      const u = (noise(i) + time * (0.051 + 0.072 * noise(i + 9))) % 1
+      c.globalAlpha = sin(u * PI) * (0.58 + 0.21 * cos(i + time * 2.7))
+      if (slot === 4) {
+        const fork = Math.max(0, u - 0.54) ** 1.6
+        const px = x + (noise(i + 8) - 0.5) * (5 + 460 * fork)
+        const py = y - 77 * u + 3 * sin(i + 8 * u)
+        wash(c, px, py, 2.2, ice + '96')
+        dot(c, px, py, 0.4, white)
+      } else {
+        const px = noise(i + 5) * 181 + 19 * u + 2 * sin(time + i)
+        const py = 94 - u * (slot === 3 ? 75 : 47)
+        c.beginPath()
+        c.moveTo(px, py)
+        c.lineTo(px - 0.62, py + noise(i + 7) * 1.94)
+        trace(c, i % 2 ? fire : gold, 0.33 + noise(i + 3) * 0.51)
+      }
     }
-  }
-  if (slot === 1 || slot === 5) {
-    for (let i = 0; i < 3; i++) {
-      const flight = time * 0.066 % 1
-      c.globalAlpha = Math.sin(flight * Math.PI) * 0.78
-      bird(c, 293 + flight * 191 + i * 21, 98 - flight * 73 + i * 9, 0.38, time * 3 + i, '#101a21')
+    if (slot === 1) {
+      for (let i = 0; i < 4; i++) {
+        const flight = time * 0.064 % 1
+        c.globalAlpha = sin(PI * flight) * 0.69
+        bird(c, 72 + flight * 103 + i * 7, 59 - flight * 33 + i * 2, 0.13, time * 3.5 + i, '#1e2022')
+      }
     }
   }
   c.restore()

@@ -632,7 +632,8 @@ export function createThemeScene(id: string, full: boolean, preview = false): HT
       flecks(air, 18, ['#eabd83', '#ec7f69'], 'glint', [1, 4])
       break
     case 'eren':
-      flecks(air, 28, ['#ff8546', '#ffca71'], 'ember', [1, 2.5])
+      flecks(air, full ? 13 : 6, ['#ff915d', '#ffd6a1', '#dfb47d'], 'ember', [0.7, 2.1])
+      sky(air, full ? 15 : 7, ['#99cfd5', '#71a8b6', '#ebd4b3'], 7)
       break
     case 'madara':
       flecks(air, full ? 38 : 14, ['#ff3922', '#f88534', '#ef5039'], 'ember', [1, 2.8])
