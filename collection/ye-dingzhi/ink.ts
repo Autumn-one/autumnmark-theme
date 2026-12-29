@@ -1,3 +1,4 @@
+import { gilt, polish, wrappedGrip } from '../../src/themeInteraction/steel'
 import { clamp, noise, tau, type Pen } from './api'
 
 export const ink = '#132c58'
@@ -140,7 +141,6 @@ export function gale(c: Pen, t: number, r: number, color = blue, turn = 1) {
 }
 
 const body = new Path2D('M0 -80 L6 -59 L5 -7 L9 -2 L0 5 L-9 -2 L-5 -7 L-6 -59Z')
-const ridge = new Path2D('M0 -78 L4.8 -59 L3.8 -6 L0 1Z')
 const rune = new Path2D('M0 -54 L2.4 -32 L0 -20 L-2.4 -32Z M0 -17 L3 -12 L0 -4 L-3 -12Z')
 const guard = new Path2D('M0 -10 Q6 -2 19 -11 Q17 -3 10 -2 L14 3 Q6 1 0 9 Q-6 1 -14 3 L-10 -2 Q-17 -3 -19 -11 Q-6 -2 0 -10Z')
 const pommel = new Path2D('M0 17 L5 21 L0 25 L-5 21Z')
@@ -151,26 +151,17 @@ export function sword(c: Pen, x: number, y: number, angle: number, scale: number
   c.translate(x, y)
   c.rotate(angle)
   c.scale(scale, scale)
-  line(c, 0, 1, 0, 21, '#602b2a', 5.6)
-  for (let i = 4; i < 20; i += 3) line(c, -2, i + 1, 2, i - 1, gold, 1.1)
-  const g = c.createLinearGradient(0, -80, 0, 0)
-  g.addColorStop(0, white)
-  g.addColorStop(.28, dark ? '#ff9850' : '#aceaff')
-  g.addColorStop(.88, dark ? '#ac0b29' : '#3864a8')
-  g.addColorStop(1, ink)
-  stamp(c, body, g, dark ? '#590e32' : ink, 1.35)
-  const shadow = c.createLinearGradient(0, -73, 4, 0)
-  shadow.addColorStop(0, dark ? '#681531' : '#153574')
-  shadow.addColorStop(.4, dark ? '#b73328' : '#257ca6')
-  shadow.addColorStop(.43, dark ? '#ee6140' : '#6bb9d5')
-  shadow.addColorStop(.52, dark ? '#60112d' : '#11346b')
-  shadow.addColorStop(1, '#1a1634')
-  stamp(c, ridge, shadow)
+  wrappedGrip(c, [0, 1], [0, 21], 5.6, dark ? '#520b2a' : '#183054', '#efa856')
+  polish(c, body, {
+    root: [0, 0], tip: [0, -80], halfWidth: 5.8,
+    shadow: dark ? '#3f0825' : '#102b56', tint: dark ? '#bc1b27' : '#225ba4',
+    light: dark ? '#ffcc85' : '#d5ffff'
+  })
   line(c, -4.4, -57, -3.6, -7, dark ? '#ffcc82' : white, .71)
   line(c, 4.4, -57, 3.6, -7, dark ? '#ff8234' : ice, .66)
   line(c, 0, -75, 0, -3, white, .9)
-  stamp(c, rune, gold, white, .49)
-  stamp(c, guard, dark ? '#741939' : ink, gold, 1.55)
+  stamp(c, rune, gilt(c, -3, -33, 3, -30), dark ? '#ffad55' : ice, .49)
+  stamp(c, guard, dark ? '#741939' : ink, gilt(c, -14, -7, 14, 6), 1.55)
   line(c, -12, -4, 0, 2, '#ef8644', 1.5)
   line(c, 12, -4, 0, 2, '#ef8644', 1.5)
   stamp(c, pommel, dark ? red : blue, gold, 1.1)

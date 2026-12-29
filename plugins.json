@@ -2579,16 +2579,16 @@
       "id": "ye-dingzhi",
       "name": "叶鼎之 · 一剑成魔",
       "author": "AutumnMark",
-      "revision": 1,
+      "revision": 2,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf8",
       "keywords": "少年白马醉春风 少年白马醉春风2 少白 动漫 动画 国漫 叶鼎之 岭北山人 百里东君 天外天 雨生魔 魔仙剑 玄风剑 虚念功 不动明王 大迦叶掌 幽冥九狱 金刚狱 亮色 Ye Dingzhi Ye Ding Zhi The Young Brewmaster’s Adventure Shaonian Bai Ma Zui Chun Feng",
       "api": 1,
       "manifest": {
-        "path": "plugins/ye-dingzhi/1/manifest.json",
-        "bytes": 42905,
-        "sha256": "8e3888cb64f86799a2a48988aaae4bbe0039ac84361181d0072a4dbec738a0a2"
+        "path": "plugins/ye-dingzhi/2/manifest.json",
+        "bytes": 42910,
+        "sha256": "e91c7cd9e9ee27dce2189c43b3dee20000d8e29f7fb207851b33e690d4e8ac43"
       },
       "preview": {
         "path": "collection/ye-dingzhi/preview.png",

@@ -3,7 +3,7 @@
     "id": "ye-dingzhi",
     "name": "叶鼎之 · 一剑成魔",
     "author": "AutumnMark",
-    "revision": 1,
+    "revision": 2,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf8",
@@ -129,5 +129,9 @@
     "flight",
     "midnight",
     "theatre"
-  ]
+  ],
+  "assetOverrides": {
+    "blade.svg": "2/blade.svg",
+    "divider.svg": "2/divider.svg"
+  }
 }
