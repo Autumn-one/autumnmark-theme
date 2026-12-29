@@ -1,4 +1,5 @@
 import type { Pen } from '../arcs/ink'
+import { prepareSprite } from '../sprite'
 import { featuredPack } from '../../util/featuredPacks'
 
 const frames = {
@@ -13,7 +14,7 @@ const frames = {
 } as const
 
 type Sprite = keyof typeof frames
-let sprites: Partial<Record<Sprite, OffscreenCanvas>> = {}
+let sprites: Partial<Record<Sprite, HTMLCanvasElement>> = {}
 let landscape: HTMLImageElement | undefined
 let revision = 0
 let pending: Promise<void> | undefined
@@ -26,7 +27,7 @@ async function decode(src: string) {
 }
 
 async function unpack() {
-  const pack = await featuredPack('xianni-moon')
+  const pack = await featuredPack()
   if (revision === pack.revision) return
   const sheets = await Promise.all(
     ['relics', 'energy'].map((name) =>
@@ -37,26 +38,14 @@ async function unpack() {
   for (const key of Object.keys(frames) as Sprite[]) {
     const [index, x, y, w, h] = frames[key]
     const source = sheets[index]
-    // Both atlases use a 1280-unit square grid. Feather the cut edges before any additive passes.
+    // Both atlases use a 1280-unit square grid.
     const scale = source.naturalWidth / 1280
-    const sprite = new OffscreenCanvas(w, h)
-    const c = sprite.getContext('2d')
-    if (!c) return
-    c.drawImage(source, x * scale, y * scale, w * scale, h * scale, 0, 0, w, h)
-    c.globalCompositeOperation = 'destination-in'
-    const gap = index ? 0.065 : 0.022
-    for (const [dx, dy] of [
-      [w, 0],
-      [0, h]
-    ]) {
-      const fade = c.createLinearGradient(0, 0, dx, dy)
-      fade.addColorStop(0, '#0000')
-      fade.addColorStop(gap, '#000')
-      fade.addColorStop(1 - gap, '#000')
-      fade.addColorStop(1, '#0000')
-      c.fillStyle = fade
-      c.fillRect(0, 0, w, h)
-    }
+    const sprite = prepareSprite(source, {
+      crop: [x * scale, y * scale, w * scale, h * scale],
+      blackMatte: true,
+      feather: index ? 0.065 : 0.022
+    })
+    if (!sprite) return
     next[key] = sprite
   }
   sprites = next
@@ -79,7 +68,7 @@ export async function prepareMoonGallery() {
   await prepareMoon()
   if (landscape) return
   try {
-    const pack = await featuredPack('xianni-moon')
+    const pack = await featuredPack()
     const image = await decode(pack.media['themeInteraction/moon/landscape.webp'])
     if (revision === pack.revision) landscape = image
   } catch (error) {

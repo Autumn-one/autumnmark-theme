@@ -238,6 +238,32 @@ async function checkCrossing(frame, id) {
     await expect(flick).toBeAttached({timeout: 1200})
   }
   assert.equal(await arrival.count(), 1, id + ' lost its entrance during a fast crossing')
+  if (id === 'xianni-moon') {
+    // Wait for the gold hilt and the splash together so an empty canvas or early rain cannot pass.
+    function sampleImpact(canvas) {
+      const { width, height } = canvas
+      const pixels = canvas.getContext('2d').getImageData(0, 0, width, height).data
+      let hilt = 0
+      let splash = 0
+      let matte = 0
+      for (let i = 0; i < pixels.length; i += 4) {
+        if (pixels[i + 3] < 128) continue
+        const red = pixels[i]
+        const green = pixels[i + 1]
+        const blue = pixels[i + 2]
+        if (red - blue > 50) hilt++
+        if (blue - red > 50) splash++
+        if (Math.max(red, green, blue) < 16) matte++
+      }
+      if (hilt > 20 && splash > width * height * 0.03) return matte
+    }
+    let darkPixels
+    await expect.poll(async() => {
+      darkPixels = await flick.evaluate(sampleImpact)
+      return darkPixels
+    }, { timeout: 2200, intervals: [450, 160, 80] }).toBeDefined()
+    assert(darkPixels < 20, `Moon sword and splash still cover the page with ${darkPixels} dark pixels`)
+  }
   if (id === 'shanks') {
     await expect.poll(() => flick.count(), { intervals: [60] }).toBe(0)
     assert.equal(await arrival.count(), 1, 'The entrance should outlast the dash')
