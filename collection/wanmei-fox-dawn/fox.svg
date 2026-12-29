@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 96">
+  <defs>
+    <linearGradient id="ear" x2="0" y2="1">
+      <stop stop-color="#84225c"/><stop offset=".54" stop-color="#cc496e"/><stop offset="1" stop-color="#ad562f"/>
+    </linearGradient>
+    <g id="half">
+      <path d="M51 28C32 28 24 8 6 4Q7 23 14 36Q16 42 8 50L18 51Q15 58 8 60Q27 62 38 80L50 91" fill="#fffbf2" stroke="url(#ear)" stroke-width="4"/>
+      <path d="M12 11Q21 30 19 38Q23 29 33 29ZM14 58Q27 56 27 56Q42 59 45 78Q29 60 14 58" fill="#dc6379"/>
+      <path d="M17 38Q25 45 31 45Q42 46 45 58Q22 55 17 38" fill="#682756"/>
+      <path d="M23 35Q41 36 42 46Q33 38 23 35" fill="#d9923a"/>
+    </g>
+  </defs>
+  <use href="#half"/><use href="#half" transform="translate(100)scale(-1 1)"/>
+  <path d="M50 11L55 23L50 39L45 23Z" fill="#a02161" stroke="#f3c184" stroke-width="2"/>
+  <path d="M50 39L54 50L50 60L46 50Z" fill="#a662a1"/>
+  <path d="M43 76Q50 73 57 76L50 83Z" fill="#622244"/>
+</svg>

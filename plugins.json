@@ -1881,6 +1881,27 @@
         "bytes": 666398,
         "sha256": "ffc8dd57e11dba3ff131eaae2ba758afe447c3078ab6503bd1fc915ef39310c1"
       }
+    },
+    {
+      "id": "wanmei-fox-dawn",
+      "name": "魔女 · 天狐绯曦",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffaf8",
+      "keywords": "完美世界 动漫 魔女 真身 截天教 圣女 天狐仙子 天狐族 九尾 截天术 镇神珠 神魔战域 万物土 石昊 仙古 亮色 浅色 Perfect World Mo Nv Witch Tianhu Fairy Fox Dawn",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/wanmei-fox-dawn/1/manifest.json",
+        "bytes": 23020,
+        "sha256": "6b6191b763995a98f4de45109a459dbc7fca02701721cf8473794aeda0a8cfa0"
+      },
+      "preview": {
+        "path": "collection/wanmei-fox-dawn/preview.png",
+        "bytes": 615790,
+        "sha256": "af0d72a423f8fafb480c519827578110000c2d4c67e69eaf414026a6fbb31363"
+      }
     }
   ]
 }

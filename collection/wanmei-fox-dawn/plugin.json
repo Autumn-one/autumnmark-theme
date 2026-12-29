@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "id": "wanmei-fox-dawn",
+    "name": "魔女 · 天狐绯曦",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffaf8",
+    "keywords": "完美世界 动漫 魔女 真身 截天教 圣女 天狐仙子 天狐族 九尾 截天术 镇神珠 神魔战域 万物土 石昊 仙古 亮色 浅色 Perfect World Mo Nv Witch Tianhu Fairy Fox Dawn"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--fox-chapter:'第一卷';--fox-ink:#822647}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--fox-chapter:'第二卷';--fox-ink:#204b70}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--fox-chapter:'第三卷';--fox-ink:#773915}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--fox-chapter:'第四卷';--fox-ink:#493579}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--fox-chapter:'第五卷';--fox-ink:#175c54}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 74,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#a43261",
+      "secondary": "#82519c"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "shatter",
+      "middle": "altar"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击点亮镇神珠，右键分出灵身，中键展开神魔战域。按住左键聚气，再松手引爆。移动鼠标顺时针画圈使出截天术，逆时针画圈唤出天狐九尾。点按题图右半边可试各卷招式。",
+        "names": {
+          "1": "镇神初见",
+          "2": "天狐灵身",
+          "3": "截天一线",
+          "4": "神魔战域",
+          "5": "神树重逢"
+        }
+      },
+      "en": {
+        "hint": "Click for the Spirit Pearl, right-click for a double, or middle-click for the Battle Realm. Hold and release to unleash the pearl. Circle clockwise to cleave the sky or counterclockwise to summon nine tails. Click the art on the right of each heading to cast its spell.",
+        "names": {
+          "1": "The Spirit Pearl",
+          "2": "The Fox Double",
+          "3": "A Thread of Fate",
+          "4": "The Battle Realm",
+          "5": "Beneath the Tree"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 镇神初见\n\n石昊一眼就认出了那颗**镇神珠**。魔女却将手往身后一藏，笑吟吟地问他，先认出来的是人，还是珠子？\n\n> “猜错了，这一趟的好东西，可就全归姐姐了。”\n\n## 一珠藏影\n\n珠中映出一双蓝眼睛。石昊低头再看，水面上竟多了几条雪白的尾巴。\n\n---\n\n| 所见 | 来历 | 破绽 |\n| :--- | :--- | :--- |\n| 绯光 | 镇神珠 | 珠落，倒影却未动 |\n| 雪尾 | 天狐灵身 | 风过，花瓣绕行 |\n| 金线 | 截天术 | 一线天光未断 |\n\n# 天狐灵身\n\n<!-- tabs -->\n\n#### | 真身\n\n万物土里睡得好好的，偏有人来挖树。她睁开眼，先看见了那把铲子。\n\n#### | 灵身\n\n下界那只狡黠的天狐，早和石昊分过赃了。她惯会挑宝贝，也惯会把麻烦留给他。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 截天一线\n\n四十九道金光相继熄灭。她伸手朝虚空一点，偏偏截住了将要遁去的那一道。\n\n# 神魔战域\n\n琉璃柱破云而起。等两人都落进战域，她才悠悠地补了一句，这一回，大家可就站在同一个境界了。\n\n# 神树重逢\n\n风掠过天神树，叶底落下一颗金露。石昊刚伸出手，魔女已将它接住。\n\n> “这回是我先瞧见的。”",
+      "en": "# The Spirit Pearl\n\nShi Hao knew that **scarlet pearl** at once. The Witch slipped it behind her back. Which had he recognized first, she wondered, the pearl or its owner?\n\n> “Guess wrong and I get to keep everything we find.”\n\n## A Glimpse\n\nTwo blue eyes looked out from the pearl. In the water below, white tails unfurled.\n\n---\n\n| Sign | Source | Clue |\n| :--- | :--- | :--- |\n| Rose light | Spirit Pearl | A still reflection |\n| White tails | Fox double | Petals turn aside |\n| Gold thread | Heaven Severing | A ray remains |\n\n# The Fox Double\n\n<!-- tabs -->\n\n#### | True form\n\nSomeone was digging up her tree. The first thing she saw when she opened her eyes was a shovel.\n\n#### | Spirit double\n\nIn the lower realm she had already split the spoils with Shi Hao. He usually got the trouble.\n\n<!-- /tabs -->\n\n[TOC]\n\n# A Thread of Fate\n\nForty-nine lights went out. She reached up to catch the one about to escape.\n\n# The Battle Realm\n\nPillars rose through the clouds. Only when both opponents stood inside did she mention that everyone here fought at the same level.\n\n# Beneath the Tree\n\nA golden drop fell from a leaf. Shi Hao held out a hand, but she had caught it already.\n\n> “I saw it first.”"
+    }
+  },
+  "media": [
+    "pearl.webp",
+    "tails.webp",
+    "rift.webp",
+    "arena.webp",
+    "grove.webp",
+    "fox.svg",
+    "filigree.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "paper",
+    "wing",
+    "shatter",
+    "altar",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
