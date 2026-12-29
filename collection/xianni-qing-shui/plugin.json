@@ -1,0 +1,113 @@
+{
+  "entry": {
+    "id": "xianni-qing-shui",
+    "name": "清水仙君 · 呼风唤雨",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#f8fbfd",
+    "keywords": "仙逆 仙逆动画 清水仙君 清水师兄 白凡 王林 雷之仙界 师承 呼风 唤雨 雨封 撒豆成兵 山崩 极境 杀戮本源 六龙 亮色 浅色 Xian Ni Xianni Renegade Immortal Qing Shui Qingshui Wind and Rain"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--qs-volume:'卷壹';--qs-ink:#123454}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--qs-volume:'卷贰';--qs-ink:#0a4a50}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--qs-volume:'卷叁';--qs-ink:#433554}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--qs-volume:'卷肆';--qs-ink:#663820}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--qs-volume:'卷伍';--qs-ink:#78192a}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 71,
+    "scene": {
+      "music": "pines",
+      "ambient": "rain",
+      "effects": "drop",
+      "primary": "#156183",
+      "secondary": "#b1363c"
+    },
+    "cues": {
+      "wheel": "wing",
+      "middle": "altar",
+      "circle": "skyfall"
+    },
+    "labels": {
+      "zh": {
+        "hint": "左键引出极境赤电，右键唤雨，中键撒豆成兵。按住左键凝山，松开震碎群峰。移动鼠标画圈，顺时针驱六龙呼风，逆时针令万雨冰封。点击五幅题图右侧，各有一道仙术。",
+        "names": {
+          "1": "六龙呼风",
+          "2": "一念雨封",
+          "3": "撒豆成兵",
+          "4": "一指山崩",
+          "5": "极境赤雷"
+        }
+      },
+      "en": {
+        "hint": "Click for crimson lightning, right-click for rain, or middle-click to summon the spirit host. Hold to raise the peaks and release to shatter them. Trace a circle clockwise for six wind dragons or counterclockwise to freeze the rain. Cast each chapter’s spell on the right side of its cover.",
+        "names": {
+          "1": "Six Winds",
+          "2": "Frozen Rain",
+          "3": "Spirit Host",
+          "4": "Mountainfall",
+          "5": "The Ji Realm"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 六龙呼风\n\n> 王林已经听不清四周的声音了。忽然，一截青色衣袖挡在了他身前。\n\n## 师承\n\n清水认得那阵风。隔了那么多年，师尊留在画里的那一笔，竟由眼前这个满身是伤的年轻人续了下去。\n\n他把**师弟**两个字叫得很轻。再抬手时，六条黑龙已经压低了天幕。\n\n---\n\n[TOC]\n\n# 一念雨封\n\n六龙合而为一。第一滴雨落在王林掌心，竟是温的。\n\n<!-- tabs -->\n\n## | 护住师弟\n\n雨丝渗进经脉，枯竭的元力一点点回来了。清水没有回头，只把袖口往他这边拢了拢。\n\n## | 封住风雷\n\n同一场雨，过了那道衣袖，便在半空结成了冰。风声还含在雨滴里。\n\n<!-- /tabs -->\n\n# 撒豆成兵\n\n虚空里亮起一颗又一颗光点。王林凝神望去，每一颗珠子里，都立着一道执戟的影子。\n\n## 白凡所授\n\n| 仙术 | 起势 | 落处 |\n| :--- | :--- | :--- |\n| 呼风 | 六龙并起 | 阴风过境 |\n| 唤雨 | 龙影归一 | 一念雨封 |\n| 撒豆成兵 | 魂珠散开 | 兵列长空 |\n| 山崩 | 神念成峰 | 山魂俱碎 |\n\n# 一指山崩\n\n这里原本没有山。清水指尖一抬，远处便多了一道山脊。又一道，又一道，直到视野的尽头。\n\n他等王林看清了，才收起那根手指。\n\n---\n\n# 极境赤雷\n\n一道赤芒在右目深处亮起。天雷到了面前，倏忽无声。\n\n> 多年前，他没能留住师尊。今日身后这一个，他护得住。\n\n- [x] 记下师尊的第一式\n- [ ] 待风停，再看一回那幅画\n",
+      "en": "# Six Winds\n\n> The roar faded from Wang Lin’s ears. A blue sleeve fell between him and the sky.\n\n## A shared teacher\n\nQing Shui knew that wind. After all these years, a wounded stranger had finished the stroke his teacher left in a painting.\n\nHe called him **younger brother** so softly that Wang Lin almost missed it. Then six black dragons bent the sky.\n\n---\n\n[TOC]\n\n# Frozen Rain\n\nSix dragons became one. The first drop in Wang Lin’s palm was warm.\n\n<!-- tabs -->\n\n## | Shelter\n\nEnergy returned to his veins. Without turning, Qing Shui drew the edge of his sleeve a little closer.\n\n## | Stillness\n\nBeyond that sleeve the very same rain froze in midair, trapping a breath of wind in every drop.\n\n<!-- /tabs -->\n\n# Spirit Host\n\nPoints of light filled the void. Inside each sphere Wang Lin saw the outline of a soldier holding a spear.\n\n## The arts of Bai Fan\n\n| Art | Sign | Result |\n| :--- | :--- | :--- |\n| Wind | Six dragons | A bitter gale |\n| Rain | One shadow | A frozen sky |\n| Spirit host | Scattered pearls | A thousand spears |\n| Mountainfall | A thought | Shattered peaks |\n\n# Mountainfall\n\nThere were no mountains here. Qing Shui lifted a finger. A ridge rose in the distance, then another, all the way to the horizon.\n\nHe waited for Wang Lin to see them before lowering his hand.\n\n---\n\n# The Ji Realm\n\nA crimson spark lit his right eye. The thunder broke off midclap.\n\n> Years ago he could not save his teacher. Today he could protect the man behind him.\n\n- [x] Remember the first art\n- [ ] Return to the painting when the wind dies\n"
+    }
+  },
+  "media": [
+    "wind.webp",
+    "rain.webp",
+    "souls.webp",
+    "mountain.webp",
+    "ji.webp",
+    "ridge.webp",
+    "crest.svg",
+    "divider.svg",
+    "brush.woff2"
+  ],
+  "audio": [
+    "pines",
+    "rain",
+    "drop",
+    "paper",
+    "chime",
+    "wing",
+    "altar",
+    "skyfall",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

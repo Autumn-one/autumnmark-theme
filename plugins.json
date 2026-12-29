@@ -581,6 +581,27 @@
       }
     },
     {
+      "id": "xianni-qing-shui",
+      "name": "清水仙君 · 呼风唤雨",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#f8fbfd",
+      "keywords": "仙逆 仙逆动画 清水仙君 清水师兄 白凡 王林 雷之仙界 师承 呼风 唤雨 雨封 撒豆成兵 山崩 极境 杀戮本源 六龙 亮色 浅色 Xian Ni Xianni Renegade Immortal Qing Shui Qingshui Wind and Rain",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/xianni-qing-shui/1/manifest.json",
+        "bytes": 26521,
+        "sha256": "0a18f5a100f61dfd44853adc5ff5d3686697f68f40cd85638b273a338aea1483"
+      },
+      "preview": {
+        "path": "collection/xianni-qing-shui/preview.png",
+        "bytes": 1560092,
+        "sha256": "be4497a28ba122510b718219362900d3b3116cce959adfde54cfeee08cdac041"
+      }
+    },
+    {
       "id": "xianni-zhou-yi",
       "name": "周佚 · 雨之剑魂",
       "author": "AutumnMark",
