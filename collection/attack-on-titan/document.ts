@@ -1,4 +1,5 @@
-import { accent, at, blade, dot, helm, hills, line, mirror, pine, points, wall, wing } from '../../src/documentBlocks/drawing'
+import { accent, at, dot, helm, hills, line, mirror, pine, points, wall, wing } from '../../src/documentBlocks/drawing'
+import { scoutBlade as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 

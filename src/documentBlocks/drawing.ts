@@ -64,8 +64,6 @@ export const bow = mirror(line('M0 0C15 -15 16 -1 7 0Q15 7 4 7Z')) + dot(0, 0, 2
 export const butterfly =
   mirror(fill('M0 2Q2 -8 14 -9Q14 0 7 1Q12 6 5 9L0 4') + line('M2 1L10 -6M3 3L6 6', accent, 1)) +
   line('M0 6V-3L-3 -6M0 -3L3 -6')
-export const blade =
-  fill('M-14 -2L28 0 -14 2Z') + line('M-14 -5V5M-24 0H-14', accent, 2.4) + dot(-26, 0, 2)
 export const arrow =
   line('M-23 0H21M-16 0L-20 -4M-16 0L-20 4M-12 0L-16 -4M-12 0L-16 4') +
   fill('M15 -4L25 0 15 4 17 0Z', accent)
@@ -197,7 +195,6 @@ export const spiralWind = line(
 export const slash = fill('M-30 5Q0 -6 30 -6Q12 -2 -30 5Z')
 export const halo = ring(11) + ring(7, 0, 0, accent) + ring(3)
 export const chainLink = line('M-3 -4H3A4 4 0 0 1 3 4H-3A4 4 0 0 1 -3 -4Z', 'currentColor', 2.5)
-export const sword = at(blade, 0, 0, 0.44, -90)
 export const hand = fill(
   'M-9 4L-13 -2Q-13 -5 -10 -4L-7 -1L-9 -9Q-8 -11 -6 -10L-3 -4L-4 -11Q-2 -13 -1 -11L1 -4L2 -10Q4 -12 5 -10V-3L8 -7Q11 -8 10 -5L7 6L4 10H-6Z'
 )

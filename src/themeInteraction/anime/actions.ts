@@ -1,3 +1,4 @@
+import { reflectSteel } from './steel'
 import type { AnimeTheme } from '@shared/themeExperience'
 import { bankai, slash, spark } from './getsuga'
 import { createBrush, PI, sin, cos, TAU, ease, clamp, seq } from './brush'
@@ -355,6 +356,8 @@ export function actionPainter(ctx: CanvasRenderingContext2D, theme: AnimeTheme) 
         shape(new Path2D('M-210 4L193 -8 217 0 126 6 -189 9Z'), '#e3faff', '#174042', 1.5)
         ctx.shadowBlur = 0
         shape(new Path2D('M-191 4L193 -8 217 0Z'), '#648c99')
+        // The compiler drops this import from the two other plugins that share the action painter.
+        if (theme === 'attack-on-titan') reflectSteel(ctx, k)
         line(
           [
             [-190, 6],

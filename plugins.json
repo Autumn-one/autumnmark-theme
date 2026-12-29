@@ -1380,7 +1380,7 @@
     },
     {
       "id": "attack-on-titan",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "自由之翼",
@@ -1389,9 +1389,9 @@
       "background": "#f8f5e8",
       "keywords": "进击的巨人 進撃の巨人 進擊的巨人 调查兵团 調查兵團 Attack on Titan Wings of Freedom AOT",
       "manifest": {
-        "path": "plugins/attack-on-titan/4/manifest.json",
-        "bytes": 80376,
-        "sha256": "5525673b5952cdbedf584e20dd920f5014797cfa051ecad33a5bdd6e8e071c81"
+        "path": "plugins/attack-on-titan/5/manifest.json",
+        "bytes": 80377,
+        "sha256": "7f1f6758c8ae148e7f1e345414cb73d70af70d9a3bc2f46895e9314e62501b44"
       },
       "preview": {
         "path": "collection/attack-on-titan/preview.png",

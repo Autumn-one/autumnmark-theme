@@ -13,6 +13,7 @@
   "src/themeInteraction/anime/gestures.ts",
   "src/themeInteraction/anime/getsuga.ts",
   "src/themeInteraction/anime/response.ts",
+  "src/themeInteraction/anime/steel.ts",
   "src/themeInteraction/anime/trail.ts",
   "src/themeInteraction/arcs/index.ts",
   "src/themeInteraction/arcs/ink.ts",
