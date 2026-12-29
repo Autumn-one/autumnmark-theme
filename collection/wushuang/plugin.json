@@ -1,0 +1,139 @@
+{
+  "entry": {
+    "id": "wushuang",
+    "name": "无双 · 一匣十三剑",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf6",
+    "keywords": "少年歌行 少歌 动画 动漫 国漫 风花雪月 无双城 无双剑匣 无双小剑仙 少年剑仙 御剑术 十二飞剑 一匣十三剑 大明朱雀 云梭 青霜 凤箫 红叶 蝴蝶 绝影 破劫 杀生 玉如意 绕指柔 苍茫 宋燕回 亮色 Wu Shuang Wushuang The Great Journey of Teenagers Shao Nian Ge Xing"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ws-ink:#113f54;--ws-edge:45%;--ws-frame:calc(100% + 14cqi);--ws-zoom:117%;--ws-mark:\"壹  ·  云梭\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ws-ink:#75351b;--ws-edge:49%;--ws-frame:calc(100% + 17cqi);--ws-zoom:116%;--ws-mark:\"贰  ·  青霜\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ws-ink:#105467;--ws-edge:44%;--ws-frame:calc(100% + 7.5cqi);--ws-zoom:110%;--ws-mark:\"叁  ·  凤箫\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ws-ink:#383670;--ws-edge:44%;--ws-frame:calc(100% + 9cqi);--ws-zoom:114%;--ws-mark:\"肆  ·  绝影\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ws-ink:#8d3517;--ws-edge:50%;--ws-frame:right;--ws-zoom:121%;--ws-mark:\"伍  ·  蝴蝶\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--ws-ink:#80331e;--ws-edge:50%;--ws-frame:right;--ws-zoom:113%;--ws-mark:\"陆  ·  玉如意\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:7;--am-picture:var(--am-art-7);--ws-ink:#902110;--ws-edge:55.5%;--ws-frame:right;--ws-zoom:116%;--ws-mark:\"柒  ·  苍茫\";}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:8;--am-picture:var(--am-art-8);--ws-ink:#a8210c;--ws-edge:44%;--ws-frame:calc(100% + 3cqi);--ws-zoom:100%;--ws-mark:\"捌  ·  朱雀\";}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 23,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "leaves",
+      "effects": "chime",
+      "primary": "#0b6567",
+      "secondary": "#b9421c"
+    },
+    "cues": {
+      "circle": "altar",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击出云梭，右键唤青霜，中键开匣御五剑。按住左键蓄力，松手放出已点亮的飞剑，十二剑全亮后松手落下大明朱雀。不按键画圈，顺时针布十二飞剑阵，逆时针唤朱雀展翼。试试题图右半侧、各级小标题、引文和停笔一秒。",
+        "names": {
+          "1": "指落云梭",
+          "2": "少年意气",
+          "3": "五剑出匣",
+          "4": "绝影追风",
+          "5": "一笑忘名",
+          "6": "问鼎无双",
+          "7": "抬眸问剑",
+          "8": "大明朱雀"
+        }
+      },
+      "en": {
+        "hint": "Click for Cloud Shuttle, right-click for Frost Guard, middle-click for five swords. Hold and release to launch the lit blades. At twelve, summon the thirteenth. Trace a circle with no buttons pressed. Clockwise forms a sword array, counterclockwise spreads fiery wings. Try a cover’s right half, a subheading, a quote or a pause.",
+        "names": {
+          "1": "Sword Sign",
+          "2": "Young and Free",
+          "3": "Unfurl",
+          "4": "Chase the Wind",
+          "5": "Names Forgotten",
+          "6": "A New Lord",
+          "7": "Challenge",
+          "8": "Vermilion Sword"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 指落云梭\n\n> “师兄，替我拿一下苹果。”话音未落，云梭已经绕过了第三根石柱。\n\n## 听剑\n\n无双的手指往下一压，青霜就贴住了水面。**五柄飞剑**齐齐转了个弯，连他搁在岸边的那截鱼竿也没碰着。\n\n---\n\n| 剑诀 | 手势 | 所见 |\n| :--- | :--- | :--- |\n| 无双剑匣 | 按下中键 | 五剑开屏 |\n| 十二飞剑 | 顺时针画圈 | 环阵合击 |\n| 朱雀振翅 | 逆时针画圈 | 赤羽乘风 |\n| 第十三剑 | 按住左键，十二剑亮齐后松开 | 大明朱雀落地 |\n\n[TOC]\n\n# 少年意气\n\n### 闲来一问\n\n<!-- tabs -->\n\n## | 师兄记得\n\n出门时带着剑匣、钱袋，还有山下客栈的名字。\n\n## | 无双记得\n\n云梭、青霜、凤箫、红叶、蝴蝶。还有树上最红的那颗苹果。\n\n<!-- /tabs -->\n\n# 五剑出匣\n\n> [!TIP]\n> 把鼠标停一秒，看看无双在忙什么。双手离开按键，只用鼠标画圈，同样能御剑。\n\n#### 临行\n\n- [x] 给师兄留一颗苹果\n- [ ] 找雷无桀比一场\n\n# 绝影追风\n\n<!-- fold open -->\n\n### 试剑谱\n\n1. 敲一敲剑匣，听最先应声的是谁。\n2. 从指间引出一线寒光，越过树梢。\n3. 人还在桥头，剑已追上对岸的马。\n\n<!-- /fold -->\n\n若十二柄飞剑平分一圈，相邻两剑便隔 $2\\pi/12$。无双在纸上写下 `30°`。\n\n```ts title=\"剑阵.ts\" {2}\nconst swords = 12\nconst angle = 360 / swords\n```\n\n# 一笑忘名\n\n##### 山门旧约\n\n请帖里，那位大侠的名号写了*足足两行*。无双只认出了落款旁画的那柄剑。[^note]\n\n[^note]: 他记得那人起手时，剑尖总要往左偏半寸。\n\n# 问鼎无双\n\n###### 城主手札\n\n第一件事，~~背完名册~~ ==去见师父==。\n\n```input\n给师兄留个口信\n```\n\n# 抬眸问剑\n\n- 苍出鞘时，檐前恰好飘过一片白云。\n- 茫紧随其后，旧树上最后一枚枯叶掉了下来。\n\n# 大明朱雀\n\n匣底那一抹红终于亮了。无双抬起头，半座城的琉璃瓦上，映出同一双燃烧的翅膀。\n",
+      "en": "# Sword Sign\n\n> “Hold my apple for me.” Cloud Shuttle was already circling the third pillar.\n\n## Listening for steel\n\nWushuang lowered a finger. **Five blades** skimmed the river, missing his fishing rod by a hair.\n\n---\n\n| Sword art | Gesture | Effect |\n| :--- | :--- | :--- |\n| Sword case | Middle-click | Five swords fan out |\n| Twelve blades | Circle clockwise | A closing ring |\n| Vermilion Bird | Circle counterclockwise | Wings of fire |\n| Thirteenth sword | Hold until all twelve light up, then release | A fiery strike |\n\n[TOC]\n\n# Young and Free\n\n### What to remember\n\n<!-- tabs -->\n\n## | His senior\n\nA sword case, a purse and the name of the inn at the foot of the mountain.\n\n## | Wushuang\n\nCloud Shuttle, Azure Frost, Phoenix Flute, Red Leaf, Butterfly. And the reddest apple on the tree.\n\n<!-- /tabs -->\n\n# Unfurl\n\n> [!TIP]\n> Rest the pointer for a second to find out what Wushuang is up to. Trace circles with all buttons released.\n\n#### Before leaving\n\n- [x] Save an apple for my senior\n- [ ] Challenge Lei Wujie\n\n# Chase the Wind\n\n<!-- fold open -->\n\n### Practice\n\n1. Tap the case. Which sword answers first?\n2. Draw a thread of light above the treetops.\n3. Stay on the bridge as the sword overtakes a horse on the far bank.\n\n<!-- /fold -->\n\nTwelve swords divide the circle into angles of $2\\pi/12$, or `30°` each.\n\n```ts title=\"formation.ts\" {2}\nconst swords = 12\nconst angle = 360 / swords\n```\n\n# Names Forgotten\n\n##### An old invitation\n\nThe visitor’s titles took up *two entire lines*. Wushuang recognized only the sketch of a sword by the signature.[^note]\n\n[^note]: He remembered exactly how the tip leaned to the left in the opening move.\n\n# A New Lord\n\n###### First order of business\n\n~~Memorize the roster.~~ ==Go see Master.==\n\n```input\nLeave a note for my senior\n```\n\n# Challenge\n\n- Cang rose like the cloud drifting past the eaves.\n- Mang followed as the last dry leaf fell from the old tree.\n\n# Vermilion Sword\n\nA line of crimson lit up deep in the case. A single pair of burning wings shone back from a thousand glazed roofs.\n"
+    }
+  },
+  "media": [
+    "sign.webp",
+    "smile.webp",
+    "fan.webp",
+    "shadow.webp",
+    "forget.webp",
+    "city.webp",
+    "challenge.webp",
+    "vermilion.webp",
+    "mountains.webp",
+    "case.svg",
+    "blade.svg",
+    "divider.svg",
+    "bird.svg",
+    "cloud.svg"
+  ],
+  "audio": [
+    "pines",
+    "leaves",
+    "chime",
+    "altar",
+    "wing",
+    "shatter",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
