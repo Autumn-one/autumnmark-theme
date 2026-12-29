@@ -1569,7 +1569,7 @@
     },
     {
       "id": "code-geass",
-      "revision": 4,
+      "revision": 5,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "零之镇魂曲",
@@ -1578,9 +1578,9 @@
       "background": "#15111e",
       "keywords": "反叛的鲁路修 叛逆的鲁鲁修 魯路修 魯魯修 零之鎮魂曲 反逆のルルーシュ コードギアス 黑色骑士团 朱雀 C.C. Code Geass Lelouch of the Rebellion Zero Requiem",
       "manifest": {
-        "path": "plugins/code-geass/4/manifest.json",
-        "bytes": 102526,
-        "sha256": "7f222767f07f8d23899a1fe39153898a9e3d2f70c235bf433caa9a74684c5e48"
+        "path": "plugins/code-geass/5/manifest.json",
+        "bytes": 102527,
+        "sha256": "ee6fccd01b2c3468073c9fc2fd5fee7465e4b02c1508d825b7450db1634b9fbf"
       },
       "preview": {
         "path": "collection/code-geass/preview.png",

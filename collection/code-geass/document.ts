@@ -1,4 +1,5 @@
-import { accent, at, bird, cross, feather, helm, line, shard, star, steps, sword } from '../../src/documentBlocks/drawing'
+import { accent, at, bird, cross, feather, helm, line, shard, star, steps } from '../../src/documentBlocks/drawing'
+import { swordSeal as sword } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 
