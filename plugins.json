@@ -1944,6 +1944,27 @@
         "bytes": 1100542,
         "sha256": "bf490b809a7a4a596e60014f688416a91d090eeebb9ba504829acc96bf60df66"
       }
+    },
+    {
+      "id": "konan-sunshower",
+      "name": "小南 · 纸雨初晴",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fcfcff",
+      "keywords": "火影忍者 疾风传 小南 雨隐村 晓组织 天使 纸遁 纸花 纸蝶 式纸之舞 神之纸者之术 起爆符 弥彦 长门 晴空 亮色 浅色 Naruto Shippuden Konan Akatsuki Amegakure Origami Paper Angel Sunshower",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/konan-sunshower/1/manifest.json",
+        "bytes": 25033,
+        "sha256": "300f6f70c1518539bd372f7d37010d35d9432476fe255528ba5d8b885724bcd6"
+      },
+      "preview": {
+        "path": "collection/konan-sunshower/preview.png",
+        "bytes": 892139,
+        "sha256": "2e7ce1ad3e0d684326c1dee733cd6e344a46ddb7164d018eb6b4535595702272"
+      }
     }
   ]
 }

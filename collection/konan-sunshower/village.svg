@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170" preserveAspectRatio="xMaxYMax meet">
+  <defs>
+    <linearGradient id="air" x2="0" y2="1">
+      <stop stop-color="#4e639c"/><stop offset=".68" stop-color="#93afd1"/><stop offset="1" stop-color="#f7f8ff"/>
+    </linearGradient>
+    <linearGradient id="tube">
+      <stop stop-color="#f7decd"/><stop offset=".3" stop-color="#b0cde2"/><stop offset=".8" stop-color="#57699e"/><stop offset="1" stop-color="#9aadcd"/>
+    </linearGradient>
+    <g id="tower">
+      <path d="M0 132V65h8V37h4V19h5V8h2v27h5V20h3v20h8v40h9v52Z"/>
+      <path fill="none" stroke="currentColor" stroke-width="2" d="M18 2v30m-8-17h16m-33 47h49m-35 2v-9h33v8M-7 97h53m-31-3V51m17 22V44"/>
+      <path stroke="url(#tube)" stroke-width="6" fill="none" d="M5 124V84q0-7 7-7h6q6 0 6-6V63"/>
+      <path d="M13 39h3v21h-3zm14 45h4v4h-4zm0 6h4v4h-4zm-6-38h4v4h-4z" fill="#fff4dc"/>
+    </g>
+    <g id="silo">
+      <path d="M0 90V30l15-6 16 6v60Zm7-61V17h3v12m13 0V7h1v22"/>
+      <path fill="none" stroke="currentColor" d="M-5 42h42m-40 3h37v-8H-3v8Zm13-18V3M6 6h10"/>
+      <path fill="url(#tube)" d="M2 32h25v47H2z"/>
+    </g>
+  </defs>
+  <circle cx="393" cy="82" r="54" fill="#ffe1c7"/>
+  <g color="#9babce" fill="url(#air)" opacity=".58">
+    <use href="#tower" x="88" y="99"/><use href="#tower" x="143" y="79"/><use href="#silo" x="181" y="92"/>
+    <use href="#tower" x="209" y="76"/><use href="#tower" x="242" y="55"/><use href="#tower" x="284" y="66"/>
+    <use href="#silo" x="328" y="57"/><use href="#tower" x="359" y="79"/><use href="#tower" x="411" y="55"/>
+    <use href="#tower" x="450" y="45"/><use href="#tower" x="559" y="25"/><use href="#tower" x="597" y="61"/>
+    <path d="M35 175v-20h65v-20h38v-9h68v-12h83v-5h181v-7h210v73Z"/>
+  </g>
+  <g color="#647da4" fill="url(#air)">
+    <use href="#tower" x="465" y="12"/><use href="#tower" x="496" y="33"/>
+    <use href="#tower" x="541" y="65"/><use href="#tower" x="587" y="27"/>
+    <use href="#silo" x="381" y="90"/><use href="#silo" x="435" y="51"/>
+    <use href="#tower" x="298" y="67"/><use href="#tower" x="250" y="85"/>
+    <use href="#silo" x="219" y="87"/>
+    <path d="M165 170v-30h85v-18h84v11h68v-27h67V94h125V83h46v87Z"/>
+    <path fill="none" stroke="#7c8eb1" d="M232 108Q272 127 318 96q65 46 161-36 69 91 129 15M318 96q77 19 161-36"/>
+    <path fill="none" stroke="url(#tube)" stroke-width="9" d="M417 147V99q0-10 9-10h35q8 0 8 10v40m49-5V92q0-8 11-8h42q9 0 9 8v36"/>
+  </g>
+  <path fill="#fff" opacity=".67" d="M0 170q145-27 270-14t213-11q65-22 157-8v33Z"/>
+</svg>

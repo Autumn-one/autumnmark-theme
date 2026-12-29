@@ -1,0 +1,168 @@
+{
+  "id": "konan-sunshower",
+  "api": 1,
+  "revision": 1,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ame-ink:#3b588d;--ame-chapter:'I';--ame-place:'AMEGAKURE'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ame-ink:#a4505b;--ame-chapter:'II';--ame-place:'ORIGAMI'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ame-ink:#176e89;--ame-chapter:'III';--ame-place:'SHIKIGAMI'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ame-ink:#484587;--ame-chapter:'IV';--ame-place:'PAPER OCEAN'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ame-ink:#654c91;--ame-chapter:'V';--ame-place:'AFTER RAIN'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "all": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "flight",
+      "ambient": "rain",
+      "effects": "paper",
+      "primary": "#4665a4",
+      "secondary": "#bb583c"
+    },
+    "cues": {
+      "wheel": "drop",
+      "middle": "wing",
+      "circle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "轻点折出纸花，右键结成纸牢，中键掷出纸手里剑。按住左键聚符，松开引爆。移动鼠标画圈，顺时针展开式纸双翼，逆时针裂开起爆符之海。点击五幅题图可分别触发本章特效。",
+        "names": {
+          "1": "雨隐纸蝶",
+          "2": "一纸花信",
+          "3": "式纸之舞",
+          "4": "神之纸者",
+          "5": "雨霁长虹"
+        }
+      },
+      "en": {
+        "hint": "Click to fold a rose, right-click for a paper prison or middle-click to throw shuriken. Hold, then release for a chain of explosions. Circle clockwise for paper wings or counterclockwise to split the paper sea. Each cover has its own effect.",
+        "names": {
+          "1": "Rain Scouts",
+          "2": "A Paper Rose",
+          "3": "Paper Dance",
+          "4": "The Paper Ocean",
+          "5": "After the Rain"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 纸雨初晴\n\n> 雨停的时候，小南听见了折纸的声音。喧闹了那么久的村子，原来也能这样安静。\n\n## 雨隐的清晨\n\n纸蝶从塔尖飞过，翅膀上还挂着一颗水珠。她伸出手，等它稳稳停在指间。\n\n---\n\n| 折痕 | 形态 | 去向 |\n| --- | --- | --- |\n| 一折 | 纸蝶 | 探过雨幕 |\n| 再折 | 纸花 | 留给故人 |\n| 千折 | 纸翼 | 守住归路 |\n\n# 一纸花信\n\n小时候没有花，她就把吃完面包的包装纸摊平，折了一朵送给老师。\n\n<!-- tabs -->\n\n## | 弥彦\n\n他总说，要让这里的雨停下来。\n\n## | 长门\n\n那一天，他把没讲完的故事托付给了另一个人。\n\n## | 小南\n\n她在花束外面又绕了一张纸，郑重地递了过去。\n\n<!-- /tabs -->\n\n# 式纸之舞\n\n数不清的白纸越过肩头，一片压着一片，展开成翼。最外侧那张纸，留着小时候学会的第一道折痕。\n\n[TOC]\n\n# 神之纸者\n\n水面平得像一面镜子。直到海从中间分开，才看清每一道波纹下面，都藏着**起爆符**。\n\n### 十分钟\n\n她记得每一次交手的间隙，也算过雨落进湖面要多久。\n\n# 雨霁长虹\n\n彩虹从塔群背后升起。一小片红纸绕过窗棂，贴上那块翻过无数次的木牌。\n\n- [x] 把纸花交给鸣人\n- [ ] 回到三个人的小屋\n",
+      "en": "# Sunshower\n\n> When the rain stopped, Konan could hear paper folding. She had forgotten the village could be so quiet.\n\n## Morning in the Rain\n\nA paper butterfly clears the tallest tower. One drop hangs from its wing as it settles on her hand.\n\n---\n\n| Fold | Shape | Purpose |\n| --- | --- | --- |\n| One | Butterfly | Scout the streets |\n| Two | Rose | Remember a friend |\n| Thousands | Wings | Guard the way home |\n\n# A Paper Rose\n\nAs a child she had no flowers to give. She smoothed out the wrapper from a loaf of bread and folded one for her teacher.\n\n<!-- tabs -->\n\n## | Yahiko\n\nHe would find a way to stop this rain.\n\n## | Nagato\n\nHe left the end of his story for someone else to tell.\n\n## | Konan\n\nShe folded one last sheet around the stems and held the bouquet out to Naruto.\n\n<!-- /tabs -->\n\n# Paper Dance\n\nSheet after sheet settles into place behind her shoulders. The outermost one bears the first crease she ever learned to make.\n\n[TOC]\n\n# The Paper Ocean\n\nThe lake is still as glass. Only when it parts do the **explosive tags** beneath every ripple come into view.\n\n### Ten minutes\n\nShe remembers the gaps between attacks. She has even timed the fall of the rain.\n\n# After the Rain\n\nA rainbow rises beyond the towers. A scrap of red paper sails through a window, to the little wooden tile they used to turn over.\n\n- [x] Give Naruto the flowers\n- [ ] Go back to the house the three of them shared\n"
+    }
+  },
+  "styles": [
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fcfcff;\n  --editorColor: #303857;\n  --editorColor80: #394266;\n  --editorColor60: #556184;\n  --editorColor50: #647096;\n  --editorColor40: #7d88ab;\n  --editorColor30: #aab1ca;\n  --editorColor10: #d9dff1;\n  --editorColor04: #f0f4fd;\n  --iconColor: #62739a;\n  --themeColor: #4c61a2;\n  --themeColor90: #4c61a2e6;\n  --themeColor80: #4c61a2cc;\n  --themeColor70: #4c61a2b3;\n  --themeColor60: #4c61a299;\n  --themeColor50: #4c61a280;\n  --themeColor40: #4c61a266;\n  --themeColor30: #4c61a24d;\n  --themeColor20: #4c61a233;\n  --themeColor10: #4c61a21a;\n  --proseAccent: #485394;\n  --selectionColor: #ccd9fb;\n  --highlightColor: #ffdaab;\n  --linkColor: #246688;\n  --blockquoteTextColor: #47557f;\n  --buttonPrimaryBgColor: #515da0;\n  --buttonPrimaryBgColorHover: #394880;\n  --codeBgColor: #ecedf9;\n  --codeBlockBgColor: #f0f4fc;\n  --tableBorderColor: #c5d1ea;\n  --floatHoverColor: #eaeffd;\n  --sideBarBgColor: #eff3fd;\n  --sideBarBorderColor: #d0dcf1;\n  --sideBarItemHoverBgColor: #e0e9fa;\n  --sideBarColor: #34456a;\n  --sideBarTitleColor: #343862;\n  --sideBarTextColor: #596790;\n  --sideBarIconColor: #56639a;\n  --ame-serif: Georgia, 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;\n  --ame-rose: am-file(rose.svg);\n  --ame-moth: am-file(butterfly.svg);\n  --ame-skyline: am-file(village.svg);\n  --am-art-1: am-file(daybreak.webp);\n  --am-art-2: am-file(promise.webp);\n  --am-art-3: am-file(wings.webp);\n  --am-art-4: am-file(chasm.webp);\n  --am-art-5: am-file(rainbow.webp);\n}\n\n.editor-wrapper,\nmain:has(> .mu-container) {\n  background-image:\n    radial-gradient(ellipse at 0 5%, #cdeaff55, transparent 38%),\n    radial-gradient(ellipse at 100% 86%, #ded4fb55, transparent 44%);\n}\n\n.side-bar {\n  background:\n    var(--ame-skyline) right bottom / auto 108px no-repeat,\n    linear-gradient(165deg, #f5f6ff, #e9f1ff 74%, #fff2ea);\n}\n.side-bar .side-bar-toc .el-tree {\n  --el-tree-node-hover-bg-color: #dfe9fb;\n  --el-tree-text-color: #344064;\n  background-color: #f4f7ffba;\n}\n.side-bar .side-bar-toc .el-tree-node__content {\n  border-radius: 3px 12px 12px 3px;\n}\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content,\n.side-bar .side-bar-file.active {\n  color: #383e82;\n  background:\n    var(--ame-moth) right 9px center / 18px auto no-repeat,\n    linear-gradient(100deg, #d7ddfd 2%, #e9f4ff 76%, #fff1e0);\n  box-shadow: inset 3px 0 #7273b4;\n}\n.side-bar .side-bar-toc .is-current > .el-tree-node__content .el-tree-node__label {\n  padding-inline-end: 29px;\n  color: #384179;\n}\n.editor-tabs .tabs-container > li.active {\n  color: #353e7b;\n  background: linear-gradient(125deg, #e6eaff, #f4f9ff 65%, #ffefde);\n  box-shadow: inset 0 -2px #7674bb;\n}\n.editor-tabs .tabs-container > li.active > span:first-of-type {\n  background: var(--ame-rose) left center / 15px auto no-repeat;\n  padding-left: 20px;\n}\n\n.mu-container\n  > h1:is(.mu-atx-heading, .mu-setext-heading):not(\n    :has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)\n  ) {\n  --ame-height: clamp(124px, 33.333cqi, 390px);\n  --am-picture: var(--am-art-1);\n  --ame-ink: #3b588d;\n  --strong-color: var(--ame-ink);\n  --link-color: var(--ame-ink);\n  display: grid;\n  align-content: center;\n  grid-template-columns: minmax(0, 1fr);\n  position: relative;\n  isolation: isolate;\n  box-sizing: border-box;\n  min-height: var(--ame-height);\n  margin-block: clamp(30px, 5cqi, 68px) clamp(18px, 3cqi, 34px);\n  padding: 18px 56% 18px 5.5%;\n  font-family: var(--ame-serif);\n  font-weight: 800;\n  font-size: min(var(--am-title-size, 7cqi), clamp(23px, 6.4cqi, 68px));\n  color: var(--ame-ink);\n  line-height: 1.32;\n  letter-spacing: 0.035em;\n  text-align: left;\n  text-shadow:\n    0 1px 0 #fff,\n    0 0 12px #ffffffc9;\n  print-color-adjust: exact;\n}\n\n.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):first-child {\n  margin-top: 0.35em;\n}\n.mu-container\n  > h1:is(.mu-atx-heading, .mu-setext-heading):not(\n    :has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)\n  )::before {\n  --am-height: var(--ame-height);\n  content: '';\n  position: absolute;\n  pointer-events: none;\n  inset: 0;\n  z-index: -1;\n  background:\n    linear-gradient(135deg, #fff0 49%, #b7c9ee 50%, #eff4ff) right bottom / 22px 22px no-repeat,\n    linear-gradient(90deg, #f8fbffe8, #f8fbffab 34%, #ffffff00 55%),\n    var(--am-picture) 74% center / auto min(100%, max(240px, 55cqi)) no-repeat #eff3ff;\n  border-radius: 4px 20px 4px 20px;\n  box-shadow:\n    inset 0 0 0 1px #52629328,\n    0 7px 20px -9px #4552934a,\n    0 3px 0 #e1e5f7;\n}\n.mu-container\n  > h1:is(.mu-atx-heading, .mu-setext-heading):not(\n    :has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)\n  )::after {\n  content: var(--ame-chapter) '    /    ' var(--ame-place);\n  grid-row: 1;\n  grid-column: 1;\n  display: block;\n  align-self: end;\n  margin: 0 0 0.65em;\n  padding-left: 2em;\n  background: var(--ame-moth) left center / 1.6em auto no-repeat;\n  font:\n    600 clamp(9px, 1.42cqi, 15px)/1.6 Georgia,\n    serif;\n  letter-spacing: 0.19em;\n  white-space: pre;\n  user-select: none;\n  pointer-events: none;\n}\n.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n  grid-column: 1;\n  grid-row: 2;\n  min-width: 0;\n  overflow-wrap: anywhere;\n  text-wrap: balance;\n}\n@container (width < 385px) {\n  .mu-container\n    > h1:is(.mu-atx-heading, .mu-setext-heading):not(\n      :has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)\n    )::after {\n    content: var(--ame-chapter);\n  }\n}\n@container (width > 1170px) {\n  .mu-container\n    > h1:is(.mu-atx-heading, .mu-setext-heading):not(\n      :has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)\n    )::before {\n    background-size:\n      22px 22px,\n      100% 100%,\n      auto 100%;\n    background-position:\n      right bottom,\n      center,\n      right center;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph:not(.toc-container) {\n    color: var(--editorColor);\n    font-size: calc(var(--mu-font-size) * 1.08);\n    line-height: max(1.7, var(--mu-line-height));\n    --strong-color: #48549b;\n    --link-color: #25658a;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    font: 700 calc(1.52 * var(--mu-font-size))/1.54 var(--ame-serif);\n    padding: 0.17em 0.5em 0.17em 1.76em;\n    margin-block: 1.45em 0.6em;\n    color: #37487e;\n    letter-spacing: 0.03em;\n    background:\n      var(--ame-rose) left 0.18em center / 1.27em auto no-repeat,\n      linear-gradient(98deg, #e1e8ff, #edf7ff 42%, transparent 89%);\n    border-radius: 2px;\n    box-shadow: none;\n    text-shadow: none;\n  }\n  :scope h3.mu-atx-heading {\n    color: #505195;\n    font: 700 calc(1.28 * var(--mu-font-size))/1.5 var(--ame-serif);\n    padding: 0.1em 0.85em 0.1em 1.56em;\n    background: var(--ame-moth) left center / 1.2em auto no-repeat;\n    border-bottom: 1px solid #c2caed;\n    box-shadow: none;\n    border-radius: 0;\n  }\n  :scope :is(h4, h5, h6).mu-atx-heading {\n    color: #4e6192;\n    font-family: var(--ame-serif);\n    padding-inline-start: 0.58em;\n    border-inline-start: 0.16em solid #dfa071;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    --editorColor: #465581;\n    margin-block: 1.1em;\n    background:\n      var(--ame-moth) right 0.95em bottom 0.65em / 1.65em auto no-repeat,\n      linear-gradient(102deg, #edf2ff, #f2f4ff 65%, #fff2ea);\n    border-radius: 2px 14px 2px 14px;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 3px;\n    background: linear-gradient(#9ebabf, #8377bf 62%, #e7a165);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    font-family: var(--ame-serif);\n    margin: 0 1.5em 0 0;\n  }\n  :scope .mu-paragraph code.mu-inline-rule {\n    color: #554a87;\n    background: #e9ecfc;\n    border-bottom: 1px solid #caccf3;\n  }\n  :scope .mu-paragraph mark {\n    color: #833e26;\n    background: linear-gradient(transparent 31%, #ffe0b8 31%);\n  }\n  :scope .mu-task-list-item > .mu-task-list-checkbox::before {\n    background: linear-gradient(135deg, #f9fcff 72%, #c2caf0 72%);\n    border: 1px solid #9caad7;\n  }\n  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n    background: #5665a7;\n  }\n}\n.mu-container pre.mu-code-panel {\n  border: 1px solid #d2dcf6;\n  border-radius: 3px 12px;\n  background: linear-gradient(110deg, #f0f5ff, #f7f7ff);\n}\n\n.mu-container .mu-thematic-break:not(.mu-active) {\n  min-height: 2.35rem;\n  margin-block: 1.25rem;\n  border: 0;\n}\n:root .mu-container .mu-thematic-break:not(.mu-active)::before {\n  height: 100%;\n  border: 0;\n  background:\n    var(--ame-rose) center / 2.05rem auto no-repeat,\n    radial-gradient(circle, #d18c68 2px, transparent 2.5px) calc(50% - 2.4rem) center / 9px 9px no-repeat,\n    radial-gradient(circle, #d18c68 2px, transparent 2.5px) calc(50% + 2.4rem) center / 9px 9px no-repeat,\n    linear-gradient(\n        90deg,\n        transparent,\n        #96a9d8 calc(50% - 3rem),\n        transparent calc(50% - 2.9rem) calc(50% + 2.9rem),\n        #96a9d8 calc(50% + 3rem),\n        transparent\n      )\n      center / 100% 1px no-repeat;\n}\n:root .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  background:\n    var(--ame-moth) calc(50% - 1.6rem) 30% / 0.95rem auto no-repeat,\n    var(--ame-moth) calc(50% + 1.6rem) 66% / 0.95rem auto no-repeat;\n  pointer-events: none;\n}\n.mu-container .mu-table-inner {\n  color: #344363;\n  border-radius: 10px 2px;\n  box-shadow: 0 3px 8px #47528a12;\n  --table-border-color: #c8d6f1;\n}\n.mu-container .mu-table-inner tr > :is(th, td) {\n  padding-block: 0.6em;\n  background-color: #ffffffbf;\n}\n.mu-container .mu-table-inner tr:nth-child(odd) > td {\n  background-color: #f0f5ff;\n}\n.mu-container .mu-table-inner tr:hover > td:not(.mu-table-cell-selected) {\n  background-color: #ffefdf;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  color: #344178;\n  font-family: var(--ame-serif);\n  font-weight: 700;\n  background: linear-gradient(225deg, #7382bb 0 8px, transparent 8.5px), linear-gradient(45deg, #dceafe, #eae5ff);\n  box-shadow: inset 0 -2px #8896c7;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td):first-child {\n  padding-inline-start: 2.65em;\n  background:\n    var(--ame-moth) 0.65em center / 1.55em auto no-repeat,\n    linear-gradient(225deg, #7382bb 0 8px, transparent 8.5px),\n    linear-gradient(45deg, #dceafe, #eae5ff);\n}\n.mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  background: linear-gradient(90deg, #c5d3f3, #aeb1df, #ffdec1, transparent) left bottom / 100% 2px no-repeat;\n  border: 0;\n  gap: 0.35rem;\n}\n.mu-container\n  :is(\n    .mu-content-tab,\n    .mu-content-tab-input,\n    .mu-content-tabs-source,\n    .mu-content-tabs-add,\n    .mu-export-tablist [role='tab']\n  ) {\n  border-radius: 2px 12px 0 0;\n  padding: 0.38em 0.82em;\n  color: #536086;\n  background: #eaf0fc;\n  font-weight: 500;\n  border-bottom: 2px solid #c2ceec;\n}\n.mu-container\n  :is(.mu-content-tab, .mu-content-tabs-source, .mu-content-tabs-add, .mu-export-tablist [role='tab']):hover {\n  background: #ffebdb;\n  color: #7c473b;\n}\n.mu-container\n  :is(\n    .mu-content-tab[aria-selected='true'],\n    .mu-content-tabs-source[aria-pressed='true'],\n    .mu-export-tablist [role='tab'][aria-selected='true']\n  ) {\n  color: #fff;\n  font-weight: 600;\n  background:\n    linear-gradient(225deg, transparent 0 8px, #f3c59a 8.5px) right top / 12px 12px no-repeat,\n    linear-gradient(115deg, #45578e, #796eaf);\n  border-bottom-color: #e1a273;\n  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);\n}\n.mu-container\n  :is(.mu-content-tab[aria-selected='true'], .mu-export-tablist [role='tab'][aria-selected='true'])::before {\n  content: '';\n  display: inline-block;\n  vertical-align: -0.12em;\n  margin-inline-end: 0.36em;\n  width: 1.15em;\n  height: 1em;\n  background: var(--ame-moth) center / contain no-repeat;\n}\n.mu-container .mu-content-tabs-end {\n  height: 12px;\n  border: 0;\n  background:\n    var(--ame-moth) right center / 15px auto no-repeat,\n    linear-gradient(90deg, #879cd7, #ffd0a9 93%, transparent) left center / calc(100% - 18px) 1px no-repeat;\n}\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: #fafbff;\n  --toc-ink: #3e477d;\n  --toc-text: #3c4d77;\n  --toc-accent: #59509e;\n  --toc-number: #a6583c;\n  --toc-rule: #d5ddf6;\n  --toc-twig: #839ad2;\n  --toc-highlight: #e5ebff;\n  --toc-forest: var(--ame-skyline) right bottom / contain no-repeat;\n  --toc-sky: linear-gradient(135deg, #e3edff, #fff6ed 53%, #c1e1ff);\n  --toc-ribbon: var(--ame-rose) center 36% / 78% auto no-repeat, linear-gradient(110deg, #45598a, #8276b3);\n  --toc-heading: var(--ame-serif);\n  box-shadow: 0 6px 20px -12px #44487966;\n  color: var(--toc-ink);\n  background: var(--toc-paper);\n  border: 1px solid var(--toc-rule);\n  border-radius: 12px;\n  margin-block: 1.4em;\n}\n:is(.mu-container, .markdown-body) .toc-container > .toc-title::after {\n  mask: none;\n  background: var(--toc-forest);\n}\n:is(.mu-container, .markdown-body) .toc-container .toc-children .toc-row::before {\n  width: 0.92em;\n  height: 0.92em;\n  inset-inline-start: -1.46em;\n  border-radius: 0;\n  background: var(--ame-moth) center / contain no-repeat;\n  box-shadow: none;\n}\n:is(.mu-container, .markdown-body) .toc-container .toc-list > .toc-item > .toc-row > :is([role='link'], a)::before {\n  background: linear-gradient(225deg, #e5aa78 0.35em, #fff0df 0.36em);\n  text-align: center;\n  width: 1.75em;\n  color: var(--toc-number);\n  font:\n    600 0.92em/1.75 Georgia,\n    serif;\n  border-radius: 0.12em;\n}\n@media (prefers-reduced-motion: no-preference) {\n  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active):hover::after {\n    animation: ame-rise 1.45s ease-in-out infinite;\n  }\n  [data-decoration-motion]:not([data-motion-paused]) .toc-container:hover > .toc-title::before {\n    animation: ame-sway 1.6s ease-in-out infinite;\n    transform-origin: top;\n  }\n  [data-decoration-motion] .mu-container :is(.mu-table-inner td, .mu-content-tab) {\n    transition: background-color 0.2s ease;\n  }\n}\n@keyframes ame-rise {\n  50% {\n    transform: translateY(-4px) scaleX(1.12);\n  }\n}\n@keyframes ame-sway {\n  33% {\n    transform: rotate(4deg);\n  }\n  66% {\n    transform: rotate(-3deg);\n  }\n}\n@media print {\n  .mu-container .mu-thematic-break,\n  .mu-container .mu-table-inner {\n    print-color-adjust: exact;\n  }\n  .mu-container h1 {\n    break-after: avoid;\n    break-inside: avoid;\n  }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/konan-sunshower/preview.png",
+      "bytes": 892139,
+      "sha256": "2e7ce1ad3e0d684326c1dee733cd6e344a46ddb7164d018eb6b4535595702272"
+    },
+    "daybreak.webp": {
+      "path": "collection/konan-sunshower/daybreak.webp",
+      "bytes": 204846,
+      "sha256": "31bc91db02343a956b4841dba15f743e9fbe2bf575e74fe64c6bc64f7a119ce3"
+    },
+    "promise.webp": {
+      "path": "collection/konan-sunshower/promise.webp",
+      "bytes": 144224,
+      "sha256": "20bfae0d93549bdf6fa26ed520f3da911cee3e4cca9337de016a2699b4c3b393"
+    },
+    "wings.webp": {
+      "path": "collection/konan-sunshower/wings.webp",
+      "bytes": 261152,
+      "sha256": "c426bc1209249fd4ccdb5f562c33c6c148de347e8e977529ce162e23e04cb6ef"
+    },
+    "chasm.webp": {
+      "path": "collection/konan-sunshower/chasm.webp",
+      "bytes": 352908,
+      "sha256": "6edb08313bc00d7ad6d4b68a15cf7684704d7a36370c93c52805ae163b54934a"
+    },
+    "rainbow.webp": {
+      "path": "collection/konan-sunshower/rainbow.webp",
+      "bytes": 198510,
+      "sha256": "bb952bbc1b1932c492f73d3a13f98615e7d79a9f08f05a053a138b83eb54ac31"
+    },
+    "rose.svg": {
+      "path": "collection/konan-sunshower/rose.svg",
+      "bytes": 855,
+      "sha256": "fa55a644362c1b824789f9c81cf1ae5d7d5aacfdb3fb9819b14357033fba208b"
+    },
+    "butterfly.svg": {
+      "path": "collection/konan-sunshower/butterfly.svg",
+      "bytes": 566,
+      "sha256": "f465621121996c881f0a3002602f55ef6c217a2d16042fc7fafb542989eb336c"
+    },
+    "village.svg": {
+      "path": "collection/konan-sunshower/village.svg",
+      "bytes": 2574,
+      "sha256": "3ae03c83b58519f300d503f37ff69eae32ea879d3ca32f537e0327e686d47ae9"
+    },
+    "main.js": {
+      "path": "plugins/konan-sunshower/1/main.js",
+      "bytes": 34045,
+      "sha256": "00e8ef5b5494aeec6a482799f05ec4c813e0465336bfab5cbb265561a9cea423"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/rain.ogg": {
+      "path": "src/themeAudio/sounds/rain.ogg",
+      "bytes": 56474,
+      "sha256": "a47fffc6d52261a94749e854a35b2a0bdb9e2be38baf8cb23b098af5806a9111"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/drop.ogg": {
+      "path": "src/themeAudio/sounds/drop.ogg",
+      "bytes": 6575,
+      "sha256": "f9199caef0a376fef47816a9356cbb6db64ec8054626fc6effd3bea804fc67cf"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    }
+  }
+}

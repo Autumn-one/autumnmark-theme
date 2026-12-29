@@ -1,0 +1,105 @@
+{
+  "entry": {
+    "id": "konan-sunshower",
+    "name": "小南 · 纸雨初晴",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fcfcff",
+    "keywords": "火影忍者 疾风传 小南 雨隐村 晓组织 天使 纸遁 纸花 纸蝶 式纸之舞 神之纸者之术 起爆符 弥彦 长门 晴空 亮色 浅色 Naruto Shippuden Konan Akatsuki Amegakure Origami Paper Angel Sunshower"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--ame-ink:#3b588d;--ame-chapter:'I';--ame-place:'AMEGAKURE'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--ame-ink:#a4505b;--ame-chapter:'II';--ame-place:'ORIGAMI'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--ame-ink:#176e89;--ame-chapter:'III';--ame-place:'SHIKIGAMI'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--ame-ink:#484587;--ame-chapter:'IV';--ame-place:'PAPER OCEAN'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--ame-ink:#654c91;--ame-chapter:'V';--ame-place:'AFTER RAIN'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "all": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "flight",
+      "ambient": "rain",
+      "effects": "paper",
+      "primary": "#4665a4",
+      "secondary": "#bb583c"
+    },
+    "cues": {
+      "wheel": "drop",
+      "middle": "wing",
+      "circle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "轻点折出纸花，右键结成纸牢，中键掷出纸手里剑。按住左键聚符，松开引爆。移动鼠标画圈，顺时针展开式纸双翼，逆时针裂开起爆符之海。点击五幅题图可分别触发本章特效。",
+        "names": {
+          "1": "雨隐纸蝶",
+          "2": "一纸花信",
+          "3": "式纸之舞",
+          "4": "神之纸者",
+          "5": "雨霁长虹"
+        }
+      },
+      "en": {
+        "hint": "Click to fold a rose, right-click for a paper prison or middle-click to throw shuriken. Hold, then release for a chain of explosions. Circle clockwise for paper wings or counterclockwise to split the paper sea. Each cover has its own effect.",
+        "names": {
+          "1": "Rain Scouts",
+          "2": "A Paper Rose",
+          "3": "Paper Dance",
+          "4": "The Paper Ocean",
+          "5": "After the Rain"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 纸雨初晴\n\n> 雨停的时候，小南听见了折纸的声音。喧闹了那么久的村子，原来也能这样安静。\n\n## 雨隐的清晨\n\n纸蝶从塔尖飞过，翅膀上还挂着一颗水珠。她伸出手，等它稳稳停在指间。\n\n---\n\n| 折痕 | 形态 | 去向 |\n| --- | --- | --- |\n| 一折 | 纸蝶 | 探过雨幕 |\n| 再折 | 纸花 | 留给故人 |\n| 千折 | 纸翼 | 守住归路 |\n\n# 一纸花信\n\n小时候没有花，她就把吃完面包的包装纸摊平，折了一朵送给老师。\n\n<!-- tabs -->\n\n## | 弥彦\n\n他总说，要让这里的雨停下来。\n\n## | 长门\n\n那一天，他把没讲完的故事托付给了另一个人。\n\n## | 小南\n\n她在花束外面又绕了一张纸，郑重地递了过去。\n\n<!-- /tabs -->\n\n# 式纸之舞\n\n数不清的白纸越过肩头，一片压着一片，展开成翼。最外侧那张纸，留着小时候学会的第一道折痕。\n\n[TOC]\n\n# 神之纸者\n\n水面平得像一面镜子。直到海从中间分开，才看清每一道波纹下面，都藏着**起爆符**。\n\n### 十分钟\n\n她记得每一次交手的间隙，也算过雨落进湖面要多久。\n\n# 雨霁长虹\n\n彩虹从塔群背后升起。一小片红纸绕过窗棂，贴上那块翻过无数次的木牌。\n\n- [x] 把纸花交给鸣人\n- [ ] 回到三个人的小屋\n",
+      "en": "# Sunshower\n\n> When the rain stopped, Konan could hear paper folding. She had forgotten the village could be so quiet.\n\n## Morning in the Rain\n\nA paper butterfly clears the tallest tower. One drop hangs from its wing as it settles on her hand.\n\n---\n\n| Fold | Shape | Purpose |\n| --- | --- | --- |\n| One | Butterfly | Scout the streets |\n| Two | Rose | Remember a friend |\n| Thousands | Wings | Guard the way home |\n\n# A Paper Rose\n\nAs a child she had no flowers to give. She smoothed out the wrapper from a loaf of bread and folded one for her teacher.\n\n<!-- tabs -->\n\n## | Yahiko\n\nHe would find a way to stop this rain.\n\n## | Nagato\n\nHe left the end of his story for someone else to tell.\n\n## | Konan\n\nShe folded one last sheet around the stems and held the bouquet out to Naruto.\n\n<!-- /tabs -->\n\n# Paper Dance\n\nSheet after sheet settles into place behind her shoulders. The outermost one bears the first crease she ever learned to make.\n\n[TOC]\n\n# The Paper Ocean\n\nThe lake is still as glass. Only when it parts do the **explosive tags** beneath every ripple come into view.\n\n### Ten minutes\n\nShe remembers the gaps between attacks. She has even timed the fall of the rain.\n\n# After the Rain\n\nA rainbow rises beyond the towers. A scrap of red paper sails through a window, to the little wooden tile they used to turn over.\n\n- [x] Give Naruto the flowers\n- [ ] Go back to the house the three of them shared\n"
+    }
+  },
+  "audio": [
+    "flight",
+    "rain",
+    "paper",
+    "chime",
+    "drop",
+    "wing",
+    "shatter"
+  ],
+  "media": [
+    "daybreak.webp",
+    "promise.webp",
+    "wings.webp",
+    "chasm.webp",
+    "rainbow.webp",
+    "rose.svg",
+    "butterfly.svg",
+    "village.svg"
+  ]
+}
