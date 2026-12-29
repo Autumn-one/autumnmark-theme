@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-270 -32 540 64">
+  <defs>
+    <linearGradient id="ice" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#173e72"/><stop offset=".29" stop-color="#64a9ce"/><stop offset=".47" stop-color="#e9fcff"/><stop offset=".68" stop-color="#6798bc"/><stop offset="1" stop-color="#274476"/>
+    </linearGradient>
+    <radialGradient id="rouge">
+      <stop stop-color="#781e50"/><stop offset=".47" stop-color="#c63669"/><stop offset="1" stop-color="#ff98ac"/>
+    </radialGradient>
+    <path id="petal" d="M0 1Q-7-1-10-9C-15-20-5-28 0-24C6-28 15-21 10-9Q8-3 0 1Z" fill="url(#rouge)" stroke="#a92c5b" stroke-width=".7"/>
+    <g id="flower">
+      <use href="#petal" transform="rotate(0)"/>
+      <use href="#petal" transform="rotate(72)"/>
+      <use href="#petal" transform="rotate(144)"/>
+      <use href="#petal" transform="rotate(216)"/>
+      <use href="#petal" transform="rotate(288)"/>
+      <path d="M0 0L0-13M0 0L12-4M0 0L7 10M0 0L-7 10M0 0L-12-4" fill="none" stroke="#ffe3a5" stroke-width="1.6"/>
+      <circle r="4" fill="#fff2b8" stroke="#a46426"/>
+    </g>
+    <g id="branch">
+      <path d="M-268 0H-47L-39-4L-31 0L-39 4L-47 0" fill="#a8d0e2" stroke="#456d94"/>
+      <path d="M-208 7Q-158-4-132 1Q-105 7-72-8L-64-16L-69-7L-46-11L-73-6Q-111 10-146 2Q-180 2-208 7Z" fill="#33466c"/>
+      <path d="M-128 4Q-109 8-96 18M-108 11L-89 9M-139 2L-118-10L-98-12M-119-9L-114-19" stroke="#33466c" stroke-width="1.3" fill="none"/>
+      <path d="M-250-3Q-206-11-141-3M-145 11Q-90 21-47 6" stroke="#c09751" fill="none"/>
+      <use href="#flower" transform="translate(-73 -8) scale(.49)"/>
+      <use href="#flower" transform="translate(-109 10) rotate(18) scale(.32)"/>
+      <use href="#flower" transform="translate(-118 -10) rotate(15) scale(.27)"/>
+      <use href="#flower" transform="translate(-155 1) rotate(45) scale(.2)"/>
+      <circle cx="-95" cy="-13" r="2.3" fill="#bf3263"/><circle cx="-115" cy="-20" r="2" fill="#be3766"/>
+      <path d="M-59 8Q-47 4-53 11Q-61 15-59 8M-176-3Q-184-15-187-8Q-187-2-176-3" fill="#e4698c"/>
+    </g>
+  </defs>
+  <use href="#branch"/><use href="#branch" transform="rotate(180)"/>
+  <g transform="translate(-32 -32)"><path d="M40 4A28 28 0 1 0 61 38A23 23 0 1 1 40 4Z" fill="url(#ice)" stroke="#41658a" stroke-width="1.3"/>
+    <path d="M8 38Q22 66 50 50M13 14Q17 10 24 8" fill="none" stroke="#fbe1ab" stroke-width="1.8"/>
+    <path fill="#f9ce83" stroke="#bb7b38" d="M45 8l2 7 6 2-6 2-2 7-2-7-6-2 6-2z"/>
+    <use href="#flower" transform="translate(43 37) scale(.45) rotate(-13)"/>
+    <use href="#flower" transform="translate(56 29) scale(.21) rotate(10)"/></g>
+</svg>

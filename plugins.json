@@ -2511,6 +2511,27 @@
         "bytes": 397157,
         "sha256": "6ae58fc072b7216acbdc2cf098dc5dbe3718e6a9a4cfeaf7a6aa6192c062efb6"
       }
+    },
+    {
+      "id": "yue-yao",
+      "name": "玥瑶 · 梅雪邀月",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fbfcff",
+      "keywords": "少年白马醉春风 少年白马醉春风动画 少白 少年歌行 天外天 北阙帝女 玥瑶 邀月公子 百里东君 仙子姐姐 梅花针 雪月城 国漫 亮色 Yueyao Yue Yao The Young Brewmaster’s Adventure",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/yue-yao/1/manifest.json",
+        "bytes": 37985,
+        "sha256": "4ec36053813a1d71f718e1d06d080bdc7eeb2b9cac953d246a5bf5238a0c91e2"
+      },
+      "preview": {
+        "path": "collection/yue-yao/preview.png",
+        "bytes": 461395,
+        "sha256": "f532516c0e1603f11647bab0553155cae57ac99b2efb659a8d9f538f768d345d"
+      }
     }
   ]
 }

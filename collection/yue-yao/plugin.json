@@ -1,0 +1,124 @@
+{
+  "entry": {
+    "id": "yue-yao",
+    "name": "玥瑶 · 梅雪邀月",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fbfcff",
+    "keywords": "少年白马醉春风 少年白马醉春风动画 少白 少年歌行 天外天 北阙帝女 玥瑶 邀月公子 百里东君 仙子姐姐 梅花针 雪月城 国漫 亮色 Yueyao Yue Yao The Young Brewmaster’s Adventure"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--yy-size:81cqi;--yy-position:0% 0%;--yy-ink:#16416a;--yy-chapter:\"天外天　·　壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--yy-size:83cqi;--yy-position:7% 3%;--yy-ink:#812942;--yy-chapter:\"天外天　·　贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--yy-size:65cqi;--yy-position:50% 50%;--yy-ink:#394978;--yy-chapter:\"天外天　·　叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--yy-size:89cqi;--yy-position:4% 8%;--yy-ink:#24596c;--yy-chapter:\"天外天　·　肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--yy-size:78cqi;--yy-position:2% 21%;--yy-ink:#553466;--yy-chapter:\"天外天　·　伍\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--yy-size:66cqi;--yy-position:10% 15%;--yy-ink:#174d65;--yy-chapter:\"天外天　·　陆\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 10,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "bell",
+      "primary": "#245c8d",
+      "secondary": "#ae355e"
+    },
+    "cues": {
+      "circle": "shatter",
+      "middle": "rift",
+      "wheel": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "轻点绽梅，右键展纱，中键落下针雨。按住左键，看五瓣依次点亮，松手发针。移动鼠标画圈，顺时针展开梅花针阵，逆时针熄烛藏月。点击每幅题图右侧，重访六段旧事。",
+        "names": {
+          "1": "月映天外",
+          "2": "花下听弦",
+          "3": "轻纱初见",
+          "4": "风过庭前",
+          "5": "长夜藏针",
+          "6": "与君同行"
+        }
+      },
+      "en": {
+        "hint": "Click to bloom, right-click to unfurl the veil, middle-click for needle rain. Hold until five petals light up, then release. Trace a circle without pressing a button. Clockwise casts a plum formation, counterclockwise snuffs the candle. Click the right side of a cover for its own memory.",
+        "names": {
+          "1": "Moonlit Snow",
+          "2": "Petals and Strings",
+          "3": "A Veiled Glance",
+          "4": "In the Courtyard",
+          "5": "Night Vigil",
+          "6": "Side by Side"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 玥瑶\n\n> 趁北地还在下雪，替我去乾东城看看，那树梅花开了没有。\n\n## 掌中春雪\n\n烛影微微一斜。玥瑶侧耳听了片刻，把**梅花针**拢进袖口。门外的人踩着积雪走来，脚步轻一声，重一声。她笑了，认得那是东君。\n\n---\n\n| 一式 | 起手 | 收势 |\n| --- | --- | --- |\n| 拈梅 | 指尖轻点 | 五瓣迎风 |\n| 藏针 | 按住左键 | 松手破雪 |\n| 邀月 | 顺时针画圆 | 银针列阵 |\n| 熄烛 | 逆时针画圆 | 月隐灯收 |\n\n# 花下听弦\n\n<!-- tabs -->\n\n## | 乾东城\n\n少年许下的诺言，隔着一条街，说得满城都听见了。\n\n## | 天外天\n\n她把回信折好，夹进一枝新梅。纸上只写了一个字，*好*。\n\n<!-- /tabs -->\n\n# 轻纱初见\n\n### 赴约之前\n\n- [x] 备一袭白裘\n- [ ] 留一壶春酒\n\n[TOC]\n\n# 风过庭前\n\n> [!TIP]\n> 邀月公子换了衣冠，却还是笑着叫他东君。\n\n#### 五瓣梅\n\n```ts title=\"plum.ts\"\nconst petals = 5\nconst step = Math.PI * 2 / petals\n```\n\n# 长夜藏针\n\n##### 灯下\n\n风止时，烛火也熄了。门缝里透进一线==月光==。[^1]\n\n<!-- fold open -->\n\n**袖中的秘密**\n\n银针只在掌心转了一转，始终没有出手。\n\n<!-- /fold -->\n\n# 与君同行\n\n###### 归程\n\n天快亮了。两人并肩往南走，脚印在雪地里写了两行。\n\n[^1]: 从指尖到掌心，不过一朵花的距离。\n",
+      "en": "# Yue Yao\n\n> While the north still sleeps under snow, will you see if the plum tree in Qiandong has bloomed?\n\n## Spring in Her Palm\n\nThe candle flickered. Yue Yao listened, then slipped the **plum needles** back into her sleeve. One light step, one heavy step. She smiled. Dongjun was home.\n\n---\n\n| Art | Gesture | Result |\n| --- | --- | --- |\n| Plum | Click | Five petals |\n| Needle | Hold and release | Pierce the snow |\n| Moon | Circle clockwise | Bloom in silver |\n| Candle | Circle counterclockwise | Lights out |\n\n# Petals and Strings\n\n<!-- tabs -->\n\n## | Qiandong\n\nThe young man spoke his promise so loudly the whole town heard.\n\n## | Beyond the Sky\n\nShe folded a plum sprig into her reply. Just one word, *yes*.\n\n<!-- /tabs -->\n\n# A Veiled Glance\n\n### Before the journey\n\n- [x] Pack a white cloak\n- [ ] Save a jar of spring wine\n\n[TOC]\n\n# In the Courtyard\n\n> [!TIP]\n> A different coat, the same laugh. Young Master Yaoyue still called him Dongjun.\n\n#### Five petals\n\n```ts title=\"plum.ts\"\nconst petals = 5\nconst step = Math.PI * 2 / petals\n```\n\n# Night Vigil\n\n##### By candlelight\n\nThe flame went out. A sliver of ==moonlight== crept under the door.[^1]\n\n<!-- fold open -->\n\n**A secret in her sleeve**\n\nThe needles turned once in her palm. She never cast them.\n\n<!-- /fold -->\n\n# Side by Side\n\n###### Homeward\n\nThey walked south at dawn, writing two lines of footprints in the snow.\n\n[^1]: A single blossom spans the distance from fingertip to palm.\n"
+    }
+  },
+  "media": [
+    "snow.webp",
+    "blossoms.webp",
+    "veil.webp",
+    "courtyard.webp",
+    "watch.webp",
+    "promise.webp",
+    "palace.webp",
+    "moon.svg",
+    "needle.svg",
+    "plum.svg",
+    "divider.svg",
+    "crown.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "bell",
+    "rift",
+    "wing",
+    "shatter",
+    "chime",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
