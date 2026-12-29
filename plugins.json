@@ -2280,6 +2280,27 @@
         "bytes": 523907,
         "sha256": "dac4d9bccaaf7c8f1004997c34fcd86f0215a2096c65d4167ef4b9c693440a91"
       }
+    },
+    {
+      "id": "ulquiorra",
+      "name": "乌尔奇奥拉 · 虚夜残月",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fbfdfc",
+      "keywords": "死神 BLEACH 境·界 久保带人 乌尔奇奥拉 西法 乌鲁奇奥拉 第四十刃 虚无 破面 虚圈 虚夜宫 黑翼大魔 二段归刃 雷霆之枪 黑虚闪 翠绿 亮色 Ulquiorra Cifer Schiffer Espada Murciélago Segunda Etapa ウルキオラ・シファー",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/ulquiorra/1/manifest.json",
+        "bytes": 37001,
+        "sha256": "871649fbcc72af34cac979d300b2479885dd33b02998e672a97a3bd3950093c5"
+      },
+      "preview": {
+        "path": "collection/ulquiorra/preview.png",
+        "bytes": 755307,
+        "sha256": "3e8b43d79e4dc57810f6c52ee9e1520cff46488b4031713e896233d69c1d0c85"
+      }
     }
   ]
 }

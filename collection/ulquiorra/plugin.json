@@ -1,0 +1,114 @@
+{
+  "entry": {
+    "id": "ulquiorra",
+    "name": "乌尔奇奥拉 · 虚夜残月",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fbfdfc",
+    "keywords": "死神 BLEACH 境·界 久保带人 乌尔奇奥拉 西法 乌鲁奇奥拉 第四十刃 虚无 破面 虚圈 虚夜宫 黑翼大魔 二段归刃 雷霆之枪 黑虚闪 翠绿 亮色 Ulquiorra Cifer Schiffer Espada Murciélago Segunda Etapa ウルキオラ・シファー"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--uc-caption:\"01   /   CUATRO\";--uc-ink:#103d40}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--uc-caption:\"02   /   CERO\";--uc-ink:#005844}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--uc-caption:\"03   /   MURCIÉLAGO\";--uc-ink:#173954}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--uc-caption:\"04   /   SEGUNDA ETAPA\";--uc-ink:#093c36}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--uc-caption:\"05   /   CORAZÓN\";--uc-ink:#6a4030;--uc-position:54%}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 25,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "midnight",
+      "ambient": "rain",
+      "effects": "spark",
+      "primary": "#007764",
+      "secondary": "#183640"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击放出翠绿虚闪，右键发射黑虚闪，中键击碎共眼界。按住左键凝聚灵压，松手投出雷霆之枪。移动鼠标画圈，顺时针张开黑翼，逆时针引爆雷枪。点击每幅题图的右半边，触发对应招式。",
+        "names": {
+          "1": "第四十刃",
+          "2": "苍翠虚闪",
+          "3": "黑翼大魔",
+          "4": "雷霆之枪",
+          "5": "心之所在"
+        }
+      },
+      "en": {
+        "hint": "Click for Cero, right-click for Cero Oscuras or middle-click for Solita Vista. Hold to gather energy and release to throw the lance. Trace a clockwise circle to unfurl the wings, or reverse it to detonate the lance. Click the right of a cover for its own effect.",
+        "names": {
+          "1": "Cuatro Espada",
+          "2": "Emerald Cero",
+          "3": "Murciélago",
+          "4": "Lanza del Relámpago",
+          "5": "The Heart"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 第四十刃\n\n> 虚夜宫没有钟。看见那弯月亮的时候，我以为时间也停在了这里。\n\n## 白沙上的足迹\n\n风掠过白沙，抹掉最后一行脚印。**乌尔奇奥拉**站在高墙上，左半边骨面映着月光，眼下两道碧痕纹丝不动。\n\n---\n\n# 苍翠虚闪\n\n他只抬起一根手指。远处的石柱先亮了一瞬，随后才传来轰鸣。\n\n| 术式 | 颜色 | 痕迹 |\n| :--- | :--- | :--- |\n| 虚闪 | 翠绿 | 指尖凝光 |\n| 黑虚闪 | 墨黑 | 绿焰镶边 |\n| 雷霆之枪 | 炽白 | 雷光分岔 |\n\n# 黑翼大魔\n\n<!-- tabs -->\n\n#### | 归刃\n\n雨是黑的。每一滴坠地，都会在白石上留下一小片夜色。\n\n#### | 二段归刃\n\n黑翼越过穹顶，月光从两角之间落下，照见胸前深不见底的空洞。\n\n<!-- /tabs -->\n\n# 雷霆之枪\n\n> [!WARNING]\n> 枪尖还在远处，热风已经到了。\n\n<!-- fold open -->\n\n### 观测手记\n\n- [x] 记下灵压聚拢的方向\n- [ ] 等尘埃落定，再看一眼地平线\n\n<!-- /fold -->\n\n# 心之所在\n\n### 指尖之间\n\n他低头看着那只向他伸来的手。最后一粒灰停在两人指尖之间，短短一瞬，没有风。\n\n[TOC]\n",
+      "en": "# Cuatro Espada\n\n> There are no clocks in Las Noches. Even the crescent seems to stand still.\n\n## Tracks in the sand\n\nThe wind erases the last footprint. **Ulquiorra** watches from the wall, moonlight caught on the broken edge of his mask.\n\n---\n\n# Emerald Cero\n\nHe raises a finger. The distant pillars light up before the sound reaches us.\n\n| Technique | Colour | Trace |\n| :--- | :--- | :--- |\n| Cero | Jade | A point of light |\n| Cero Oscuras | Black | A rim of green |\n| Lanza | White | Forked lightning |\n\n# Murciélago\n\n<!-- tabs -->\n\n#### | Release\n\nBlack rain leaves a patch of night on every white stone.\n\n#### | Segunda Etapa\n\nBetween the horns a thin shaft of moonlight falls on the hollow in his chest.\n\n<!-- /tabs -->\n\n# Lightning Lance\n\n> [!WARNING]\n> The tip is far away. The heat is already here.\n\n<!-- fold open -->\n\n### Field notes\n\n- [x] Trace the gathering energy\n- [ ] Watch the horizon as the dust clears\n\n<!-- /fold -->\n\n# The Heart\n\n### At arm's length\n\nOne speck of ash hangs between two fingertips. For a moment the wind is still.\n\n[TOC]\n"
+    }
+  },
+  "media": [
+    "cuatro.webp",
+    "cero.webp",
+    "murcielago.webp",
+    "lanza.webp",
+    "corazon.webp",
+    "desert.svg",
+    "wings.svg",
+    "void.svg",
+    "lance.svg"
+  ],
+  "audio": [
+    "midnight",
+    "rain",
+    "spark",
+    "rift",
+    "wing",
+    "shatter",
+    "chime",
+    "paper",
+    "pines",
+    "spring",
+    "orbit",
+    "flight",
+    "theatre"
+  ]
+}

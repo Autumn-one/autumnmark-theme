@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#88c7c1"/><stop offset=".75" stop-color="#e3f6ef"/></linearGradient>
+    <g id="tower"><path fill="#fcfffb" d="M-3 0-2-50 1-72 4 0Z"/><path fill="#6cacae" d="M1 0V-72L5 0Z"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H860V250H0Z"/>
+  <path fill="#fffff9" d="M743 21a51 51 0 1 0 39 71 49 49 0 0 1-39-71Z"/>
+  <path fill="#effffb" d="m280 87 465-26-341 28 81-8zM210 111l650-32-310 25 28-6Z"/>
+  <path fill="#a6cfcb" d="m0 184 227-37 83 8 93-12 178 29 123-8 93 1 63-28v113H0Z"/>
+  <g transform="translate(598 176)">
+    <use href="#tower" transform="scale(1.1 1.55)"/><use href="#tower" x="-15"/><use href="#tower" x="14"/>
+    <path fill="#fcfffc" d="M-149 0Q-130-57 0-57T151 0Z"/>
+    <path fill="#c9e2dd" d="M-88 0Q-88-58 0-57 134-58 151 0Z"/>
+    <path fill="#fafef9" d="M-151-21H151V11H-151Z"/>
+    <path fill="#8abfbe" d="M-146-18H147V-16H-146ZM-151-12H151V5H-151Z"/>
+    <use href="#tower" x="-123"/><use href="#tower" x="123"/><use href="#tower" x="-72" y="10"/><use href="#tower" x="72" y="10"/>
+    <use href="#tower" x="-167" y="28"/><use href="#tower" x="167" y="28"/>
+  </g>
+  <path fill="#f7fcf9" d="M0 212Q212 116 511 180T860 150V250H0Z"/>
+  <path fill="#b3d6d2" d="M128 250Q347 183 586 191T860 170Q727 212 596 206T374 235Z"/>
+  <path fill="#d4e8e4" d="M0 185Q114 154 417 223T860 198V250H0Z"/>
+  <path fill="#fcfffe" d="M0 209Q138 197 419 239L860 211V250H0Z"/>
+  <path fill="#53898b" d="m343 118 19-6-8 5ZM383 110l7-5 5 1ZM781 121l27-8-15 6ZM315 95l16-2-6 3Z"/>
+</svg>
