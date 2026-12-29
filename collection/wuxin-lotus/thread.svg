@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 24">
+  <defs><g id="wing">
+    <path d="M1 12C51 12 54 3 64 12S79 12 84 12M31 12Q64 17 84 12M60 12L70 8 78 12 70 16Z" fill="none" stroke="#c3984d"/>
+    <circle cx="51" cy="11" r="2.4" fill="#205951"/><circle cx="59" cy="11" r="3" fill="#a42d38"/>
+  </g></defs>
+  <use href="#wing"/><use href="#wing" transform="translate(168) scale(-1 1)"/>
+  <path d="M84 2Q72 12 84 22Q96 12 84 2Z" fill="#b32e36" stroke="#d6a346"/>
+  <path d="M84 8L86 12 84 16 82 12Z" fill="#fff2b4"/>
+</svg>

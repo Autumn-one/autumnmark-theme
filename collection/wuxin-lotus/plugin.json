@@ -1,0 +1,124 @@
+{
+  "entry": {
+    "id": "wuxin-lotus",
+    "name": "无心 · 一念莲华",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf8",
+    "keywords": "少年歌行 少年歌行动画 无心 无心和尚 叶安世 白衣妖僧 一念莲华 莲花 天外天 寒水寺 忘忧 黄金棺材 心魔引 般若心钟 八方天魔舞 罗刹堂 神足通 佛法六通 萧瑟 雷无桀 亮色 浅色 Wu Xin Wuxin Ye Anshi Shao Nian Ge Xing Great Journey of Teenagers Lotus"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--wx-width:58%;--wx-place:58% 25%;--wx-ink:#16494b;--wx-seal:\"卷壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--wx-width:60%;--wx-place:66% 38%;--wx-ink:#7e3524;--wx-seal:\"卷贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--wx-width:54%;--wx-place:71% 51%;--wx-ink:#722846;--wx-seal:\"卷叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--wx-width:54%;--wx-place:48% 18%;--wx-ink:#284259;--wx-seal:\"卷肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--wx-width:49%;--wx-place:22% 18%;--wx-ink:#28556e;--wx-seal:\"卷伍\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--wx-width:57%;--wx-place:58% 32%;--wx-ink:#74322c;--wx-seal:\"卷陆\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 24,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "drop",
+      "primary": "#a13135",
+      "secondary": "#216961"
+    },
+    "cues": {
+      "circle": "bell",
+      "middle": "altar",
+      "wheel": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击水上生莲，右键施心魔引，中键破黄金棺。按住左键聚佛珠，松开掌印破阵。松开鼠标键画圈，顺时针唤般若心钟，逆时针起八方天魔舞。点击六幅题图右侧各有一招。",
+        "names": {
+          "1": "寒水初晴",
+          "2": "金棺乍破",
+          "3": "金瞳照心",
+          "4": "一掌止戈",
+          "5": "梵音渡远",
+          "6": "天外归人"
+        }
+      },
+      "en": {
+        "hint": "Click to bloom a lotus, right-click to open the inner eye, or middle-click to break the golden coffin. Hold to gather beads and release for a palm strike. Trace a circle without pressing to summon the bell clockwise or the Eightfold Dance counterclockwise. Click the right of each cover for its own scene.",
+        "names": {
+          "1": "Snow at Hanshui",
+          "2": "The Gilded Coffin",
+          "3": "Gaze into Memory",
+          "4": "The Open Palm",
+          "5": "A Vow at Sunset",
+          "6": "Beyond the Sky"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 寒水初晴\n\n> 忘忧在廊下晒经书。无心隔着满院新雪问他，若是有一天小和尚出了远门，谁替老和尚翻书？\n\n## 山门外的脚印\n\n来时只有**一行**，走时却多了两行。雷无桀脚步重，萧瑟走得慢，无心的那一路，雪上只留下几点==落梅似的红==。\n\n---\n\n# 金棺乍破\n\n棺盖落地，一袭白衣立在飞尘里。无心把袖口的金屑掸了掸，笑着问众人，可有人愿意陪他去一趟西域？\n\n| 同行人 | 随身物 | 此去所愿 |\n| :--- | :--- | :--- |\n| 无心 | 一串佛珠 | 送师父回乡 |\n| 萧瑟 | 一领狐裘 | 收回一笔旧账 |\n| 雷无桀 | 一匣火器 | 去雪月城 |\n\n# 金瞳照心\n\n### 罗刹堂夜话\n\n<!-- tabs -->\n\n## | 心魔引\n\n他能唤醒旁人的旧梦。可轮到自己，只想再听一声木鱼。\n\n## | 般若心钟\n\n铜钟的轮廓浮在身前，剑尖离心口尚有一寸。\n\n## | 八方天魔舞\n\n白袖绕庭，八道影子各走一步，又在落叶触地之前合而为一。\n\n<!-- /tabs -->\n\n# 一掌止戈\n\n> [!TIP]\n> 手掌轻轻一送，剑锋便调了头。那柄剑也该认得回家的路。\n\n<!-- fold open -->\n\n**檐下听风**\n\n- [x] 借一盏灯\n- [x] 替老和尚添些香油\n- [ ] 等两个走得慢的朋友\n\n<!-- /fold -->\n\n# 梵音渡远\n\n#### 风中的念珠\n\n一周有 $2\\pi$ 弧度。拨过第 `n` 颗珠子，他又回到最初那一念。[^vow]\n\n```ts title=\"念珠.ts\"\nconst angle = (n: number, total: number) => n * 2 * Math.PI / total\n```\n\n# 天外归人\n\n##### 风雪将至\n\n行囊里压着一张小笺，写了四个字，*后会有期*。\n\n###### 写在最后\n\n纵然远在天外天，夜半听到钟声，依旧会想起寒水寺的雪。\n\n[TOC]\n\n[^vow]: 这一念，留给寒水寺檐下翻经书的人。\n",
+      "en": "# Hanshui in Snow\n\n> While Wangyou aired the scriptures in the courtyard, Wuxin wondered aloud who would turn the pages if he went away.\n\n## Three paths\n\nOne traveler had climbed the steps. Now **three** were leaving. In place of Wuxin’s footprints, the snow bore a few ==scarlet flecks==.\n\n---\n\n# A Golden Coffin\n\nDust hung in the doorway. Wuxin brushed gold from his sleeve and asked if anyone cared to walk west.\n\n| Companion | Belongings | Destination |\n| --- | --- | --- |\n| Wuxin | Prayer beads | His teacher’s home |\n| Xiao Se | A fur cloak | An old debt |\n| Lei Wujie | Firecrackers | Snow Moon City |\n\n# Golden Eyes\n\n### The forbidden arts\n\n<!-- tabs -->\n\n## | Inner demons\n\nHe could wake a stranger’s buried memories. For himself, he longed to hear a wooden fish again.\n\n## | The bell\n\nThe blade stopped an inch from his heart.\n\n## | Eightfold dance\n\nEight trails of silk became one before a leaf could touch the ground.\n\n<!-- /tabs -->\n\n# An Open Palm\n\n> [!TIP]\n> A gentle push turned the sword back. Surely it knew its own way home.\n\n<!-- fold open -->\n\n**Under the eaves**\n\n- [x] Borrow a lamp\n- [x] Refill the oil\n- [ ] Wait for two slow friends\n\n<!-- /fold -->\n\n# Winds at Dusk\n\n#### Prayer beads\n\nOne turn measures $2\\pi$ radians. At bead `n` his mind returns to the first thought.[^vow]\n\n```ts title=\"beads.ts\"\nconst angle = (n: number, total: number) => n * 2 * Math.PI / total\n```\n\n# Homecoming\n\n##### Before the storm\n\nA folded note in his bag read *Until we meet again*.\n\n###### A last word\n\nEven here, a bell at midnight brings back the snow at Hanshui.\n\n[TOC]\n\n[^vow]: For the man turning pages under the eaves.\n"
+    }
+  },
+  "media": [
+    "temple.webp",
+    "coffin.webp",
+    "mirror.webp",
+    "mudra.webp",
+    "vow.webp",
+    "return.webp",
+    "lake.webp",
+    "lotus.svg",
+    "flame.svg",
+    "beads.svg",
+    "bell.svg",
+    "thread.svg"
+  ],
+  "audio": [
+    "pines",
+    "brook",
+    "drop",
+    "bell",
+    "altar",
+    "wing",
+    "chime",
+    "paper",
+    "spring",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}
