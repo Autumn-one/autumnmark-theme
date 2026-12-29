@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="jade" cx=".34" cy=".25" r=".77">
+      <stop stop-color="#b1efcf"/><stop offset=".33" stop-color="#51bca6"/>
+      <stop offset=".77" stop-color="#0c7679"/><stop offset="1" stop-color="#0c4755"/>
+    </radialGradient>
+  </defs>
+  <g transform="rotate(29 32 32)" stroke-linejoin="round">
+    <path d="M28 9V3H36V9" stroke="#793426" stroke-width="2" fill="#c64636"/>
+    <path d="M27 10C29 18 19 15 20 25Q20 30 25 33C8 40 12 60 32 60S56 40 39 33Q44 30 44 25C45 15 35 18 37 10Z" fill="url(#jade)" stroke="#124b54" stroke-width="1.9"/>
+    <path d="M24 11H40M23 32Q32 35 41 32" fill="none" stroke="#efb751" stroke-width="3.7"/>
+    <path d="M18 48Q32 51 46 48M23 54Q32 56 41 54" stroke="#ffe3a1" fill="none"/>
+    <path d="M27 45L32 39L37 45L32 51Z" fill="#f9d080" stroke="#fff0ba"/>
+    <path d="M22 40Q18 43 19 47M27 20Q24 22 25 25" stroke="#edfff7" stroke-width="2.8" stroke-linecap="round" fill="none"/>
+    <path d="M22 30Q32 34 42 29L42 34Q33 38 22 34ZM41 32C48 8 63 21 41 32C58 26 51 43 64 39Q51 46 48 36Q45 32 41 34" fill="#d64435" stroke="#932934" stroke-width="1.2"/>
+  </g>
+</svg>

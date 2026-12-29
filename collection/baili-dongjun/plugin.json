@@ -1,0 +1,123 @@
+{
+  "entry": {
+    "id": "baili-dongjun",
+    "name": "百里东君 · 酒剑成仙",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdf6",
+    "keywords": "少年白马醉春风 少年白马醉春风2 少白 国漫 动画 动漫 百里东君 酒仙 白东君 东归酒肆 西楚剑歌 不染尘 问道于天 双手刀剑术 秋水诀 黄粱醉梦 乾东城小霸王 酒剑成仙 亮色 Baili Dongjun Bai Li Dong Jun The Young Brewmaster’s Adventure Shaonian Bai Ma Zui Chun Feng"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--dj-pos:52% 24%;--dj-ink:#0d4354;--dj-seal:\"酒仙  ·  壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--dj-pos:39% 37%;--dj-ink:#075c59;--dj-land:left 87%;--dj-size:45cqi;--dj-tint:linear-gradient(112deg,#ffc97c29,#ffeec25e 42%,transparent);--dj-seal:\"酒仙  ·  贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--dj-pos:58% 19%;--dj-ink:#235039;--dj-land:left 6%;--dj-size:56cqi;--dj-tint:linear-gradient(112deg,#78b9ac2d,#daffed6b 42%,transparent);--dj-seal:\"酒仙  ·  叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--dj-pos:50% 43%;--dj-ink:#643054;--dj-land:-46cqi 77%;--dj-size:38.5cqi;--dj-tint:linear-gradient(112deg,#eaa8da43,#f3e2ff64 42%,transparent);--dj-seal:\"酒仙  ·  肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--dj-pos:52% 23%;--dj-ink:#1d447a;--dj-land:-85cqi 81%;--dj-size:54cqi;--dj-tint:linear-gradient(112deg,#8cbada44,#d8ffff60 42%,transparent);--dj-seal:\"酒仙  ·  伍\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--dj-pos:42% 48%;--dj-ink:#394174;--dj-land:-36cqi 91%;--dj-size:37cqi;--dj-tint:linear-gradient(112deg,#96aacb40,#d8ecff5e 42%,transparent);--dj-seal:\"酒仙  ·  陆\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 9,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "drop",
+      "primary": "#086a70",
+      "secondary": "#ba5041"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击碎盏飞花，右键挥出秋水诀，中键刀剑合璧。按住左键聚酒，约两秒蓄满，松手问道于天。移动鼠标画圈，顺时针以西楚剑歌引水成龙，逆时针让黄粱醉梦中的酒海倒流。点击一级标题右侧可触发各卷招式。",
+        "names": {
+          "1": "白马天启",
+          "2": "柴桑东归",
+          "3": "桃林听风",
+          "4": "不染尘",
+          "5": "西楚剑歌",
+          "6": "黄粱醉梦"
+        }
+      },
+      "en": {
+        "hint": "Click for petals, right-click for Autumn Water, middle-click for paired blades. Hold for two seconds to gather wine, then release. Trace a circle without pressing. Clockwise summons a water dragon, counterclockwise draws wine back into a gourd. Click the right half of each heading for its own effect.",
+        "names": {
+          "1": "To Tianqi",
+          "2": "Donggui Tavern",
+          "3": "Peach Grove",
+          "4": "Dustless",
+          "5": "Sword Song",
+          "6": "Golden Dream"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 百里东君\n\n> 酒肆新开，第一碗卖给问路的少年。第二碗呢？留给肯陪我走错路的朋友。\n\n## 东归酒单\n\n百里东君推开窗，春风卷走了半张酒单。他也不追，蘸了点酒，在桌上写下两个字，**随缘**。\n\n---\n\n| 酒名 | 火候 | 宜与谁饮 |\n| :--- | :---: | ---: |\n| 桃花酿 | 温一盏 | 初识的朋友 |\n| 秋露白 | 井水冰过 | 赶夜路的人 |\n| 风花雪月 | 来年开坛 | 久别的人 |\n\n# 柴桑东归\n\n<!-- tabs -->\n\n## | 酿酒\n\n入夜收花，拂去浮尘。坛口系一根红绳，打个只有自己才认得的结。\n\n## | 试剑\n\n剑尖挑破檐下的一滴水。等水落进杯子，剑已经归鞘。\n\n<!-- /tabs -->\n\n# 桃林听风\n\n### 旧约\n\n师父在树下等了半天，他只顾数花瓣。等那片花瓣落地，方才的一招一式，他已记得清清楚楚。\n\n[TOC]\n\n# 不染尘\n\n- [x] 向名剑山庄借一柄剑\n- [ ] 回去给师父带一壶酒\n\n> [!TIP]\n> 别急着拔剑。且听风往哪边吹。\n\n# 西楚剑歌\n\n东君笑着抬腕，水珠在半空排成一线。最后一颗沾上剑锋时，满树桃花都开了。\n\n```ts title=\"酒肆账本\"\nconst seats = ['东君', '长风', '故人']\nconst cups = seats.length\n```\n\n# 黄粱醉梦\n\n<!-- fold open -->\n\n**醒来以后**\n\n他伸手去摸枕边的剑，却碰到一只温热的酒壶。窗外有人高声问，掌柜的，今日还赊酒么？\n\n<!-- /fold -->\n",
+      "en": "# Baili Dongjun\n\n> The first cup went to a stranger asking the way. The second was for a friend willing to get lost with me.\n\n## At the Donggui Tavern\n\nThe wind swept half the wine list out the window. Dongjun dipped a finger in wine and wrote **pot luck** on the counter.\n\n---\n\n| Wine | Serve | A toast to |\n| :--- | :---: | ---: |\n| Peach blossom | Warm | A new friend |\n| Autumn dew | Chilled | A night traveller |\n| Wind, blossom, snow and moon | Next year | An old friend |\n\n# Homeward\n\n<!-- tabs -->\n\n## | Brew\n\nGather the blossoms at dusk. Tie a red cord around the jar with a knot only you know.\n\n## | Draw\n\nA raindrop split on the tip of the sword. Before it reached the cup the blade was back in its sheath.\n\n<!-- /tabs -->\n\n# Peach Grove\n\n### A promise\n\nHis teacher waited under a tree. Dongjun counted petals. By the time one touched the ground, he knew the entire sword form.\n\n[TOC]\n\n# Dustless\n\n- [x] Borrow a sword at the manor\n- [ ] Bring a flask back for the master\n\n> [!TIP]\n> Before you draw, listen for the wind.\n\n# Sword Song\n\nHe smiled, turning his wrist. Drops of wine lined up in the air. As the last touched the sword, the whole grove bloomed.\n\n```ts title=\"The tavern ledger\"\nconst seats = ['Dongjun', 'Changfeng', 'an old friend']\nconst cups = seats.length\n```\n\n# Golden Dream\n\n<!-- fold open -->\n\n**On waking**\n\nHe reached for his sword and found a flask of warm wine. A familiar voice called through the window. Can I still put this on my tab?\n\n<!-- /fold -->\n"
+    }
+  },
+  "media": [
+    "steed.webp",
+    "market.webp",
+    "garden.webp",
+    "blade.webp",
+    "dragon.webp",
+    "dream.webp",
+    "river.webp",
+    "gourd.svg",
+    "jian.svg",
+    "peach.svg",
+    "divider.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "drop",
+    "rift",
+    "wing",
+    "shatter",
+    "chime",
+    "paper",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

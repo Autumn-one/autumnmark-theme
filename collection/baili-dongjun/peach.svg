@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-31 -31 62 62">
+  <defs>
+    <linearGradient id="blush" x2="0" y2="1">
+      <stop stop-color="#fff2d7"/><stop offset=".54" stop-color="#ffad9c"/><stop offset="1" stop-color="#c3354a"/>
+    </linearGradient>
+    <g id="petal">
+      <path d="M0 0C-23 -12 -9 -37 0 -25C9 -37 23 -12 0 0" fill="url(#blush)" stroke="#ba4146" stroke-width="1.5"/>
+      <path d="M0 0L-1 -15M0 -4L5 -11" stroke="#cc6356" fill="none"/>
+      <circle cy="-12" r="2.1" fill="#ffdc74"/>
+    </g>
+  </defs>
+  <use href="#petal"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/>
+  <use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/>
+  <circle r="5" fill="#ffda6a" stroke="#b26028" stroke-width="1.6"/>
+</svg>

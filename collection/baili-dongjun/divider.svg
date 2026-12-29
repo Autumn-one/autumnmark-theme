@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 72">
+  <defs>
+    <linearGradient id="tide" x2="0" y2="1">
+      <stop stop-color="#0b7482"/><stop offset="1" stop-color="#75cabc"/>
+    </linearGradient>
+    <g id="wave">
+      <path d="M3 36C117 35 134 17 210 37Q250 47 268 36C279 28 269 19 263 25Q259 31 266 31Q257 33 260 25C267 12 292 29 268 41Q239 53 192 37C127 17 105 41 3 36" fill="url(#tide)"/>
+      <path d="M6 38Q61 48 142 28C180 19 200 25 231 30Q250 34 253 21Q255 12 247 18Q242 23 250 24M173 39Q240 66 268 46" stroke="#bd8339" stroke-width="1.1" fill="none"/>
+      <path d="M87 33L97 27L108 31L98 37ZM188 17Q210 27 222 20Q208 16 188 17" fill="#d89b42"/>
+      <path d="M202 48Q217 46 226 61Q208 60 202 48M227 28Q236 13 244 14Q242 25 227 28M144 24Q127 20 129 13Q141 12 144 24" fill="#db645e"/>
+      <circle cx="279" cy="20" r="2.4" fill="#0c8886"/><circle cx="260" cy="49" r="1.7" fill="#c24443"/>
+    </g>
+  </defs>
+  <use href="#wave"/><use href="#wave" transform="translate(600 0) scale(-1 1)"/>
+  <ellipse cx="300" cy="60" rx="26" ry="5" fill="none" stroke="#639b93"/>
+  <ellipse cx="300" cy="60" rx="13" ry="2" fill="#bf933e"/>
+  <path d="M297 16L300 3L303 16V45L300 53L297 45Z" fill="#cbffff" stroke="#15566c" stroke-width="1.4"/>
+  <path d="M300 9V42L303 45Z" fill="#348f8e"/>
+  <path d="M300 45L290 50L285 41L294 44L300 39L306 44L315 41L310 50Z" fill="#e0a742" stroke="#a85927" stroke-width="1.4"/>
+  <path d="M300 46V60" stroke="#194853" stroke-width="4"/>
+  <path d="M299 56Q285 46 276 55Q267 68 250 61Q269 73 282 58Q291 52 299 58" fill="#c24143"/>
+</svg>
