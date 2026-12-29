@@ -2070,6 +2070,27 @@
         "bytes": 509119,
         "sha256": "cdcf3398560af43335b0bcac0fef37bc80bd9493d6014f3ef48713a68da6f741"
       }
+    },
+    {
+      "id": "yunxi-firstlight",
+      "name": "云曦 · 天光入莲",
+      "author": "AutumnMark",
+      "revision": 1,
+      "minAppVersion": "0.32.16",
+      "dark": false,
+      "background": "#fffdff",
+      "keywords": "完美世界 完美世界动画 国漫 云曦 雲曦 云曦亮色 天神山 天命石 天人族 灵犀耳坠 宝镜 神环 白莲 朝霞 石昊 天命永绝 亮色 浅色 紫色 Perfect World Yun Xi Yunxi First Light Lotus",
+      "api": 1,
+      "manifest": {
+        "path": "plugins/yunxi-firstlight/1/manifest.json",
+        "bytes": 23992,
+        "sha256": "9609abf92a115328f30e717a84766aa029f16075ac97e021f57da7cf31b3d561"
+      },
+      "preview": {
+        "path": "collection/yunxi-firstlight/preview.png",
+        "bytes": 826766,
+        "sha256": "a23833bdd8b6fbab116e9f95bb489bd1d22de65687475f38a21bcd8eab4f6dbd"
+      }
     }
   ]
 }

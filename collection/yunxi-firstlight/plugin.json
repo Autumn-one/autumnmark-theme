@@ -1,0 +1,111 @@
+{
+  "entry": {
+    "id": "yunxi-firstlight",
+    "name": "云曦 · 天光入莲",
+    "author": "AutumnMark",
+    "revision": 1,
+    "minAppVersion": "0.32.16",
+    "dark": false,
+    "background": "#fffdff",
+    "keywords": "完美世界 完美世界动画 国漫 云曦 雲曦 云曦亮色 天神山 天命石 天人族 灵犀耳坠 宝镜 神环 白莲 朝霞 石昊 天命永绝 亮色 浅色 紫色 Perfect World Yun Xi Yunxi First Light Lotus"
+  },
+  "styles": [],
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--xi-chapter:'壹';--xi-title:#492970}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--xi-chapter:'贰';--xi-title:#215076}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--xi-chapter:'叁';--xi-title:#583178}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--xi-chapter:'肆';--xi-title:#7b305c}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--xi-chapter:'伍';--xi-title:#175866}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 70,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#744199",
+      "secondary": "#b47129"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "altar",
+      "middle": "spark"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "天神山晓",
+          "2": "白莲圣辉",
+          "3": "天命入身",
+          "4": "灵犀花信",
+          "5": "宝镜破禁"
+        },
+        "hint": "左键点亮灵犀坠，右键开宝镜，中键唤出交错神环。按住左键引光入印，松开时不灭印记迸发，蓄力越久光柱越盛。移动鼠标画圈，顺时针绽放白莲、震裂虚空，逆时针牵引碎晶、凝成天命石。点击每幅题图的右半边可触发本卷特效。"
+      },
+      "en": {
+        "names": {
+          "1": "Celestial Summit",
+          "2": "Sacred Lotus",
+          "3": "Destiny Stone",
+          "4": "A Single Earring",
+          "5": "Mirror of Light"
+        },
+        "hint": "Click for the Lingxi pendant, right-click for the mirror or middle-click to weave divine rings. Hold to charge the immortal mark and release for a pillar of light. Trace a clockwise circle for the white lotus or a counterclockwise circle to reassemble the Destiny Stone. Click the right half of a cover to play its scene."
+      }
+    },
+    "samples": {
+      "zh": "# 天神山晓\n\n> 云曦把那枚耳坠留在了耳畔。山风一起，便像有人隔着万里，轻轻唤她。\n\n## 一路向晨光\n\n山门外的云海渐渐染上金色。她收好**灵犀坠**，将药篓往肩上提了提，趁守门的人还没醒，走下长阶。\n\n---\n\n<!-- tabs -->\n\n#### | 灵犀坠\n\n那一对耳坠，如今一枚在她耳边，另一枚随少年去了远方。\n\n#### | 天命石\n\n紫晶深处，细如发丝的光脉一寸寸亮了起来，和她的心跳合在了一处。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 白莲圣辉\n\n山谷里的回声忽然断了。云曦翻转手腕，掌中一朵白莲层层舒展，把身后的人护在花影里。\n\n| 宝具 | 光色 | 施展 |\n| :--- | :--- | :--- |\n| 神环 | 流金 | 三环交错，凌空飞旋 |\n| 白莲 | 月白 | 骨文迸发，震裂虚空 |\n| 宝镜 | 碧青 | 镜光照彻山谷 |\n\n# 天命入身\n\n血色平原的风裹着沙砾打在脸上。她听见身旁的少年说自己叫魔曦，脚步顿了顿，又跟了上去。\n\n# 灵犀花信\n\n花架下搁着一只空药篓。她将今日采来的草药一味味铺开，拣出最好的几株，留给屋里那个还在睡的人。\n\n# 宝镜破禁\n\n她把镜面迎向初升的太阳。最后一道禁制散去时，石村的炊烟已经越过了树梢。\n",
+      "en": "# Celestial Summit\n\n> Yun Xi wore one earring. When the wind crossed the mountain, she could almost hear him calling.\n\n## Into the morning\n\nSunlight spread across the clouds. She tucked away the **Lingxi pendant**, adjusted the basket on her shoulder and slipped past the sleeping guards.\n\n---\n\n<!-- tabs -->\n\n#### | The pendant\n\nOne earring caught the light beside her cheek. The other had gone with a boy on a long journey.\n\n#### | Destiny Stone\n\nFine seams of light pulsed in the violet crystal. Their rhythm slowly matched her heartbeat.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Sacred Lotus\n\nThe echoes stopped. A white lotus unfolded in her palm, sheltering the travelers behind her.\n\n| Relic | Light | Power |\n| :--- | :--- | :--- |\n| Divine rings | Gold | Three crossing orbits |\n| White lotus | Pearl | A fracture in the sky |\n| Mirror | Jade | A beam across the valley |\n\n# Destiny Stone\n\nSand stung her cheeks on the red plain. The boy at her side gave his name as Mo Xi. She paused, then caught up with him.\n\n# A Single Earring\n\nAn empty basket waited under the wisteria. She laid out the herbs to dry, saving the finest shoots for the boy asleep inside.\n\n# Mirror of Light\n\nShe turned the mirror toward the rising sun. By the time the last barrier fell, cooking smoke curled above the trees of Stone Village.\n"
+    }
+  },
+  "media": [
+    "summit.webp",
+    "lotus.webp",
+    "destiny.webp",
+    "vow.webp",
+    "mirror.webp",
+    "pendant.svg",
+    "lotus-rule.svg",
+    "spray.svg"
+  ],
+  "audio": [
+    "spring",
+    "brook",
+    "chime",
+    "rustle",
+    "altar",
+    "spark",
+    "paper",
+    "pines",
+    "orbit",
+    "flight",
+    "midnight",
+    "theatre"
+  ]
+}

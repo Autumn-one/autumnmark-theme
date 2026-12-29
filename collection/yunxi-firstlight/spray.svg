@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 338 158" fill="none">
+  <defs>
+    <linearGradient id="lilac" x1="0" x2=".35" y1="0" y2="1">
+      <stop stop-color="#f4f3ff"/><stop offset=".66" stop-color="#c2a0eb"/><stop offset="1" stop-color="#8048b5"/>
+    </linearGradient>
+    <g id="bud" fill="url(#lilac)">
+      <path d="M0 2Q-21 0-14 14L0 22Q14 20 15 11T0 2"/>
+      <path d="M0 10Q-17 26 0 29 15 23 0 10"/>
+      <circle cx=".5" cy="15" r="2" fill="#ffde91"/>
+    </g>
+    <g id="twig">
+      <path d="M0 0q15 53-5 106" stroke="#ac742f" stroke-width="1.25"/>
+      <use href="#bud" transform="translate(-9 6) rotate(20)"/><use href="#bud" transform="translate(15 9) rotate(-16)"/>
+      <use href="#bud" transform="translate(-2 24)"/><use href="#bud" transform="translate(18 32) scale(.8)"/>
+      <use href="#bud" transform="translate(-5 44) rotate(14) scale(.89)"/><use href="#bud" transform="translate(8 53) scale(.8)"/>
+      <use href="#bud" transform="translate(0 68) scale(.65)"/><use href="#bud" transform="translate(-4 89) scale(.48)"/>
+      <path d="M-4 103Q-14 116-5 118Q1 116-4 103" fill="#ca9856"/>
+    </g>
+  </defs>
+  <path d="M0 4c72-13 159 38 236 21q74-16 102-8M47 0q40 20 116 16M199 28q69 17 140 5" stroke="#c5944b" stroke-width="2"/>
+  <use href="#twig" transform="translate(97 10) rotate(-20) scale(.45)"/>
+  <use href="#twig" transform="translate(156 21) rotate(10) scale(.72)"/>
+  <use href="#twig" transform="translate(205 27) rotate(-10)"/>
+  <use href="#twig" transform="translate(265 19) rotate(7) scale(.69)"/>
+  <use href="#twig" transform="translate(317 17) rotate(10) scale(1.17)"/>
+</svg>

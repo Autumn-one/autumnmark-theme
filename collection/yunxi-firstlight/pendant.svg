@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 76" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2=".8" y2=".68">
+      <stop stop-color="#895128"/><stop offset=".4" stop-color="#ffda83"/><stop offset=".75" stop-color="#ae6b36"/><stop offset="1" stop-color="#d69737"/>
+    </linearGradient>
+    <linearGradient id="drop" x2=".76" y2=".94">
+      <stop stop-color="#3d1973"/><stop offset=".42" stop-color="#ae70e7"/><stop offset=".7" stop-color="#cc9cff"/><stop offset="1" stop-color="#552178"/>
+    </linearGradient>
+    <g id="wing">
+      <path d="M30 34C22 13 10 21 3 6c-1 17 9 29 27 28ZM25 34C13 31 13 39 6 37c8 8 15 8 22-1" fill="#f6eaff" stroke="url(#metal)" stroke-width="2"/>
+      <path d="M11 19q9 2 15 12-10-2-15-12m4 21q4-5 10-5-5 6-10 5" fill="#9458c0"/>
+    </g>
+  </defs>
+  <use href="#wing"/><use href="#wing" transform="translate(60) scale(-1 1)"/>
+  <path d="M30 2 33 12 30 17 27 12Z" fill="url(#metal)"/>
+  <path d="M30 16 40 31 30 44 20 31Z" fill="#fffbe3" stroke="url(#metal)" stroke-width="2.3"/>
+  <path d="M30 21 36 31 30 38 24 31ZM30 44 37 63 30 73 23 63Z" stroke="#6f348d" stroke-width="1.2" fill="url(#drop)"/>
+  <path d="M30 50v19l-4-6Z M30 24v11l-4-4Z" fill="#fff" opacity=".87"/>
+  <circle cx="30" cy="44" r="3.2" fill="#e9b75a"/>
+</svg>

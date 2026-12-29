@@ -1,0 +1,194 @@
+{
+  "id": "yunxi-firstlight",
+  "api": 1,
+  "revision": 1,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--xi-chapter:'壹';--xi-title:#492970}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--xi-chapter:'贰';--xi-title:#215076}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--xi-chapter:'叁';--xi-title:#583178}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--xi-chapter:'肆';--xi-title:#7b305c}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--xi-chapter:'伍';--xi-title:#175866}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 70,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "chime",
+      "primary": "#744199",
+      "secondary": "#b47129"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "altar",
+      "middle": "spark"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "天神山晓",
+          "2": "白莲圣辉",
+          "3": "天命入身",
+          "4": "灵犀花信",
+          "5": "宝镜破禁"
+        },
+        "hint": "左键点亮灵犀坠，右键开宝镜，中键唤出交错神环。按住左键引光入印，松开时不灭印记迸发，蓄力越久光柱越盛。移动鼠标画圈，顺时针绽放白莲、震裂虚空，逆时针牵引碎晶、凝成天命石。点击每幅题图的右半边可触发本卷特效。"
+      },
+      "en": {
+        "names": {
+          "1": "Celestial Summit",
+          "2": "Sacred Lotus",
+          "3": "Destiny Stone",
+          "4": "A Single Earring",
+          "5": "Mirror of Light"
+        },
+        "hint": "Click for the Lingxi pendant, right-click for the mirror or middle-click to weave divine rings. Hold to charge the immortal mark and release for a pillar of light. Trace a clockwise circle for the white lotus or a counterclockwise circle to reassemble the Destiny Stone. Click the right half of a cover to play its scene."
+      }
+    },
+    "samples": {
+      "zh": "# 天神山晓\n\n> 云曦把那枚耳坠留在了耳畔。山风一起，便像有人隔着万里，轻轻唤她。\n\n## 一路向晨光\n\n山门外的云海渐渐染上金色。她收好**灵犀坠**，将药篓往肩上提了提，趁守门的人还没醒，走下长阶。\n\n---\n\n<!-- tabs -->\n\n#### | 灵犀坠\n\n那一对耳坠，如今一枚在她耳边，另一枚随少年去了远方。\n\n#### | 天命石\n\n紫晶深处，细如发丝的光脉一寸寸亮了起来，和她的心跳合在了一处。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 白莲圣辉\n\n山谷里的回声忽然断了。云曦翻转手腕，掌中一朵白莲层层舒展，把身后的人护在花影里。\n\n| 宝具 | 光色 | 施展 |\n| :--- | :--- | :--- |\n| 神环 | 流金 | 三环交错，凌空飞旋 |\n| 白莲 | 月白 | 骨文迸发，震裂虚空 |\n| 宝镜 | 碧青 | 镜光照彻山谷 |\n\n# 天命入身\n\n血色平原的风裹着沙砾打在脸上。她听见身旁的少年说自己叫魔曦，脚步顿了顿，又跟了上去。\n\n# 灵犀花信\n\n花架下搁着一只空药篓。她将今日采来的草药一味味铺开，拣出最好的几株，留给屋里那个还在睡的人。\n\n# 宝镜破禁\n\n她把镜面迎向初升的太阳。最后一道禁制散去时，石村的炊烟已经越过了树梢。\n",
+      "en": "# Celestial Summit\n\n> Yun Xi wore one earring. When the wind crossed the mountain, she could almost hear him calling.\n\n## Into the morning\n\nSunlight spread across the clouds. She tucked away the **Lingxi pendant**, adjusted the basket on her shoulder and slipped past the sleeping guards.\n\n---\n\n<!-- tabs -->\n\n#### | The pendant\n\nOne earring caught the light beside her cheek. The other had gone with a boy on a long journey.\n\n#### | Destiny Stone\n\nFine seams of light pulsed in the violet crystal. Their rhythm slowly matched her heartbeat.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Sacred Lotus\n\nThe echoes stopped. A white lotus unfolded in her palm, sheltering the travelers behind her.\n\n| Relic | Light | Power |\n| :--- | :--- | :--- |\n| Divine rings | Gold | Three crossing orbits |\n| White lotus | Pearl | A fracture in the sky |\n| Mirror | Jade | A beam across the valley |\n\n# Destiny Stone\n\nSand stung her cheeks on the red plain. The boy at her side gave his name as Mo Xi. She paused, then caught up with him.\n\n# A Single Earring\n\nAn empty basket waited under the wisteria. She laid out the herbs to dry, saving the finest shoots for the boy asleep inside.\n\n# Mirror of Light\n\nShe turned the mirror toward the rising sun. By the time the last barrier fell, cooking smoke curled above the trees of Stone Village.\n"
+    }
+  },
+  "styles": [
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fffdff;\n  --editorColor: #38314b;\n  --themeColor: #7542a2;\n  --proseAccent: #673c95;\n  --selectionColor: #e1d1ff;\n  --highlightColor: #ffe19d;\n  --sideBarBgColor: #f6f3ff;\n  --sideBarBorderColor: #e5dbee;\n  --sideBarColor: #412f60;\n  --sideBarTextColor: #5f5671;\n  --sideBarTitleColor: #4c2b70;\n  --sideBarIconColor: #785892;\n  --sideBarItemHoverBgColor: #ebe2fa;\n  --itemBgColor: #fefbff;\n  --floatBgColor: #fffdff;\n  --floatBorderColor: #e4d6ee;\n  --floatHoverColor: #f1e9ff;\n  --floatFontColor: var(--editorColor);\n  --inputBgColor: #fff;\n  --iconColor: #796493;\n  --buttonBgColor: #f4edfc;\n  --buttonPrimaryBgColor: #7645a3;\n  --buttonPrimaryBgColorHover: #62388c;\n  --buttonPrimaryBgColorActive: #4d296e;\n  --buttonPrimaryFontColor: white;\n  --strongColor: #7038a1;\n  --emColor: #9c4663;\n  --blockquoteTextColor: #543970;\n  --blockquoteBorderColor: #bb843d;\n  --codeBgColor: #f2ebfa;\n  --codeColor: #782f70;\n  --tableBorderColor: #decee9;\n  --h1Color: #492970;\n  --h2Color: #59327e;\n  --h3Color: #805232;\n  --h4Color: #654680;\n  --h5Color: #775581;\n  --h6Color: #655771;\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n  --themeColor04: color-mix(in srgb, var(--themeColor) 4%, transparent);\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --xi-brush: 'STKaiti', 'KaiTi', 'Kaiti SC', 'Noto Serif CJK SC', 'Songti SC', Georgia, serif;\n  --xi-gem: am-file(pendant.svg);\n  --xi-lotus: am-file(lotus-rule.svg);\n  --xi-spray: am-file(spray.svg);\n  --am-art-1: am-file(summit.webp);\n  --am-art-2: am-file(lotus.webp);\n  --am-art-3: am-file(destiny.webp);\n  --am-art-4: am-file(vow.webp);\n  --am-art-5: am-file(mirror.webp);\n  --cover-art: var(--am-art-1);\n}\n.mu-container {\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--themeColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: clamp(128px, 33.3333cqi, 560px);\n    position: relative;\n    isolation: isolate;\n    display: grid;\n    grid-template-columns: minmax(0,1fr);\n    align-content: center;\n    gap: clamp(5px, 1.1cqi, 16px);\n    padding: .35em 54% .4em 6%;\n    margin: 1.2rem 0 1.75rem;\n    min-height: var(--am-height);\n    box-sizing: border-box;\n    text-align: left;\n    border: none;\n    color: var(--xi-title, var(--h1Color));\n    font: 700 clamp(18px, var(--am-title-size, 8cqi), 82px)/1.22 var(--xi-brush);\n    letter-spacing: .075em;\n    text-shadow: 0 0 4px #fff, 0 1px 14px #fffdff;\n    overflow-wrap: anywhere;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    pointer-events: none;\n    border-radius: 4px 22px 4px 22px;\n    background:\n      linear-gradient(95deg, #fffaff50, #fffaff87 27%, transparent 51%),\n      var(--am-picture, var(--cover-art)) 76% 40% / cover no-repeat #f6f0ff;\n    box-shadow: inset 0 0 0 1px #c9995b6b, inset 0 0 0 5px #ffffff4d, 0 9px 20px -13px #63349566;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    grid-row: 1;\n    content: '云曦　·　卷' var(--xi-chapter, '壹');\n    font: 600 clamp(11px, 1.9cqi, 21px)/1.6 var(--xi-brush);\n    color: #86501c;\n    padding: .3em 5em .3em 2.1em;\n    width: fit-content;\n    white-space: nowrap;\n    pointer-events: none;\n    user-select: none;\n    letter-spacing: .14em;\n    background: var(--xi-gem) left center / 1.48em auto no-repeat,\n      linear-gradient(90deg, #ae6726, #cb954d 46%, transparent) right center / 4.35em 1px no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    --strong-color: currentColor;\n    --link-color: currentColor;\n    min-width: 0;\n    white-space: pre-wrap;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {\n    font-size: clamp(16px, var(--am-title-size, 6cqi), 6cqi);\n  }\n  @container (width < 420px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      content: '卷' var(--xi-chapter, '壹');\n      padding-right: 3em;\n      background-size: 1.35em auto, 2.4em 1px;\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background: linear-gradient(92deg, #fffafff5, #fffaffea 35%, transparent 64%),\n        var(--am-picture, var(--cover-art)) 76% 38% / auto clamp(128px, 100%, 205px) no-repeat #faf4ff;\n    }\n  }\n  :scope h2:is(.mu-atx-heading,.mu-setext-heading) {\n    padding: .29em 0 .45em 1.6em;\n    margin: 1.12em 0 .62em;\n    border: none;\n    color: var(--h2Color);\n    font: 700 calc(var(--mu-font-size) * 1.68)/1.35 var(--xi-brush);\n    letter-spacing: .09em;\n    text-shadow: none;\n    box-shadow: none;\n    background: var(--xi-gem) left 28% / 1.15em auto no-repeat,\n      linear-gradient(90deg, #bc863d, #e6b981 19%, #bf91e8 48%, transparent) left bottom / 100% 1px no-repeat;\n  }\n  :scope h3.mu-atx-heading {\n    color: var(--h3Color);\n    font: 700 calc(var(--mu-font-size) * 1.36)/1.43 var(--xi-brush);\n    letter-spacing: .06em;\n    padding: .12em .8em .12em .68em;\n    box-shadow: inset 2px 0 #ca9760;\n    background: linear-gradient(90deg,#ffefd9,transparent);\n    border-radius: 0;\n  }\n  :scope :is(h4,h5,h6).mu-atx-heading { color: var(--h4Color); }\n  :scope .mu-paragraph { color: var(--editorColor); line-height: max(1.83, var(--mu-line-height)); }\n  :scope .mu-content::selection, :scope .mu-content *::selection { background: var(--selectionColor); }\n  :scope strong { color: var(--strong-color); }\n  :scope em { color: var(--em-color); }\n  :scope mark { background: #ffedc5; color: #783e24; }\n  :scope code.mu-inline-rule { background: var(--codeBgColor); color: var(--codeColor); }\n  :scope .mu-task-list-checkbox::before { box-shadow: inset 0 0 0 1px #9364bd; border-radius: 40% 40% 40% 5%; }\n  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n    background: linear-gradient(135deg, #a664b9, #5e3287);\n    box-shadow: 0 0 0 1px #d7ad69;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.25em;\n    border: 0;\n    border-radius: 3px 16px 3px 16px;\n    background: linear-gradient(100deg, #f3edff 12%, #fff4faf7 66%, #fff7fc94),\n      var(--xi-spray) right top / min(34%, 225px) auto no-repeat;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 3px;\n    background: linear-gradient(#9762b7, #dbb460 48%, #f7dd9b 75%, transparent);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n    padding: 1em 1.45em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    margin-block: .1em;\n    color: var(--blockquoteTextColor);\n    font: 500 calc(var(--mu-font-size) * 1.18)/1.72 var(--xi-brush);\n    letter-spacing: .04em;\n  }\n  :scope .mu-thematic-break:not(.mu-active) { margin: 1.32em 0; }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: clamp(22px, 6cqi, 56px);\n    border: 0;\n    background: var(--xi-lotus) center / min(49%, 364px) auto no-repeat,\n      linear-gradient(90deg, transparent, #c79550 16%, #ae77cc 31%, transparent 45% 55%, #ae77cc 69%, #c79550 84%, transparent) center / 100% 1px no-repeat;\n  }\n}\n\n.mu-container .mu-table-inner { --table-border-color: var(--tableBorderColor); background: #fffaff; }\n.mu-container .mu-table-inner tr :is(td,th) { color: #392d51; padding: .63em .82em; }\n.mu-container .mu-table-inner tr:nth-child(even) td { background: #f4efff; }\n.mu-container .mu-table-inner tr:hover td { background: #fff1d9; }\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th,td) {\n  --table-border-color: #9775ac;\n  --strong-color: #ffecba;\n  --link-color: #ffecba;\n  font-weight: 600;\n  color: #fffaf0;\n  letter-spacing: .08em;\n  box-shadow: inset 0 -2px #e9bd73;\n  background: linear-gradient(130deg, #522c7b, #755098);\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th,td):first-child {\n  padding-left: 2.5em;\n  background: var(--xi-gem) .58em center / 1.35em auto no-repeat, linear-gradient(130deg, #49246e, #6c438a);\n}\n.mu-container .mu-code-block { border-radius: 8px; box-shadow: 0 0 0 1px #b292c75c; }\n.mu-container .mu-content-tabs-bar {\n  border-radius: 14px 14px 0 0;\n  border-bottom: 1px solid #c89a59;\n  padding: 5px 6px 0;\n  background: linear-gradient(115deg, #f3eaff,#ffeff7 70%,#fff3df);\n}\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab,.mu-content-tabs-add,.mu-content-tabs-source,.mu-content-tab-input) {\n  color: #63427f;\n  border-radius: 10px 10px 0 0;\n  font-size: .96em;\n}\n.mu-container .mu-content-tab:hover, .mu-container .mu-content-tab-input { background: #fffcff; }\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected=true],.mu-content-tabs-source[aria-pressed=true]) {\n  color: #fff8ec;\n  padding-left: 2.35em;\n  background: var(--xi-gem) .65em center / 1.25em auto no-repeat, linear-gradient(130deg, #562584, #8659a6);\n  border-bottom-color: #ecba70;\n}\n.mu-container .mu-content-tabs-end {\n  height: 12px;\n  border: 0;\n  background: var(--xi-lotus) center / 84px auto no-repeat,\n    linear-gradient(90deg, #c89652, #c49dec 35%, transparent 47% 53%, #c49dec 65%, #c89652) center / 100% 1px no-repeat;\n}\n.mu-container .mu-paragraph.toc-container {\n  --toc-paper: #fffbff;\n  --toc-ink: #4e276e;\n  --toc-text: #504063;\n  --toc-accent: #704198;\n  --toc-number: #905326;\n  --toc-rule: #e9d6ed;\n  --toc-twig: #c79b5f;\n  --toc-highlight: #f0e6fc;\n  --toc-heading: var(--xi-brush);\n  --toc-ribbon: var(--xi-gem) center 32% / 1.65em auto no-repeat, linear-gradient(125deg, #542276, #8956b0);\n  --toc-sky: linear-gradient(90deg,#f3eaff 8%,#f9efffc9 30%,transparent 73%), var(--am-art-2) left 53% / 150% auto no-repeat;\n  border-radius: 14px 4px;\n  box-shadow: 0 7px 20px -14px #69327e88;\n}\n.mu-container .toc-container > .toc-title { box-shadow: inset 0 -1px #c59449; }\n.mu-container .toc-container > .toc-title::after { content: none; }\n.mu-container .toc-container .toc-list > .toc-item { border-color: #eadbec; }\n.editor-tabs .tabs-container > li.active { color: #562673; font-weight: 600; }\n.editor-tabs .tabs-container > li.active::before {\n  background: linear-gradient(108deg,#fff4e9,#f5eaff 67%,#e5dcff);\n  box-shadow: inset 0 -2px #af7d38;\n}\n.editor-tabs .tabs-container > li.unsaved > .unsaved-dot { background: #b36a2e; }\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content,\n.side-bar .side-bar-file.active {\n  background: linear-gradient(100deg,#fbead7,#fffcff 47%,#e5d8f8);\n  box-shadow: inset 3px 0 #b78238;\n  color: #4b2c63;\n}\n.side-bar .side-bar-toc .el-tree-node__content:hover { background-color: #e8defa; }\n.side-bar .outline-heading { color: #543478; letter-spacing: .06em; }\n.theme-sidebar::before {\n  background: var(--xi-spray) right top / 96% auto no-repeat, var(--am-art-1) 43% bottom / auto 74% no-repeat;\n  mask-image: linear-gradient(#0008, transparent 38%, #000);\n  opacity: .32;\n}\ndialog.plugin-gallery:has(> iframe[data-plugin-layer=gallery]) > button {\n  top: 14px;\n  right: 14px;\n  width: 30px;\n  height: 30px;\n  border: 1px solid #dbc382;\n  border-radius: 50%;\n  color: #fffaf1;\n  background: #542975ee;\n  cursor: pointer;\n}\n@media print {\n  .mu-container > h1, .mu-container .toc-container, .mu-container .mu-table-inner { print-color-adjust: exact; }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/yunxi-firstlight/preview.png",
+      "bytes": 826766,
+      "sha256": "a23833bdd8b6fbab116e9f95bb489bd1d22de65687475f38a21bcd8eab4f6dbd"
+    },
+    "summit.webp": {
+      "path": "collection/yunxi-firstlight/summit.webp",
+      "bytes": 219758,
+      "sha256": "bd9e980431073e721c22e3e7f0c3550994b4d3ca8ff08392e40e2b33723ea7b1"
+    },
+    "lotus.webp": {
+      "path": "collection/yunxi-firstlight/lotus.webp",
+      "bytes": 254116,
+      "sha256": "146ece797770b2c74450c1020a6b313399e2618bb89c8cd2cdd79423a02224bf"
+    },
+    "destiny.webp": {
+      "path": "collection/yunxi-firstlight/destiny.webp",
+      "bytes": 275328,
+      "sha256": "f1b5f460f035d070ea11342d6e10d49ae489d192eab4f65cffebfed790ccd28e"
+    },
+    "vow.webp": {
+      "path": "collection/yunxi-firstlight/vow.webp",
+      "bytes": 260496,
+      "sha256": "daed445594413b79720308c568a22bd03db966a21bbef59274840da303d15e94"
+    },
+    "mirror.webp": {
+      "path": "collection/yunxi-firstlight/mirror.webp",
+      "bytes": 274788,
+      "sha256": "5c14e0165fe36f06e2998fad42512d28048a611f596c62d3c63bac88a59da76f"
+    },
+    "pendant.svg": {
+      "path": "collection/yunxi-firstlight/pendant.svg",
+      "bytes": 1299,
+      "sha256": "783e0b6f65986ac09782d262ee39fb1d8d30be597dc850766561fcde3b15c936"
+    },
+    "lotus-rule.svg": {
+      "path": "collection/yunxi-firstlight/lotus-rule.svg",
+      "bytes": 1522,
+      "sha256": "a2bbee14d3598d70ad1dd182eab967668043efadec14ce75651ddc20fdfcae13"
+    },
+    "spray.svg": {
+      "path": "collection/yunxi-firstlight/spray.svg",
+      "bytes": 1636,
+      "sha256": "04ac48e28c1a715b070bb2f288028efa3b1ca0bf43e02c00b20ea422d38f1ba9"
+    },
+    "main.js": {
+      "path": "plugins/yunxi-firstlight/1/main.js",
+      "bytes": 36598,
+      "sha256": "a1e44a51c856a5da9bc50c8a426ae713aa4bfe14c8deec3dc68fc7a4396ff613"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/brook.ogg": {
+      "path": "src/themeAudio/sounds/brook.ogg",
+      "bytes": 57298,
+      "sha256": "521b437260e4174076b76e28d314aeb17a81107547468d4c6da649ca2b1ee625"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/rustle.ogg": {
+      "path": "src/themeAudio/sounds/rustle.ogg",
+      "bytes": 9992,
+      "sha256": "260741e28658a47de8a1601f29b03df0fb0dd95455c36c8d1c5bd7243abb081a"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}
