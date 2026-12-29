@@ -104,7 +104,7 @@
     },
     {
       "id": "sasuke",
-      "revision": 2,
+      "revision": 3,
       "api": 1,
       "minAppVersion": "0.32.16",
       "name": "宇智波佐助 · 雷与焰",
@@ -113,9 +113,9 @@
       "background": "#0b1020",
       "keywords": "火影忍者 疾风传 疾風傳 佐助 佐助傳 宇智波佐助 うちはサスケ 木叶 写轮眼 萬花筒寫輪眼 轮回眼 千鸟 千鳥 锐枪 麒麟 天照 加具土命 炎遁 天手力 须佐能乎 須佐能乎 因陀罗之矢 Naruto Shippuden Sasuke Uchiha Chidori Kirin Amaterasu Kagutsuchi Sharingan Rinnegan Amenotejikara Susanoo Indra",
       "manifest": {
-        "path": "plugins/sasuke/2/manifest.json",
-        "bytes": 50757,
-        "sha256": "0149ccf7dee58582cd8a1036e5b6c6c8cbfa9d5fb5c95c80551ea1e72df925cc"
+        "path": "plugins/sasuke/3/manifest.json",
+        "bytes": 50758,
+        "sha256": "6aed712b18bccbcf9a67aa615cd3cf61cdb1a9fda6053587059a69147e520eca"
       },
       "preview": {
         "path": "collection/sasuke/preview.png",

@@ -1,4 +1,5 @@
-import { accent, at, blade, bolt, fill, fire, line, mirror, radial, rain, repeat, ring } from '../../src/documentBlocks/drawing'
+import { accent, at, bolt, fill, fire, line, mirror, radial, rain, repeat, ring } from '../../src/documentBlocks/drawing'
+import { jian as blade } from '../../src/documentBlocks/swords'
 import { ends } from '../../src/documentBlocks/borders'
 import type { DocumentArt } from '../../src/documentBlocks/types'
 
