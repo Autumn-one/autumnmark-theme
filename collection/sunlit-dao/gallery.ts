@@ -1,5 +1,6 @@
 import { api, clamp, reduced } from './api'
-import { type Art, arts, covers, draw } from './arts'
+import { type Art, arts, covers, draw, pickArt } from './arts'
+import { images } from './reversalInk'
 
 const css = `
   * { box-sizing: border-box }
@@ -98,8 +99,9 @@ export function gallery() {
   const list = part('.effects')
   const replay = part<HTMLButtonElement>('.replay')
   let key: Art = 'clockwise'
+  let current = pickArt(key)
   let frame = 0
-  let start = 0
+  let startTime = 0
   const buttons = new Map<Art, HTMLButtonElement>()
 
   const paint = () => {
@@ -108,7 +110,14 @@ export function gallery() {
     pen.clearRect(0, 0, w, h)
     const high = key === 'release' || key === 'context'
     const pos = { x: w / 2, y: h * (high ? .65 : .5) }
-    draw(pen, key, pos, Math.min(w * .31, h * .392), slider.valueAsNumber)
+    const width = w * (current.variant ? .27 : .31)
+    draw(pen, current, pos, Math.min(width, h * .392), slider.valueAsNumber)
+  }
+
+  for (const image of Object.values(images)) {
+    image.addEventListener('load', () => {
+      if (key === 'counterclockwise' && !frame) paint()
+    }, { once: true })
   }
 
   function pause() {
@@ -118,7 +127,7 @@ export function gallery() {
   }
 
   function tick(time: number) {
-    const t = clamp((time - start) / arts[key].ms)
+    const t = clamp((time - startTime) / current.ms)
     if (t >= 1) {
       pause()
       slider.value = '.42'
@@ -130,22 +139,26 @@ export function gallery() {
     frame = requestAnimationFrame(tick)
   }
 
-  function play() {
+  function start(autoplay: boolean) {
     pause()
-    start = performance.now()
+    current = pickArt(key)
+    title.textContent = zh ? current.zh : current.en
+    if (current.variant) canvas.dataset.variant = current.variant
+    else delete canvas.dataset.variant
+    if (!autoplay) {
+      slider.value = '.42'
+      paint()
+      return
+    }
+    startTime = performance.now()
     replay.textContent = zh ? '暂停' : 'Pause'
-    tick(start)
+    tick(startTime)
   }
 
   function select(next: Art) {
-    pause()
     key = next
-    const technique = arts[key]
-    title.textContent = zh ? technique.zh : technique.en
     for (const [id, button] of buttons) button.setAttribute('aria-pressed', String(id === key))
-    slider.value = '.42'
-    if (reduced.matches) paint()
-    else play()
+    start(!reduced.matches)
   }
 
   for (const id of Object.keys(arts) as Art[]) {
@@ -160,7 +173,7 @@ export function gallery() {
   }
   replay.onclick = () => {
     if (frame) pause()
-    else play()
+    else start(true)
   }
   slider.oninput = () => {
     pause()

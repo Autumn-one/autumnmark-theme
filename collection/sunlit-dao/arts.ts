@@ -1,6 +1,10 @@
 import { clamp, ease, type Pen } from './api'
 import { type Point, responseCanvas } from '../../src/themeInteraction/canvas'
-import { rebirth, tenHeavens } from './heavens'
+import { tenHeavens } from './heavens'
+import { reversingPalm } from './reversingPalm'
+import { soaringRoc } from './soaringRoc'
+import { invertedWorld } from './invertedWorld'
+import { smooth } from './reversalInk'
 import { grass, plunge, slash, swords, thunder } from './combat'
 import { kunpeng, rain, scripture, spring, tide } from './spirits'
 import { amber, dial, jade, leaf, pearl, seed, sparks, star, sun } from './ink'
@@ -41,7 +45,14 @@ function seal(c: Pen, t: number) {
 
 export const arts = {
   clockwise: art('十洞天归一', 'Ten Heavens as One', '顺时针画圈', 'Clockwise', 2420, 242, (c, t) => tenHeavens(c, t, false)),
-  counterclockwise: art('至尊骨 · 轮回', 'Bone of Rebirth', '逆时针画圈', 'Counterclockwise', 2620, 244, rebirth),
+  counterclockwise: {
+    zh: '随机三式', en: 'Random art', gesture: '逆时针画圈', action: 'Counterclockwise', ms: 2620, radius: 244,
+    choices: [
+      { variant: 'palm', zh: '金掌 · 逆转山河', en: 'Golden Palm', paint: reversingPalm },
+      { variant: 'roc', zh: '鲲鹏 · 扶摇破海', en: 'Soaring Kunpeng', paint: soaringRoc },
+      { variant: 'realms', zh: '轮回 · 天地倒悬', en: 'Inverted Realms', paint: invertedWorld }
+    ]
+  },
   middle: art('鲲鹏破浪', 'Kunpeng Ascendant', '中键点击', 'Middle click', 1960, 231, kunpeng),
   click: art('雷帝指', 'Thunder Point', '单击', 'Click', 670, 83, (c, t) => thunder(c, t, false)),
   context: art('九叶剑草', 'Nine Blades of Grass', '右键', 'Right-click', 1270, 196, grass),
@@ -94,13 +105,31 @@ export const arts = {
 export const covers = ['dawn', 'willow', 'thunder', 'sword', 'ocean'] as const
 export type Art = keyof typeof arts
 
-export function draw(c: Pen, key: Art, point: Point, radius: number, t: number, angle = -.32) {
+type Playback = ReturnType<typeof art> & { variant?: string }
+
+// A playback owns its choice through the final frame, including seeks and resizes in the gallery.
+export function pickArt(key: Art): Playback {
+  const item = arts[key]
+  if (!('choices' in item)) return item
+  const index = Math.floor(Math.random() * item.choices.length)
+  return { ...item, ...item.choices[index] }
+}
+
+export function draw(c: Pen, item: Playback, point: Point, radius: number, t: number, angle = -.32) {
   c.save()
   c.translate(point.x, point.y)
-  c.scale(radius / 200, radius / 200)
   c.lineCap = 'round'
-  if (key !== 'charge') c.globalAlpha *= clamp((1 - t) * 4.5)
-  arts[key].paint(c, t, angle)
+  if (item.variant) {
+    // The three landscape scenes share a 960 × 640 stage centered at the gesture.
+    const scale = radius / 260
+    c.scale(scale, scale)
+    c.lineJoin = 'round'
+    c.globalAlpha *= smooth(0, .044, t) * (1 - smooth(.918, 1, t))
+  } else {
+    c.scale(radius / 200, radius / 200)
+    if (item !== arts.charge) c.globalAlpha *= clamp((1 - t) * 4.5)
+  }
+  item.paint(c, t, angle)
   c.restore()
 }
 
@@ -121,17 +150,20 @@ export function stage(host: HTMLElement, full: boolean) {
     for (const kind of active.keys()) stop(kind)
   }
   function play(kind: string, key: Art, p: Point, options: Play = {}) {
-    const { ms, radius } = arts[key]
     if (large.has(kind)) clear()
     stop(kind)
     if (active.size >= 5) stop(Array.from(active.keys()).find(k => !large.has(k)) ?? kind)
     const width = innerWidth
     const height = innerHeight
     if (!width || !height) return
-    const size = Math.min(options.radius ?? radius, width * .48, height * .54) * (full ? 1 : .81)
     const c = responseCanvas(width, height, kind, full ? 1600000 : 960000, host)
     if (!c) return
+    const item = pickArt(key)
+    const { ms, radius } = item
+    const limit = item.variant ? Math.min(width * .27, height * .406) : Math.min(width * .48, height * .54)
+    const size = Math.min(options.radius ?? radius, limit) * (full ? 1 : .81)
     c.canvas.dataset.technique = key
+    if (item.variant) c.canvas.dataset.variant = item.variant
     if (kind === 'circle') c.canvas.dataset.direction = key
     const run = { c, frame: 0 }
     const start = performance.now() + (options.delay ?? 0)
@@ -145,7 +177,7 @@ export function stage(host: HTMLElement, full: boolean) {
       if (f >= 0) {
         run.c.clearRect(0, 0, width, height)
         run.c.globalAlpha = full ? 1 : .82
-        draw(run.c, key, p, size, f, options.angle)
+        draw(run.c, item, p, size, f, options.angle)
       }
       run.frame = requestAnimationFrame(render)
     }

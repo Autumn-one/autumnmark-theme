@@ -1,5 +1,5 @@
 import { clamp, ease, noise, tau, type Pen } from './api'
-import { amber, dial, jade, pearl, ring, seed, shape, silk, sparks, star, sun, wash } from './ink'
+import { dial, jade, pearl, ring, seed, shape, silk, sparks, star, sun, wash } from './ink'
 
 function gate(c: Pen, x: number, y: number, size: number, phase: number) {
   c.save()
@@ -87,109 +87,5 @@ export function tenHeavens(c: Pen, t: number, charging: boolean) {
     c.restore()
   }
   sparks(c, t, 88, 255)
-  c.restore()
-}
-
-function carp(c: Pen, dark: boolean, t: number) {
-  c.save()
-  c.rotate(-t * 5 + (dark ? Math.PI : 0))
-  c.translate(0, -75)
-  const ink = dark ? '#0b2046' : '#b46824'
-  const body = dark
-    ? wash(c, 0, -40, 0, 80, '#073357', '#1d87a3', '#071e38', '#284694')
-    : wash(c, 0, -40, 0, 85, '#ffbc47', '#fffdeb', '#fede86', '#ae541d')
-  const fin = dark ? '#2089bfc9' : '#fff6bfde'
-  c.save()
-  c.translate(86, 58)
-  c.rotate(.23 * Math.sin(24 * t))
-  shape(c, 'M-12 -10Q14 13 49 12Q18 20 12 34Q8 50 17 72Q-15 52 -12 -10', fin, ink, 1.2)
-  for (let i = 0; i < 5; i++) {
-    c.beginPath()
-    c.moveTo(-5, 2)
-    c.quadraticCurveTo(2 - i * 2, 24, 32 - 5 * i, 19 + i * 10)
-    c.strokeStyle = silk
-    c.stroke()
-  }
-  c.restore()
-  shape(c, 'M-25 -18Q-14 -55 35 -46Q3 -32 2 -17 M-28 14Q-18 41 21 53Q-1 29 -2 11', fin, ink)
-  shape(c, 'M-81 28C-74 2 -24 -50 30 -21Q60 -9 88 62Q56 18 11 22C-22 25 -72 57 -81 28', body, ink, 2)
-  shape(c, 'M-59 4Q-5 -34 46 -3Q10 -14 -6 -4Q-43 10 -59 4', dark ? '#70e9de' : pearl)
-  c.save()
-  c.globalAlpha *= .65
-  for (let row = 0; row < 4; row++) {
-    for (let i = 0; i < 7 - row; i++) {
-      const x = -29 + 11 * i + row * 4
-      ring(c, x, -9 + row * 7 + x * x * .006, 6, dark ? '#80ece9' : amber, .9, -1.15, 2.3)
-    }
-  }
-  c.restore()
-  shape(c, 'M-35 -6Q-24 -12 33 -8Q7 -4 -8 3Z', fin, silk)
-  ring(c, -62, 20, 3.2, ink, 5)
-  ring(c, -62, 20, 5.5, silk, 1.4)
-  star(c, -62, 20, 3, pearl)
-  for (const d of [-1, 1]) {
-    c.beginPath()
-    c.moveTo(-79, 29)
-    c.quadraticCurveTo(-122, 38 + 26 * d, -95, 86 + Math.sin(t * 18) * 13)
-    c.strokeStyle = dark ? '#24b7c9' : '#df8e25'
-    c.lineWidth = 1.6
-    c.stroke()
-  }
-  c.restore()
-}
-
-export function rebirth(c: Pen, t: number) {
-  const grow = ease(t * 4)
-  const close = 1 - .86 * ease((t - .79) / .21)
-  const spin = -t * 4 - (1 - close)
-  c.save()
-  c.scale(grow, grow)
-  sun(c, 0, 0, 278, '#46d2ce', '#211747')
-  ring(c, 0, 0, 174, '#152d5ee0', 45)
-  dial(c, 200, spin, '#0f5064', 24)
-  dial(c, 162, -spin * .48, '#ffd473', 12)
-  ring(c, 0, 0, 144, '#2d5089bb', 7)
-  c.save()
-  c.rotate(spin * 1.2)
-  for (let i = 0; i < 3; i++) {
-    c.rotate(tau / 3)
-    shape(c, 'M0 -214Q197 -202 222 44Q221 -194 0 -214',
-      wash(c, 0, 0, 220, 0, '#128592', '#1d6495ad', '#9eeffb00'))
-    sun(c, 0, -214, 21, '#1ccadd')
-    star(c, 0, -214, 18, pearl)
-  }
-  c.restore()
-  for (let i = 0; i < 12; i++) {
-    c.save()
-    c.rotate(i * tau / 12 - spin * .48)
-    c.translate(0, -177)
-    ring(c, 0, 0, 9, '#6fcfce', 1.2)
-    c.beginPath()
-    c.arc(0, 0, 8, -Math.PI / 2, Math.PI / 2)
-    c.ellipse(0, 0, 8 * Math.abs(Math.cos(i * Math.PI / 6)), 8, 0, Math.PI / 2, -Math.PI / 2, i < 3 || i >= 9)
-    c.fillStyle = silk
-    c.fill()
-    c.restore()
-  }
-  for (let i = 0; i < 48; i++) {
-    const phase = (noise(i) + t * 1.3) % 1
-    c.save()
-    c.rotate(i * 2.4 + spin * phase)
-    c.translate(0, -288 + phase * 147)
-    c.rotate(phase * 5)
-    c.globalAlpha *= Math.sin(phase * Math.PI)
-    shape(c, 'M-5 -3L0 -18 4 2 -3 12Z', i % 2 ? '#428dcb' : '#9cb7fc', '#34467a')
-    shape(c, 'M-5 -3L0 -18 -3 12Z', pearl)
-    c.restore()
-  }
-  c.scale(close, close)
-  for (let i = 1; i < 10; i++) {
-    const a = i * 2.36 + spin + i * .08
-    ring(c, 0, 0, 57 + i * 9, i % 2 ? '#e5fbffad' : '#199baa', 1 + i * .3, a, 1.5)
-  }
-  carp(c, false, t)
-  carp(c, true, t)
-  sun(c, 0, 0, 45, '#00dace')
-  star(c, 0, 0, 34, pearl, spin)
   c.restore()
 }

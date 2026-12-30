@@ -3,7 +3,7 @@
     "id": "sunlit-dao",
     "name": "荒天帝 · 以身为种",
     "author": "AutumnMark",
-    "revision": 4,
+    "revision": 5,
     "minAppVersion": "0.32.16",
     "dark": false,
     "background": "#fffdf7",
@@ -66,7 +66,7 @@
           "4": "草字剑诀",
           "5": "鲲鹏出海"
         },
-        "hint": "单击引雷，右键出九叶剑草，中键唤鲲鹏。按住左键聚气，松手落下大罗剑胎。移动鼠标顺时针画圈，十洞天归一。逆时针画圈，至尊骨逆转轮回。点题图右侧，施展本卷宝术。"
+        "hint": "单击引雷，右键出九叶剑草，中键唤鲲鹏。按住左键聚气，松手落下大罗剑胎。移动鼠标顺时针画圈，十洞天归一。逆时针画圈，随机触发「逆转山河」「扶摇破海」「天地倒悬」中的一式。点题图右侧，施展本卷宝术。"
       },
       "en": {
         "names": {
@@ -76,7 +76,7 @@
           "4": "Sword Grass",
           "5": "Kunpeng Rises"
         },
-        "hint": "Click for lightning, right-click for sword grass and middle-click for Kunpeng. Hold and release to drop the Daluo sword. Circle clockwise to merge ten heavens or counterclockwise to turn back time. Click the art on each cover for its own technique."
+        "hint": "Click for lightning, right-click for sword grass and middle-click for Kunpeng. Hold and release to drop the Daluo sword. Circle clockwise to merge ten heavens. Circle counterclockwise for a random art: Golden Palm, Soaring Kunpeng or Inverted Realms. Click the art on each cover for its own technique."
       }
     },
     "samples": {
@@ -90,6 +90,9 @@
     "thunder.webp",
     "grass.webp",
     "kunpeng.webp",
+    "palm.webp",
+    "roc.webp",
+    "realms.webp",
     "seed.svg",
     "sword.svg"
   ],

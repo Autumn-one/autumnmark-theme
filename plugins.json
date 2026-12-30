@@ -1928,16 +1928,16 @@
       "id": "sunlit-dao",
       "name": "荒天帝 · 以身为种",
       "author": "AutumnMark",
-      "revision": 4,
+      "revision": 5,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf7",
       "keywords": "完美世界 动画 国漫 荒天帝 荒 石昊 石村 柳神 以身为种 十洞天 至尊骨 轮回宝术 鲲鹏 雷帝 九叶剑草 草字剑诀 大罗剑胎 他化自在 亮色 浅色 完美世界動畫 荒天帝 以身為種 Perfect World Huang Tiandi Shi Hao",
       "api": 1,
       "manifest": {
-        "path": "plugins/sunlit-dao/4/manifest.json",
-        "bytes": 28136,
-        "sha256": "491d9330efa846e805cbd62a6ba6214abd4aa495609fd5945cd26fda67c7dab0"
+        "path": "plugins/sunlit-dao/5/manifest.json",
+        "bytes": 28791,
+        "sha256": "5c4c8202f84140016f5493c3bb0e22d2d12534270416a7889b6c4e593e629151"
       },
       "preview": {
         "path": "collection/sunlit-dao/preview.png",
