@@ -1,0 +1,222 @@
+{
+  "id": "baili-dongjun",
+  "api": 1,
+  "revision": 3,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--dj-pos:52% 24%;--dj-ink:#0d4354;--dj-seal:\"酒仙  ·  壹\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--dj-pos:39% 37%;--dj-ink:#075c59;--dj-land:left 87%;--dj-size:45cqi;--dj-tint:linear-gradient(112deg,#ffc97c29,#ffeec25e 42%,transparent);--dj-seal:\"酒仙  ·  贰\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--dj-pos:58% 19%;--dj-ink:#235039;--dj-land:left 6%;--dj-size:56cqi;--dj-tint:linear-gradient(112deg,#78b9ac2d,#daffed6b 42%,transparent);--dj-seal:\"酒仙  ·  叁\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--dj-pos:50% 43%;--dj-ink:#643054;--dj-land:-46cqi 77%;--dj-size:38.5cqi;--dj-tint:linear-gradient(112deg,#eaa8da43,#f3e2ff64 42%,transparent);--dj-seal:\"酒仙  ·  肆\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--dj-pos:52% 23%;--dj-ink:#1d447a;--dj-land:-85cqi 81%;--dj-size:54cqi;--dj-tint:linear-gradient(112deg,#8cbada44,#d8ffff60 42%,transparent);--dj-seal:\"酒仙  ·  伍\"}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:6;--am-picture:var(--am-art-6);--dj-pos:42% 48%;--dj-ink:#394174;--dj-land:-36cqi 91%;--dj-size:37cqi;--dj-tint:linear-gradient(112deg,#96aacb40,#d8ecff5e 42%,transparent);--dj-seal:\"酒仙  ·  陆\"}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "all": true,
+      "fullWidth": true,
+      "fit": true
+    },
+    "sidebar": 9,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "spring",
+      "ambient": "brook",
+      "effects": "drop",
+      "primary": "#086a70",
+      "secondary": "#ba5041"
+    },
+    "cues": {
+      "circle": "rift",
+      "wheel": "wing",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击碎盏飞花，右键挥出秋水诀，中键刀剑合璧。按住左键聚酒，约两秒蓄满，松手问道于天。移动鼠标画圈，顺时针以西楚剑歌引水成龙，逆时针让黄粱醉梦中的酒海倒流。点击一级标题右侧可触发各卷招式。",
+        "names": {
+          "1": "白马天启",
+          "2": "柴桑东归",
+          "3": "桃林听风",
+          "4": "不染尘",
+          "5": "西楚剑歌",
+          "6": "黄粱醉梦"
+        }
+      },
+      "en": {
+        "hint": "Click for petals, right-click for Autumn Water, middle-click for paired blades. Hold for two seconds to gather wine, then release. Trace a circle without pressing. Clockwise summons a water dragon, counterclockwise draws wine back into a gourd. Click the right half of each heading for its own effect.",
+        "names": {
+          "1": "To Tianqi",
+          "2": "Donggui Tavern",
+          "3": "Peach Grove",
+          "4": "Dustless",
+          "5": "Sword Song",
+          "6": "Golden Dream"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 百里东君\n\n> 酒肆新开，第一碗卖给问路的少年。第二碗呢？留给肯陪我走错路的朋友。\n\n## 东归酒单\n\n百里东君推开窗，春风卷走了半张酒单。他也不追，蘸了点酒，在桌上写下两个字，**随缘**。\n\n---\n\n| 酒名 | 火候 | 宜与谁饮 |\n| :--- | :---: | ---: |\n| 桃花酿 | 温一盏 | 初识的朋友 |\n| 秋露白 | 井水冰过 | 赶夜路的人 |\n| 风花雪月 | 来年开坛 | 久别的人 |\n\n# 柴桑东归\n\n<!-- tabs -->\n\n## | 酿酒\n\n入夜收花，拂去浮尘。坛口系一根红绳，打个只有自己才认得的结。\n\n## | 试剑\n\n剑尖挑破檐下的一滴水。等水落进杯子，剑已经归鞘。\n\n<!-- /tabs -->\n\n# 桃林听风\n\n### 旧约\n\n师父在树下等了半天，他只顾数花瓣。等那片花瓣落地，方才的一招一式，他已记得清清楚楚。\n\n[TOC]\n\n# 不染尘\n\n- [x] 向名剑山庄借一柄剑\n- [ ] 回去给师父带一壶酒\n\n> [!TIP]\n> 别急着拔剑。且听风往哪边吹。\n\n# 西楚剑歌\n\n东君笑着抬腕，水珠在半空排成一线。最后一颗沾上剑锋时，满树桃花都开了。\n\n```ts title=\"酒肆账本\"\nconst seats = ['东君', '长风', '故人']\nconst cups = seats.length\n```\n\n# 黄粱醉梦\n\n<!-- fold open -->\n\n**醒来以后**\n\n他伸手去摸枕边的剑，却碰到一只温热的酒壶。窗外有人高声问，掌柜的，今日还赊酒么？\n\n<!-- /fold -->\n",
+      "en": "# Baili Dongjun\n\n> The first cup went to a stranger asking the way. The second was for a friend willing to get lost with me.\n\n## At the Donggui Tavern\n\nThe wind swept half the wine list out the window. Dongjun dipped a finger in wine and wrote **pot luck** on the counter.\n\n---\n\n| Wine | Serve | A toast to |\n| :--- | :---: | ---: |\n| Peach blossom | Warm | A new friend |\n| Autumn dew | Chilled | A night traveller |\n| Wind, blossom, snow and moon | Next year | An old friend |\n\n# Homeward\n\n<!-- tabs -->\n\n## | Brew\n\nGather the blossoms at dusk. Tie a red cord around the jar with a knot only you know.\n\n## | Draw\n\nA raindrop split on the tip of the sword. Before it reached the cup the blade was back in its sheath.\n\n<!-- /tabs -->\n\n# Peach Grove\n\n### A promise\n\nHis teacher waited under a tree. Dongjun counted petals. By the time one touched the ground, he knew the entire sword form.\n\n[TOC]\n\n# Dustless\n\n- [x] Borrow a sword at the manor\n- [ ] Bring a flask back for the master\n\n> [!TIP]\n> Before you draw, listen for the wind.\n\n# Sword Song\n\nHe smiled, turning his wrist. Drops of wine lined up in the air. As the last touched the sword, the whole grove bloomed.\n\n```ts title=\"The tavern ledger\"\nconst seats = ['Dongjun', 'Changfeng', 'an old friend']\nconst cups = seats.length\n```\n\n# Golden Dream\n\n<!-- fold open -->\n\n**On waking**\n\nHe reached for his sword and found a flask of warm wine. A familiar voice called through the window. Can I still put this on my tab?\n\n<!-- /fold -->\n"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeColor: #086a70;\n  --themeColor10: #086a701a;\n  --themeColor20: #086a7033;\n  --editorColor: #243f49;\n  --editorBgColor: #fffdf6;\n  --proseAccent: #aa3841;\n  --headingColor: #104358;\n  --h1Color: #103e52;\n  --h2Color: #075b64;\n  --h3Color: #9c3b3f;\n  --highlightColor: #ffda86;\n  --selectionColor: #bde9e1;\n  --codeBgColor: #fcefe3;\n  --codeBlockBgColor: #eff7f5;\n  --codeBlockColor: #143f51;\n  --tableBorderColor: #b7d5cc;\n  --blockquoteBorderColor: #bf6040;\n  --sideBarBgColor: #f4f9f4;\n  --sideBarBorderColor: #d1e0d9;\n  --sideBarColor: #224651;\n  --sideBarTitleColor: #095061;\n  --sideBarTextColor: #3b5a60;\n  --sideBarIconColor: #33646a;\n  --sideBarItemHoverBgColor: #dfefea;\n  --itemBgColor: #fffdf6;\n  --buttonPrimaryBgColor: #07676b;\n  --buttonPrimaryBgColorHover: #0f515b;\n  --dj-brush: 'STKaiti', 'KaiTi', 'Kaiti SC', 'Songti SC', 'Noto Serif CJK SC', Georgia, serif;\n  --dj-river: am-file(river.webp);\n  --dj-wine: am-file(gourd.svg);\n  --dj-jian: am-file(jian.svg);\n  --dj-bloom: am-file(peach.svg);\n  --dj-divider: am-file(divider.svg);\n  --am-art-1: am-file(steed.webp);\n  --am-art-2: am-file(market.webp);\n  --am-art-3: am-file(garden.webp);\n  --am-art-4: am-file(blade.webp);\n  --am-art-5: am-file(dragon.webp);\n  --am-art-6: am-file(dream.webp);\n  --cover-art: var(--dj-river);\n  --sidebar-landscape: var(--dj-river);\n}\n\n.side-bar.theme-sidebar::before, .theme-sidebar::before {\n  background: var(--dj-river) left bottom / auto min(48%, 360px) no-repeat;\n  mask-image: linear-gradient(transparent 54%, #000 94%);\n  opacity: .48;\n}\n.side-bar .outline-heading h2 {\n  padding-inline-start: 1.85em;\n  font-family: var(--dj-brush);\n  letter-spacing: .07em;\n  color: var(--h2Color);\n  background: var(--dj-wine) left center / 1.45em no-repeat;\n}\n.side-bar .side-bar-file.active,\n.side-bar .side-bar-toc :is(.el-tree-node, .virtual-outline-row).is-current > .el-tree-node__content {\n  color: #0a5360;\n  background: linear-gradient(100deg, #ceeae3, #f2f9ebd1 76%, #ffecd6aa);\n  box-shadow: inset 3px 0 #118080, inset 0 -1px #b9d7cb;\n}\n.side-bar .side-bar-file.active > span { color: #0c515f; }\n.side-bar .side-bar-toc .is-current > .el-tree-node__content .el-tree-node__label {\n  padding-inline-start: 1.5em;\n  background: var(--dj-bloom) left center / 1.15em no-repeat;\n}\n.editor-tabs .tabs-container > li.active {\n  background: linear-gradient(104deg, #e4f4ed, #fffef5 75%, #fff1db);\n  box-shadow: inset 0 -2px #087477;\n  color: #0b5664;\n}\n.covers-list button .thumbnail { background-position: center 36%; }\n.source-code .cm-s-default :is(.cm-header, .cm-quote, .cm-keyword, .cm-strong) { color: #9c3740; }\n.source-code .cm-s-default :is(.cm-url, .cm-link, .cm-variable-2, .cm-string, .cm-em, .cm-header-2) { color: #04666b; }\n.source-code .cm-s-default :is(.cm-number, .cm-atom, .cm-attribute) { color: #82471b; }\n\n.mu-container {\n  container-type: inline-size;\n  caret-color: #aa3541;\n  color: var(--editorColor);\n  --code-new-inline-diff-background-color: #d7f1df;\n  --code-old-inline-diff-background-color: #fce1dd;\n  --link-color: #006970;\n  --strong-color: #a43640;\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    color: inherit;\n    --link-color: #05646c;\n    --strong-color: #a2373c;\n    font-size: 1em;\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n  }\n\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    --strong-color: inherit;\n    --link-color: inherit;\n    color: var(--headingColor);\n    font-family: var(--dj-brush);\n    font-weight: 700;\n    letter-spacing: .05em;\n    border: 0;\n    box-shadow: none;\n    background: none;\n    text-shadow: none;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    isolation: isolate;\n    position: relative;\n    display: flex;\n    align-items: center;\n    text-align: start;\n    box-sizing: border-box;\n    min-height: max(170px, 33.6cqi);\n    margin: .8em 0 .73em;\n    padding: clamp(56px, 10.5cqi, 141px) 53% clamp(42px, 8.9cqi, 128px) 6.2%;\n    font: 700 clamp(20px, var(--am-title-size, 8.2cqi), 80px)/1.29 var(--dj-brush);\n    letter-spacing: .07em;\n    color: var(--dj-ink, var(--h1Color));\n    text-shadow: 0 1px #fff, 0 0 10px #fffdf1, 0 0 18px #fffdf1;\n    background:\n      radial-gradient(ellipse 35% 43% at 26% 47%, #fffdf7fa 10%, #fffaf0be 63%, transparent 99%),\n      var(--dj-tint, linear-gradient(112deg, #fff6e521, #fff4de4a 42%, transparent)),\n      #fff6e6 var(--dj-river) var(--dj-land, left center) / auto max(100%, var(--dj-size, 34cqi)) no-repeat;\n    border-radius: 5px 22px;\n    box-shadow: 0 0 0 1px #96652540, 0 6px 18px #393e2414;\n    print-color-adjust: exact;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    z-index: -1;\n    inset: 0 0 0 auto;\n    width: 61%;\n    max-height: max(162px, 43cqi);\n    border-radius: inherit;\n    pointer-events: none;\n    background: var(--am-picture, var(--am-art-1)) var(--dj-pos, center) / cover no-repeat;\n    mask-image:\n      linear-gradient(101deg, transparent 6%, #0001 14%, #0009 24%, #000 38%),\n      linear-gradient(#000 max(145px, 34cqi), transparent max(162px, 43cqi));\n    mask-composite: intersect;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: var(--dj-seal, '酒仙  ·  壹');\n    position: absolute;\n    top: clamp(23px, 6.4cqi, 99px);\n    left: 6.45%;\n    padding: .22em .63em .22em .74em;\n    color: #fff7dc;\n    font: 600 clamp(11px, 1.78cqi, 22px)/1.3 var(--dj-brush);\n    letter-spacing: .14em;\n    text-shadow: none;\n    border-radius: 2px 5px;\n    background: linear-gradient(110deg, #9c3036, #c64939);\n    box-shadow: inset 0 0 0 1px #982533, inset 0 0 0 2px #ffdeb8bb, 0 0 10px #fff5e5;\n    pointer-events: none;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    min-width: 0;\n    overflow-wrap: anywhere;\n    white-space: pre-wrap;\n    text-wrap: balance;\n  }\n\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content :is(strong, em, code).mu-inline-rule {\n    color: inherit;\n    background: none;\n  }\n\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    margin: 1.21em 0 .54em;\n    padding: .09em 0 .24em 1.66em;\n    color: var(--h2Color);\n    font-size: 1.62em;\n    background:\n      var(--dj-wine) left top / 1.47em auto no-repeat,\n      linear-gradient(93deg, #ca9a50, #e5c07a 19%, #68a7a0 33%, transparent 84%) left bottom / 100% 1px no-repeat;\n  }\n  :scope h3.mu-atx-heading {\n    padding: .12em 0 .12em 1.5em;\n    color: var(--h3Color);\n    font-size: 1.38em;\n    background: var(--dj-jian) left center / 1.27em no-repeat;\n  }\n  :scope h4.mu-atx-heading {\n    padding-inline-start: 1.42em;\n    font-size: 1.21em;\n    color: #0c6063;\n    background: var(--dj-bloom) left center / 1.04em no-repeat;\n  }\n  :scope h5.mu-atx-heading { padding-inline-start: .62em; border-inline-start: 4px double #b1722c; color: #82471b; font-size: 1.12em; }\n  :scope h6.mu-atx-heading { letter-spacing: .12em; color: #465c7e; font-size: 1em; text-decoration: underline #99b2c9; text-underline-offset: .36em; }\n\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.24em;\n    color: #174c56;\n    background:\n      var(--dj-bloom) right 1em center / 1.94em no-repeat,\n      linear-gradient(99deg, #def4ef, #f2f8ef 53%, #ffebd9);\n    border: 0;\n    border-radius: 3px 20px;\n    box-shadow: inset 0 0 0 1px #3d886e32;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 4px;\n    background: linear-gradient(#147a7e, #84c1ab 63%, #da9a4a);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    margin-block: 0;\n    padding-inline-end: 3em;\n    font: 600 1.13em/1.8 var(--dj-brush);\n  }\n\n  :scope .mu-bullet-list > li::marker { color: #1a7473; font-size: 1.22em; }\n  :scope .mu-bullet-list > li.mu-active::marker { color: #af2130; }\n  :scope .mu-order-list > li::marker { color: #8e2531; font-weight: 600; }\n  :scope .mu-order-list[data-delimiter='.']:not([data-style]) > .mu-list-item::before {\n    top: .29em;\n    color: #fff8e6;\n    border-radius: 50% 50% 6px 6px;\n    background: #1a6060;\n    box-shadow: inset 0 -2px #c8984a;\n  }\n\n  :scope .mu-task-list-item > .mu-task-list-checkbox::before {\n    background: #f0f6ee;\n    border-radius: 48%;\n    box-shadow: inset 0 0 0 1.4px #43837f;\n  }\n\n  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n    background: #0b7477;\n    box-shadow: inset 0 0 0 1px #145967;\n  }\n\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-decoration-color: #2f8a8c88;\n    text-underline-offset: .23em;\n  }\n  :scope :is(a.mu-inline-rule, .mu-link):hover { color: #982735; text-decoration-color: currentColor; }\n  :scope :is(.mu-reference-label, .mu-reference-title) { color: #675378; }\n  :scope :is(strong.mu-inline-rule, b.mu-raw-html) { color: var(--strong-color); font-weight: 700; }\n  :scope :is(.mu-link-in-bracket, .mu-reference-title) { color: #625a7a; font-style: italic; }\n  :scope .mu-link:focus-visible { outline: 2px solid #ac732e; outline-offset: 2px; }\n  :scope .mu-html-escape::before { color: #235675; }\n  :scope em.mu-inline-rule { color: #0d6566; }\n  :scope :is(del,s).mu-inline-rule:not(.mu-inline-diff-deletion) { color: #6a7776; text-decoration-color: #ad4b49; }\n  :scope :is(ins,u):not(.mu-inline-diff-addition, .mu-inline-blank, [data-blank]) { text-decoration-color: #b3753c; text-underline-offset: .24em; }\n  :scope :is(sup,sub).mu-inline-rule { color: #95353c; }\n  :scope mark { padding: .06em .22em; color: #613717; background: linear-gradient(176deg, #ffefc4, #f4d18a); border-radius: 5px 1px; }\n  :scope code.mu-inline-rule { padding: .12em .34em; color: #8f3924; background: #faeddc; border-radius: 4px; }\n  :scope .mu-inline-blank { color: #0c6061; }\n  :scope :is(.mu-ruby-render, ruby) rt { color: #a42d33; letter-spacing: .06em; }\n  :scope a.mu-reference-link { text-decoration-style: dashed; }\n  :scope a.mu-auto-link { text-decoration-style: dotted; }\n  :scope .mu-emoji-marked-text::before { text-shadow: 0 1px 3px #438c8044; }\n  :scope :is(.mu-html-tag, .mu-html-escape-marker, .mu-reference-marker):not(.mu-hide) { color: #5f7470; }\n  :scope .mu-hard-line-break-space::before { color: #9f2630; }\n  :scope .mu-soft-line-break:not(.mu-hide) { color: #24706a; }\n  :scope abbr[title] { text-decoration: underline dotted #b07939; text-underline-offset: .2em; }\n  :scope kbd {\n    padding: .09em .4em;\n    font: 600 .87em/1.36 var(--mu-code-font-family, monospace);\n    color: #254d53;\n    border: 1px solid #97bcb8;\n    border-bottom: 2px solid #648c86;\n    border-radius: 5px;\n    background: #eff6f1;\n  }\n  :scope li .mu-bullet-list > li::marker { color: #a64335; }\n  :scope li li .mu-bullet-list > li::marker { color: #906339; }\n  :scope .mu-checkbox-checked ~ .mu-paragraph { color: #506966; text-decoration: line-through #6b9088; }\n  :scope .mu-block-quote .mu-block-quote:not(.mu-github-alert) {\n    border-inline-start: 2px solid #a6713d;\n    background: #fff9ef;\n  }\n  :scope .mu-inline-diff-addition { color: #145341; text-underline-offset: .17em; text-decoration: underline; background-color: #d9f0e1; }\n  :scope .mu-inline-diff-deletion { color: #9a3b32; text-decoration: line-through; background-color: #fbe4dd; }\n  :scope .mu-math-render { color: #205685; }\n  :scope .mu-inline-footnote-identifier {\n    color: #9b2231;\n    background: #f7e6dd;\n    border-radius: 3px;\n  }\n\n  @container (width < 500px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      min-height: max(108px, 35.5cqi);\n      font-size: clamp(15px, var(--am-title-size, 7.6cqi), 36px);\n      letter-spacing: .03em;\n      padding: 38px 52% 26px 5.4%;\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      left: 5.5%;\n      top: 15px;\n      font-size: clamp(9px, 2.5cqi, 12px);\n    }\n  }\n}\n\n:root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active) {\n  position: relative;\n  height: max(3.2em, 52px);\n  margin-block: 1.24em;\n  border: 0;\n  background: none;\n}\n:root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active)::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  height: 100%;\n  transform: none;\n  border: 0;\n  background:\n    var(--dj-divider) center / min(100%, 28em) auto no-repeat,\n    linear-gradient(90deg, transparent, #6aa59d calc(50% - 14em), transparent calc(50% - 11em) calc(50% + 11em), #6aa59d calc(50% + 14em), transparent) center / 100% 1px no-repeat;\n  pointer-events: none;\n}\n:root .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  left: 50%;\n  top: 16%;\n  width: .7em;\n  height: .7em;\n  transform: translate(-50%, -50%);\n  background: #f4b644;\n  clip-path: polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);\n  pointer-events: none;\n}\n\n:root :is(.mu-container, .markdown-body) .mu-table-inner {\n  --table-border-color: #b8d5cd;\n  color: #214353;\n  background: #fffefa;\n  box-shadow: 0 2px #d4a455, 0 5px 16px #13536012;\n  font-variant-numeric: tabular-nums;\n}\n:is(.mu-container, .markdown-body) .mu-table-inner tr:nth-child(even) > td:not(.mu-table-cell-selected) { background-color: #e9f6ef; }\n:is(.mu-container, .markdown-body) .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) { background-color: #fcebd7; }\n:is(.mu-container, .markdown-body) .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  --strong-color: #fff4cc;\n  --link-color: #ffe6ad;\n  color: #fff9e6;\n  background: linear-gradient(158deg, #0c475d, #0a7174);\n  font: 700 1.07em/1.65 var(--dj-brush);\n  letter-spacing: .06em;\n  box-shadow: inset 0 2px #dfb566, inset 0 -1px #dfbf73;\n}\n:is(.mu-container, .markdown-body) .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td):first-child {\n  padding-inline-start: 2.34em;\n  background: var(--dj-bloom) left .6em center / 1.23em no-repeat, linear-gradient(158deg, #0c475d, #0a7174);\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  background: linear-gradient(0deg, #e9f4ec, transparent 83%);\n  border-bottom: 1px solid #ce9c53;\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {\n  padding: 14px 16px;\n  color: #145863;\n  border-radius: 17px 4px 0 0;\n  background: var(--dj-wine) center bottom 1px / 14px 14px no-repeat,\n    #e3f3ed;\n  box-shadow: inset 0 1px #b4d5ca;\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #ffecd4; }\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  color: #fff8e8;\n  background: var(--dj-jian) center bottom 1px / 14px 14px no-repeat,\n    linear-gradient(90deg, transparent, #ffdc88 26% 74%, transparent) center top 4px / 56% 1px no-repeat,\n    radial-gradient(circle, #8debe1 1px, transparent 1.6px) center top 5px / 25px 6px repeat-x,\n    linear-gradient(108deg, #115068, #087375);\n  border-bottom-color: #f2c56e;\n  box-shadow: inset 0 2px #daa454;\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline: 2px solid currentColor;\n  outline-offset: -3px;\n}\n.mu-container :is(.mu-content-tabs-source, .mu-content-tabs-add) { color: #175459; }\n.mu-container :is(.mu-content-tab-input, .mu-content-tabs-source[aria-pressed='true']) { color: #843331; background: #ffecd5; }\n.mu-container .mu-content-tabs-end {\n  height: 1.4em;\n  border-bottom: none;\n  background:\n    var(--dj-bloom) center / auto 76% no-repeat,\n    linear-gradient(90deg, transparent, #91bab1 30%, transparent 48% 52%, #91bab1 70%, transparent) center / 100% 1px no-repeat;\n}\n\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: #fffdf5;\n  --toc-ink: #124456;\n  --toc-text: #285361;\n  --toc-accent: #a93b38;\n  --toc-number: #a73737;\n  --toc-rule: #d9dcca;\n  --toc-twig: #93c6b8;\n  --toc-highlight: #fcebd3;\n  --toc-sky: linear-gradient(90deg, #fff7e4 3%, #fff8e5d9 26%, transparent 68%), var(--dj-river) center 73% / cover;\n  --toc-ribbon: var(--dj-wine) center / 81% auto no-repeat, linear-gradient(133deg, #17425e, #117474);\n  --toc-heading: var(--dj-brush);\n  box-shadow: 0 5px 18px #1a494611;\n  border-radius: 5px 18px;\n}\n:root :is(.mu-container, .markdown-body) .toc-container > .toc-title {\n  border-radius: 5px 18px 0 0;\n  border-bottom: 1px solid #d0a95f;\n}\n:root :is(.mu-container, .markdown-body) .toc-container > .toc-title::after { content: none; }\n:root :is(.mu-container, .markdown-body) .toc-container .toc-children .toc-row::before { border-radius: 80% 0; background: #ca5856; }\n\n:root :is(.mu-container, .markdown-body) .mu-github-alert {\n  --mu-alert-color: #195b80;\n  border-radius: 3px 16px 16px 3px;\n  background: linear-gradient(110deg, color-mix(in srgb, var(--mu-alert-color) 10%, #fff), #fffffc);\n  border-inline-start: 3px solid var(--mu-alert-color);\n  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mu-alert-color) 19%, transparent);\n}\n\n:root :is(.mu-container, .markdown-body) .mu-github-alert[data-alert-type='tip'] { --mu-alert-color: #006e5e; }\n:root :is(.mu-container, .markdown-body) .mu-github-alert[data-alert-type='important'] { --mu-alert-color: #6c427e; }\n:root :is(.mu-container, .markdown-body) .mu-github-alert[data-alert-type='warning'] { --mu-alert-color: #864504; }\n:root :is(.mu-container, .markdown-body) .mu-github-alert[data-alert-type='caution'] { --mu-alert-color: #a4383b; }\n.mu-container .mu-alert-title {\n  font-family: var(--dj-brush);\n  letter-spacing: .06em;\n  background: var(--dj-jian) right .4em center / 1.3em no-repeat;\n}\n\n:root .mu-container .mu-fold-block-header::before, .markdown-body .mu-export-fold {\n  background: linear-gradient(105deg, #e0f1e9, #fff6e4);\n  box-shadow: inset 3px 0 #277575, inset 0 0 0 1px #cadad0;\n}\n\n:root .mu-container .mu-fold-block-header.mu-fold-block-open::before { box-shadow: inset 3px 0 #a52331, inset 0 0 0 1px #ddccc3; }\n.mu-container .mu-fold-block-toggle, .markdown-body .mu-export-fold summary { color: #9c2332; }\n.mu-container .mu-fold-block-header :is(.mu-paragraph, .mu-input-box) { font: 600 1.12em/1.65 var(--dj-brush); color: #1a5152; }\n.mu-container .mu-fold-block-footer { border-color: #9ebbb4; }\n\n:root :is(.mu-container, .markdown-body) :is(.mu-code-block, .mu-export-code, .mu-frontmatter, .mu-math-container, .mu-html-container, .mu-diagram-container) {\n  --mu-code-line-highlight: #95c8bc48;\n  color: #193c45;\n  background: linear-gradient(115deg, #e8f4f1, #f7faf3);\n  border: 1px solid #c3d6cf;\n  border-radius: 5px 13px;\n  box-shadow: inset 3px 0 #126572;\n}\n\n:root :is(.mu-container, .markdown-body) .mu-frontmatter {\n  background: linear-gradient(130deg, #fff6e8, #fcfbf4);\n  box-shadow: inset 3px 0 #b0783c;\n  border-color: #e8d4b9;\n}\n\n:root .mu-container :is(.mu-code-block-title, .mu-diagram-header) {\n  color: #124f4e;\n  font-family: var(--dj-brush);\n  background-color: #dbece5;\n  border-color: #bfd0c8;\n}\n\n.mu-container :is(.mu-code-settings, .mu-language, .mu-code-copy, .mu-diagram-source-toggle) { color: #7b2630; }\n.mu-container :is(.mu-diagram-card, .mu-diagram-preview-panel, .mu-html-preview, .mu-math-preview) {\n  border-color: #bfd2cd;\n  border-radius: 5px;\n  box-shadow: 0 1px 5px #29676a12;\n}\n\n.mu-container .mu-diagram-caption { color: #536762; font-family: var(--dj-brush); }\n.mu-container .mu-math-preview { background: #f5faf9; color: #1c565c; }\n.mu-container .mu-html-preview { background-color: #fffcf4; }\n.mu-container :is(.mu-diagram-error, .mu-math-error) { color: #a01e31; }\n.mu-container .mu-footnote {\n  border-inline-start: 2px solid #b38655;\n  padding-inline-start: .8em;\n  color: #465e5e;\n  background: linear-gradient(90deg, #f1f5eb, transparent);\n}\n.mu-container :is(.mu-footnote-input, .mu-footnote-backlink) { color: #932a32; }\n.mu-container :is(.mu-inline-image img, img.mu-inline-image, .mu-embedded-picture-surface, .mu-embedded-video, .mu-embedded-drawing, .mu-inline-drawing, video, audio) {\n  border-radius: 5px;\n  box-shadow: 0 0 0 1px #ac854566, 0 5px 13px #195a5b18;\n}\n.mu-container :is(.mu-compact-toggle, .mu-embedded-picture-badge, .mu-embedded-drawing-button) {\n  color: #175859;\n  background-color: #ebf6f1;\n  border-color: #a9c9c5;\n}\n\n:root .mu-container .mu-inline-image.mu-image-fail::before { color: #972331; }\n:root .mu-container .mu-table-cell-selected { background-color: #f7dedb; }\n:root .mu-container .mu-table-guide { background-color: #16837f; }\n:root .mu-container .mu-input-box [data-input-box] {\n  color: #154950;\n  background: linear-gradient(110deg, #fffaf1, #fbfefa);\n  border: 1px dashed #478481;\n  box-shadow: inset 3px 0 #c19255;\n}\n:root .mu-container .mu-input-box:focus-within [data-input-box] {\n  border-color: #a42335;\n  box-shadow: 0 0 0 2px #a423351f;\n}\n:root .mu-container :is(.mu-inline-blank, u[data-blank]) { text-decoration: underline dotted #aa6336; }\n:root .mu-container pre.mu-indented-code { box-shadow: inset 3px 0 #276769; background: #eef5f1; }\n:root .mu-container .mu-line-numbers-rows { border-inline-end: 1px solid #bacfcb; }\n:root .mu-container .mu-line-numbers-rows > span::before { color: #567672; }\n:root .mu-container .mu-code-panel .mu-language-input { color: #8e2935; }\n:root .mu-container .mu-code-panel > .mu-code-block-title {\n  background: linear-gradient(96deg, #d0ece5, #ffefce);\n  box-shadow: inset 3px 0 #b68044;\n}\n:root .mu-container :is(.mu-inline-footnote-identifier, .footnote-ref) {\n  box-shadow: inset 0 0 0 1px #bc845773;\n}\n:root .mu-container :is(.mu-footnote, section.footnotes) { box-shadow: inset 2px 0 #b38655; }\n:root .mu-container .mu-footnote-backlink, :root .mu-container .mu-inline-footnote-identifier > a { color: #8f2234; }\n:root .mu-container figure.mu-math-block > .mu-math-preview {\n  padding-block: .56em;\n  box-shadow: inset 0 0 0 1px #b6d5cd, inset 3px 0 #2e7571;\n}\n:root .mu-container .mu-diagram-card { background: #f7fbf8; border-color: #b3d1c9; }\n:root .mu-container :is(.mu-diagram-preview, .mermaid, .plantuml, .flowchart, .vega-lite, .sequence) {\n  border-radius: 6px;\n  background: #fffefa;\n}\n:root .mu-container .mu-html-preview details { padding: .63em .92em; background: #eaf4ee; border-radius: 4px 11px; }\n:root .mu-container .mu-html-preview summary { color: #13554f; font-weight: 650; }\n\n:root .mu-container :is(.mu-code-block-annotated, .mu-export-code-highlight) { --mu-code-line-highlight: #badaac6e; }\n:root .mu-container .mu-diagram-icon { color: #006b6f; }\n:root .mu-container .mu-diagram-title { color: #0a4c60; font-family: var(--dj-brush); }\n:root .mu-container .mu-diagram-source { border-inline-start: 2px solid #c89241; }\n:root .mu-container :is(.mu-fold-block-settings, .mu-fold-toggle, .mu-copy-header-link) { color: #176869; }\n:root .mu-container .mu-blank-editor { border-color: #b18d4b; color: #214e5b; }\n:root .mu-container .mu-alert-icon { color: var(--mu-alert-color); }\n:root .mu-container :is(.mu-table-inner td, .mu-table-inner th).mu-table-cell-selected { box-shadow: inset 0 0 0 2px #db9156; }\n\n@media (prefers-reduced-motion: no-preference) {\n  [data-motion-theme='baili-dongjun']:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: dj-sword-light 3.65s ease-out infinite;\n  }\n\n  [data-motion-theme='baili-dongjun']:not([data-motion-paused]) .mu-container .mu-content-tab {\n    transition: background-color .2s ease-out;\n  }\n}\n\n@media (forced-colors: active) {\n  :root .mu-container :is(.mu-github-alert, .mu-block-quote, .mu-table-inner, .mu-input-box [data-input-box]) {\n    border: 1px solid CanvasText;\n  }\n  :root .mu-container :is(.mu-checkbox-checked, .mu-content-tab[aria-selected='true']) { outline: 2px solid Highlight; }\n}\n\n@keyframes dj-sword-light {\n  0%, 65% { opacity: 0; transform: translate(-50%, -50%) scale(.25); }\n  77% { opacity: 1; transform: translate(-50%, -50%) scale(2.2) rotate(45deg); }\n  100% { opacity: 0; transform: translate(-50%, -50%) scale(.5) rotate(90deg); }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/baili-dongjun/preview.png",
+      "bytes": 787493,
+      "sha256": "abbc89aea370c6ea3392f87ec2a8e71e78352b29cfbcfd5c093a61c016fb121a"
+    },
+    "steed.webp": {
+      "path": "collection/baili-dongjun/steed.webp",
+      "bytes": 351580,
+      "sha256": "eea23c3ec8f35c9190a211c579c92c872bc3e5b62afc123a17a09d8f078f4633"
+    },
+    "market.webp": {
+      "path": "collection/baili-dongjun/market.webp",
+      "bytes": 91392,
+      "sha256": "0c19f0581bc1a73f4cf6a103ebd519d0f44af9b08b2a5ad673369f59789ea40b"
+    },
+    "garden.webp": {
+      "path": "collection/baili-dongjun/garden.webp",
+      "bytes": 158078,
+      "sha256": "9b9d27db51e8dd9ceb13a01731e8e3cc420583abd270023e55b0ce06ab815cb9"
+    },
+    "blade.webp": {
+      "path": "collection/baili-dongjun/blade.webp",
+      "bytes": 143562,
+      "sha256": "21e8d8553a215af1c113de02176bb58a7063d66913d8f15f0217e5b2aa9c4146"
+    },
+    "dragon.webp": {
+      "path": "collection/baili-dongjun/dragon.webp",
+      "bytes": 192586,
+      "sha256": "7a79824cad53dcdb93adc894d9179eacb19760acfee482adbd94922e01514481"
+    },
+    "dream.webp": {
+      "path": "collection/baili-dongjun/dream.webp",
+      "bytes": 74302,
+      "sha256": "2192aaf27c3bdc1ed3b0c29b97ca3020c76b5e6bbd46b1da462293272c282854"
+    },
+    "river.webp": {
+      "path": "collection/baili-dongjun/river.webp",
+      "bytes": 477428,
+      "sha256": "4b5b815fe90608bdea775d749e259c2e023733406461ecdba2937170f5a7a471"
+    },
+    "gourd.svg": {
+      "path": "collection/baili-dongjun/gourd.svg",
+      "bytes": 1182,
+      "sha256": "13601e0c3ab2da45ad71daee3a938977d0e1bf786f8dd264585f1fa49a688c37"
+    },
+    "jian.svg": {
+      "path": "collection/baili-dongjun/2/jian.svg",
+      "bytes": 1549,
+      "sha256": "a50fd54b8df185165d8ff418c2919d0b07faa753828d27faa57487a0a776e78c"
+    },
+    "peach.svg": {
+      "path": "collection/baili-dongjun/peach.svg",
+      "bytes": 806,
+      "sha256": "274cf81ce321af84a1e168d5fe93b47a075123ae325f471edc293b4691e3b6c3"
+    },
+    "divider.svg": {
+      "path": "collection/baili-dongjun/2/divider.svg",
+      "bytes": 2402,
+      "sha256": "b3f0a32c51a6434802aa0ec0fb954f7c2bbeffa6d251f9d8832fa1565c107efd"
+    },
+    "main.js": {
+      "path": "plugins/baili-dongjun/3/main.js",
+      "bytes": 41186,
+      "sha256": "d18c7f1095ddd3452b001144d73dfa56b4fda2aee4f47998853a1444112c9a06"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/brook.ogg": {
+      "path": "src/themeAudio/sounds/brook.ogg",
+      "bytes": 57298,
+      "sha256": "521b437260e4174076b76e28d314aeb17a81107547468d4c6da649ca2b1ee625"
+    },
+    "themeAudio/sounds/drop.ogg": {
+      "path": "src/themeAudio/sounds/drop.ogg",
+      "bytes": 6575,
+      "sha256": "f9199caef0a376fef47816a9356cbb6db64ec8054626fc6effd3bea804fc67cf"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}

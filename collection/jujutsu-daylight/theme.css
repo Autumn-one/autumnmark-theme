@@ -265,7 +265,8 @@
 }
 .mu-container .mu-code-block { border-radius: 4px; box-shadow: 0 0 0 1px #27558e28; }
 
-.mu-container .mu-content-tabs-bar {
+.mu-container .mu-content-tabs-bar,
+:root .markdown-body .mu-export-tablist {
   border-radius: 3px 3px 0 0;
   border-bottom: 1px solid #6393ce;
   padding: 5px 6px 0;
@@ -273,27 +274,38 @@
     linear-gradient(113deg, transparent 62%, #fff8 62% 65%, transparent 65% 68%, #fff8 68% 69%, transparent 69%),
     linear-gradient(93deg, #e8f4ff, #dcedff 60%, #efeaff);
 }
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-content-tab-input) {
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-content-tab-input),
+:root .markdown-body .mu-export-tablist > button {
   font-size: .94em;
   border-radius: 2px 2px 0 0;
   color: #214871;
 }
-.mu-container .mu-content-tabs-bar .mu-content-tab {
-  padding-inline: 2.12em 1.1em;
-  background: radial-gradient(circle at .95em 50%, white .1em, var(--jj-mark, #4585dd) .16em .32em, transparent .36em);
+.mu-container .mu-content-tabs-bar .mu-content-tab,
+:root .markdown-body .mu-export-tablist > button {
+  padding: 10px 18px;
+  background: radial-gradient(circle at 50% 6px, white 1px, var(--jj-mark, #4585dd) 2px 3px, transparent 4px);
 }
-.mu-container .mu-content-tabs-bar .mu-content-tab:nth-of-type(3n+2) { --jj-mark: #9744f0; }
-.mu-container .mu-content-tabs-bar .mu-content-tab:nth-of-type(3n) { --jj-mark: #ed3655; }
+.mu-container .mu-content-tabs-list > span:nth-child(3n+2) > .mu-content-tab,
+:root .markdown-body .mu-export-tablist > button:nth-of-type(3n+2) { --jj-mark: #9744f0; }
+.mu-container .mu-content-tabs-list > span:nth-child(3n) > .mu-content-tab,
+:root .markdown-body .mu-export-tablist > button:nth-of-type(3n) { --jj-mark: #ed3655; }
 .mu-container .mu-content-tabs-bar .mu-content-tab:hover,
-.mu-container .mu-content-tab-input { background-color: white; }
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
+.mu-container .mu-content-tab-input,
+:root .markdown-body .mu-export-tablist > button:hover { background-color: white; }
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: white;
   background:
-    radial-gradient(circle at .95em 50%, #fff .12em, var(--jj-mark, #0cb8ff) .26em, transparent .52em),
+    radial-gradient(circle at 50% 6px, white 1px, var(--jj-mark, #0cb8ff) 3px, transparent 6px),
     linear-gradient(110deg, #102958, #193d72);
-  padding-left: 2.12em;
   border-bottom-color: var(--jj-mark, #27c8ff);
-  clip-path: polygon(0 0, calc(100% - .64em) 0, 100% .64em, 100% 100%, 0 100%);
+}
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: white;
+  background: #193d72;
 }
 .mu-container .mu-content-tabs-end {
   height: 5px;

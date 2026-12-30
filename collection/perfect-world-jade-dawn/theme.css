@@ -290,28 +290,42 @@
 .mu-container table tr:not(:first-of-type):hover td { background: #f9efd2; }
 .mu-container table tr:first-of-type :is(td, th) .mu-content { color: inherit; }
 
-.mu-container .mu-content-tabs-bar {
+.mu-container .mu-content-tabs-bar,
+:root .markdown-body .mu-export-tablist {
   background: linear-gradient(90deg, #edf5e9, #fcfaed);
   border-bottom: 1px solid #b79655;
   padding: .38em .5em 0;
   border-radius: 10px 10px 0 0;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-content-tab-input) {
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-content-tab-input),
+:root .markdown-body .mu-export-tablist > button {
   color: #245e4d;
   border-radius: 10px 2px 0 0;
 }
 
-.mu-container .mu-content-tabs-bar :is(button:hover, .mu-content-tabs-source[aria-pressed='true'], .mu-content-tab-input) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding: 9px 22px;
+}
+
+.mu-container .mu-content-tabs-bar :is(button:hover, .mu-content-tabs-source[aria-pressed='true'], .mu-content-tab-input),
+:root .markdown-body .mu-export-tablist > button:hover {
   background: #d4ebda;
   border-bottom-color: #409473;
 }
 
-.mu-container .mu-content-tabs-bar .mu-content-tab[aria-selected='true'] {
-  padding-inline-start: 2.2em;
-  background: var(--jade-crest) .49em center / 1.4em auto no-repeat, linear-gradient(100deg, #105243, #127361);
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
+  background: var(--jade-crest) left 3px bottom 2px / 16px 16px no-repeat,
+    linear-gradient(#9bddb6 0 0) right 6px center / 1px 76% no-repeat,
+    linear-gradient(#d3bf80 0 0) right 10px center / 1px 52% no-repeat,
+    linear-gradient(100deg, #105243, #127361);
   color: #fff9df;
   border-bottom-color: #e6bd68;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 
 .mu-container .mu-content-tabs-end {

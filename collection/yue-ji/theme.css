@@ -477,19 +477,26 @@
   border-bottom: 1px solid #d6c4e6;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding-inline: 2.12em 1.1em;
-  background: var(--yj-petal) left .45em center / 1.22em no-repeat, #eef2fc;
+  padding: 14px 16px;
+  background: var(--yj-petal) center top 1px / 14px 14px no-repeat,
+    #eef2fc;
   border-radius: 20px 20px 1px 1px;
   box-shadow: inset 0 1px #c5d2ec;
   color: #304a73;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #dbe6fa; }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
-  background: var(--yj-diadem) left .48em center / 1.2em no-repeat, linear-gradient(116deg, #482b6a, #755096);
+  background: var(--yj-diadem) center top 1px / 14px 14px no-repeat,
+    radial-gradient(circle, #facb85 1px, transparent 1.6px) center bottom 2px / 20px 4px repeat-x,
+    radial-gradient(ellipse at top, #e0b0fb67, transparent 56%) center top / 100% 52% no-repeat,
+    linear-gradient(116deg, #482b6a, #755096);
   color: #fffaff;
   box-shadow: inset 0 1px #e7b45a;
   border-bottom-color: #d4b4ed;
-  font-weight: 650;
+}
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 .mu-container :is(.mu-content-tabs-add, .mu-content-tabs-source) { color: #41487d; border-radius: 4px 12px 0 0; }
 .mu-container :is(.mu-content-tabs-add, .mu-content-tabs-source):hover { background-color: #e5ebff; }
@@ -720,10 +727,7 @@
     animation: yj-glint 4.8s ease-in-out infinite;
   }
   [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab {
-    transition: background-position .24s, color .24s;
-  }
-  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab:hover {
-    background-position: left .66em center, center;
+    transition: background-color .2s ease-out;
   }
   [data-motion-theme]:not([data-motion-paused]) .mu-container .mu-table-inner td {
     transition: background-color .18s ease-out;

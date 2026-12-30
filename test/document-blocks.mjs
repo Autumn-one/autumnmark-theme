@@ -7,12 +7,38 @@ const json = path => JSON.parse(readFileSync(path, 'utf8'))
 const hash = data => createHash('sha256').update(data).digest('hex')
 const surfaces = [['still', 'moving'], ['band', 'corner'], ['mark', 'end'], ['seal', 'landscape']]
 const patterns = surfaces.map(() => new Set())
+const tabMetrics = /^(?:padding.*|margin.*|font(?:-.*)?|line-height|letter-spacing|border(?:-(?:top|right|bottom|left|inline|block))?(?:-width)?|transform|translate|clip-path)$/
 let checked = 0
+
+function checkTabStyles(id, css) {
+  const sheet = parse(css)
+  const active = []
+  sheet.walkRules(rule => {
+    const selector = rule.selector
+    if (!/mu-content-tab\b|mu-content-tabs-(bar|source)|mu-export-tablist/.test(selector)) return
+    if (!/aria-selected|aria-pressed|:hover|:focus/.test(selector)) return
+    if (/::(before|after)/.test(selector)) {
+      const generated = rule.some(node => node.prop === 'content' && node.value !== 'none')
+      if (generated) {
+        assert(rule.some(node => node.prop === 'position' && node.value === 'absolute'), id + ' ' + selector)
+        assert(rule.some(node => node.prop === 'pointer-events' && node.value === 'none'), id + ' ' + selector)
+      }
+      return
+    }
+    if (selector.includes('aria-selected')) active.push(selector)
+    rule.walkDecls(decl => {
+      assert.doesNotMatch(decl.prop, tabMetrics, id + ' ' + selector + ' changes ' + decl.prop)
+    })
+  })
+  assert(active.some(selector => selector.includes('.mu-content-tab')), id + ' editor tab')
+  assert(active.some(selector => selector.includes('.mu-export-tablist')), id + ' exported tab')
+}
 
 for (const entry of json('plugins.json').plugins) {
   const { id, revision } = entry
-  if (!existsSync(`collection/${id}/document.ts`)) continue
   const manifest = json(entry.manifest.path)
+  checkTabStyles(id, manifest.styles.join('\n'))
+  if (!existsSync(`collection/${id}/document.ts`)) continue
   const css = manifest.styles.at(-1)
   parse(css)
   assert.match(css, /\[data-motion-theme\]/)
@@ -51,10 +77,10 @@ for (const entry of json('catalog.json').themes) {
   const theme = JSON.parse(file)
   assert.equal(theme.base, entry.base)
   if (entry.id !== 'moss-trail') continue
-  parse(theme.css)
+  checkTabStyles(entry.id, theme.css)
   assert(!/url\(|@import|am-file\(/i.test(theme.css))
   for (const block of ['.mu-thematic-break', '.mu-table-inner', '.mu-content-tab', '.toc-container']) {
     assert(theme.css.includes(block), block)
   }
 }
-console.log('Verified document layers in ' + checked + ' plugins and the CSS-only catalogue')
+console.log('Verified tab styles in all plugins, document layers in ' + checked + ' plugins and the CSS-only catalogue')

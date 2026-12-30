@@ -1,0 +1,437 @@
+{
+  "id": "shonan-summer",
+  "api": 1,
+  "revision": 5,
+  "options": {
+    "sidebar": 76,
+    "illustratedSample": false,
+    "writing": false,
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:1;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-1,var(--cover-caption));\n    --am-picture:var(--am-art-1,var(--cover-art));\n    --am-panorama:var(--am-wide-1,none);\n    --am-light:var(--am-light-1,center);\n    --am-color:var(--am-color-1,transparent);\n    \n    --am-frame-name:--am-original;\n    --am-glow:none;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:2;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-2,var(--cover-caption));\n    --am-picture:var(--am-art-2,var(--cover-art));\n    --am-panorama:var(--am-wide-2,none);\n    --am-light:var(--am-light-2,center);\n    --am-color:var(--am-color-2,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:3;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-3,var(--cover-caption));\n    --am-picture:var(--am-art-3,var(--cover-art));\n    --am-panorama:var(--am-wide-3,none);\n    --am-light:var(--am-light-3,center);\n    --am-color:var(--am-color-3,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:4;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-4,var(--cover-caption));\n    --am-picture:var(--am-art-4,var(--cover-art));\n    --am-panorama:var(--am-wide-4,none);\n    --am-light:var(--am-light-4,center);\n    --am-color:var(--am-color-4,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:5;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-5,var(--cover-caption));\n    --am-picture:var(--am-art-5,var(--cover-art));\n    --am-panorama:var(--am-wide-5,none);\n    --am-light:var(--am-light-5,center);\n    --am-color:var(--am-color-5,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        }
+      ],
+      "all": false,
+      "fullWidth": false,
+      "matches": [],
+      "fit": false,
+      "long": "",
+      "vertical": "",
+      "wind": false,
+      "paper": ""
+    },
+    "labels": {
+      "de": {
+        "scores": {
+          "rift": "Getrennte Ufer",
+          "reunion": "Wiedersehen"
+        },
+        "names": {
+          "1": "Bahnübergang am Meer",
+          "2": "Spielfeld am Strand",
+          "3": "Nach dem Training",
+          "4": "Die Heimfahrt",
+          "5": "Hortensien"
+        }
+      },
+      "en": {
+        "scores": {
+          "rift": "River Rift",
+          "reunion": "Reunion"
+        },
+        "names": {
+          "1": "Coastal Crossing",
+          "2": "Seaside Court",
+          "3": "After Practice",
+          "4": "The Ride Home",
+          "5": "Hydrangeas"
+        }
+      },
+      "es": {
+        "scores": {
+          "rift": "Riberas separadas",
+          "reunion": "Reencuentro"
+        },
+        "names": {
+          "1": "Paso a nivel junto al mar",
+          "2": "Cancha junto al mar",
+          "3": "Tras el entrenamiento",
+          "4": "De vuelta a casa",
+          "5": "Hortensias"
+        }
+      },
+      "fr": {
+        "scores": {
+          "rift": "Rives séparées",
+          "reunion": "Retrouvailles"
+        },
+        "names": {
+          "1": "Passage à niveau côtier",
+          "2": "Terrain en bord de mer",
+          "3": "Après l’entraînement",
+          "4": "Sur le chemin du retour",
+          "5": "Hortensias"
+        }
+      },
+      "it": {
+        "scores": {
+          "rift": "Rive divise",
+          "reunion": "Ritrovo"
+        },
+        "names": {
+          "1": "Passaggio a livello sul mare",
+          "2": "Campo sul mare",
+          "3": "Dopo l’allenamento",
+          "4": "Ritorno a casa",
+          "5": "Ortensie"
+        }
+      },
+      "ja": {
+        "scores": {
+          "rift": "川の両岸",
+          "reunion": "再会"
+        },
+        "names": {
+          "1": "海辺の踏切",
+          "2": "海沿いのコート",
+          "3": "練習の後",
+          "4": "帰り道",
+          "5": "紫陽花"
+        }
+      },
+      "ko": {
+        "scores": {
+          "rift": "갈라진 강변",
+          "reunion": "재회"
+        },
+        "names": {
+          "1": "해안 건널목",
+          "2": "바닷가 농구장",
+          "3": "연습이 끝난 뒤",
+          "4": "집으로 가는 길",
+          "5": "수국"
+        }
+      },
+      "nl": {
+        "scores": {
+          "rift": "Gescheiden oevers",
+          "reunion": "Weerzien"
+        },
+        "names": {
+          "1": "Overweg aan zee",
+          "2": "Veld aan zee",
+          "3": "Na de training",
+          "4": "De rit naar huis",
+          "5": "Hortensia’s"
+        }
+      },
+      "pt": {
+        "scores": {
+          "rift": "Margens separadas",
+          "reunion": "Reencontro"
+        },
+        "names": {
+          "1": "Travessia à beira-mar",
+          "2": "Quadra à beira-mar",
+          "3": "Depois do treino",
+          "4": "O caminho de volta",
+          "5": "Hortênsias"
+        }
+      },
+      "ru": {
+        "scores": {
+          "rift": "Разные берега",
+          "reunion": "Встреча"
+        },
+        "names": {
+          "1": "Переезд у моря",
+          "2": "Площадка у моря",
+          "3": "После тренировки",
+          "4": "Дорога домой",
+          "5": "Гортензии"
+        }
+      },
+      "tr": {
+        "scores": {
+          "rift": "Ayrı kıyılar",
+          "reunion": "Kavuşma"
+        },
+        "names": {
+          "1": "Sahildeki geçit",
+          "2": "Sahil sahası",
+          "3": "Antrenman sonrası",
+          "4": "Eve dönüş",
+          "5": "Ortancalar"
+        }
+      },
+      "zh-CN": {
+        "scores": {
+          "rift": "山河两断",
+          "reunion": "和解之印"
+        },
+        "names": {
+          "1": "海边电车",
+          "2": "海风球场",
+          "3": "放学以后",
+          "4": "沿海骑行",
+          "5": "绣球花开"
+        }
+      },
+      "zh-TW": {
+        "scores": {
+          "rift": "山河兩斷",
+          "reunion": "和解之印"
+        },
+        "names": {
+          "1": "海邊電車",
+          "2": "海風球場",
+          "3": "放學以後",
+          "4": "沿海騎行",
+          "5": "繡球花開"
+        }
+      }
+    },
+    "samples": {
+      "en": ";;;\n{\"season\": \"Shonan summer practice\", \"jersey\": 10}\n;;;\n\n# The Last Star\n\n> Neither of us made the pros. I still turn around when I hear a pair of sneakers squeak on a wooden floor.\n\nTwenty thousand shots\n---------------------\n\nOn the first morning of summer break, Makoto stood under the hoop and I took the line. We agreed on a paper star for every hundred shots. By the time we got to **20,000**, we’d have a whole galaxy.\n\nHis first star went up crooked. You can still see it on the zero above the visitors’ bench.[^star]\n\n### After school\n\n- [x] Mop the damp patch under the backboard.\n- [x] Take `50` shots from each of four spots.\n- [ ] Get two ice pops before the last train.\n\nI wore *number ten*. Makoto had no number. His name was on the back of the ~~reserve list~~, next to a tiny drawing of a left hand.\n\n:basketball:　[Our last practice](#shonan-summer) · [Back of the tag][key]\n\n![A wooden key tag and a bank shot](./featured/shonan-summer.svg \"West door\")\n\n<a name=\"shonan-summer\"></a>\n\n<!-- table-layout: col-widths=\"1:110\" -->\n\n| Spot | Shots | Baskets | Rebound |\n| :--- | ---: | ---: | :---: |\n| Left corner | 50 | 28 | Right |\n| Free throw | 50 | 36 | Underneath |\n| Right corner | 50 | 31 | Left |\n| Inside | 50 | 44 | At our feet |\n\n> [!NOTE]\n> We switched places for the last set. That row is in my handwriting.\n\n#### The left hand\n\nIn round ninety-nine, Makoto said his wrist hurt from keeping score. My turn to chase the ball. He sank eight in a row with his left hand. The ninth slipped between my legs and rolled under the bleachers.\n\n>>>\n“You have to practice rebounding too?”\n\n“What did you think I did down here all summer? Watch the sea?”\n>>>\n\nReaching under the bench, I came up with a key. Two lines were carved into its wooden tag. **The last person out** was clear enough. Sweat had worn away the rest.\n\n> [!TIP]\n> Watch the spin. A left-handed bank shot kicks the other way.\n\n***Makoto’s rule***　Misses count. Four sets of $n=50$ give us \\(200\\) attempts. We’re short \\\\(2\\\\) stars. That leaves $`1`$ for each of us tomorrow.\n\n$$\n\\frac{20000-99\\times 200}{100}=2\n$$\n\n<!-- fold -->\n\n**Chalk on the back of the scoreboard**\n\n    L  ○○○○○○○○×   Under the bench\n    R  └───────→    Found the key here\n\n<!-- /fold -->\n\n```javascript title=\"Round 99\" {2-4,8} max-lines=6\nconst shots = [\n  { spot: 'left', hits: 28 },\n  { spot: 'line', hits: 36 },\n  { spot: 'right', hits: 31 },\n  { spot: 'inside', hits: 44 }\n]\nconst hits = shots.reduce((n, shot) => n + shot.hits, 0)\nconst attempts = shots.length * 50\nconsole.log(hits, attempts - hits)\n```\n\n> [!WARNING]\n> The west door locks behind you. Keep a hand on it until you have the key.\n\n<!-- tabs -->\n\n### | The way home\n\n```mermaid\nflowchart TD\n  A[Gym] --> B[Downhill]\n  B --> C[Level crossing]\n  C --> D[Station]\n  C --> E[Ice pops]\n```\n\n### | Four sets\n\n```vega-lite\n{\n  \"width\": 248,\n  \"height\": 148,\n  \"data\": {\n    \"values\": [\n      { \"x\": \"Left\", \"y\": 28 },\n      { \"x\": \"Free throw\", \"y\": 36 },\n      { \"x\": \"Right\", \"y\": 31 },\n      { \"x\": \"Inside\", \"y\": 44 }\n    ]\n  },\n  \"mark\": {\n    \"type\": \"bar\",\n    \"color\": \"#bc382f\",\n    \"cornerRadiusTopLeft\": 3,\n    \"cornerRadiusTopRight\": 3\n  },\n  \"encoding\": {\n    \"x\": {\n      \"field\": \"x\",\n      \"type\": \"ordinal\",\n      \"title\": null,\n      \"sort\": null,\n      \"axis\": {\n        \"labelAngle\": 0\n      }\n    },\n    \"y\": {\n      \"field\": \"y\",\n      \"type\": \"quantitative\",\n      \"title\": \"Baskets\",\n      \"axis\": {\n        \"tickMinStep\": 1\n      }\n    }\n  }\n}\n```\n\n### | Lockup\n\n```flowchart\nst=>start: Pack up\nready=>condition: Anyone left\na=>operation: Pass on the key\nb=>operation: Lock the door\nst->ready\nready(yes)->a\nready(no)->b\n```\n\n### | At the door\n\n```sequence\nRookie->Me: Coming back tomorrow\nMe-->Rookie: See you at six\nRookie->Me: In the morning\nMe-->Rookie: Before the sun comes up\n```\n\n````markdown title=\"PlantUML\"\n```plantuml\n@startuml\nRookie -> Me: Coming back tomorrow\nMe --> Rookie: See you at six\nRookie -> Me: In the morning\nMe --> Rookie: Before the sun comes up\n@enduml\n```\n````\n\n<!-- /tabs -->\n\n##### Last one out\n\nA first-year kid appeared at the door. His red schoolbag was wider than his shoulders. His laces were loose. He couldn’t take his eyes off the ball cart.\n\n- One ball left.\n- Two tickets home.\n  - Both useless once the train had gone.\n\nI crossed out [-Lock up-] and wrote {+Leave the lights on+}.\n\n<!-- fold open -->\n\n**A rubbing of the key tag**\n\n<!-- drawing-layout: width=\"280\" -->\n\n![The court on the key tag](data:application/x-excalidraw;base64,eyJ0eXBlIjoiZXhjYWxpZHJhdyIsInZlcnNpb24iOjIsImVsZW1lbnRzIjpbeyJ0eXBlIjoibGluZSIsIngiOjksInkiOjcsIndpZHRoIjoyMjIsImhlaWdodCI6MTEwLCJwb2ludHMiOltbMCwwXSxbMjIyLDBdLFsyMjIsMTEwXSxbMCwxMTBdLFswLDBdXSwic3Ryb2tlQ29sb3IiOiIjMjYzOTUwIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjIxfSx7InR5cGUiOiJsaW5lIiwieCI6MTIwLCJ5Ijo3LCJ3aWR0aCI6MCwiaGVpZ2h0IjoxMTAsInBvaW50cyI6W1swLDBdLFswLDExMF1dLCJzdHJva2VDb2xvciI6IiMyNjM5NTAiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjJ9LHsidHlwZSI6ImxpbmUiLCJ4Ijo5LCJ5Ijo0MSwid2lkdGgiOjM5LCJoZWlnaHQiOjQyLCJwb2ludHMiOltbMCwwXSxbMzksMF0sWzM5LDQyXSxbMCw0Ml1dLCJzdHJva2VDb2xvciI6IiMyNjM5NTAiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjN9LHsidHlwZSI6ImxpbmUiLCJ4IjoyMzEsInkiOjQxLCJ3aWR0aCI6MzksImhlaWdodCI6NDIsInBvaW50cyI6W1swLDBdLFstMzksMF0sWy0zOSw0Ml0sWzAsNDJdXSwic3Ryb2tlQ29sb3IiOiIjMjYzOTUwIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjI0fSx7InR5cGUiOiJsaW5lIiwieCI6OTMsInkiOjYyLCJ3aWR0aCI6NTQsImhlaWdodCI6NDgsInBvaW50cyI6W1swLDBdLFs3LC0xN10sWzI3LC0yNF0sWzQ3LC0xN10sWzU0LDBdLFs0NywxN10sWzI3LDI0XSxbNywxN10sWzAsMF1dLCJzdHJva2VDb2xvciI6IiMyNjM5NTAiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjV9LHsidHlwZSI6ImxpbmUiLCJ4IjoyNiwieSI6NjAsIndpZHRoIjo5NCwiaGVpZ2h0IjozNSwicG9pbnRzIjpbWzAsMF0sWzMyLC0zM10sWzYzLC0xMl0sWzk0LDJdXSwic3Ryb2tlQ29sb3IiOiIjYzAzNTJjIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjI2fV0sImFwcFN0YXRlIjp7Im5hbWUiOiJzaG9uYW4tc3VtbWVyIiwidmlld0JhY2tncm91bmRDb2xvciI6IiNmOWVkZGQifX0=)\n\n1. Lay thin paper over the tag.\n   a. Rub with the side of a pencil.\n   b. Change direction near the hole for the string.\n2. Read the words out loud.\n\n> [!CAUTION]\n> There’s a splinter along the edge. Mind your thumb.\n\n<!-- /fold -->\n\n<u>What did the second line say?</u> <u data-blank=\"Opens up for the first one in\">＿＿＿＿</u>\n\n```input\nOpens up for the first one in.\n```\n\n> [!IMPORTANT]\n> ==Six tomorrow, west door.== Bring the ball. I have the key.\n\n---\n\n###### Star number two hundred\n\nWe took a hundred shots each in the morning. The kid was waiting on the baseline. He caught the first rebound off the left edge. Makoto handed him the last star and pointed at the zero.\n\nThe kid stood on tiptoe and put the two stars side by side.\n\n> “Keep the ball. I’ll meet you at the usual spot tomorrow.”\n\nThe kid bought us three ice pops that morning. The third was orange. Years later I went back to <ruby>湘南<rt>Shonan</rt></ruby>. The gym had a new lock. The woman at the shop recognized me, slid open the freezer and asked if the third one was still orange.\n\n<a name=\"shonan-summer-folio\"></a>\n\n<details>\n<summary>Back of the tag</summary>\n<p>The school paper kept the rubbing. Press <kbd>Esc</kbd> to leave the preview.</p>\n</details>\n\n[key]: #shonan-summer-folio \"Back of the tag\"\n\n[^star]: We cut the stars from old tickets. The dates are on the backs.\\\n    <abbr title=\"Shonan Basketball Club\">SBC</abbr>~10~ · 99^th^ round · \\* West door\n\n    **Archive** · https://example.org/shonan-summer · <https://example.org/> · gym@example.org\n",
+      "zh": ";;;\n{\"赛季\": \"湘南 · 暑期自主训练\", \"球衣\": 10}\n;;;\n\n# 湘南夏日\n\n> 后来我们谁也没打进职业联赛。可一听见球鞋擦过木地板的声音，我还是会回头。\n\n两万次投篮\n----------\n\n暑假的第一天，体育馆里只有我们两个。他在篮下捡球，我站在罚球线上。每投一百次，就在墙上贴一颗星。等到投满 **20,000** 次，我们就有了一整片银河。\n\n他叫阿诚。第一天贴歪的那颗星，到现在还挂在记分牌的零上面。[^star]\n\n### 放学后的加练\n\n- [x] 擦干篮板下的水渍，把球车推到左侧底线\n- [x] 从四个位置各投 `50` 球，记下命中数\n- [ ] 赶在末班电车前，去海边买两支冰棍\n\n我在校队穿 *十号*。阿诚没有号码。他的名字在教练那张~~候补名单~~的背面，旁边画着一只很小的左手。\n\n:basketball:　[最后一次合练](#shonan-summer)　·　[钥匙牌背面][key]\n\n![钥匙牌、篮筐与一记擦板球](./featured/shonan-summer.svg \"旧球馆 · 西门\")\n\n<a name=\"shonan-summer\"></a>\n\n<!-- table-layout: col-widths=\"1:110\" -->\n\n| 位置 | 出手 | 命中 | 篮板落点 |\n| :--- | ---: | ---: | :---: |\n| 左底角 | 50 | 28 | 右侧 |\n| 罚球线 | 50 | 36 | 篮下 |\n| 右底角 | 50 | 31 | 左侧 |\n| 篮下 | 50 | 44 | 脚边 |\n\n> [!NOTE]\n> 最后一组换了人。看字迹就知道，那一栏是我记的。\n\n#### 左手的秘密\n\n第九十九轮，阿诚把练习簿递给我，说手腕疼，今天换我捡球。他用左手投进了头八个。第九个弹了出来，我伸手去接，球却从两腿之间滚到了看台底下。\n\n>>>\n“捡球也得练？”\n\n“你以为我每天站这儿，在看海啊？”\n>>>\n\n我趴下去摸球，摸出一串旧钥匙。木牌背面刻着两行字，第一行是 **最后一个走的人**，第二行让汗磨平了。\n\n> [!TIP]\n> 看球离手时的旋转。左手投出去的球，碰板以后会往另一边跑。\n\n***阿诚的算法***　投失也算一次。每一组 $n=50$，每轮四组共 \\(200\\) 次。打完这轮，墙上还差 \\\\(2\\\\) 颗星，正好够明天一人贴 $`1`$ 颗。\n\n$$\n\\frac{20000-99\\times 200}{100}=2\n$$\n\n<!-- fold -->\n\n**记分牌背面的粉笔印**\n\n    左  ○○○○○○○○×  第九个落在看台下\n    右  └───────→   钥匙就在这里\n\n<!-- /fold -->\n\n```javascript title=\"第九十九轮记分簿\" {2-4,8} max-lines=6\nconst shots = [\n  { spot: 'left', hits: 28 },\n  { spot: 'line', hits: 36 },\n  { spot: 'right', hits: 31 },\n  { spot: 'inside', hits: 44 }\n]\nconst hits = shots.reduce((n, shot) => n + shot.hits, 0)\nconst attempts = shots.length * 50\nconsole.log(hits, attempts - hits)\n```\n\n> [!WARNING]\n> 西门一关上就会反锁。钥匙还在馆里，千万别松手。\n\n<!-- tabs -->\n\n### | 回家路线\n\n```mermaid\nflowchart TD\n  A[体育馆] --> B[下坡路]\n  B --> C[电车道口]\n  C --> D[车站]\n  C --> E[冰棍摊]\n```\n\n### | 四组投篮\n\n```vega-lite\n{\n  \"width\": 248,\n  \"height\": 148,\n  \"data\": {\n    \"values\": [\n      { \"x\": \"左底角\", \"y\": 28 },\n      { \"x\": \"罚球线\", \"y\": 36 },\n      { \"x\": \"右底角\", \"y\": 31 },\n      { \"x\": \"篮下\", \"y\": 44 }\n    ]\n  },\n  \"mark\": {\n    \"type\": \"bar\",\n    \"color\": \"#bc382f\",\n    \"cornerRadiusTopLeft\": 3,\n    \"cornerRadiusTopRight\": 3\n  },\n  \"encoding\": {\n    \"x\": {\n      \"field\": \"x\",\n      \"type\": \"ordinal\",\n      \"title\": null,\n      \"sort\": null,\n      \"axis\": {\n        \"labelAngle\": 0\n      }\n    },\n    \"y\": {\n      \"field\": \"y\",\n      \"type\": \"quantitative\",\n      \"title\": \"命中数\",\n      \"axis\": {\n        \"tickMinStep\": 1\n      }\n    }\n  }\n}\n```\n\n### | 值日\n\n```flowchart\nst=>start: 收球\nready=>condition: 还有人吗\na=>operation: 留下钥匙\nb=>operation: 锁好门\nst->ready\nready(yes)->a\nready(no)->b\n```\n\n### | 门外的对话\n\n```sequence\n学弟->我: 你明天来吗\n我-->学弟: 六点见\n学弟->我: 早上吗\n我-->学弟: 趁太阳还没出来\n```\n\n````markdown title=\"PlantUML\"\n```plantuml\n@startuml\n学弟 -> 我: 你明天来吗\n我 --> 学弟: 六点见\n学弟 -> 我: 早上吗\n我 --> 学弟: 趁太阳还没出来\n@enduml\n```\n````\n\n<!-- /tabs -->\n\n##### 最后一个走的人\n\n学弟来借球时，我们正要走。他背着一个比肩膀还宽的红书包，鞋带散了，眼睛直往球车里瞟。\n\n- 球车里还剩一只球。\n- 我们还有两张车票。\n  - 一张是阿诚的，一张是我的。末班车刚从窗外开过去。\n\n我把值日表上的 [-锁门-] 改成了 {+留灯+}。\n\n<!-- fold open -->\n\n**木牌上的铅笔拓片**\n\n<!-- drawing-layout: width=\"280\" -->\n\n![木牌背面的球场](data:application/x-excalidraw;base64,eyJ0eXBlIjoiZXhjYWxpZHJhdyIsInZlcnNpb24iOjIsImVsZW1lbnRzIjpbeyJ0eXBlIjoibGluZSIsIngiOjksInkiOjcsIndpZHRoIjoyMjIsImhlaWdodCI6MTEwLCJwb2ludHMiOltbMCwwXSxbMjIyLDBdLFsyMjIsMTEwXSxbMCwxMTBdLFswLDBdXSwic3Ryb2tlQ29sb3IiOiIjMjYzOTUwIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjIxfSx7InR5cGUiOiJsaW5lIiwieCI6MTIwLCJ5Ijo3LCJ3aWR0aCI6MCwiaGVpZ2h0IjoxMTAsInBvaW50cyI6W1swLDBdLFswLDExMF1dLCJzdHJva2VDb2xvciI6IiMyNjM5NTAiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjJ9LHsidHlwZSI6ImxpbmUiLCJ4Ijo5LCJ5Ijo0MSwid2lkdGgiOjM5LCJoZWlnaHQiOjQyLCJwb2ludHMiOltbMCwwXSxbMzksMF0sWzM5LDQyXSxbMCw0Ml1dLCJzdHJva2VDb2xvciI6IiMyNjM5NTAiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjN9LHsidHlwZSI6ImxpbmUiLCJ4IjoyMzEsInkiOjQxLCJ3aWR0aCI6MzksImhlaWdodCI6NDIsInBvaW50cyI6W1swLDBdLFstMzksMF0sWy0zOSw0Ml0sWzAsNDJdXSwic3Ryb2tlQ29sb3IiOiIjMjYzOTUwIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjI0fSx7InR5cGUiOiJsaW5lIiwieCI6OTMsInkiOjYyLCJ3aWR0aCI6NTQsImhlaWdodCI6NDgsInBvaW50cyI6W1swLDBdLFs3LC0xN10sWzI3LC0yNF0sWzQ3LC0xN10sWzU0LDBdLFs0NywxN10sWzI3LDI0XSxbNywxN10sWzAsMF1dLCJzdHJva2VDb2xvciI6IiMyNjM5NTAiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjV9LHsidHlwZSI6ImxpbmUiLCJ4IjoyNiwieSI6NjAsIndpZHRoIjo5NCwiaGVpZ2h0IjozNSwicG9pbnRzIjpbWzAsMF0sWzMyLC0zM10sWzYzLC0xMl0sWzk0LDJdXSwic3Ryb2tlQ29sb3IiOiIjYzAzNTJjIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjI2fV0sImFwcFN0YXRlIjp7Im5hbWUiOiJzaG9uYW4tc3VtbWVyIiwidmlld0JhY2tncm91bmRDb2xvciI6IiNmOWVkZGQifX0=)\n\n1. 把薄纸蒙在木牌上。\n   a. 用铅笔侧面轻轻蹭。\n   b. 靠近穿绳的孔时，换个方向。\n2. 把看见的字念出来。\n\n> [!CAUTION]\n> 木牌边缘起了刺。别用手指去试。\n\n<!-- /fold -->\n\n<u>第二行刻的是什么？</u> <u data-blank=\"替明天第一个来的人开门\">＿＿＿＿</u>\n\n```input\n替明天第一个来的人开门。\n```\n\n> [!IMPORTANT]\n> ==明早六点，西门见。== 带上球。钥匙在我这里。\n\n---\n\n###### 第二百颗星\n\n第二天我们一人投了一百次。学弟站在底线，第一次就接住了那个从左边弹出去的球。阿诚把最后一颗星递给他，又指了指记分牌上的零。\n\n他踮起脚，把两颗星贴在了一起。\n\n> “球你带着吧。明天，我还在老地方等你。”\n\n那天学弟跑去买了三支冰棍，第三支是橘子味的。很多年后，我回到<ruby>湘南<rt>しょうなん</rt></ruby>，西门换了新锁。卖冰棍的阿姨还认得我，拉开冰柜，问我今天的第三支还要不要橘子味。\n\n<a name=\"shonan-summer-folio\"></a>\n\n<details>\n<summary>钥匙牌背面</summary>\n<p>校刊重印时保留了铅笔拓片。按 <kbd>Esc</kbd> 退出预览。</p>\n</details>\n\n[key]: #shonan-summer-folio \"钥匙牌背面\"\n\n[^star]: 我们用旧车票剪星星，票上的日期都在背面。\\\n    <abbr title=\"湘南篮球社\">SBC</abbr>~10~ · 第 99^轮^ · \\* 西门\n\n    **编目：**球馆 https://example.org/shonan-summer · <https://example.org/> · gym@example.org\n"
+    },
+    "scene": {
+      "effect": "coastLine",
+      "music": "flight",
+      "ambient": "waves",
+      "effects": "bell",
+      "primary": "#719836",
+      "secondary": "#e1b634"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeThumbnailZoom: 0.46;\n  --themeThumbnailTitlePadding: 30px;\n  --themeThumbnailTitleWrap: normal;\n  --proseAccent: var(--themeColor);\n  --codeBlockBgColor: var(--folio-quote);\n  --codeBlockColor: var(--editorColor);\n  --inputBgColor: var(--folio-tint);\n  --iconColor: var(--folio-soft);\n  --headingColor: var(--folio-ink);\n  --h1-color: var(--h1Color);\n  --h2-color: var(--h2Color);\n  --h3-color: var(--h3Color);\n  --h4-color: var(--h4Color);\n  --h5-color: var(--h5Color);\n  --h6-color: var(--h6Color);\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --highlightColor: var(--folio-mark);\n  --selectionColor: var(--themeColor20);\n  --sideBarBorderColor: var(--folio-rule);\n  --sideBarColor: var(--editorColor);\n  --sideBarTitleColor: var(--folio-ink);\n  --sideBarTextColor: var(--folio-soft);\n  --sideBarIconColor: var(--folio-soft);\n  --sideBarItemHoverBgColor: var(--themeColor10);\n  --itemBgColor: var(--themeColor10);\n  --buttonPrimaryBgColor: var(--themeColor);\n  --buttonPrimaryBgColorHover: color-mix(in srgb, var(--themeColor), var(--folio-ink) 22%);\n  --buttonPrimaryFontColor: var(--editorBgColor);\n  --buttonPrimaryFontColorHover: var(--editorBgColor);\n  --buttonPrimaryBgColorActive: var(--buttonPrimaryBgColorHover);\n  --buttonPrimaryFontColorActive: var(--editorBgColor);\n  --floatBgColor: var(--folio-quote);\n  --floatFontColor: var(--editorColor);\n  --floatHoverColor: var(--themeColor10);\n  --floatBorderColor: var(--folio-rule);\n  --strongColor: var(--folio-ink);\n  --linkColor: var(--themeColor);\n  --emColor: var(--folio-second);\n  --blockquoteTextColor: var(--folio-soft);\n  --blockquoteBorderColor: var(--folio-print);\n  --hrColor: var(--folio-rule);\n  --listMarkerColor: var(--themeColor);\n  --tableBorderColor: var(--folio-rule);\n  --theme-color: var(--themeColor);\n  --editor-bg-color: var(--editorBgColor);\n  --editor-color: var(--editorColor);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --selection-color: var(--selectionColor);\n  --list-marker-color: var(--listMarkerColor);\n  --blockquote-text-color: var(--blockquoteTextColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n  --hr-color: var(--hrColor);\n}\n.side-bar,\n.title-bar-editor-bg {\n  --editorColor: var(--sideBarColor);\n}\n.side-bar .side-bar-file.active,\n.side-bar\n  .side-bar-toc\n  .el-tree--highlight-current\n  .el-tree-node.is-current\n  > .el-tree-node__content {\n  background: var(--itemBgColor);\n  color: var(--themeColor);\n  box-shadow: none;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    margin-block: 0.5em 0.72em;\n    font-family: var(--proseFont, var(--mu-font-family));\n    font-size: 1em;\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    letter-spacing: var(--folio-prose-spacing);\n    --strong-color: var(--folio-ink);\n    --link-color: var(--themeColor);\n  }\n  :scope .mu-tight-list > li > .mu-paragraph {\n    margin: 0;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    width: auto;\n    max-width: 100%;\n    margin-block: 1.25em 0.42em;\n    padding: 0;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n    font-weight: 700;\n    line-height: 1.45;\n    letter-spacing: var(--folio-heading-spacing);\n    text-align: start;\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background: none;\n    overflow-wrap: anywhere;\n    --strong-color: currentColor;\n    --link-color: currentColor;\n  }\n  :scope\n    :is(h1, h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > span.mu-content {\n    white-space: normal;\n    text-wrap: balance;\n    overflow: visible;\n    text-overflow: clip;\n    overflow-wrap: anywhere;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::after,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::after {\n    box-sizing: border-box;\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h1Color);\n    font-size: clamp(1.8em, 7.25cqi, 2.65em);\n    margin-block: 0.6em 0.5em;\n    line-height: 1.34;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h2Color);\n    font-size: 1.62em;\n    margin-block: 1.12em 0.46em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h3Color);\n    font-size: 1.34em;\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h4Color);\n    font-size: 1.16em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h5Color);\n    font-size: 1.06em;\n    font-weight: 650;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h6Color);\n    font-size: 0.96em;\n    font-weight: 600;\n    letter-spacing: 0.09em;\n  }\n  :scope .mu-atx-heading:not(.mu-active) .mu-header-tight-space {\n    margin-left: -0.22em;\n    letter-spacing: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.12em 1.32em;\n    border: 0;\n    border-radius: 0;\n    background: var(--folio-quote);\n  }\n  :scope\n    .mu-block-quote:not(.mu-github-alert):not(\n      :has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)\n    ) {\n    padding: 0.9em 1.36em 0.9em 1.7em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    inset: 0 auto 0 0;\n    width: 3px;\n    background: var(--folio-print);\n    border-radius: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-soft);\n    margin-block: 0.45em;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:first-child {\n    margin-top: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:last-child {\n    margin-bottom: 0;\n  }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker {\n    color: var(--themeColor);\n  }\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-underline-offset: 0.24em;\n    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);\n  }\n  :scope mark {\n    background: var(--folio-mark);\n    color: var(--folio-mark-ink);\n    border-radius: 0.15em;\n    padding: 0.02em 0.16em;\n    box-decoration-break: clone;\n  }\n  :scope code.mu-inline-rule {\n    background: var(--codeBgColor);\n    color: var(--folio-inline);\n    padding: 0.1em 0.32em;\n    font-size: 0.92em;\n    border-radius: 0.26em;\n    box-decoration-break: clone;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) code.mu-inline-rule {\n    padding: 0;\n    color: inherit;\n    background: transparent;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1px;\n    border: none !important;\n    background: var(--folio-rule) !important;\n  }\n  :scope .mu-content:not(.mu-hide)::selection,\n  :scope .mu-content :not(.mu-hide)::selection {\n    background: var(--themeColor30);\n    color: inherit;\n  }\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox::before {\n  border: 1px solid var(--themeColor);\n  background: var(--folio-tint);\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n  background: var(--themeColor);\n}\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: var(--folio-soft);\n}\n.mu-container .mu-table-inner {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n  font-variant-numeric: tabular-nums;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--folio-tint);\n  color: var(--folio-ink);\n}\n.mu-container .mu-code-block {\n  border: 1px solid var(--folio-rule);\n  border-radius: var(--folio-code-radius);\n}\n.mu-container .mu-code-panel {\n  --editor-color: var(--codeBlockColor);\n  --editor-color-50: var(--folio-soft);\n  --mu-code-line-highlight: var(--themeColor10);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n}\n.mu-container pre.mu-code-panel > code.mu-code {\n  color: var(--codeBlockColor);\n  text-shadow: none;\n}\n.mu-container pre.mu-code-panel .token {\n  text-shadow: none;\n}\n.mu-container\n  pre.mu-code-panel\n  .token:is(.keyword, .atrule, .tag, .function, .class-name, .selector) {\n  color: var(--themeColor);\n}\n.mu-container pre.mu-code-panel .token:is(.operator, .boolean, .number, .property, .variable) {\n  color: var(--folio-second);\n  background: transparent;\n}\n.mu-container pre.mu-code-panel .token:is(.comment, .prolog, .punctuation) {\n  color: var(--folio-soft);\n}\n.mu-container pre.mu-code-panel .token:is(.string, .char, .attr-value, .builtin) {\n  color: var(--folio-literal);\n}\n.source-code .CodeMirror[class] {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n}\n.source-code .CodeMirror[class] :is(.cm-header, .cm-link, .cm-url, .cm-keyword) {\n  color: var(--themeColor);\n}\n.source-code .CodeMirror[class] :is(.cm-comment, .cm-quote, .CodeMirror-linenumber) {\n  color: var(--folio-soft);\n}\n.source-code .CodeMirror[class] :is(.cm-string, .cm-string-2, .cm-variable-2) {\n  color: var(--folio-literal);\n}\n",
+    ":root {\n  --folio-prose-spacing: 0.026em;\n  --folio-heading-spacing: 0.045em;\n  --folio-code-radius: 7px;\n  --codeBgColor: var(--folio-tint);\n  --themeThumbnailTitlePadding: 0.14em;\n  --h2Color: var(--folio-ink);\n  --h3Color: var(--themeColor);\n  --h4Color: var(--folio-second);\n  --h5Color: var(--folio-inline);\n  --h6Color: var(--folio-soft);\n  --story-font: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif;\n  --cover-font: var(--story-font);\n  --strongColor: var(--themeColor);\n}\n.use-theme-font .mu-container {\n  --proseFont: var(--story-font);\n  --proseHeadingFont: var(--story-font);\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-align: calc(100% - var(--am-width));\n    --am-feather: linear-gradient(90deg, transparent, black 22%);\n    padding: 0.24em calc(var(--am-width) * 0.57) 0.24em min(5%, 54px);\n    align-content: center;\n    border-radius: 8px;\n    box-shadow: 0 4px 18px #1b252c0d;\n    font: 900 clamp(1.5em, min(var(--cover-size), 4cqi + 4px), 2.55em) / 1.18 var(--cover-font);\n    letter-spacing: 0.04em;\n    text-wrap: balance;\n    overflow-wrap: anywhere;\n    text-shadow: var(--cover-shadow);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    content: var(--cover-caption);\n    position: static;\n    display: block;\n    width: fit-content;\n    margin-top: 1.6cqi;\n    color: var(--caption-color, currentColor);\n    font: 750 clamp(10px, 1.75cqi, 18px) / 1.35 var(--caption-font, var(--story-font));\n    letter-spacing: 0.18em;\n    text-shadow: none;\n    white-space: nowrap;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: 0.14em 2.9em 0.14em 2.08em;\n    font-family: var(--story-font);\n    font-weight: 800;\n    background: var(--chapter-rule) center right 2.8em / calc(100% - 5.2em) 2px no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    background-color: var(--editorBgColor);\n    padding-right: 0.56em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    width: fit-content;\n    max-width: 100%;\n  }\n  :scope .mu-paragraph {\n    --strong-color: var(--themeColor);\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: '';\n    top: 50%;\n    translate: 0 -50%;\n    width: 1.72em;\n    height: 1.72em;\n    left: 0;\n    background: var(--chapter-icon) center / contain no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    left: auto;\n    right: 0.1em;\n    width: 2.22em;\n    background-image: var(--chapter-end);\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-left: 1.34em;\n    font-size: 1.22em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    top: 50%;\n    left: 0.12em;\n    translate: 0 -50%;\n    width: 0.85em;\n    height: 0.85em;\n    background: var(--subheading-mark);\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 0.82em;\n    background: linear-gradient(var(--folio-print), var(--folio-print)) left center / 0.22em 80% no-repeat;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    width: fit-content;\n    background: linear-gradient(transparent 68%, var(--folio-mark) 68%);\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 1.9em;\n    background: linear-gradient(var(--folio-soft), var(--folio-soft)) left center / 1.24em 1px no-repeat;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    border-radius: 4px;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-ink);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child):not(:has(.mu-inline-image, .mu-embedded-image, video)) {\n    padding: 1em 16% 1em 3em;\n    background: var(--quote-symbol) left 1em center / 1.25em auto no-repeat,\n      var(--quote-icon) right 2.4% center / 11% auto no-repeat var(--folio-quote);\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    background: linear-gradient(to right, var(--folio-rule) calc(50% - 1.7em), transparent 0 calc(50% + 1.7em), var(--folio-rule) 0) !important;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::after {\n    content: '';\n    position: absolute;\n    pointer-events: none;\n    top: calc(50% - 0.75em);\n    left: calc(50% - 0.75em);\n    width: 1.5em;\n    height: 1.5em;\n    background: var(--divider-icon) center / contain no-repeat;\n  }\n  @container (width < 500px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: clamp(1.35em, 5cqi, 1.6em);\n    }\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: 1.34em;\n      padding-right: 0;\n      background: none;\n    }\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n      display: none;\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 6%;\n    }\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n      display: none;\n    }\n  }\n}\n",
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fffdf8;\n  --editorColor: #2b3746;\n  --themeColor: #b92e28;\n  --sideBarBgColor: #f4f4f1;\n  --folio-ink: #192e47;\n  --folio-soft: #5c6270;\n  --folio-rule: #e4d9ce;\n  --folio-print: #cb3a31;\n  --folio-second: #266678;\n  --folio-tint: #fceddf;\n  --folio-quote: #fcf0e7;\n  --folio-inline: #9e281e;\n  --folio-literal: #296449;\n  --folio-mark: #ffdc92;\n  --folio-mark-ink: #192e47;\n  --h1Color: #132941;\n  --cover-sky: #b5daf2;\n  --cover-veil: #fffdf8c2;\n  --cover-art: am-file(assets/themes/shonan-summer.webp);\n  --cover-caption: 'SHONAN SUMMER';\n  --chapter-icon: am-file(assets/themes/shonan-mark.svg);\n  --divider-icon: am-file(assets/themes/shonan-divider.svg);\n  --quote-icon: am-file(assets/themes/shonan-detail.svg);\n  --quote-symbol: am-file(plugins/shonan-summer/5/art-3d26077d44a2f4eb.svg);\n  --cover-font: KaiTi, 'Kaiti SC', STKaiti, 'Noto Serif SC', serif;\n  --cover-size: 8.05cqi;\n  --cover-shadow: 0.03em 0.03em #fffa;\n  --caption-font: Arial, sans-serif;\n  --chapter-rule: linear-gradient(90deg, #c33529 35%, #e6c6ba 35%);\n  --chapter-end: linear-gradient(112deg, transparent 12%, #d9342b 12% 27%, transparent 27% 34%, #d9342b 34% 49%, transparent 49% 56%, #192e47 56% 87%, transparent 87%);\n  --subheading-mark: linear-gradient(108deg, transparent 21%, #c03322 21% 46%, transparent 46% 52%, #ef8058 52% 76%, transparent 76%);\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-block: 0.14em 1.16em;\n    letter-spacing: -0.02em;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    width: fit-content;\n    max-width: 100%;\n    background: am-file(assets/themes/shonan-title.svg) bottom left / 100% 0.3em no-repeat;\n    padding-bottom: 0.25em;\n    -webkit-text-stroke: 0.015em;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(> .mu-content:not(:empty))::after {\n    padding: 0 0.8em;\n    margin: 1.2cqi 0 0 1cqi;\n    border-inline: 0.45em double #c4332e;\n    font-weight: 900;\n    transform: skew(-12deg);\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {\n    rotate: -8deg;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    height: 0.65em;\n  }\n}\n",
+    ":root {\n  --am-scene-anchor: --am-original;\n}\n@property --am-glint {\n  syntax: '<color>';\n  inherits: false;\n  initial-value: transparent;\n}\n@keyframes am-cover-glow {\n  0%, 100% { --am-glint: transparent; }\n  50% { --am-glint: color-mix(in srgb, var(--am-color) 45%, transparent); }\n}\n@media screen {\n  [data-motion-theme] .mu-container > h1:is(:first-of-type, :hover, .mu-active)::before {\n    animation: var(--am-glow, none) 4s ease-in-out infinite;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    /* Beyond the 10:1 panorama, grow the whole scene at its native aspect ratio. */\n    --am-height: var(--cover-height, max(10cqi, min(100cqi / 3, 15.4cqi + 73px, 210px)));\n    --am-width: calc(3 * var(--am-height));\n    --am-wash: transparent;\n    --am-tint: color-mix(in srgb, var(--cover-sky) 60%, transparent);\n    --am-landscape:\n      linear-gradient(var(--am-tint), var(--am-tint)),\n      var(--am-panorama, none) right center / auto var(--am-height) no-repeat;\n    min-height: var(--am-height);\n    margin-block: 22px 18px;\n    background: var(--am-extension, var(--am-landscape)) var(--cover-sky);\n    overflow-wrap: anywhere;\n  }\n\n  /* The 3:1 frame is also the anchor for effects when the title needs extra lines. */\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: calc(50% - var(--am-height) / 2) auto auto var(--am-align);\n    width: var(--am-width);\n    height: var(--am-height);\n    border-radius: inherit;\n    mask-image: var(--am-feather);\n    background:\n      radial-gradient(circle at var(--am-light, center), var(--am-glint, transparent), transparent 11%),\n      linear-gradient(var(--am-wash), var(--am-wash)), var(--am-picture, var(--cover-art)) center / contain no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type::before {\n    anchor-name: var(--am-gallery-anchor, var(--am-frame-name, --am-original));\n  }\n  @container (width < 440px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-feather: none;\n      --am-wash: color-mix(in srgb, var(--cover-veil) 52%, transparent);\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-wash: var(--cover-veil);\n      background: var(--cover-sky);\n    }\n  }\n}\n",
+    ":root{--am-art-1:var(--cover-art);--am-wide-1:am-file(themeCovers/art/shonan-summer-1-wide.webp);--am-wide-2:am-file(themeCovers/art/shonan-summer-2-wide.webp);--am-art-2:am-file(themeCovers/art/shonan-summer-2.webp);--am-light-2:84% 20%;--am-color-2:#ffe199;--am-wide-3:am-file(themeCovers/art/shonan-summer-3-wide.webp);--am-art-3:am-file(themeCovers/art/shonan-summer-3.webp);--am-light-3:69% 74%;--am-color-3:#ffb575;--am-wide-4:am-file(themeCovers/art/shonan-summer-4-wide.webp);--am-art-4:am-file(themeCovers/art/shonan-summer-4.webp);--am-light-4:56% 52%;--am-color-4:#c3faff;--am-wide-5:am-file(themeCovers/art/shonan-summer-5-wide.webp);--am-art-5:am-file(themeCovers/art/shonan-summer-5.webp);--am-light-5:75% 52%;--am-color-5:#ffe186}",
+    "@keyframes am-shonan-lamp {\n  0%, 43%, 100% {\n    background: radial-gradient(circle at 36% 32%, #ffecbc, #ff3416 48%, #c82213);\n    box-shadow: 0 0 1.35cqi 0.52cqi #ff512195;\n    opacity: 1;\n  }\n  50%, 93% {\n    background: #300d13;\n    box-shadow: none;\n    opacity: 0.88;\n  }\n}\n@keyframes am-reflection {\n  0%, 35%, 85%, 100% { opacity: 0; scale: 0.25; }\n  60% { opacity: 1; scale: 1; translate: -35% -61%; }\n}\n@keyframes am-meadow {\n  0%, 100% { transform: translate(-6cqi, 8cqh) rotate(-22deg); }\n  30% { transform: translate(9cqi, -14cqh) rotate(17deg); }\n  55% { transform: translate(19cqi, 4cqh) rotate(36deg); }\n  76% { transform: translate(6cqi, 17cqh) rotate(-8deg); }\n}\n@keyframes am-digitize {\n  0% { opacity: 0; transform: translate(-7cqi, 16cqh) scale(0.4); }\n  40%, 62% { opacity: 0.9; }\n  100% { opacity: 0; transform: translate(5cqi, -16cqh) scale(1.2); }\n}\n@keyframes am-sailing {\n  0% { opacity: 0; offset-distance: 0%; }\n  8%, 92% { opacity: 1; }\n  100% { opacity: 0; offset-distance: 100%; }\n}\n@keyframes am-soar {\n  0% { opacity: 0; transform: translate(-11cqi, 18cqh) rotate(-10deg); }\n  26%, 66% { opacity: 1; }\n  45% { transform: translate(4cqi, -2cqh) rotate(5deg); }\n  100% { opacity: 0; transform: translate(24cqi, -24cqh) rotate(-18deg); }\n}\n@keyframes am-beat {\n  0%, 28%, 100% { rotate: calc(13deg * var(--side)); }\n  55% { rotate: calc(-23deg * var(--side)); }\n}\n@keyframes am-spray {\n  0% { opacity: 0; transform: translate(0, 0); }\n  42% { opacity: 0.98; transform: translate(-2cqi, -9cqh); }\n  100% { opacity: 0; transform: translate(-4cqi, 4cqh); }\n}\n@keyframes am-bounce {\n  0%, 12%, 32%, 44%, 100% { translate: 0 0; }\n  22% { translate: 0 -0.8em; }\n  38% { translate: 0 -0.35em; }\n}\n@media screen {\n  .theme-motion-scene .am-title-fx:has(.am-crossing, .am-beacon, .am-pixel) {\n    mask-image: none;\n  }\n  .am-crossing {\n    translate: -50% -50%;\n    width: 2%;\n    height: 6%;\n    border-radius: 50%;\n  }\n  .am-pixel {\n    background: currentColor;\n    box-shadow: 0 0 6px currentColor;\n  }\n  .am-gull {\n    width: 3.3%;\n    height: 4.8%;\n    filter: drop-shadow(0 1px 0.6px #824a2e);\n  }\n  .am-pinon {\n    --side: 1;\n    position: absolute;\n    width: 52%;\n    height: 100%;\n    border-radius: 80% 90% 0 0;\n    border-top: max(1px, 0.36cqi) solid #fff9de;\n    transform-origin: right center;\n    animation: am-beat 1.48s ease-in-out infinite;\n  }\n  .am-pinon:last-child {\n    --side: -1;\n    right: 0;\n    transform-origin: left center;\n  }\n  .am-beacon {\n    offset-anchor: 0 0;\n    filter: drop-shadow(0 0 7px #e56b14);\n  }\n  .am-bubble {\n    border-radius: 50%;\n    border: 1px solid;\n    background: radial-gradient(circle at 24% 22%, #e0a354 8%, transparent 22%);\n  }\n  [data-motion-theme='shonan-summer']:has(> .theme-motion-scene > .am-air) .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: am-bounce 5s ease-in-out infinite;\n  }\n  [data-motion-paused] .mu-container .mu-thematic-break::after {\n    animation-play-state: paused !important;\n  }\n}\n@keyframes am-sol {\n  to { rotate: 360deg; }\n}\n@keyframes am-swing {\n  0%, 100% { rotate: -10deg; }\n  50% { rotate: 10deg; }\n}\n",
+    "@keyframes am-rain-ripple {\n  from { scale: 0.1; opacity: 0; }\n  22% { opacity: 0.72; }\n  to { scale: 1.3; opacity: 0; }\n}\n.theme-motion-scene .am-rain-ripple {\n  position: absolute;\n  aspect-ratio: 5;\n  border: 1px solid #edbdffa8;\n  border-radius: 50%;\n}\n@keyframes am-bell-rain {\n  from { translate: 0 -28px; opacity: 0; }\n  30%, 75% { opacity: 0.55; }\n  to { translate: -18cqh 100cqh; opacity: 0; }\n}\n.theme-motion-scene .am-bell-rain {\n  top: 0;\n  width: 1px;\n  rotate: 10deg;\n  background: linear-gradient(transparent, #d5d8e798);\n}\n@keyframes am-dial {\n  from {\n    transform: scale(var(--dial)) translateX(-78px) rotate(0turn) translateX(78px);\n  }\n  to {\n    transform: scale(var(--dial)) translateX(-78px) rotate(1turn) translateX(78px);\n  }\n}\n@keyframes am-eyes {\n  from {\n    transform: scale(var(--tsukuyomi)) translateX(-58px) rotate(0turn) translateX(58px);\n  }\n  to {\n    transform: scale(var(--tsukuyomi)) translateX(-58px) rotate(1turn) translateX(58px);\n  }\n}\n@keyframes am-seal {\n  from {\n    transform: scale(var(--konoha)) translateX(-62px) rotate(0turn) translateX(62px);\n  }\n  to {\n    transform: scale(var(--konoha)) translateX(-62px) rotate(1turn) translateX(62px);\n  }\n}\n@keyframes am-blue-disk {\n  from {\n    transform: rotate(-17deg) scale(var(--gal)) scaleY(0.56) rotate(0turn) scaleY(1.786);\n  }\n  to {\n    transform: rotate(-17deg) scale(var(--gal)) scaleY(0.56) rotate(1turn) scaleY(1.786);\n  }\n}\n@keyframes am-dust-disk {\n  from {\n    transform: rotate(-23deg) scaleY(0.46) scale(min(1.04, tan(atan2(22cqi, 143px)))) rotate(0turn);\n  }\n  to {\n    transform: rotate(-23deg) scaleY(0.46) scale(min(1.04, tan(atan2(22cqi, 143px)))) rotate(1turn);\n  }\n}\n@keyframes am-gleam {\n  0%,\n  100% {\n    opacity: 0.53;\n  }\n  50% {\n    opacity: 1;\n  }\n}\n@keyframes am-swivel {\n  from {\n    rotate: -2deg;\n  }\n  to {\n    rotate: 2deg;\n  }\n}\n@keyframes am-glide {\n  from {\n    translate: -6px 3px;\n  }\n  to {\n    translate: 4px -4px;\n  }\n}\n@keyframes am-sunrise {\n  from {\n    translate: 0 1px;\n    opacity: 0.55;\n  }\n  to {\n    translate: -32px -3px;\n    opacity: 1;\n  }\n}\n@keyframes am-tide {\n  from {\n    translate: 0 2px;\n  }\n  to {\n    translate: 0 -4px;\n  }\n}\n@keyframes am-orbit-wobble {\n  from {\n    rotate: -5deg;\n  }\n  to {\n    rotate: 6deg;\n  }\n}\n@keyframes am-near {\n  from {\n    opacity: 0.6;\n    translate: 0 0;\n  }\n  to {\n    translate: 9px -4px;\n    opacity: 1;\n  }\n}\n@keyframes am-ripple {\n  from {\n    scale: 0.4;\n    opacity: 0;\n  }\n  36% {\n    opacity: 0.85;\n  }\n  to {\n    scale: 1.65;\n    opacity: 0;\n  }\n}\n@keyframes am-spin {\n  from {\n    rotate: 0turn;\n  }\n  to {\n    rotate: 1turn;\n  }\n}\n@keyframes am-breathe {\n  0%,\n  100% {\n    opacity: 0.23;\n    scale: 0.86;\n  }\n  50% {\n    opacity: 0.91;\n    scale: 1.15;\n  }\n}\n@keyframes am-shimmer {\n  0%,\n  12% {\n    opacity: 0;\n    transform: translateX(-135%) skewX(-24deg);\n  }\n  30% {\n    opacity: 0.9;\n  }\n  53%,\n  100% {\n    opacity: 0;\n    transform: translateX(440%) skewX(-24deg);\n  }\n}\n@keyframes am-mist {\n  from {\n    translate: -12% 6%;\n  }\n  to {\n    translate: 12% -8%;\n  }\n}\n@keyframes am-path {\n  from {\n    offset-distance: 0%;\n  }\n  to {\n    offset-distance: 100%;\n  }\n}\n@keyframes am-bloom {\n  from {\n    scale: 0.82;\n    opacity: 0.42;\n  }\n  to {\n    scale: 1;\n    opacity: 0.9;\n  }\n}\n@keyframes am-glimmer {\n  0%,\n  100% {\n    opacity: 0.1;\n    scale: 0.7;\n  }\n  43% {\n    opacity: 0.96;\n    scale: 1.15;\n  }\n  55% {\n    opacity: 0.7;\n    scale: 0.85;\n  }\n}\n@keyframes am-halo {\n  0%,\n  100% {\n    opacity: 0.46;\n    translate: -10% 5%;\n    scale: 1;\n  }\n  55% {\n    opacity: 1;\n    translate: 10% -6%;\n    scale: 1.15;\n  }\n}\n@keyframes am-tilt {\n  from {\n    rotate: -11deg;\n  }\n  to {\n    rotate: 12deg;\n  }\n}\n@keyframes am-slide {\n  from {\n    translate: -4% 0;\n  }\n  to {\n    translate: 4% 5%;\n  }\n}\n@keyframes am-dash {\n  to {\n    stroke-dashoffset: -110;\n  }\n}\n@keyframes am-beam {\n  from {\n    rotate: -14deg;\n    opacity: 0.35;\n  }\n  to {\n    rotate: 16deg;\n    opacity: 1;\n  }\n}\n@keyframes am-drift {\n  0% {\n    translate: 0 -7cqh;\n    opacity: 0;\n  }\n  10% {\n    opacity: var(--strength);\n  }\n  23% {\n    translate: var(--travel) 19cqh;\n  }\n  53% {\n    translate: calc(-0.48 * var(--travel)) 52cqh;\n  }\n  75% {\n    translate: calc(0.55 * var(--travel)) 77cqh;\n  }\n  90% {\n    opacity: var(--strength);\n  }\n  100% {\n    translate: 0 105cqh;\n    opacity: 0;\n  }\n}\n@keyframes am-turn {\n  0% {\n    transform: rotateZ(0) rotateY(14deg) rotateX(35deg);\n  }\n  24% {\n    transform: rotateZ(68deg) rotateY(73deg) rotateX(-10deg);\n  }\n  56% {\n    transform: rotateZ(195deg) rotateY(6deg) rotateX(-34deg);\n  }\n  74% {\n    transform: rotateZ(232deg) rotateY(58deg) rotateX(20deg);\n  }\n  100% {\n    transform: rotateZ(360deg) rotateY(14deg) rotateX(35deg);\n  }\n}\n@keyframes am-mote {\n  0%,\n  100% {\n    opacity: 0;\n    transform: translate(-3px, 55px) scale(0.4);\n  }\n  25% {\n    opacity: 0.67;\n    transform: translate(10px, 18px) scale(0.84);\n  }\n  50% {\n    opacity: 0.88;\n    transform: translate(-8px, -10px) scale(1);\n  }\n  78% {\n    opacity: 0.25;\n    transform: translate(13px, -36px) scale(0.7);\n  }\n  99% {\n    opacity: 0;\n    transform: translate(8px, -61px) scale(0.4);\n  }\n}\n@keyframes am-shoot {\n  0%,\n  65% {\n    opacity: 0;\n    translate: 80px -37px;\n  }\n  70% {\n    opacity: 0.95;\n  }\n  83% {\n    opacity: 0;\n    translate: -180px 84px;\n  }\n  100% {\n    opacity: 0;\n    translate: -180px 84px;\n  }\n}\n@keyframes am-flight {\n  0%,\n  100% {\n    transform: translate(0, 0) rotate(-16deg);\n  }\n  22% {\n    transform: translate(18px, -38px) rotate(16deg);\n  }\n  45% {\n    transform: translate(-18px, -80px) rotate(-18deg);\n  }\n  70% {\n    transform: translate(10px, -32px) rotate(22deg);\n  }\n}\n@keyframes am-flap {\n  from {\n    scale: 1 1;\n  }\n  to {\n    scale: 0.22 0.95;\n  }\n}\n@keyframes am-satellite {\n  0% {\n    transform: rotate(0turn) translateX(var(--am-reach)) rotate(0turn);\n  }\n  50% {\n    transform: rotate(0.5turn) translateX(var(--am-reach)) rotate(-0.5turn);\n  }\n  100% {\n    transform: rotate(1turn) translateX(var(--am-reach)) rotate(-1turn);\n  }\n}\n\n@media screen {\n  @scope ([data-motion-theme]) to (pre, figure, table, :is(.mu-atx-heading,.mu-setext-heading):has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)) {\n    :scope {\n      anchor-scope: --am-title, --split-preview-active-block;\n    }\n    .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type {\n      anchor-name: --am-title;\n    }\n    :scope.split-preview-pane[data-caret-highlight] .mu-container > h1[data-split-caret-block]:first-of-type {\n      anchor-name: --am-title, --split-preview-active-block;\n    }\n    :scope[data-motion-paused] :is(h1, h2, .mu-content)::before, :scope[data-motion-paused] :is(h1, h2, .mu-content)::after, :scope[data-motion-paused] .theme-motion-scene * {\n      animation-play-state: paused !important;\n    }\n  }\n}\n[data-selection-art] .mu-container::selection,\n[data-selection-art] .mu-container *::selection {\n  background-color: transparent !important;\n}\n\n/* Preserve bright glyphs under the black core of a passing blade. */\n.theme-response[data-response='bleach-click'],\n.theme-response[data-response='bleach-double'],\n.theme-response[data-response='bleach-trail'],\n.theme-response[data-design='bleach']:not([data-response='dwell']) {\n  mix-blend-mode: lighten;\n}\n\n.theme-response[data-design='youji']:is([data-response='circle'], [data-response='arrival'], [data-response='departure'], [data-response='flick']), .theme-response[data-arc='youji']:is([data-response='open'], [data-response='leave']), .youji-gallery canvas {\n  mask-image:\n    linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent),\n    linear-gradient(transparent, #000 6%, #000 94%, transparent);\n  mask-composite: intersect;\n}\n\n@media print {\n  .theme-response,\n  .theme-motion-scene {\n    display: none !important;\n  }\n}\n[data-haku-wind-only] .theme-motion-scene .am-air {\n  display: none;\n}\n@scope (.theme-motion-scene) {\n  :scope {\n    /* The heading and its overlay must share the pane as their positioning context. */\n    display: contents;\n    user-select: none;\n  }\n  :scope,\n  * {\n    box-sizing: border-box;\n    pointer-events: none;\n  }\n  .am-title-fx,\n  .am-air {\n    position: absolute;\n    overflow: clip;\n    container-type: size;\n  }\n  .am-title-fx {\n    z-index: 2;\n    position-anchor: var(--am-scene-anchor, --am-title);\n    position-visibility: anchors-visible;\n    left: anchor(left, 0);\n    top: anchor(top, 0);\n    width: anchor-size(width, 0px);\n    height: anchor-size(height, 0px);\n    border-radius: 8px;\n    mask-image: linear-gradient(90deg, #0006 0 40%, #000 62%);\n  }\n  .am-title-fx:empty {\n    display: none;\n  }\n  .am-title-fx.am-cover-layer {\n    position-anchor: none;\n    position-visibility: always;\n    inset: 0;\n    width: auto;\n    height: auto;\n    overflow: visible;\n    mask-image: none;\n  }\n  .am-anime {\n    border-radius: var(--cover-radius, 10px);\n    mask-image: linear-gradient(90deg, #0003 0 42%, black 55%);\n    animation: am-gleam 5.6s ease-in-out infinite;\n  }\n  .am-spore {\n    display: block;\n    height: 100%;\n    background: var(--chapter-icon) center / contain no-repeat;\n  }\n  .am-tempest {\n    border-radius: 5px;\n  }\n  .am-haku {\n    border-radius: 8px;\n  }\n  .am-namek-awakening {\n    border-radius: 8px;\n    /* The editable title and its caption occupy the left 43% of the illustration. */\n    mask-image: linear-gradient(90deg, transparent 43%, black 51%);\n  }\n  .am-parasyte,\n  .am-fujihana {\n    border-radius: 8px;\n    animation: am-gleam 5.6s ease-in-out infinite;\n  }\n  .am-air:has(+ .am-cover-layer) {\n    mask-image: linear-gradient(\n      90deg,\n      black,\n      transparent calc(50% - var(--am-col) / 2),\n      transparent calc(50% + var(--am-col) / 2),\n      black\n    );\n  }\n  @container (width: 0px) {\n    .am-title-fx > * {\n      display: none;\n    }\n  }\n  .am-air {\n    inset: 0;\n    z-index: -1;\n    --am-col: min(92%, max(0px, var(--editor-area-width, 800px) - 105px));\n    mask-image: linear-gradient(\n      90deg,\n      #000 calc(46% - var(--am-col) / 2),\n      #0002 calc(54% - var(--am-col) / 2),\n      #0002 calc(46% + var(--am-col) / 2),\n      #000 calc(54% + var(--am-col) / 2)\n    );\n  }\n  .am-air > *,\n  .am-title-fx > * {\n    position: absolute;\n  }\n  .am-petal,\n  .am-leaf,\n  .am-feather {\n    background: linear-gradient(115deg, var(--petal-a) 0%, var(--petal-b) 65%, var(--petal-a));\n    height: 100%;\n    width: 100%;\n    display: block;\n  }\n  .am-petal {\n    clip-path: polygon(\n      50% 16%,\n      69% 1%,\n      87% 5%,\n      99% 23%,\n      98% 46%,\n      88% 65%,\n      54% 100%,\n      42% 96%,\n      14% 69%,\n      1% 46%,\n      0 24%,\n      9% 7%,\n      29% 0\n    );\n  }\n  .am-leaf {\n    border-radius: 100% 0 96% 0;\n    box-shadow: inset 1px 0 1px #ffedb577;\n  }\n  .am-feather {\n    clip-path: polygon(\n      0% 100%,\n      18% 69%,\n      5% 74%,\n      22% 62%,\n      2% 66%,\n      18% 37%,\n      33% 29%,\n      23% 28%,\n      54% 12%,\n      100% 0,\n      93% 26%,\n      80% 46%,\n      62% 50%,\n      78% 50%,\n      63% 64%,\n      42% 69%,\n      51% 69%,\n      20% 79%,\n      10% 100%\n    );\n  }\n  .am-leaf::after,\n  .am-feather::after {\n    content: '';\n    position: absolute;\n    top: 6%;\n    height: 95%;\n    left: 48%;\n    width: 1px;\n    rotate: 32deg;\n    background: #ffffec99;\n  }\n  .am-flower > i {\n    position: absolute;\n    left: 29%;\n    width: 42%;\n    bottom: 47%;\n    height: 56%;\n    transform-origin: 50% 100%;\n    border-radius: 71% 71% 60% 60%;\n    background: linear-gradient(var(--petal-a), var(--petal-b));\n  }\n  .am-flower::after {\n    content: '';\n    position: absolute;\n    inset: 40%;\n    border-radius: 50%;\n    background: #d89955;\n    box-shadow: 0 0 5px #ffe29f;\n  }\n  .am-glint {\n    background: currentColor;\n    clip-path: polygon(50% 0, 59% 39%, 100% 50%, 59% 60%, 50% 100%, 40% 60%, 0 50%, 40% 39%);\n  }\n  .am-dot {\n    background: currentColor;\n    border-radius: 50%;\n    box-shadow: 0 0 6px currentColor;\n  }\n  .am-meteor {\n    height: 1.2px;\n    rotate: -25deg;\n    background: linear-gradient(90deg, currentColor, transparent);\n    border-radius: 60%;\n  }\n  .am-meteor::before {\n    content: '';\n    position: absolute;\n    width: 3px;\n    height: 3px;\n    top: -1px;\n    left: -1px;\n    border-radius: 50%;\n    background: currentColor;\n    box-shadow: 0 0 6px currentColor;\n  }\n  .am-wing {\n    position: absolute;\n    width: 53%;\n    height: 100%;\n    left: 0;\n    transform-origin: right center;\n    animation: am-flap 0.38s ease-in-out alternate infinite;\n  }\n  .am-wing:last-child {\n    left: 48%;\n    transform-origin: left center;\n  }\n  .am-wing::before,\n  .am-wing::after {\n    content: '';\n    position: absolute;\n    inset: 0 0 38% 0;\n    border-radius: 90% 10% 95% 10%;\n    rotate: 90deg;\n    background: linear-gradient(140deg, #e78f40, #e05a4f 66%, #ca3544);\n  }\n  .am-wing::after {\n    inset: 52% 3% 0 25%;\n    rotate: 6deg;\n  }\n  .am-wing:last-child::before,\n  .am-wing:last-child::after {\n    scale: -1 1;\n    rotate: 0deg;\n  }\n  .am-wing:last-child::after {\n    rotate: 90deg;\n    left: 3%;\n    right: 25%;\n  }\n  .am-crescent {\n    border-radius: 50%;\n    box-shadow:\n      inset 7px -5px #ffdcbb,\n      -6px 5px 18px #ffcf9252;\n    animation: am-tilt 8s ease-in-out alternate infinite;\n  }\n  .am-light {\n    height: 120%;\n    width: 37%;\n    top: -10%;\n    left: 0;\n    background: linear-gradient(90deg, transparent, #ffecb95e, transparent);\n    animation: am-shimmer 6s infinite;\n  }\n  .am-fall {\n    top: 0;\n    animation: am-drift var(--dur) linear infinite;\n  }\n  .am-fall i {\n    animation: am-turn var(--flip) ease-in-out infinite;\n  }\n  .am-rim {\n    border-radius: 50%;\n    border: 1px solid currentColor;\n    box-shadow:\n      0 0 23px currentColor,\n      inset 0 0 32px currentColor;\n  }\n  .am-sky-line {\n    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);\n    mask-image: linear-gradient(90deg, #000 6%, #0002 28%, #0002 72%, #000 94%);\n  }\n  .am-spinner {\n    border-radius: 50%;\n    border: 1px solid currentColor;\n    animation: am-spin 49s linear infinite;\n  }\n  .am-dial-track {\n    border-radius: 50%;\n    mask: radial-gradient(closest-side, transparent 91%, #000 92%);\n    background: repeating-conic-gradient(currentColor 0 0.3deg, transparent 0.32deg 4deg);\n    animation: am-spin 90s linear infinite;\n  }\n  .am-axis > .am-spinner {\n    display: block;\n  }\n  .am-air svg.am-sky-line {\n    max-width: none;\n  }\n}\n",
+    ":root {\n    --am-doc-ink: #b92e28;\n    --am-doc-shift: translate(3px,-3px) rotate(8deg);\n    --am-doc-duration: 860ms;\n    --am-doc-foil: #719836;\n    --am-doc-rail: am-file(document/rail.svg);\n    --am-doc-still: am-file(document/still.svg);\n    --am-doc-moving: am-file(document/moving.svg);\n    --am-doc-band: am-file(document/band.svg);\n    --am-doc-band-edge: bottom;\n    --am-doc-corner-edge: top;\n    --am-doc-corner: am-file(document/corner.svg);\n    --am-doc-tab-shape: 3px 3px 45% 45% / 3px 3px 9px 9px;\n    --am-doc-tab-cut: none;\n    --am-doc-tab-art: var(--am-doc-mark) center top / 12px 12px no-repeat, var(--am-doc-band) bottom / 26px 5px repeat-x,\n    linear-gradient(70deg, var(--am-doc-ink) 0 3px, transparent 4px),\n    linear-gradient(-70deg, var(--am-doc-ink) 0 3px, transparent 4px);\n    --am-doc-seal-shape: 3px 3px 45% 45% / 3px 3px 9px 9px;\n    --am-doc-mark: am-file(document/mark.svg);\n    --am-doc-end: am-file(document/end.svg);\n    --am-doc-seal: am-file(document/seal.svg);\n    --am-doc-landscape: am-file(document/landscape.svg);\n  }\n  /* Resolve the ink on the page itself. Illustrated themes can switch paper without changing the window palette. */\n:is(.mu-container, .markdown-body) {\n  --am-doc-text: var(--editorColor);\n  --am-doc-page: var(--editorBgColor);\n  --am-doc-heading: color-mix(in srgb, var(--am-doc-text) 80%, var(--am-doc-ink));\n  --am-doc-edge: color-mix(in srgb, var(--am-doc-ink) 28%, var(--am-doc-page));\n  --am-doc-wash: color-mix(in srgb, var(--am-doc-ink) 10%, var(--am-doc-page));\n  --am-doc-hint: color-mix(in srgb, var(--am-doc-ink) 6%, var(--am-doc-page));\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active, .illustrated-sample .mu-container > *) {\n  position: relative;\n  height: auto;\n  min-height: 28px;\n  overflow: visible;\n  background: var(--am-doc-still) center / min(100%, 72px) auto no-repeat;\n}\n\n:root .mu-container hr.mu-thematic-break:not(.mu-active) {\n  height: 28px;\n}\n\n/* Older packs draw rules on either pseudo-element, sometimes with a sprite sheet. */\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before,\n:root body .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  margin: auto;\n  width: min(72px, 100%);\n  height: 28px;\n  padding: 0;\n  border: 0 !important;\n  box-shadow: none;\n  background: var(--am-doc-moving) center / contain no-repeat !important;\n  transform: none;\n  pointer-events: none;\n  animation: none;\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before {\n  width: 100%;\n  background: var(--am-doc-rail) center / 100px 10px repeat-x !important;\n  mask: linear-gradient(\n    to right,\n    transparent,\n    #0009 15%,\n    #000 calc(50% - 36px),\n    transparent calc(50% - 34px) calc(50% + 34px),\n    #000 calc(50% + 36px),\n    #0009 85%,\n    transparent\n  );\n}\n\n:root .mu-container .mu-table-inner {\n  --table-border-color: var(--am-doc-edge);\n  background: var(--am-doc-page);\n  color: var(--am-doc-text);\n  font-variant-numeric: tabular-nums;\n  box-shadow: inset 0 -1.5px color-mix(in srgb, var(--am-doc-foil) 55%, transparent);\n}\n\n:root .mu-container .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) {\n  background-color: var(--am-doc-hint);\n}\n\n/* Live tables use a first row of td, while the HTML exporter emits a thead. Leave ::before to selection and resize. */\n:root .mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  font-weight: 650;\n  box-shadow: inset 0 -1px var(--am-doc-edge);\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td)::after {\n  position: absolute;\n  inset: 0;\n  content: '';\n  pointer-events: none;\n  background: var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n  opacity: 0.62;\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td):is(:last-child, .mu-table-cell-last-column)::after {\n  background:\n    var(--am-doc-corner) right 3px var(--am-doc-corner-edge) 2px /\n      min(10px, var(--mu-cell-padding-x, 13px) - 3px) 8px no-repeat,\n    var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n}\n\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  border-bottom-color: var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button) {\n  position: relative;\n  isolation: isolate;\n  border-radius: var(--am-doc-tab-shape);\n  color: color-mix(in srgb, var(--am-doc-text) 85%, var(--am-doc-page));\n  padding: 10px 19px;\n  background: var(--am-doc-hint);\n}\n\n:root\n  .mu-container\n  :is(\n    .mu-content-tab,\n    .mu-content-tabs-add,\n    .mu-content-tabs-source,\n    .mu-export-tablist > button\n  ):hover {\n  color: var(--am-doc-text);\n  background-color: var(--am-doc-wash);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  background: var(--am-doc-tab-art);\n  color: var(--am-doc-heading);\n  border-bottom-color: var(--am-doc-ink);\n}\n\n/* Keep the cut outside the focus ring and the hit target. */\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: -1;\n  pointer-events: none;\n  border-radius: inherit;\n  clip-path: var(--am-doc-tab-cut);\n  background: linear-gradient(145deg, color-mix(in srgb, var(--am-doc-ink) 16%, transparent), transparent 68%),\n    color-mix(in srgb, var(--am-doc-foil) 7%, transparent);\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline-color: var(--am-doc-text);\n}\n\n:root .mu-container .mu-content-tabs-source[aria-pressed='true'],\n:root .mu-container .mu-content-tab-input {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  border-color: var(--am-doc-ink);\n}\n\n:root .mu-container .mu-content-tab-input {\n  padding: 10px 19px;\n}\n\n@media screen {\n  :root .mu-container :is(.mu-content-tabs-end, .mu-export-tabs) {\n    border-bottom: none;\n    background:\n      var(--am-doc-end) center bottom / 64px 10px no-repeat,\n      linear-gradient(\n          to right,\n          transparent,\n          var(--am-doc-edge) 15% calc(50% - 32px),\n          transparent calc(50% - 32px) calc(50% + 32px),\n          var(--am-doc-edge) calc(50% + 32px) 85%,\n          transparent\n        )\n        center bottom 5px / 100% 1px no-repeat;\n  }\n  :root .mu-container .mu-content-tabs-end {\n    height: 10px;\n  }\n}\n\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: color-mix(in srgb, var(--am-doc-ink) 3%, var(--am-doc-page));\n  --toc-ink: var(--am-doc-heading);\n  --toc-text: var(--am-doc-text);\n  --toc-accent: var(--am-doc-heading);\n  --toc-number: color-mix(in srgb, var(--am-doc-text) 66%, var(--am-doc-foil));\n  --toc-rule: var(--am-doc-edge);\n  --toc-twig: color-mix(in srgb, var(--am-doc-ink) 58%, var(--am-doc-page));\n  --toc-highlight: var(--am-doc-wash);\n  --toc-sky: linear-gradient(110deg, var(--am-doc-hint), var(--toc-paper) 49%, var(--am-doc-wash));\n  --toc-ribbon: var(--am-doc-seal) center / 72% auto no-repeat var(--am-doc-wash);\n  border-radius: 10px;\n  box-shadow: 0 4px 16px color-mix(in srgb, var(--am-doc-ink) 7%, transparent);\n}\n\n:root .mu-container .toc-container > .toc-title::before {\n  top: 50%;\n  height: 2.55em;\n  transform: translateY(-50%);\n  border-radius: var(--am-doc-seal-shape);\n  clip-path: none;\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container .toc-container > .toc-title::after {\n  inset: 0 0 0 52%;\n  background: var(--am-doc-landscape) right center / contain no-repeat;\n  border-top-right-radius: 9px;\n  mask: linear-gradient(to right, transparent, #000 26%);\n  pointer-events: none;\n}\n\n:root .mu-container .toc-container .toc-children .toc-row::before {\n  border-radius: var(--am-doc-tab-shape);\n  background-color: var(--am-doc-foil);\n}\n\n:root .mu-container .toc-container .toc-row:has(> [aria-current])::before {\n  background-color: var(--am-doc-ink);\n}\n\n@container (max-width: 450px) {\n  :root .mu-container .toc-container > .toc-title::after {\n    background-size: contain;\n    inset-inline-start: 55%;\n  }\n}\n\n@media print {\n  :root .mu-container .toc-container {\n    box-shadow: none;\n  }\n  :root .mu-container :is(.mu-thematic-break, .mu-table-inner) {\n    print-color-adjust: exact;\n  }\n}\n\n  \n  .side-bar-toc .el-tree-node.is-current > .el-tree-node__content {\n  position: relative;\n}\n\n.side-bar-toc\n  .el-tree-node.is-current\n  > .el-tree-node__content:not(:has(.toc-drop-before, .toc-drop-after))::after {\n  position: absolute;\n  bottom: 1px;\n  inset-inline-end: 4px;\n  content: '';\n  width: 24px;\n  height: 4px;\n  background: var(--am-doc-band) center / contain no-repeat;\n  pointer-events: none;\n}\n\n@media screen and (prefers-reduced-motion: no-preference) {\n  @keyframes am-doc-reveal {\n    from {\n      transform: var(--am-doc-shift);\n      opacity: 0.45;\n    }\n    to {\n      transform: none;\n      opacity: 1;\n    }\n  }\n  @keyframes am-doc-reply {\n    42% {\n      transform: var(--am-doc-shift);\n      opacity: 0.72;\n    }\n  }\n  :root [data-decoration-motion='full'] .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: am-doc-reveal var(--am-doc-duration) ease-out;\n  }\n  :root\n    [data-motion-theme]\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation: am-doc-reply var(--am-doc-duration) ease-in-out;\n  }\n  :root\n    [data-decoration-motion='full']\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation-name: am-doc-reveal, am-doc-reply;\n  }\n  :root\n    [data-motion-theme][data-motion-paused]\n    .mu-container\n    .mu-thematic-break:not(.mu-active)::after {\n    animation-play-state: paused;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-table-inner td) {\n    transition: background-color 140ms ease-out;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    .toc-container:hover\n    > .toc-title::before {\n    box-shadow: inset 0 0 0 1px var(--am-doc-ink, var(--themeColor));\n    transition: box-shadow 180ms ease-out;\n  }\n}\n"
+  ],
+  "files": {
+    "assets/themes/shonan-detail.svg": {
+      "path": "src/assets/themes/shonan-detail.svg",
+      "bytes": 443,
+      "sha256": "b27b0bbacff1418d2c39fc1c733c76a841f4e9112f45e9ec9bc101b752ba18db"
+    },
+    "assets/themes/shonan-divider.svg": {
+      "path": "src/assets/themes/shonan-divider.svg",
+      "bytes": 360,
+      "sha256": "e5754b50af0484af5c3184addecfb06ddb7e780ac63776ba30d5d4bea9d895c9"
+    },
+    "assets/themes/shonan-mark.svg": {
+      "path": "src/assets/themes/shonan-mark.svg",
+      "bytes": 428,
+      "sha256": "7c83e6d2754db4ca5db6b4d694887520b8c81c20ca6da1d4a0ab30d08650f16c"
+    },
+    "assets/themes/shonan-summer.webp": {
+      "path": "src/assets/themes/shonan-summer.webp",
+      "bytes": 423764,
+      "sha256": "74ea3638e6006a822e8f84732901146ed07c3417eff4a9171847499846ff139c"
+    },
+    "assets/themes/shonan-title.svg": {
+      "path": "src/assets/themes/shonan-title.svg",
+      "bytes": 223,
+      "sha256": "fa38eef40c44a374b094ccde3f7f94b1058809ffb92bd9e5492d108e2bb3af79"
+    },
+    "document/band.svg": {
+      "path": "plugins/shonan-summer/5/document/band.svg",
+      "bytes": 347,
+      "sha256": "c4027e780d34aa5d02d73a49a08850b87f147132f5fc64fcfc4dbd35b0f38164"
+    },
+    "document/corner.svg": {
+      "path": "plugins/shonan-summer/5/document/corner.svg",
+      "bytes": 552,
+      "sha256": "0113dca5aa15d6b1f7ba964dd6ca967c8343c4f6293d30b21ab7cd2305b0795e"
+    },
+    "document/end.svg": {
+      "path": "plugins/shonan-summer/5/document/end.svg",
+      "bytes": 282,
+      "sha256": "e58e684def14d0db4be3563f5d1732a17484699591888c3c3947b02fe0e5de1f"
+    },
+    "document/landscape.svg": {
+      "path": "plugins/shonan-summer/5/document/landscape.svg",
+      "bytes": 980,
+      "sha256": "0aa9f715f142635dc215fb41806292898af59c4a79b5b0d6d32f1b144a50e5fb"
+    },
+    "document/mark.svg": {
+      "path": "plugins/shonan-summer/5/document/mark.svg",
+      "bytes": 293,
+      "sha256": "768f148e371a708d9f6afc21bd6ae7a307bcd2e27f53c49a37b0e5922d69322a"
+    },
+    "document/moving.svg": {
+      "path": "plugins/shonan-summer/5/document/moving.svg",
+      "bytes": 328,
+      "sha256": "b3620f8d810ec688f65ac1cea61b8ffbe2387f9353ebbe645d9def1be65a5df7"
+    },
+    "document/rail.svg": {
+      "path": "plugins/shonan-summer/5/document/rail.svg",
+      "bytes": 260,
+      "sha256": "d5200ba200145ffb5e759c4b76ee9b3fe1ffb990775e49acedbe0b26e4c8ea1d"
+    },
+    "document/seal.svg": {
+      "path": "plugins/shonan-summer/5/document/seal.svg",
+      "bytes": 366,
+      "sha256": "075cd37a1b77ed17997b046b2e9339affd22dad0214033fd835f1a767f647f10"
+    },
+    "document/still.svg": {
+      "path": "plugins/shonan-summer/5/document/still.svg",
+      "bytes": 309,
+      "sha256": "c1a94f6189eb16d2736f423df8f5c0ce561daba148745c8d48aeb58537f28ca4"
+    },
+    "main.js": {
+      "path": "plugins/shonan-summer/5/main.js",
+      "bytes": 93862,
+      "sha256": "e7893596f349bf38ad32999562f769edef5e3abbda03684fec83121644331b8d"
+    },
+    "plugins/shonan-summer/5/art-3d26077d44a2f4eb.svg": {
+      "path": "plugins/shonan-summer/5/art-3d26077d44a2f4eb.svg",
+      "bytes": 187,
+      "sha256": "f500d87e2fda6d2927845d6d12181cf1dd96bcc534f5c86e626781b0420a16f4"
+    },
+    "preview.png": {
+      "path": "collection/shonan-summer/preview.png",
+      "bytes": 4807,
+      "sha256": "ea5b7bb29ccdeba0cb0c59faa153b4d7172c06b59c82e3ee89be724348f055b0"
+    },
+    "preview.svg": {
+      "path": "collection/shonan-summer/preview.svg",
+      "bytes": 1020,
+      "sha256": "96fffd53c68e6edff539482f2e6806e78343a1a66e0dece9e163395b041500f6"
+    },
+    "themeAudio/sounds/bell.ogg": {
+      "path": "src/themeAudio/sounds/bell.ogg",
+      "bytes": 15647,
+      "sha256": "1d038b7ffcb73b0ae3464b0e4178e349b57f66534ab067b939bfbe76173df45a"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeAudio/sounds/waves.ogg": {
+      "path": "src/themeAudio/sounds/waves.ogg",
+      "bytes": 57571,
+      "sha256": "d787a9843e91993660055094c2253d612adb87c8bb543f08960d559be89c838c"
+    },
+    "themeCovers/art/shonan-summer-1-wide.webp": {
+      "path": "src/themeCovers/art/shonan-summer-1-wide.webp",
+      "bytes": 75348,
+      "sha256": "d2d8b2904f571cc0a2ca40ad09a1a90a098d8ece546d2c2c073d36ea482749d8"
+    },
+    "themeCovers/art/shonan-summer-2-wide.webp": {
+      "path": "src/themeCovers/art/shonan-summer-2-wide.webp",
+      "bytes": 70722,
+      "sha256": "e3f4673665dfd4cc3e1884a4a091ff91272c6cbd9342542cdb20941a378b3797"
+    },
+    "themeCovers/art/shonan-summer-2.webp": {
+      "path": "src/themeCovers/art/shonan-summer-2.webp",
+      "bytes": 178268,
+      "sha256": "c9ffa059ce81c8923f43283e74edba0f1e5b74bd5819b0c17a0ff0a153d76dc2"
+    },
+    "themeCovers/art/shonan-summer-3-wide.webp": {
+      "path": "src/themeCovers/art/shonan-summer-3-wide.webp",
+      "bytes": 47756,
+      "sha256": "7356d019e3da007177870e1dfb0df19f975896b54011a1c8606654e77be60f37"
+    },
+    "themeCovers/art/shonan-summer-3.webp": {
+      "path": "src/themeCovers/art/shonan-summer-3.webp",
+      "bytes": 177346,
+      "sha256": "01af63a2d9bc69a1f28e33a2597302c91dc3938e6a36248976019f11348c9b39"
+    },
+    "themeCovers/art/shonan-summer-4-wide.webp": {
+      "path": "src/themeCovers/art/shonan-summer-4-wide.webp",
+      "bytes": 58186,
+      "sha256": "d9f91fd925a13a52df3667df276100ec8a0871d3758c9a0101a331776c47b5b9"
+    },
+    "themeCovers/art/shonan-summer-4.webp": {
+      "path": "src/themeCovers/art/shonan-summer-4.webp",
+      "bytes": 179110,
+      "sha256": "afe6260bcc4a60ecd728c4811a16a13783c86b23713f47e3cef2e8ead5605b41"
+    },
+    "themeCovers/art/shonan-summer-5-wide.webp": {
+      "path": "src/themeCovers/art/shonan-summer-5-wide.webp",
+      "bytes": 63538,
+      "sha256": "b9148fde8ea8a870f461e038b4c9527e49b89f18f1982df9d5f0382733f453fd"
+    },
+    "themeCovers/art/shonan-summer-5.webp": {
+      "path": "src/themeCovers/art/shonan-summer-5.webp",
+      "bytes": 185060,
+      "sha256": "665c507716ee4fabcd0cb69a0db7eb1eb1b5b4a6155b77892b14cacc4a5e2f95"
+    }
+  }
+}

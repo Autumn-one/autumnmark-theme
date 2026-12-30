@@ -1,0 +1,276 @@
+{
+  "id": "boa-hancock",
+  "api": 1,
+  "revision": 3,
+  "options": {
+    "gallery": "replay",
+    "sidebar": 74,
+    "illustratedSample": false,
+    "writing": true,
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:1;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-1,var(--cover-caption));\n    --am-picture:var(--am-art-1,var(--cover-art));\n    --am-panorama:var(--am-wide-1,none);\n    --am-light:var(--am-light-1,center);\n    --am-color:var(--am-color-1,transparent);\n    \n    --am-frame-name:--am-original;\n    --am-glow:none;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:2;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-2,var(--cover-caption));\n    --am-picture:var(--am-art-2,var(--cover-art));\n    --am-panorama:var(--am-wide-2,none);\n    --am-light:var(--am-light-2,center);\n    --am-color:var(--am-color-2,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:3;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-3,var(--cover-caption));\n    --am-picture:var(--am-art-3,var(--cover-art));\n    --am-panorama:var(--am-wide-3,none);\n    --am-light:var(--am-light-3,center);\n    --am-color:var(--am-color-3,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:4;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-4,var(--cover-caption));\n    --am-picture:var(--am-art-4,var(--cover-art));\n    --am-panorama:var(--am-wide-4,none);\n    --am-light:var(--am-light-4,center);\n    --am-color:var(--am-color-4,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:5;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-5,var(--cover-caption));\n    --am-picture:var(--am-art-5,var(--cover-art));\n    --am-panorama:var(--am-wide-5,none);\n    --am-light:var(--am-light-5,center);\n    --am-color:var(--am-color-5,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        }
+      ],
+      "all": false,
+      "fullWidth": false,
+      "matches": [],
+      "fit": true,
+      "long": "",
+      "vertical": "",
+      "wind": false,
+      "paper": ""
+    },
+    "labels": {
+      "en": {
+        "hint": "Click for Pistol Kiss. Hold and release for Mero Mero Mellow. Right-click for Perfume Femur or middle-click for Conqueror’s Haki. Without pressing a button, circle clockwise for Slave Arrow or counterclockwise to shatter a stone heart.",
+        "names": {
+          "1": "Homecoming",
+          "2": "Mero Mero Mellow",
+          "3": "Slave Arrow",
+          "4": "Perfume Femur",
+          "5": "Moonlit Peony"
+        }
+      },
+      "zh": {
+        "hint": "单击发射吻枪，按住左键后松开释放甜甜甘风。右键使出芳香脚，中键引爆霸王色。不按键顺时针画圈放出俘虏之箭，逆时针画圈让石心碎裂。",
+        "names": {
+          "1": "女帝归航",
+          "2": "甜甜甘风",
+          "3": "俘虏之箭",
+          "4": "芳香脚",
+          "5": "月下心事"
+        }
+      },
+      "zh-TW": {
+        "hint": "按一下發射吻槍，按住左鍵後放開釋放甜甜甘風。右鍵使出芳香腳，中鍵引爆霸王色。不按鍵順時針畫圈放出俘虜之箭，逆時針畫圈讓石心碎裂。",
+        "names": {
+          "1": "女帝歸航",
+          "2": "甜甜甘風",
+          "3": "俘虜之箭",
+          "4": "芳香腳",
+          "5": "月下心事"
+        }
+      },
+      "ja": {
+        "hint": "クリックで銃キス、長押しして離すとメロメロ甘風。右クリックで芳香脚、中クリックで覇王色。ボタンを押さず時計回りに円を描くと虜の矢、反時計回りで石の心が砕けます。",
+        "names": {
+          "1": "女帝の帰還",
+          "2": "メロメロ甘風",
+          "3": "虜の矢",
+          "4": "芳香脚",
+          "5": "月下の想い"
+        }
+      }
+    },
+    "samples": {
+      "en": "# Boa Hancock\n\n## The Kuja return\n\nThe Calm Belt lies flat as glass. Two sea serpents pull the scarlet hull into port. A bell rings high on the cliffs and every shutter on the street swings open.\n\n> She lifts her chin so high that anyone curious about whom she looks down on must first look up at the sky.\n\n### Sunset on Amazon Lily\n\nLight catches on her gold serpent earrings. The **captain of the Kuja Pirates** climbs the stone steps. Behind her, Salome sweeps a trail through the fallen petals.\n\n---\n\n# Mero Mero Mellow\n\nThumbs and fingers meet in the shape of a heart. Someone is still smiling as the first pink wave clears the gunwale. The second wave leaves the smile in stone.\n\n- Hold the left button until the gold ring closes.\n- Release to send out waves of light.\n\n# Slave Arrow\n\nA blown kiss swells into a heart. One pull, one release, and a thousand arrows fill the air.\n\n| Gesture | Technique |\n| --- | --- |\n| Left click | Pistol Kiss |\n| Circle clockwise without pressing | Slave Arrow |\n| Circle counterclockwise without pressing | Shattered Heart |\n\n# Perfume Femur\n\nHer heel touches the column. The crack outruns the sound. Stone chips hit the sea before the hem of her dress falls back into place.\n\n#### On deck\n\n- [ ] Right-click to shatter stone\n- [ ] Middle-click for Conqueror’s Haki\n\n# Moonlit Peony\n\nA peony rests on the sill. She writes half a page of orders, pauses and turns the paper over.\n\n> Pack extra meat for tomorrow’s voyage.\n\nIn the moonlight a single name shows through the paper, traced over and over again.\n",
+      "zh": "# 波雅·汉库克\n\n## 九蛇归港\n\n无风带的海面平得像一面镜子。两条游蛇拖着朱红的船身靠岸，崖顶的钟声传下来，沿街的窗子一下子全开了。\n\n> 她把下巴抬得很高。想要看清她在俯视谁，倒得先抬头去看天。\n\n### 女儿岛的黄昏\n\n霞光爬上金色的蛇形耳环。**九蛇海贼团**的船长踏上石阶，萨罗梅跟在她身后，尾尖扫过一地花瓣。\n\n---\n\n# 甜甜甘风\n\n两手相合，拇指和食指围出一颗心。第一道粉红的光越过船舷时，还有人在笑。第二道光过去，笑容就留在了石头上。\n\n- 按住左键，等金色的光环合拢。\n- 松开手，让一重重心形光波向外涌去。\n\n# 俘虏之箭\n\n一个飞吻化成一颗巨大的心。绷紧，松手，千百支粉红的箭破空而出。\n\n| 手势 | 招式 |\n| --- | --- |\n| 轻点左键 | 吻枪 |\n| 空手顺时针画圈 | 俘虏之箭 |\n| 空手逆时针画圈 | 石心崩裂 |\n\n# 芳香脚\n\n鞋跟在石柱上轻轻一点。裂痕比声音来得更快，石屑落进海里时，红裙才刚刚垂下。\n\n#### 甲板上的试练\n\n- [ ] 右键击碎石柱\n- [ ] 中键释放霸王色霸气\n\n# 月下心事\n\n一朵芍药搁在窗边。她在纸上写了半页命令，又把纸翻了过去。\n\n> 明天出海，多带些肉。\n\n月光下，纸背透出一个反复描过的名字。\n"
+    },
+    "scene": {
+      "effect": "boaHancock",
+      "music": "theatre",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#ff608e",
+      "secondary": "#ffce81"
+    },
+    "cues": {
+      "circle": "altar",
+      "middle": "shatter",
+      "wheel": "wing"
+    }
+  },
+  "styles": [
+    ":root {\n  --themeThumbnailZoom: 0.46;\n  --themeThumbnailTitlePadding: 30px;\n  --themeThumbnailTitleWrap: normal;\n  --proseAccent: var(--themeColor);\n  --codeBlockBgColor: var(--folio-quote);\n  --codeBlockColor: var(--editorColor);\n  --inputBgColor: var(--folio-tint);\n  --iconColor: var(--folio-soft);\n  --headingColor: var(--folio-ink);\n  --h1-color: var(--h1Color);\n  --h2-color: var(--h2Color);\n  --h3-color: var(--h3Color);\n  --h4-color: var(--h4Color);\n  --h5-color: var(--h5Color);\n  --h6-color: var(--h6Color);\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --highlightColor: var(--folio-mark);\n  --selectionColor: var(--themeColor20);\n  --sideBarBorderColor: var(--folio-rule);\n  --sideBarColor: var(--editorColor);\n  --sideBarTitleColor: var(--folio-ink);\n  --sideBarTextColor: var(--folio-soft);\n  --sideBarIconColor: var(--folio-soft);\n  --sideBarItemHoverBgColor: var(--themeColor10);\n  --itemBgColor: var(--themeColor10);\n  --buttonPrimaryBgColor: var(--themeColor);\n  --buttonPrimaryBgColorHover: color-mix(in srgb, var(--themeColor), var(--folio-ink) 22%);\n  --buttonPrimaryFontColor: var(--editorBgColor);\n  --buttonPrimaryFontColorHover: var(--editorBgColor);\n  --buttonPrimaryBgColorActive: var(--buttonPrimaryBgColorHover);\n  --buttonPrimaryFontColorActive: var(--editorBgColor);\n  --floatBgColor: var(--folio-quote);\n  --floatFontColor: var(--editorColor);\n  --floatHoverColor: var(--themeColor10);\n  --floatBorderColor: var(--folio-rule);\n  --strongColor: var(--folio-ink);\n  --linkColor: var(--themeColor);\n  --emColor: var(--folio-second);\n  --blockquoteTextColor: var(--folio-soft);\n  --blockquoteBorderColor: var(--folio-print);\n  --hrColor: var(--folio-rule);\n  --listMarkerColor: var(--themeColor);\n  --tableBorderColor: var(--folio-rule);\n  --theme-color: var(--themeColor);\n  --editor-bg-color: var(--editorBgColor);\n  --editor-color: var(--editorColor);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --selection-color: var(--selectionColor);\n  --list-marker-color: var(--listMarkerColor);\n  --blockquote-text-color: var(--blockquoteTextColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n  --hr-color: var(--hrColor);\n}\n.side-bar,\n.title-bar-editor-bg {\n  --editorColor: var(--sideBarColor);\n}\n.side-bar .side-bar-file.active,\n.side-bar\n  .side-bar-toc\n  .el-tree--highlight-current\n  .el-tree-node.is-current\n  > .el-tree-node__content {\n  background: var(--itemBgColor);\n  color: var(--themeColor);\n  box-shadow: none;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    margin-block: 0.5em 0.72em;\n    font-family: var(--proseFont, var(--mu-font-family));\n    font-size: 1em;\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    letter-spacing: var(--folio-prose-spacing);\n    --strong-color: var(--folio-ink);\n    --link-color: var(--themeColor);\n  }\n  :scope .mu-tight-list > li > .mu-paragraph {\n    margin: 0;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    width: auto;\n    max-width: 100%;\n    margin-block: 1.25em 0.42em;\n    padding: 0;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n    font-weight: 700;\n    line-height: 1.45;\n    letter-spacing: var(--folio-heading-spacing);\n    text-align: start;\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background: none;\n    overflow-wrap: anywhere;\n    --strong-color: currentColor;\n    --link-color: currentColor;\n  }\n  :scope\n    :is(h1, h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > span.mu-content {\n    white-space: normal;\n    text-wrap: balance;\n    overflow: visible;\n    text-overflow: clip;\n    overflow-wrap: anywhere;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::after,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::after {\n    box-sizing: border-box;\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h1Color);\n    font-size: clamp(1.8em, 7.25cqi, 2.65em);\n    margin-block: 0.6em 0.5em;\n    line-height: 1.34;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h2Color);\n    font-size: 1.62em;\n    margin-block: 1.12em 0.46em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h3Color);\n    font-size: 1.34em;\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h4Color);\n    font-size: 1.16em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h5Color);\n    font-size: 1.06em;\n    font-weight: 650;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h6Color);\n    font-size: 0.96em;\n    font-weight: 600;\n    letter-spacing: 0.09em;\n  }\n  :scope .mu-atx-heading:not(.mu-active) .mu-header-tight-space {\n    margin-left: -0.22em;\n    letter-spacing: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.12em 1.32em;\n    border: 0;\n    border-radius: 0;\n    background: var(--folio-quote);\n  }\n  :scope\n    .mu-block-quote:not(.mu-github-alert):not(\n      :has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)\n    ) {\n    padding: 0.9em 1.36em 0.9em 1.7em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    inset: 0 auto 0 0;\n    width: 3px;\n    background: var(--folio-print);\n    border-radius: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-soft);\n    margin-block: 0.45em;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:first-child {\n    margin-top: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:last-child {\n    margin-bottom: 0;\n  }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker {\n    color: var(--themeColor);\n  }\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-underline-offset: 0.24em;\n    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);\n  }\n  :scope mark {\n    background: var(--folio-mark);\n    color: var(--folio-mark-ink);\n    border-radius: 0.15em;\n    padding: 0.02em 0.16em;\n    box-decoration-break: clone;\n  }\n  :scope code.mu-inline-rule {\n    background: var(--codeBgColor);\n    color: var(--folio-inline);\n    padding: 0.1em 0.32em;\n    font-size: 0.92em;\n    border-radius: 0.26em;\n    box-decoration-break: clone;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) code.mu-inline-rule {\n    padding: 0;\n    color: inherit;\n    background: transparent;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1px;\n    border: none !important;\n    background: var(--folio-rule) !important;\n  }\n  :scope .mu-content:not(.mu-hide)::selection,\n  :scope .mu-content :not(.mu-hide)::selection {\n    background: var(--themeColor30);\n    color: inherit;\n  }\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox::before {\n  border: 1px solid var(--themeColor);\n  background: var(--folio-tint);\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n  background: var(--themeColor);\n}\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: var(--folio-soft);\n}\n.mu-container .mu-table-inner {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n  font-variant-numeric: tabular-nums;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--folio-tint);\n  color: var(--folio-ink);\n}\n.mu-container .mu-code-block {\n  border: 1px solid var(--folio-rule);\n  border-radius: var(--folio-code-radius);\n}\n.mu-container .mu-code-panel {\n  --editor-color: var(--codeBlockColor);\n  --editor-color-50: var(--folio-soft);\n  --mu-code-line-highlight: var(--themeColor10);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n}\n.mu-container pre.mu-code-panel > code.mu-code {\n  color: var(--codeBlockColor);\n  text-shadow: none;\n}\n.mu-container pre.mu-code-panel .token {\n  text-shadow: none;\n}\n.mu-container\n  pre.mu-code-panel\n  .token:is(.keyword, .atrule, .tag, .function, .class-name, .selector) {\n  color: var(--themeColor);\n}\n.mu-container pre.mu-code-panel .token:is(.operator, .boolean, .number, .property, .variable) {\n  color: var(--folio-second);\n  background: transparent;\n}\n.mu-container pre.mu-code-panel .token:is(.comment, .prolog, .punctuation) {\n  color: var(--folio-soft);\n}\n.mu-container pre.mu-code-panel .token:is(.string, .char, .attr-value, .builtin) {\n  color: var(--folio-literal);\n}\n.source-code .CodeMirror[class] {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n}\n.source-code .CodeMirror[class] :is(.cm-header, .cm-link, .cm-url, .cm-keyword) {\n  color: var(--themeColor);\n}\n.source-code .CodeMirror[class] :is(.cm-comment, .cm-quote, .CodeMirror-linenumber) {\n  color: var(--folio-soft);\n}\n.source-code .CodeMirror[class] :is(.cm-string, .cm-string-2, .cm-variable-2) {\n  color: var(--folio-literal);\n}\n",
+    ":root {\n  color-scheme: dark;\n  --editorBgColor: #170f19;\n  --editorColor: #eee0e3;\n  --sideBarBgColor: #201321;\n  --sideBarColor: #e9cdd4;\n  --themeColor: #ff7a9e;\n  --selectionColor: #be336c85;\n  --itemBgColor: #512036;\n  --folio-ink: #ffdfab;\n  --folio-soft: #d9b6bd;\n  --folio-rule: #583147;\n  --folio-print: #da4169;\n  --folio-second: #ffc083;\n  --folio-tint: #331a2b;\n  --folio-quote: #291725;\n  --folio-inline: #ffabbf;\n  --folio-literal: #ffc385;\n  --folio-mark: #782643;\n  --folio-mark-ink: #fff1cd;\n  --folio-code-radius: 6px;\n  --proseHeadingFont: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'Yu Mincho', SimSun, Georgia, serif;\n  --h1Color: #fff5d9;\n  --h2Color: #ffda9b;\n  --h3Color: #ff91a7;\n  --h4Color: #f8c3a7;\n  --h5Color: #efafc7;\n  --h6Color: #cfa3bd;\n  --cover-sky: #210e20;\n  --cover-veil: #20071bcc;\n  --cover-art: am-file(assets/themes/boa-hancock/empress.webp);\n  --kuja: am-file(assets/themes/boa-hancock/kuja.svg);\n  --cover-height: clamp(134px, 39cqi, 490px);\n  --cover-caption-1: 'AMAZON LILY';\n  --cover-caption-2: 'MERO MERO MELLOW';\n  --cover-caption-3: 'SLAVE ARROW';\n  --cover-caption-4: 'PERFUME FEMUR';\n  --cover-caption-5: 'MOONLIT PEONY';\n}\n.theme-sidebar::before {\n  background: var(--am-art-5) 69% center / cover no-repeat;\n  aspect-ratio: 4 / 5;\n  max-height: 45%;\n  mask-image: linear-gradient(transparent, #000 42%);\n  opacity: 0.63;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    --strong-color: #ffbd92;\n    --em-color: #ff98b6;\n    line-height: max(var(--mu-line-height, 1.85), 1.85);\n  }\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-extension: linear-gradient(120deg, #250e21, #160d16);\n    --am-align: 0;\n    --am-width: 100%;\n    --am-feather: none;\n    isolation: isolate;\n    margin-block: 1.6rem 1.25rem;\n    text-align: center;\n    align-content: center;\n    padding: min(9cqi, 102px) 53% min(9cqi, 102px) 4%;\n    color: var(--h1Color);\n    font: 700 var(--am-title-size, clamp(20px, 6.75cqi, 86px)) / 1.24 'STKaiti', KaiTi, var(--proseHeadingFont);\n    letter-spacing: 0.045em;\n    border-radius: 5px;\n    text-shadow: 0 3px 10px #150313, 0 1px 1px #210519;\n  }\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    --am-height: 100%;\n    inset: 0;\n    height: 100%;\n    width: 100%;\n    background:\n      linear-gradient(90deg, #1c071aca 0, #1b061695 36%, #1b061600 61%),\n      var(--am-picture, var(--cover-art)) 67% top / cover no-repeat;\n    box-shadow: inset 0 0 0 1px #ffda9c63, inset 0 0 20px #1c071a55;\n  }\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    position: relative;\n    display: block;\n    width: 100%;\n  }\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::before {\n    content: '';\n    inset: auto 0 calc(100% + 1.5cqi);\n    height: clamp(18px, 5.8cqi, 65px);\n    background:\n      var(--kuja) center / contain no-repeat,\n      linear-gradient(90deg, transparent, #ffcb7f) left 20% center / 26% 1px no-repeat,\n      linear-gradient(90deg, #ffcb7f, transparent) right 20% center / 26% 1px no-repeat;\n  }\n  :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content:not(:empty)::after {\n    content: var(--am-caption, var(--cover-caption-1));\n    inset: calc(100% + 2.4cqi) 0 auto;\n    text-align: center;\n    font: 600 clamp(9px, 1.42cqi, 17px) / 1.28 Georgia, serif;\n    color: #ffdb9d;\n    letter-spacing: 0.29em;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: 0 0 0.3em 1.52em;\n    letter-spacing: 0.06em;\n    background: linear-gradient(90deg, #de9057, #a43757 26%, transparent 88%) left bottom / 100% 1px no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    inset: 0.1em auto auto 0;\n    width: 1.18em;\n    height: 1.18em;\n    background: var(--kuja) center / contain no-repeat;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-inline-start: 1.05em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    inset: 0.47em auto auto 0.06em;\n    width: 0.5em;\n    height: 0.5em;\n    border: 1px solid #ffd795;\n    background: linear-gradient(135deg, #ff9ca5, #9b0532);\n    transform: rotate(45deg);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n    background: linear-gradient(104deg, #3f1c30, #2b1629 70%, #241525);\n    padding: 1.1em 2em 1.1em 3.75em;\n    border-inline-start: 3px solid #ed557b;\n    border-radius: 1px 12px 1px 1px;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, .mu-embedded-video, video))::before {\n    content: '“';\n    font: 4em / 1 Georgia, serif;\n    color: #eea077;\n    inset: 0.12em auto auto 0.17em;\n    background: none;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    font: 500 1.08em / 1.8 var(--proseHeadingFont);\n    color: #ffdad4;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1.55em;\n    top: calc(50% - 0.775em);\n    background:\n      var(--kuja) center / contain no-repeat,\n      linear-gradient(90deg, transparent, #b26e56) left center / 44% 1px no-repeat,\n      linear-gradient(90deg, #b26e56, transparent) right center / 44% 1px no-repeat !important;\n  }\n  @container (width < 445px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::after {\n      display: none;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-block: 34px 19px;\n    }\n  }\n  @container (width < 300px) {\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding: 55px 8% 12px;\n      align-content: end;\n      font-size: 19px;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background: linear-gradient(transparent 22%, #18091bdf 89%), var(--am-picture, var(--cover-art)) 65% top / cover;\n    }\n    :scope.mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content::before {\n      display: none;\n    }\n  }\n}\n",
+    ":root {\n  --am-scene-anchor: --am-original;\n}\n@property --am-glint {\n  syntax: '<color>';\n  inherits: false;\n  initial-value: transparent;\n}\n@keyframes am-cover-glow {\n  0%, 100% { --am-glint: transparent; }\n  50% { --am-glint: color-mix(in srgb, var(--am-color) 45%, transparent); }\n}\n@media screen {\n  [data-motion-theme] .mu-container > h1:is(:first-of-type, :hover, .mu-active)::before {\n    animation: var(--am-glow, none) 4s ease-in-out infinite;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    /* Beyond the 10:1 panorama, grow the whole scene at its native aspect ratio. */\n    --am-height: var(--cover-height, max(10cqi, min(100cqi / 3, 15.4cqi + 73px, 210px)));\n    --am-width: calc(3 * var(--am-height));\n    --am-wash: transparent;\n    --am-tint: color-mix(in srgb, var(--cover-sky) 60%, transparent);\n    --am-landscape:\n      linear-gradient(var(--am-tint), var(--am-tint)),\n      var(--am-panorama, none) right center / auto var(--am-height) no-repeat;\n    min-height: var(--am-height);\n    margin-block: 22px 18px;\n    background: var(--am-extension, var(--am-landscape)) var(--cover-sky);\n    overflow-wrap: anywhere;\n  }\n\n  /* The 3:1 frame is also the anchor for effects when the title needs extra lines. */\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: calc(50% - var(--am-height) / 2) auto auto var(--am-align);\n    width: var(--am-width);\n    height: var(--am-height);\n    border-radius: inherit;\n    mask-image: var(--am-feather);\n    background:\n      radial-gradient(circle at var(--am-light, center), var(--am-glint, transparent), transparent 11%),\n      linear-gradient(var(--am-wash), var(--am-wash)), var(--am-picture, var(--cover-art)) center / contain no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type::before {\n    anchor-name: var(--am-gallery-anchor, var(--am-frame-name, --am-original));\n  }\n  @container (width < 440px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-feather: none;\n      --am-wash: color-mix(in srgb, var(--cover-veil) 52%, transparent);\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-wash: var(--cover-veil);\n      background: var(--cover-sky);\n    }\n  }\n}\n",
+    ":root{--am-art-1:var(--cover-art);--am-art-2:am-file(themeCovers/art/boa-hancock-2.webp);--am-light-2:75% 65%;--am-color-2:#ff75b2;--am-art-3:am-file(themeCovers/art/boa-hancock-3.webp);--am-light-3:50% 44%;--am-color-3:#ff4c98;--am-art-4:am-file(themeCovers/art/boa-hancock-4.webp);--am-light-4:29% 19%;--am-color-4:#ffce71;--am-art-5:am-file(themeCovers/art/boa-hancock-5.webp);--am-light-5:31% 13%;--am-color-5:#91e4ff}",
+    ":root {\n    --am-doc-ink: #ff7a9e;\n    --am-doc-shift: translateY(-3px);\n    --am-doc-duration: 1090ms;\n    --am-doc-foil: #ffce81;\n    --am-doc-rail: am-file(document/rail.svg);\n    --am-doc-still: am-file(document/still.svg);\n    --am-doc-moving: am-file(document/moving.svg);\n    --am-doc-band: am-file(document/band.svg);\n    --am-doc-band-edge: bottom;\n    --am-doc-corner-edge: top;\n    --am-doc-corner: am-file(document/corner.svg);\n    --am-doc-tab-shape: 2px 17px 2px 6px;\n    --am-doc-tab-cut: none;\n    --am-doc-tab-art: var(--am-doc-mark) left 2px center / 16px 16px no-repeat, var(--am-doc-mark) right 2px center / 16px 16px no-repeat,\n    linear-gradient(155deg, transparent 45%, var(--am-doc-foil) 46% 51%, transparent 52%) bottom / 13px 6px repeat-x;\n    --am-doc-seal-shape: 2px 17px 2px 6px;\n    --am-doc-mark: am-file(document/mark.svg);\n    --am-doc-end: am-file(document/end.svg);\n    --am-doc-seal: am-file(document/seal.svg);\n    --am-doc-landscape: am-file(document/landscape.svg);\n  }\n  /* Resolve the ink on the page itself. Illustrated themes can switch paper without changing the window palette. */\n:is(.mu-container, .markdown-body) {\n  --am-doc-text: var(--editorColor);\n  --am-doc-page: var(--editorBgColor);\n  --am-doc-heading: color-mix(in srgb, var(--am-doc-text) 80%, var(--am-doc-ink));\n  --am-doc-edge: color-mix(in srgb, var(--am-doc-ink) 28%, var(--am-doc-page));\n  --am-doc-wash: color-mix(in srgb, var(--am-doc-ink) 10%, var(--am-doc-page));\n  --am-doc-hint: color-mix(in srgb, var(--am-doc-ink) 6%, var(--am-doc-page));\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active, .illustrated-sample .mu-container > *) {\n  position: relative;\n  height: auto;\n  min-height: 28px;\n  overflow: visible;\n  background: var(--am-doc-still) center / min(100%, 72px) auto no-repeat;\n}\n\n:root .mu-container hr.mu-thematic-break:not(.mu-active) {\n  height: 28px;\n}\n\n/* Older packs draw rules on either pseudo-element, sometimes with a sprite sheet. */\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before,\n:root body .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  margin: auto;\n  width: min(72px, 100%);\n  height: 28px;\n  padding: 0;\n  border: 0 !important;\n  box-shadow: none;\n  background: var(--am-doc-moving) center / contain no-repeat !important;\n  transform: none;\n  pointer-events: none;\n  animation: none;\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before {\n  width: 100%;\n  background: var(--am-doc-rail) center / 100px 10px repeat-x !important;\n  mask: linear-gradient(\n    to right,\n    transparent,\n    #0009 15%,\n    #000 calc(50% - 36px),\n    transparent calc(50% - 34px) calc(50% + 34px),\n    #000 calc(50% + 36px),\n    #0009 85%,\n    transparent\n  );\n}\n\n:root .mu-container .mu-table-inner {\n  --table-border-color: var(--am-doc-edge);\n  background: var(--am-doc-page);\n  color: var(--am-doc-text);\n  font-variant-numeric: tabular-nums;\n  box-shadow: inset 0 -1.5px color-mix(in srgb, var(--am-doc-foil) 55%, transparent);\n}\n\n:root .mu-container .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) {\n  background-color: var(--am-doc-hint);\n}\n\n/* Live tables use a first row of td, while the HTML exporter emits a thead. Leave ::before to selection and resize. */\n:root .mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  font-weight: 650;\n  box-shadow: inset 0 -1px var(--am-doc-edge);\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td)::after {\n  position: absolute;\n  inset: 0;\n  content: '';\n  pointer-events: none;\n  background: var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n  opacity: 0.62;\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td):is(:last-child, .mu-table-cell-last-column)::after {\n  background:\n    var(--am-doc-corner) right 3px var(--am-doc-corner-edge) 2px /\n      min(10px, var(--mu-cell-padding-x, 13px) - 3px) 8px no-repeat,\n    var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n}\n\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  border-bottom-color: var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button) {\n  position: relative;\n  isolation: isolate;\n  border-radius: var(--am-doc-tab-shape);\n  color: color-mix(in srgb, var(--am-doc-text) 85%, var(--am-doc-page));\n  padding: 10px 19px;\n  background: var(--am-doc-hint);\n}\n\n:root\n  .mu-container\n  :is(\n    .mu-content-tab,\n    .mu-content-tabs-add,\n    .mu-content-tabs-source,\n    .mu-export-tablist > button\n  ):hover {\n  color: var(--am-doc-text);\n  background-color: var(--am-doc-wash);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  background: var(--am-doc-tab-art);\n  color: var(--am-doc-heading);\n  border-bottom-color: var(--am-doc-ink);\n}\n\n/* Keep the cut outside the focus ring and the hit target. */\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: -1;\n  pointer-events: none;\n  border-radius: inherit;\n  clip-path: var(--am-doc-tab-cut);\n  background: linear-gradient(145deg, color-mix(in srgb, var(--am-doc-ink) 16%, transparent), transparent 68%),\n    color-mix(in srgb, var(--am-doc-foil) 7%, transparent);\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline-color: var(--am-doc-text);\n}\n\n:root .mu-container .mu-content-tabs-source[aria-pressed='true'],\n:root .mu-container .mu-content-tab-input {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  border-color: var(--am-doc-ink);\n}\n\n:root .mu-container .mu-content-tab-input {\n  padding: 10px 19px;\n}\n\n@media screen {\n  :root .mu-container :is(.mu-content-tabs-end, .mu-export-tabs) {\n    border-bottom: none;\n    background:\n      var(--am-doc-end) center bottom / 64px 10px no-repeat,\n      linear-gradient(\n          to right,\n          transparent,\n          var(--am-doc-edge) 15% calc(50% - 32px),\n          transparent calc(50% - 32px) calc(50% + 32px),\n          var(--am-doc-edge) calc(50% + 32px) 85%,\n          transparent\n        )\n        center bottom 5px / 100% 1px no-repeat;\n  }\n  :root .mu-container .mu-content-tabs-end {\n    height: 10px;\n  }\n}\n\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: color-mix(in srgb, var(--am-doc-ink) 3%, var(--am-doc-page));\n  --toc-ink: var(--am-doc-heading);\n  --toc-text: var(--am-doc-text);\n  --toc-accent: var(--am-doc-heading);\n  --toc-number: color-mix(in srgb, var(--am-doc-text) 66%, var(--am-doc-foil));\n  --toc-rule: var(--am-doc-edge);\n  --toc-twig: color-mix(in srgb, var(--am-doc-ink) 58%, var(--am-doc-page));\n  --toc-highlight: var(--am-doc-wash);\n  --toc-sky: linear-gradient(110deg, var(--am-doc-hint), var(--toc-paper) 49%, var(--am-doc-wash));\n  --toc-ribbon: var(--am-doc-seal) center / 72% auto no-repeat var(--am-doc-wash);\n  border-radius: 10px;\n  box-shadow: 0 4px 16px color-mix(in srgb, var(--am-doc-ink) 7%, transparent);\n}\n\n:root .mu-container .toc-container > .toc-title::before {\n  top: 50%;\n  height: 2.55em;\n  transform: translateY(-50%);\n  border-radius: var(--am-doc-seal-shape);\n  clip-path: none;\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container .toc-container > .toc-title::after {\n  inset: 0 0 0 52%;\n  background: var(--am-doc-landscape) right center / contain no-repeat;\n  border-top-right-radius: 9px;\n  mask: linear-gradient(to right, transparent, #000 26%);\n  pointer-events: none;\n}\n\n:root .mu-container .toc-container .toc-children .toc-row::before {\n  border-radius: var(--am-doc-tab-shape);\n  background-color: var(--am-doc-foil);\n}\n\n:root .mu-container .toc-container .toc-row:has(> [aria-current])::before {\n  background-color: var(--am-doc-ink);\n}\n\n@container (max-width: 450px) {\n  :root .mu-container .toc-container > .toc-title::after {\n    background-size: contain;\n    inset-inline-start: 55%;\n  }\n}\n\n@media print {\n  :root .mu-container .toc-container {\n    box-shadow: none;\n  }\n  :root .mu-container :is(.mu-thematic-break, .mu-table-inner) {\n    print-color-adjust: exact;\n  }\n}\n\n  \n  .side-bar-toc .el-tree-node.is-current > .el-tree-node__content {\n  position: relative;\n}\n\n.side-bar-toc\n  .el-tree-node.is-current\n  > .el-tree-node__content:not(:has(.toc-drop-before, .toc-drop-after))::after {\n  position: absolute;\n  bottom: 1px;\n  inset-inline-end: 4px;\n  content: '';\n  width: 24px;\n  height: 4px;\n  background: var(--am-doc-band) center / contain no-repeat;\n  pointer-events: none;\n}\n\n@media screen and (prefers-reduced-motion: no-preference) {\n  @keyframes am-doc-reveal {\n    from {\n      transform: var(--am-doc-shift);\n      opacity: 0.45;\n    }\n    to {\n      transform: none;\n      opacity: 1;\n    }\n  }\n  @keyframes am-doc-reply {\n    42% {\n      transform: var(--am-doc-shift);\n      opacity: 0.72;\n    }\n  }\n  :root [data-decoration-motion='full'] .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: am-doc-reveal var(--am-doc-duration) ease-out;\n  }\n  :root\n    [data-motion-theme]\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation: am-doc-reply var(--am-doc-duration) ease-in-out;\n  }\n  :root\n    [data-decoration-motion='full']\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation-name: am-doc-reveal, am-doc-reply;\n  }\n  :root\n    [data-motion-theme][data-motion-paused]\n    .mu-container\n    .mu-thematic-break:not(.mu-active)::after {\n    animation-play-state: paused;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-table-inner td) {\n    transition: background-color 140ms ease-out;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    .toc-container:hover\n    > .toc-title::before {\n    box-shadow: inset 0 0 0 1px var(--am-doc-ink, var(--themeColor));\n    transition: box-shadow 180ms ease-out;\n  }\n}\n"
+  ],
+  "files": {
+    "assets/themes/boa-hancock/empress.webp": {
+      "path": "src/assets/themes/boa-hancock/empress.webp",
+      "bytes": 287840,
+      "sha256": "2392d4ba7bf8d471d9829d878f277f0d7a85937b568779b8ac46efc5efc2c3cc"
+    },
+    "assets/themes/boa-hancock/kuja.svg": {
+      "path": "src/assets/themes/boa-hancock/kuja.svg",
+      "bytes": 1091,
+      "sha256": "693bd24c3f0a5185eeacffa8f5fc5e29df66dfc46b744b80e17ee2c6dbd8a619"
+    },
+    "document/band.svg": {
+      "path": "plugins/boa-hancock/3/document/band.svg",
+      "bytes": 373,
+      "sha256": "345198bf332b63fd9866aed1a83b093880589a89ac08a0e170d8550cbf0c2b27"
+    },
+    "document/corner.svg": {
+      "path": "plugins/boa-hancock/3/document/corner.svg",
+      "bytes": 454,
+      "sha256": "1dfd5d103941bdf5adb3f927dc8b408076841d8f048b56fecddd50bba6e1a8f2"
+    },
+    "document/end.svg": {
+      "path": "plugins/boa-hancock/3/document/end.svg",
+      "bytes": 383,
+      "sha256": "b65944442f8f7eca13580c9725eb9dc88430571aa9fb948861c1693b84f829c8"
+    },
+    "document/landscape.svg": {
+      "path": "plugins/boa-hancock/3/document/landscape.svg",
+      "bytes": 1505,
+      "sha256": "805336ad1cadf2e4f6ea1553042c3d661fe830b3cc321b288d77744bde61a18e"
+    },
+    "document/mark.svg": {
+      "path": "plugins/boa-hancock/3/document/mark.svg",
+      "bytes": 591,
+      "sha256": "9be8795f949fab919937db28ee001021bf9f7a5d4f913041f0eb397f392832e4"
+    },
+    "document/moving.svg": {
+      "path": "plugins/boa-hancock/3/document/moving.svg",
+      "bytes": 401,
+      "sha256": "8b2fd82f56484dde1c4fe900fff3da604247d8f4dd9752323573c986ab47fb4b"
+    },
+    "document/rail.svg": {
+      "path": "plugins/boa-hancock/3/document/rail.svg",
+      "bytes": 287,
+      "sha256": "0a2a189274c17c797ca5357bd4b511b2df9aa66bcc75f69847b30829f3ec5384"
+    },
+    "document/seal.svg": {
+      "path": "plugins/boa-hancock/3/document/seal.svg",
+      "bytes": 465,
+      "sha256": "4f4d0bbc7bb843f145a8e101d4be9e2d7cfde96040a41fb362b107bd4111afa1"
+    },
+    "document/still.svg": {
+      "path": "plugins/boa-hancock/3/document/still.svg",
+      "bytes": 450,
+      "sha256": "513e3a235444c63e79150652c93ae16406637f51c9ffb27a83f9f483a2501efb"
+    },
+    "main.js": {
+      "path": "plugins/boa-hancock/3/main.js",
+      "bytes": 24559,
+      "sha256": "87209a0dfceaa845bbd71f988c1463a2edff4f6b9f5a8787fa52f287a1c0e6db"
+    },
+    "preview.png": {
+      "path": "collection/boa-hancock/preview.png",
+      "bytes": 495892,
+      "sha256": "fdc6a77fee3d59e5ef2f523433a74a0e7641e54431e450259602ac625b5d3fc2"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeAudio/sounds/waves.ogg": {
+      "path": "src/themeAudio/sounds/waves.ogg",
+      "bytes": 57571,
+      "sha256": "d787a9843e91993660055094c2253d612adb87c8bb543f08960d559be89c838c"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeCovers/art/boa-hancock-2.webp": {
+      "path": "src/themeCovers/art/boa-hancock-2.webp",
+      "bytes": 231198,
+      "sha256": "f7051b7829b8202f7886050497058c6e63743944bfe97f46324359691eb83677"
+    },
+    "themeCovers/art/boa-hancock-3.webp": {
+      "path": "src/themeCovers/art/boa-hancock-3.webp",
+      "bytes": 227464,
+      "sha256": "0f9ab0b8740d25f4d5ca747c5bab5081e878a03b4ffa1a4ca856b4202ee3201d"
+    },
+    "themeCovers/art/boa-hancock-4.webp": {
+      "path": "src/themeCovers/art/boa-hancock-4.webp",
+      "bytes": 277816,
+      "sha256": "7976a968442325139b202d6a79038341e38a8a7abc85c2ca43b4719debe1b412"
+    },
+    "themeCovers/art/boa-hancock-5.webp": {
+      "path": "src/themeCovers/art/boa-hancock-5.webp",
+      "bytes": 290350,
+      "sha256": "5f6830d5f22039a1e67dff7738d2c06fc682003fbe3a7524e561db0f1e7d5eca"
+    }
+  }
+}

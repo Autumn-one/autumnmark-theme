@@ -18,10 +18,6 @@ export default {
       --toc-sky: linear-gradient(90deg,#f4faed 2%,#faffeedb 34%,transparent 70%),var(--jade-panorama) center .5% / 100% 515% no-repeat;
       --toc-ribbon: var(--jade-crest) center 32% / 1.86em auto no-repeat, linear-gradient(#0b584b,#08785b);
     }
-    .markdown-body .mu-export-tablist > button[aria-selected='true'] {
-      padding-inline-start: 2.2em; color: #fff9df; border-bottom-color: #e6bd68;
-      background: var(--jade-crest) .49em center / 1.4em auto no-repeat,linear-gradient(100deg,#105243,#127361);
-    }
     .markdown-body .mu-table-inner thead ~ tbody tr:first-child td {
       color: var(--editorColor); background: transparent; box-shadow: none;
       padding-inline-start: var(--mu-cell-padding-x); font: inherit; letter-spacing: normal;

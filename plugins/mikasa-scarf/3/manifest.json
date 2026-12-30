@@ -1,0 +1,204 @@
+{
+  "id": "mikasa-scarf",
+  "api": 1,
+  "revision": 3,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--scout-ink:#173b4a;--scout-no:'01'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--scout-ink:#224f3f;--scout-no:'02'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--scout-ink:#78261d;--scout-no:'03'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--scout-ink:#433956;--scout-no:'04'}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--scout-ink:#174a61;--scout-no:'05'}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "sidebar": 70,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "flight",
+      "ambient": "waves",
+      "effects": "spark",
+      "primary": "#9e263c",
+      "secondary": "#27576a"
+    },
+    "cues": {
+      "wheel": "rustle",
+      "circle": "shatter",
+      "middle": "wing"
+    },
+    "labels": {
+      "zh": {
+        "hint": "单击交叉斩，右键射出双锚，中键展开自由之翼。按住左键卷紧钢索，松手发射雷枪。松开鼠标按键，顺时针画圈发动双刃回旋，逆时针画圈引爆雷枪阵。移动鼠标牵出红围巾。点击题图右半边可触发各章特效。",
+        "names": {
+          "1": "城墙破晓",
+          "2": "巨木突围",
+          "3": "雷枪破甲",
+          "4": "初雪围巾",
+          "5": "墙外之海"
+        }
+      },
+      "en": {
+        "hint": "Click for a crosscut, right-click for twin grapples, or middle-click to spread the Wings of Freedom. Hold the left button to wind the cables and release to launch a Thunder Spear. With no buttons down, circle clockwise for a spinning blade strike or counterclockwise for a Thunder Spear salvo. Move to trail the scarf. Click the right half of each cover for its own effect.",
+        "names": {
+          "1": "Wall at Dawn",
+          "2": "The Giant Forest",
+          "3": "Thunder Spears",
+          "4": "First Snow",
+          "5": "Beyond the Walls"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 城墙破晓\n\n城门还没有开，三笠已经把两侧的钢索检查了两遍。她抬头看了看风向，把**红围巾**往上拉了一点。\n\n> 身后的马蹄声少了一道。她勒住缰绳，等那个人赶上来。\n\n## 出发之前\n\n---\n\n| 装备 | 出发前检查 | 用途 |\n| :--- | :--- | :--- |\n| 立体机动装置 | 试收两侧钢索 | 借力转向 |\n| 超硬质钢刀 | 确认备用刀片 | 近身斩击 |\n| 雷枪 | 检查引线 | 破开硬甲 |\n\n# 巨木突围\n\n<!-- tabs -->\n\n#### | 入林\n\n树影里闪过一粒银光，左锚咬住树干。她松开右索，贴着一截横枝荡了过去。\n\n#### | 接应\n\n林下升起信号弹。三笠压低肩膀，在半空换了刀片，朝烟柱折返。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 雷枪破甲\n\n雷枪钉入甲片的缝隙。她借着另一根钢索荡出屋檐，拉断引线。瓦片从靴底下飞了过去。\n\n# 初雪围巾\n\n那天也是这样的雪。她还记得冷得失去知觉的手指，和下巴忽然触到的那一点暖。\n\n# 墙外之海\n\n她把靴子拎在手里，试着向前走了几步。浪花退去，脚下的沙子也跟着往海里跑。\n\n> 鸟飞得那么低，翅尖几乎碰到了水。",
+      "en": "# First Light\n\nThe gate is still closed. Mikasa has already checked both cables twice. She looks up to judge the wind and tucks her chin into her **red scarf**.\n\n> One set of hoofbeats is missing. She reins in her horse and waits.\n\n## Before departure\n\n---\n\n| Equipment | Check | Purpose |\n| :--- | :--- | :--- |\n| Maneuver gear | Reel in both cables | Turn in midair |\n| Steel blades | Count the spares | Strike up close |\n| Thunder Spear | Inspect the fuse | Pierce armor |\n\n# Into the Forest\n\n<!-- tabs -->\n\n#### | Approach\n\nA glint in the trees. The left hook bites into the trunk. She releases the other line and swings under a branch.\n\n#### | Return\n\nA flare rises from the forest floor. Mikasa dips a shoulder, changes blades in midair and doubles back.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Thunder Spear\n\nThe spear catches in a seam between the plates. She swings clear of the roof and pulls the wire. Broken tiles fly past her boots.\n\n# First Snow\n\nIt snowed that day, too. She remembers her numb fingers and the sudden warmth beneath her chin.\n\n# The Sea\n\nBoots in hand, she takes a few steps into the shallows. As the wave retreats, the sand runs out to sea under her feet.\n\n> A bird flies so low its wings almost touch the water."
+    }
+  },
+  "styles": [
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fffdf8;\n  --editorColor: #243943;\n  --themeColor: #9e263c;\n  --proseAccent: #98283a;\n  --selectionColor: #c7dcebbf;\n  --highlightColor: #ffe2a0;\n  --sideBarBgColor: #f3f5f1;\n  --sideBarBorderColor: #ced7d1;\n  --sideBarColor: #233e48;\n  --sideBarTextColor: #43606a;\n  --sideBarTitleColor: #243b43;\n  --sideBarIconColor: #4b636b;\n  --sideBarItemHoverBgColor: #e3ece7;\n  --itemBgColor: #ffffff;\n  --floatBgColor: #fffefb;\n  --floatBorderColor: #d1d8d5;\n  --floatHoverColor: #f7e6de;\n  --floatFontColor: #203944;\n  --inputBgColor: #fff;\n  --iconColor: #49636e;\n  --buttonBgColor: #f7e8df;\n  --buttonPrimaryBgColor: #9e263c;\n  --buttonPrimaryBgColorHover: #832033;\n  --buttonPrimaryBgColorActive: #721724;\n  --buttonPrimaryFontColor: #fff;\n  --strongColor: #98283a;\n  --emColor: #356357;\n  --blockquoteTextColor: #4e3435;\n  --blockquoteBorderColor: #ad2c43;\n  --codeBgColor: #edf1ed;\n  --codeColor: #245765;\n  --tableBorderColor: #cbd6d3;\n  --h1Color: #173b4a;\n  --h2Color: #213f4b;\n  --h3Color: #8d2b3b;\n  --h4Color: #345953;\n  --h5Color: #505966;\n  --h6Color: #586164;\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --scout-type: 'Songti SC', 'Noto Serif CJK SC', STSong, SimSun, Georgia, serif;\n  --scout-crest: am-file(wings.svg);\n  --scout-blades: am-file(blades.svg);\n  --scout-reel: am-file(spool.svg);\n  --scout-cloth: am-file(scarf.svg);\n  --scout-rule: linear-gradient(90deg, #a3263c 0 46px, #e1c390 46px 52px, #8ca2a2 52px, transparent);\n  --am-art-1: am-file(wall.webp);\n  --am-art-2: am-file(forest.webp);\n  --am-art-3: am-file(spear.webp);\n  --am-art-4: am-file(snow.webp);\n  --am-art-5: am-file(sea.webp);\n  --cover-art: var(--am-art-1);\n}\n\n.theme-sidebar::before {\n  background: var(--am-art-5) 72% bottom / auto min(45%, 380px) no-repeat;\n  mask-image: linear-gradient(transparent 57%, black);\n  opacity: .38;\n}\n\n.side-bar .side-bar-file.active,\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content {\n  background: linear-gradient(106deg, #f4dfd4, #fffdf6 53%, #e8eeeb);\n  box-shadow: inset 3px 0 #a52940, inset 0 -1px #e2d7c7;\n}\n\n.side-bar .side-bar-file.active > span,\n.side-bar-toc .el-tree-node.is-current > .el-tree-node__content .el-tree-node__label {\n  color: #7c2231;\n  font-weight: 600;\n}\n\n.mu-container {\n  --link-color: #1f6479;\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: clamp(112px, 33.3333cqi, 660px);\n    --strong-color: currentColor;\n    --link-color: currentColor;\n    display: grid;\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    margin: 20px 0 32px;\n    min-height: var(--am-height);\n    grid-template-columns: minmax(0, 1fr);\n    align-content: center;\n    gap: clamp(6px, 1.4cqi, 19px);\n    padding: .65em 55% .84em 6%;\n    color: var(--scout-ink, var(--h1Color));\n    border: 0;\n    text-align: start;\n    letter-spacing: .055em;\n    font: 700 clamp(17px, var(--am-title-size, 8cqi), 91px)/1.14 var(--scout-type);\n    text-shadow: 0 1px 2px #fff, 0 0 18px #fffdf4e3;\n    overflow-wrap: anywhere;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    pointer-events: none;\n    z-index: -1;\n    border-radius: 3px;\n    background:\n      linear-gradient(90deg, #fffdf6db, #fffdf791 24%, transparent 48%),\n      var(--am-picture, var(--cover-art)) 70% 44% / cover no-repeat #f6eee2;\n    box-shadow: inset 0 0 0 1px #263f481c, 0 14px 28px -23px #283d49a1;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: 'MIKASA　/　' var(--scout-no, '01');\n    pointer-events: none;\n    user-select: none;\n    grid-row: 1;\n    width: max-content;\n    font: 700 clamp(9px, 1.45cqi, 19px)/2.4 Georgia, serif;\n    letter-spacing: .22em;\n    padding: 0 4.5em 0 2.77em;\n    color: #8e2336;\n    white-space: nowrap;\n    background:\n      var(--scout-crest) left center / 2em auto no-repeat,\n      linear-gradient(90deg, #9d283c, transparent) right center / 3.85em 1px no-repeat;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    white-space: pre-wrap;\n    min-width: 0;\n  }\n\n  :scope > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {\n    font-size: clamp(16px, var(--am-title-size, 6cqi), 6cqi);\n  }\n\n  @container (width < 450px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background-image:\n        linear-gradient(90deg, #fffdf8fa, #fffdf8ce 36%, transparent 56%),\n        var(--am-picture, var(--cover-art));\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      content: 'MIKASA  ' var(--scout-no, '01');\n      padding-right: 0;\n      background-size: 1.8em auto, 0 0;\n      letter-spacing: .12em;\n    }\n  }\n\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    font: 700 calc(1.58 * var(--mu-font-size))/1.45 var(--scout-type);\n    margin-block: 1.2em .6em;\n    padding: .1em .25em .33em 1.56em;\n    letter-spacing: .055em;\n    color: var(--h2Color);\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background:\n      var(--scout-crest) left 34% / 1.12em auto no-repeat,\n      var(--scout-rule) left bottom / 78% 1px no-repeat;\n  }\n\n  :scope h3.mu-atx-heading {\n    font: 650 calc(1.37 * var(--mu-font-size))/1.48 var(--scout-type);\n    padding-left: 1.42em;\n    color: var(--h3Color);\n    background: var(--scout-reel) left center / 1em auto no-repeat;\n    box-shadow: none;\n  }\n\n  :scope h4.mu-atx-heading { color: var(--h4Color); }\n  :scope h5.mu-atx-heading { color: var(--h5Color); }\n  :scope h6.mu-atx-heading { color: var(--h6Color); }\n\n  :scope .mu-paragraph:not(.toc-container) {\n    --strong-color: var(--strongColor);\n    --em-color: var(--emColor);\n    --link-color: #1f6479;\n    color: var(--editorColor);\n    line-height: max(1.85, var(--mu-line-height));\n  }\n\n  :scope strong { color: var(--strong-color); }\n  :scope em { color: var(--em-color); }\n  :scope a.mu-inline-rule { color: var(--link-color); text-underline-offset: .21em; }\n  :scope code.mu-inline-rule { color: var(--codeColor); background: var(--codeBgColor); padding: .12em .33em; }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker { color: #a02339; }\n  :scope mark { background: linear-gradient(transparent 38%, #ffe2a0 38%); color: #50301c; }\n  :scope .mu-content::selection, :scope .mu-content :not(.mu-hide)::selection { background: var(--selectionColor); }\n\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.3em;\n    border: 0;\n    border-radius: 0 4px 4px 0;\n    background:\n      linear-gradient(112deg, #f9ebe4, #fffaf09c),\n      var(--scout-cloth) right -1.8em bottom -.6em / 11em auto no-repeat;\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n    padding: .68em 1.6em;\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 4px;\n    background: linear-gradient(#a4293d 72%, #d6af6e 72% 77%, #f9ebe4 77% 82%, #7b2532 82%);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    font: 500 calc(var(--mu-font-size) * 1.13)/1.78 var(--scout-type);\n    color: var(--blockquoteTextColor);\n    margin-block: .2em;\n    letter-spacing: .03em;\n  }\n\n  :scope .mu-thematic-break:not(.mu-active) { margin-block: 1.7em; }\n\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 46px;\n    border: 0;\n    background:\n      var(--scout-blades) center / min(81%, 350px) auto no-repeat,\n      linear-gradient(90deg, transparent, #9eb2b3 30%, transparent 30% 70%, #9eb2b3 70%, transparent) center / 100% 1px no-repeat;\n  }\n}\n\n.mu-container .mu-code-block {\n  background: #f0f3ef;\n  border-inline-start: 3px solid #3a6370;\n}\n\n.mu-container .mu-table-inner tr > td { background: #fffefa; }\n.mu-container .mu-table-inner tr:nth-child(even) > td { background: #edf3f1; }\n.mu-container .mu-table-inner tr:not(:first-child) td:first-child { color: #812936; font-weight: 600; }\n.mu-container .mu-table-inner tr:last-child td { box-shadow: inset 0 -2px #9cb3b1; }\n.mu-container .mu-table-inner tr:not(:first-child):hover td { background: #fae8da; }\n\n.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  color: #fffbeb;\n  font-family: var(--scout-type);\n  font-weight: 700;\n  letter-spacing: .05em;\n  background: linear-gradient(110deg, #213d4b, #335660);\n  border-color: #597279;\n  box-shadow: inset 0 -2px #d4b17b;\n}\n\n.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :first-child {\n  background: linear-gradient(115deg, #782137, #a22c3d);\n}\n\n.mu-container .mu-table-inner tr:first-child:not(:where(thead ~ tbody > tr)) > :first-child > .mu-table-cell-content {\n  padding-inline-start: 1.55em;\n  background: var(--scout-crest) left center / 1.25em auto no-repeat;\n}\n\n.mu-container .mu-content-tabs-bar,\n:root .markdown-body .mu-export-tablist {\n  padding-inline: 2px;\n  border: 0;\n  background: var(--scout-rule) left bottom / 100% 2px no-repeat;\n}\n\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source),\n:root .markdown-body .mu-export-tablist > button {\n  color: #3d555d;\n  border-radius: 3px 12px 0 0;\n  font-weight: 550;\n}\n\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {\n  padding: 9px 22px;\n}\n\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover,\n:root .markdown-body .mu-export-tablist > button:hover {\n  background: #f6e8de;\n  color: #8e2237;\n}\n\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  background:\n    var(--scout-crest) left 3px center / 16px 16px no-repeat,\n    linear-gradient(#efa27a 0 0) center bottom 2px / 100% 1px no-repeat,\n    linear-gradient(115deg, #802335, #a6283e calc(100% - 16px), #d8b67a calc(100% - 16px) calc(100% - 13px), #203e4c calc(100% - 13px));\n  color: #fff;\n  border-bottom-color: #782238;\n}\n\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline: 2px solid currentColor;\n  outline-offset: -3px;\n}\n\n.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {\n  color: #fff;\n  background: linear-gradient(115deg, #802335, #a6283e calc(100% - 16px), #d8b67a calc(100% - 16px) calc(100% - 13px), #203e4c calc(100% - 13px));\n}\n\n.mu-container .mu-content-tab-input { color: #263e4a; background: #fff6e9; border-color: #a8263c; }\n\n.mu-container .mu-content-tabs-end {\n  height: 22px;\n  border: 0;\n  background:\n    var(--scout-reel) center / 18px auto no-repeat,\n    linear-gradient(90deg, #6a9099, #d3c5a7 49%, #b23948) center / 100% 1px no-repeat;\n}\n\n:is(.mu-container, .markdown-body) .toc-container.toc-container {\n  --toc-paper: #fffdf7;\n  --toc-ink: #193d4a;\n  --toc-text: #25414c;\n  --toc-accent: #922438;\n  --toc-number: #94233a;\n  --toc-rule: #dedacd;\n  --toc-twig: #8da6a6;\n  --toc-highlight: #f8ebdf;\n  --toc-sky: linear-gradient(110deg, #f7ead4, #f8f2e3 46%, #e5efef);\n  --toc-ribbon: var(--scout-crest) center 30% / 1.55em auto no-repeat, linear-gradient(#7d2033, #b32b41);\n  --toc-heading: var(--scout-type);\n  border-radius: 4px;\n  box-shadow: 0 12px 24px -21px #203c49;\n}\n\n:is(.mu-container, .markdown-body) .toc-container > .toc-title {\n  border-radius: 4px 4px 0 0;\n  border-bottom: 1px solid #d6c89f;\n}\n\n:is(.mu-container, .markdown-body) .toc-container > .toc-title::after {\n  mask: linear-gradient(90deg, transparent 5%, #000 70%);\n  background: var(--am-art-1) 68% 40% / cover no-repeat;\n  border-top-right-radius: 4px;\n}\n\n.mu-container .toc-container .toc-list > .toc-item > .toc-row > [role='link']::before {\n  text-align: center;\n  width: 1.85em;\n  line-height: 1.85;\n  background: radial-gradient(closest-side, #fffdf7 74%, #b99766 78% 82%, transparent 86%);\n}\n\n@media print {\n  .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading), .mu-table-inner, .toc-container {\n    print-color-adjust: exact;\n    break-inside: avoid;\n  }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/mikasa-scarf/preview.png",
+      "bytes": 687454,
+      "sha256": "b4ca634dd8a36f9beb3444e7b0cb907d8d9de06cd9433cbe41f0fb7c99274989"
+    },
+    "wall.webp": {
+      "path": "collection/mikasa-scarf/wall.webp",
+      "bytes": 248586,
+      "sha256": "a22f16a15c5e2adce44a94ee942820029fb95c0ab0be3657dd48997717db21d9"
+    },
+    "forest.webp": {
+      "path": "collection/mikasa-scarf/forest.webp",
+      "bytes": 326888,
+      "sha256": "60e5d459cec2d2758b642d2664d058cfbfee9a0aabb0f591458614c40a53c0f0"
+    },
+    "spear.webp": {
+      "path": "collection/mikasa-scarf/spear.webp",
+      "bytes": 286844,
+      "sha256": "8eda94ec9efff7fe45b671f635bc757335f886b79f707cf1027f50519e93517d"
+    },
+    "snow.webp": {
+      "path": "collection/mikasa-scarf/snow.webp",
+      "bytes": 250744,
+      "sha256": "12bb7cce071c44dd199eccf5d4ac85ca00282e689f83f2805f5e2d69e869ad4d"
+    },
+    "sea.webp": {
+      "path": "collection/mikasa-scarf/sea.webp",
+      "bytes": 279600,
+      "sha256": "4518a81a302a503f99171a59710e9b1d48ed4decca2fdd46b9bb8dc338a0e229"
+    },
+    "wings.svg": {
+      "path": "collection/mikasa-scarf/wings.svg",
+      "bytes": 835,
+      "sha256": "58ae23b73ae70af45837021a36b985807b47983f9074448d69fb3ea314f5f9ee"
+    },
+    "blades.svg": {
+      "path": "collection/mikasa-scarf/2/blades.svg",
+      "bytes": 1728,
+      "sha256": "9ab93164a628604759e7561ed4d8b5760c15710762a231b92be8899cb4e7f932"
+    },
+    "spool.svg": {
+      "path": "collection/mikasa-scarf/spool.svg",
+      "bytes": 431,
+      "sha256": "55b23d9022d6a343d35c987c13d1047801b96af18b2845ab9b6d0d8f03c259e8"
+    },
+    "scarf.svg": {
+      "path": "collection/mikasa-scarf/scarf.svg",
+      "bytes": 402,
+      "sha256": "e220661c21dafc6f8eb2e73d37fa622df90ddf86f285c6d40ab51c8c837fbe38"
+    },
+    "main.js": {
+      "path": "plugins/mikasa-scarf/3/main.js",
+      "bytes": 39302,
+      "sha256": "484e615840c1f6cb3deed78c17e03cab9a82e5afac961a82c50b17f360703ee9"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/waves.ogg": {
+      "path": "src/themeAudio/sounds/waves.ogg",
+      "bytes": 57571,
+      "sha256": "d787a9843e91993660055094c2253d612adb87c8bb543f08960d559be89c838c"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/rustle.ogg": {
+      "path": "src/themeAudio/sounds/rustle.ogg",
+      "bytes": 9992,
+      "sha256": "260741e28658a47de8a1601f29b03df0fb0dd95455c36c8d1c5bd7243abb081a"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}

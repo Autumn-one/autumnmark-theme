@@ -268,32 +268,50 @@
 .mu-container .mu-table-inner tr:last-child td { box-shadow: inset 0 -2px #d99b86; }
 .mu-container .mu-table-inner tr:not(:first-child):hover td { background: #ffeed7; }
 
-.mu-container .mu-content-tabs-bar {
+.mu-container .mu-content-tabs-bar,
+:root .markdown-body .mu-export-tablist {
   padding-inline: .25em;
   border: 0;
   background: linear-gradient(90deg, #c16976, #dca85f, #efcad0) bottom / 100% 1px no-repeat;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source) {
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source),
+:root .markdown-body .mu-export-tablist > button {
   color: #754960;
   border: 1px solid transparent;
   border-radius: 12px 12px 0 0;
+  border-bottom-width: 2px;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding: 14px 16px;
+}
+
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover,
+:root .markdown-body .mu-export-tablist > button:hover {
   background: #f9e1e7;
   color: #802748;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: #81224d;
-  padding-inline-start: 2.25em;
   background:
-    var(--fox-mask) .63em 47% / 1.13em auto no-repeat,
+    var(--fox-mask) center top 1px / 14px 14px no-repeat,
+    linear-gradient(90deg, transparent, #ad4f6f 26% 74%, transparent) center bottom 3px / 56% 1px no-repeat,
+    radial-gradient(ellipse at bottom, #f991b749, transparent 56%) center bottom / 100% 52% no-repeat,
     linear-gradient(#fff0e1, #fbd8e4);
   border-color: #edc8b7;
-  border-bottom: 2px solid #b24062;
-  font-weight: 600;
+  border-bottom-color: #b24062;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: #81224d;
+  background: linear-gradient(#fff0e1, #fbd8e4);
 }
 
 .mu-container .mu-content-tab-input { color: #792049; border-color: #bd4265; background: #fff0e1; }

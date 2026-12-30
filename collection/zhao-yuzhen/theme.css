@@ -465,19 +465,27 @@
   border-bottom: 1px solid #d6a9ab;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding-inline: 2.12em 1.1em;
-  background: var(--zy-compass) left .45em center / 1.22em no-repeat, #eaf5f1;
+  padding: 9px 22px;
+  background: var(--zy-compass) right 3px top 2px / 16px 16px no-repeat,
+    #eaf5f1;
   border-radius: 15px 15px 0 0;
   box-shadow: inset 0 1px #b6d9cd;
   color: #1c5852;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #d5ede5; }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
-  background: var(--zy-peach) left .48em center / 1.2em no-repeat, linear-gradient(116deg, #852944, #b14160);
+  background: var(--zy-peach) right 3px top 2px / 16px 16px no-repeat,
+    radial-gradient(ellipse at center bottom, transparent 62%, #ffb9bd7d 69%, transparent 79%) center top / 100% 9px no-repeat,
+    radial-gradient(ellipse at center top, transparent 62%, #ffb9bd7d 69%, transparent 79%) center bottom / 100% 9px no-repeat,
+    linear-gradient(90deg, transparent, #ffd393 26% 74%, transparent) center bottom 3px / 56% 1px no-repeat,
+    linear-gradient(116deg, #852944, #b14160);
   color: #fffef9;
   box-shadow: inset 0 1px #ffddb1;
   border-bottom-color: #e29c69;
-  font-weight: 650;
+}
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 .mu-container :is(.mu-content-tabs-add, .mu-content-tabs-source) { color: #286359; border-radius: 4px 12px 0 0; }
 .mu-container :is(.mu-content-tabs-add, .mu-content-tabs-source):hover { background-color: #e1f2eb; }
@@ -706,10 +714,7 @@
     animation: zy-glint 4.8s ease-in-out infinite;
   }
   [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab {
-    transition: background-position .24s, color .24s;
-  }
-  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-content-tab:hover {
-    background-position: left .66em center, center;
+    transition: background-color .2s ease-out;
   }
   [data-motion-theme]:not([data-motion-paused]) .mu-container .mu-table-inner td {
     transition: background-color .18s ease-out;

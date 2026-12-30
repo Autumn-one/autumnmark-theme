@@ -289,7 +289,7 @@
 
 .mu-container .mu-table-inner td.mu-table-cell-selected::before { background: #52c7ff42; }
 
-:is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) {
+:root :is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) {
   background: linear-gradient(90deg, #e2f1f8, #eff8fd 64%, transparent);
   border-block: 1px solid #bdd6e4;
   padding: .32em .36em;
@@ -297,7 +297,7 @@
   box-shadow: inset 0 -1px #fff;
 }
 
-:is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist)
+:root :is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist)
   :is([role='tab'], .mu-content-tab-input, .mu-content-tabs-add, .mu-content-tabs-source) {
   color: #27516c;
   border: 1px solid transparent;
@@ -306,32 +306,49 @@
   font: 600 1em / 1.5 var(--qs-kai);
 }
 
-:is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) [role='tab']::before {
+:root :is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) [role='tab'] {
+  position: relative;
+  padding: 8px 22px;
+}
+
+:root :is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) [role='tab']::before {
   content: '';
-  display: inline-block;
-  width: .65em;
-  height: .65em;
-  margin-inline-end: .58em;
+  width: 10px;
+  height: 10px;
   border-radius: 0 70% 70% 70%;
   transform: rotate(45deg);
   background: linear-gradient(135deg, #0d668c, #91d3e6);
+  position: absolute;
+  pointer-events: none;
+  left: 5px;
+  top: calc(50% - 5px);
 }
 
-:is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) button:hover {
+:root :is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) button:hover {
   background: #fff;
   color: #11456a;
   border-color: #afcddc;
 }
 
-:is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist)
-  :is([role='tab'][aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: #fff;
-  background: linear-gradient(112deg, #133453, #18678b);
+  background: linear-gradient(90deg, transparent, #ffda85 26% 74%, transparent) center bottom 4px / 56% 1px no-repeat,
+    linear-gradient(112deg, #133453, #18678b);
   border-color: #194764;
   box-shadow: inset 0 -2px #ddb477;
 }
 
-:is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) [role='tab'][aria-selected='true']::before {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: #fff;
+  background: linear-gradient(112deg, #133453, #18678b);
+}
+
+:root :is(.mu-container .mu-content-tabs-bar, .markdown-body .mu-export-tablist) [role='tab'][aria-selected='true']::before {
   background: linear-gradient(130deg, #fbfaf0, #eab35c);
 }
 

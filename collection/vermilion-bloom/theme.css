@@ -244,7 +244,8 @@
 }
 .mu-container .mu-code-block { border-radius: 5px; box-shadow: 0 0 0 1px #e0ae7e85; }
 
-.mu-container .mu-content-tabs-bar {
+.mu-container .mu-content-tabs-bar,
+:root .markdown-body .mu-export-tablist {
   background:
     linear-gradient(100deg, #ffedde 45%, #fff3e599 80%, transparent),
     var(--ling-bough) right / auto 105% no-repeat #ffefdb;
@@ -252,18 +253,33 @@
   border-radius: 4px 14px 0 0;
   padding: 5px 7px 0;
 }
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-source, .mu-content-tab-input, .mu-content-tabs-add) {
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-source, .mu-content-tab-input, .mu-content-tabs-add),
+:root .markdown-body .mu-export-tablist > button {
   border-radius: 3px 10px 0 0;
   color: #7d3542;
   font-size: .96em;
   background-color: #fff8edca;
 }
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab:hover, .mu-content-tab-input) { background: #fffcf7; }
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding: 9px 22px;
+}
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab:hover, .mu-content-tab-input),
+:root .markdown-body .mu-export-tablist > button:hover { background: #fffcf7; }
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: #fff8dc;
-  padding-left: 2.32em;
-  background: var(--ling-bloom) .5em center / 1.48em no-repeat, linear-gradient(113deg, #831629, #b9312d);
+  background: var(--ling-bloom) left 3px bottom 2px / 16px 16px no-repeat,
+    var(--ling-bloom) right 3px top 2px / 16px 16px no-repeat,
+    radial-gradient(ellipse at bottom, #ff9b5363, transparent 56%) center bottom / 100% 52% no-repeat,
+    linear-gradient(113deg, #831629, #b9312d);
   border-bottom-color: #eda344;
+}
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: #fff8dc;
+  background: linear-gradient(113deg, #831629, #b9312d);
 }
 .mu-container .mu-content-tabs-end {
   border: 0;

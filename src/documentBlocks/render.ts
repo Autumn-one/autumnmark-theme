@@ -1,5 +1,6 @@
 import { borders, tabs } from './borders'
 import { accent, dot, fill, line } from './drawing'
+import { tabArt } from './tabArt'
 import type { DocumentArt, Ornament } from './types'
 
 const rails: Record<Ornament['rule'], string> = {
@@ -104,7 +105,7 @@ export function renderDocument(
     --am-doc-corner: ${image('corner', art.corner, 36, 24)};
     --am-doc-tab-shape: ${tabs[art.tab]};
     --am-doc-tab-cut: ${cuts[art.tab] ?? 'none'};
-    --am-doc-perforation: ${art.tab === 'stamp' ? 'radial-gradient(circle at 3px 0, var(--editorBgColor) 2px, transparent 2.5px) left top / 6px 3px repeat-x' : 'none'};
+    --am-doc-tab-art: ${tabArt[art.tab]};
     --am-doc-seal-shape: ${art.tab === 'stamp' || art.rule === 'orbit' ? '50%' : tabs[art.tab]};
     --am-doc-mark: ${image('mark', art.mark)};
     --am-doc-end: ${image('end', art.end, 64, 10)};

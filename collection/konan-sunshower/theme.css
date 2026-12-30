@@ -332,7 +332,7 @@ main:has(> .mu-container) {
     linear-gradient(225deg, #7382bb 0 8px, transparent 8.5px),
     linear-gradient(45deg, #dceafe, #eae5ff);
 }
-.mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {
+:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {
   background: linear-gradient(90deg, #c5d3f3, #aeb1df, #ffdec1, transparent) left bottom / 100% 2px no-repeat;
   border: 0;
   gap: 0.35rem;
@@ -352,34 +352,30 @@ main:has(> .mu-container) {
   font-weight: 500;
   border-bottom: 2px solid #c2ceec;
 }
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding: 9px 22px;
+}
 .mu-container
   :is(.mu-content-tab, .mu-content-tabs-source, .mu-content-tabs-add, .mu-export-tablist [role='tab']):hover {
   background: #ffebdb;
   color: #7c473b;
 }
-.mu-container
-  :is(
-    .mu-content-tab[aria-selected='true'],
-    .mu-content-tabs-source[aria-pressed='true'],
-    .mu-export-tablist [role='tab'][aria-selected='true']
-  ) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: #fff;
-  font-weight: 600;
   background:
+    var(--ame-moth) left 3px bottom 2px / 16px 16px no-repeat,
+    linear-gradient(90deg, transparent, #f7bfa0 26% 74%, transparent) center bottom 3px / 56% 1px no-repeat,
     linear-gradient(225deg, transparent 0 8px, #f3c59a 8.5px) right top / 12px 12px no-repeat,
     linear-gradient(115deg, #45578e, #796eaf);
   border-bottom-color: #e1a273;
-  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%);
 }
-.mu-container
-  :is(.mu-content-tab[aria-selected='true'], .mu-export-tablist [role='tab'][aria-selected='true'])::before {
-  content: '';
-  display: inline-block;
-  vertical-align: -0.12em;
-  margin-inline-end: 0.36em;
-  width: 1.15em;
-  height: 1em;
-  background: var(--ame-moth) center / contain no-repeat;
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: #fff;
+  background: #45578e;
 }
 .mu-container .mu-content-tabs-end {
   height: 12px;

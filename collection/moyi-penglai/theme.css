@@ -415,18 +415,26 @@
   background: linear-gradient(0deg, #e8f3ee, transparent 75%);
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding-inline: 2.1em .88em;
+  padding: 9px 22px;
   border-radius: 13px 2px 0 0;
-  background: var(--mo-leaf) left .47em center / 1.25em no-repeat, #e7f2ec;
+  background: var(--mo-leaf) right 3px top 2px / 16px 16px no-repeat,
+    #e7f2ec;
   color: #155756;
   box-shadow: inset 0 1px #abd1c7;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #ffe9bf; }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
-  background: var(--mo-crane) left .44em center / 1.45em no-repeat, linear-gradient(105deg, #113f51, #19675f);
+  background: var(--mo-crane) right 3px top 2px / 16px 16px no-repeat,
+    linear-gradient(90deg, transparent, #bae7d0 26% 74%, transparent) center bottom 3px / 56% 1px no-repeat,
+    linear-gradient(90deg, transparent, #8fcdc9 26% 74%, transparent) center bottom 6px / 76% 1px no-repeat,
+    linear-gradient(105deg, #113f51, #19675f);
   color: #fff7da;
   border-bottom-color: #edbe68;
   box-shadow: inset 0 1px #c19647;
+}
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 .mu-container :is(.mu-content-tabs-source, .mu-content-tabs-add) { color: #205f61; }
 .mu-container :is(.mu-content-tab-input, .mu-content-tabs-source[aria-pressed='true']) { color: #8e302d; background: #ffefdb; }
@@ -554,11 +562,8 @@
   [data-motion-theme='moyi-penglai']:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active):hover::after {
     animation: mo-wheel 2.8s cubic-bezier(.21,.66,.35,1);
   }
-  [data-motion-theme='moyi-penglai']:not([data-motion-paused]) .mu-container :is(.mu-content-tab, .mu-table-inner td, .toc-row) {
+  [data-motion-theme='moyi-penglai']:not([data-motion-paused]) .mu-container :is(.mu-table-inner td, .toc-row) {
     transition: background-color .18s, background-position .26s ease;
-  }
-  [data-motion-theme='moyi-penglai']:not([data-motion-paused]) .mu-container .mu-content-tab:hover {
-    background-position: left .68em center, center;
   }
   [data-motion-theme='moyi-penglai']:not([data-motion-paused]) .mu-container .toc-container:hover > .toc-title::before {
     animation: mo-wind 1.4s ease;

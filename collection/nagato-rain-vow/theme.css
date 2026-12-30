@@ -257,7 +257,7 @@
 :is(.mu-container .mu-table-inner, .markdown-body table) tr td:first-child { color: #773851; }
 .mu-container .mu-table-inner tr td.mu-active { box-shadow: inset 0 -2px #a75268; }
 
-:is(.mu-container, .markdown-body) :is(.mu-content-tabs-bar, .mu-export-tablist) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tabs-bar, .mu-export-tablist) {
   gap: 4px;
   padding: 5px 5px 0;
   background: linear-gradient(100deg, #e4e3f5, #eef2fa 70%, #f3edf6);
@@ -266,7 +266,7 @@
   border-radius: 10px 10px 0 0;
 }
 
-:is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tab, .mu-content-tab-input) {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tablist > button, .mu-content-tab-input) {
   color: #594c71;
   padding: .38em .84em;
   font-size: .92em;
@@ -274,17 +274,31 @@
   border-radius: 6px 6px 0 0;
 }
 
-:is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tab):hover {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding: 9px 22px;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tablist > button):hover {
   background: #fff9;
   color: var(--ame-plum);
 }
 
-:is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tab, .mu-export-tablist [role='tab'])[aria-selected='true'],
-.mu-container .mu-content-tabs-source[aria-pressed='true'] {
-  padding-inline-start: 2.28em;
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: white;
-  background: var(--ame-mark) .68em center / 1.12em auto no-repeat, linear-gradient(122deg, #943552, #544478);
+  background: var(--ame-mark) right 3px center / 16px 16px no-repeat,
+    repeating-linear-gradient(103deg, #c9d6fe 0 2px, transparent 2px 6px) bottom / 100% 4px repeat-x,
+    linear-gradient(122deg, #943552, #544478);
   box-shadow: inset 0 2px #cda476;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: white;
+  background: linear-gradient(122deg, #943552, #544478);
 }
 
 .mu-container .mu-content-tabs-end {

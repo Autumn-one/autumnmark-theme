@@ -283,23 +283,31 @@
   box-shadow: inset 0 -1px #dab057;
   background: var(--tc-scales) left bottom / 36px 6px repeat-x, linear-gradient(115deg, #13395f, #215571 55%, #1f6279);
 }
-.mu-container :is(.mu-content-tabs-bar,.mu-export-tablist) {
+:root .mu-container :is(.mu-content-tabs-bar,.mu-export-tablist) {
   padding: 6px 6px 0;
   border-radius: 3px 14px 0 0;
   border-bottom: 1px solid #c48f46;
   background: linear-gradient(108deg, #dfedf8, #f1f9fb 54%, #fff3d9);
 }
-.mu-container :is(.mu-content-tab,.mu-content-tab-input,.mu-content-tabs-add,.mu-content-tabs-source,.mu-export-tablist > button) {
+:root .mu-container :is(.mu-content-tab,.mu-content-tab-input,.mu-content-tabs-add,.mu-content-tabs-source,.mu-export-tablist > button) {
   border-radius: 3px 13px 0 0;
   color: #225473;
 }
-.mu-container :is(.mu-content-tab,.mu-export-tablist > button) { padding-inline: 2.4em 1em; }
-.mu-container :is(.mu-content-tab,.mu-export-tablist > button):hover,
+:root .mu-container :is(.mu-content-tab,.mu-export-tablist > button) { padding: 14px 16px; }
+:root .mu-container :is(.mu-content-tab,.mu-export-tablist > button):hover,
 .mu-container .mu-content-tab-input { background-color: #fffcf4; }
-.mu-container :is(.mu-content-tab,.mu-export-tablist > button)[aria-selected=true] {
+:root .mu-container :is(.mu-content-tab,.mu-export-tablist > button)[aria-selected=true] {
   border-bottom-color: #f2bf60;
   color: #fff8de;
-  background: var(--tc-crown) .6em center / 1.3em auto no-repeat, linear-gradient(123deg, #143958, #21658a);
+  background: var(--tc-crown) center top 1px / 14px 14px no-repeat,
+    linear-gradient(#ffda85 0 0) left 4px bottom / 2px 38% no-repeat,
+    linear-gradient(#ffda85 0 0) right 4px bottom / 2px 38% no-repeat,
+    linear-gradient(90deg, transparent, #ffda85 26% 74%, transparent) center bottom 3px / 56% 1px no-repeat,
+    linear-gradient(123deg, #143958, #21658a);
+}
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 .mu-container .mu-content-tabs-source[aria-pressed=true] { color: #fff; background: #156478; }
 .mu-container :is(.mu-content-tabs-end,.mu-export-tabs) {

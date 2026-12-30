@@ -28,8 +28,5 @@ export default {
       --toc-heading: var(--mj-kai);
       --toc-ribbon: var(--mj-crest) center 42% / 1.65em auto no-repeat, linear-gradient(100deg,#edbd78,#ffedbd,#d9a05a);
       --toc-sky: linear-gradient(92deg,#f7e6ef 9%,#fff4eda8 53%,#ffe7ed33),var(--am-art-1) left 49% / 194% auto no-repeat;
-    }
-    .markdown-body .mu-export-tablist > button[aria-selected='true'] {
-      color: #ffefd1; background: linear-gradient(112deg,#572350,#963868); border-bottom-color: #dea65e;
     }`
 } satisfies DocumentArt

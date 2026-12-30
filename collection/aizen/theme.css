@@ -404,9 +404,10 @@
 }
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding-inline: 2.22em .91em;
+  padding: 14px 16px;
   border-radius: 2px 11px 0 0;
-  background: var(--az-edge) left .46em center / 1.4em no-repeat, #e4f1fc;
+  background: var(--az-edge) center top 1px / 14px 14px no-repeat,
+    #e4f1fc;
   color: #1a4469;
   box-shadow: inset 0 1px #bdcfe1;
 }
@@ -415,9 +416,17 @@
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: #ffffff;
-  background: var(--az-jewel) left .56em center / 1.28em no-repeat, linear-gradient(116deg, #332957, #554094);
+  background: var(--az-jewel) center top 1px / 14px 14px no-repeat,
+    linear-gradient(90deg, transparent, #dac6fb 26% 74%, transparent) center bottom 4px / 78% 1px no-repeat,
+    radial-gradient(ellipse at bottom, #6bc9fe52, transparent 56%) center bottom / 100% 52% no-repeat,
+    linear-gradient(116deg, #332957, #554094);
   border-bottom-color: #82dfee;
   box-shadow: inset 0 2px #9274c7;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
 }
 
 .mu-container :is(.mu-content-tabs-source, .mu-content-tabs-add) { color: #22476c; }
@@ -595,10 +604,7 @@
   }
 
   [data-motion-theme='aizen']:not([data-motion-paused]) .mu-container .mu-content-tab {
-    transition: background-position .26s, color .18s;
-  }
-  [data-motion-theme='aizen']:not([data-motion-paused]) .mu-container .mu-content-tab:hover {
-    background-position: left .72em center, center;
+    transition: background-color .2s ease-out;
   }
 }
 

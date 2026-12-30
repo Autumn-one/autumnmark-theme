@@ -279,30 +279,47 @@
   padding-inline-start: 1.55em;
 }
 
-.mu-container .mu-content-tabs-bar {
+.mu-container .mu-content-tabs-bar,
+:root .markdown-body .mu-export-tablist {
   padding-inline: .15em;
   border: none;
   background: var(--storm-rule) bottom / 100% 1px no-repeat;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source) {
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source),
+:root .markdown-body .mu-export-tablist > button {
   border-radius: 3px 10px 0 0;
   color: #445777;
   font-weight: 500;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover {
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
+  padding: 9px 22px;
+}
+
+.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source):hover,
+:root .markdown-body .mu-export-tablist > button:hover {
   background: #e2ecff;
   color: #162f60;
 }
 
-.mu-container .mu-content-tabs-bar :is(.mu-content-tab[aria-selected='true'], .mu-content-tabs-source[aria-pressed='true']) {
-  padding-inline: 2.32em 1.1em;
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   color: #fff;
-  background: var(--storm-eye) .64em center / 1.16em auto no-repeat,
+  background: var(--storm-eye) right 3px center / 16px 16px no-repeat,
+    linear-gradient(#f06368 0 0) left 4px center / 2px 65% no-repeat,
+    repeating-linear-gradient(120deg, #89d5ff 0 2px, transparent 2px 6px) bottom / 100% 4px repeat-x,
     linear-gradient(112deg, #24365d 64%, #394c79 64% 69%, #304570 69%);
-  border-bottom: 2px solid #cc3348;
-  font-weight: 600;
+  border-bottom-color: #cc3348;
+}
+
+:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -3px;
+}
+
+.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {
+  color: #fff;
+  background: linear-gradient(112deg, #24365d 64%, #394c79 64% 69%, #304570 69%);
 }
 
 .mu-container .mu-content-tab-input { color: #283f69; background: #edf5ff; border-color: #ae2a47; }

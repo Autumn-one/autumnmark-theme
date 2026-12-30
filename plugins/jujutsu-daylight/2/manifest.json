@@ -1,0 +1,174 @@
+{
+  "id": "jujutsu-daylight",
+  "api": 1,
+  "revision": 2,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--jj-record:'01　/　GOJO';--jj-accent:#0060ba}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--jj-record:'02　/　ITADORI';--jj-accent:#bd2442}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--jj-record:'03　/　FUSHIGURO';--jj-accent:#006959}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--jj-record:'04　/　KUGISAKI';--jj-accent:#ad4216}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--jj-record:'05　/　SUKUNA';--jj-accent:#9c1b31}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 78,
+    "scene": {
+      "music": "rift",
+      "ambient": "space",
+      "effects": "spark",
+      "primary": "#1462bb",
+      "secondary": "#c93150"
+    },
+    "cues": {
+      "circle": "altar",
+      "middle": "shatter",
+      "wheel": "rustle"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "五条悟 · 无下限",
+          "2": "虎杖悠仁 · 黑闪",
+          "3": "伏黑惠 · 十种影法术",
+          "4": "钉崎野蔷薇 · 刍灵咒法",
+          "5": "两面宿傩 · 御厨子"
+        },
+        "hint": "左键打出黑闪，右键用咒钉引发共鸣，中键展开嵌合暗翳庭。按住左键让苍与赫靠近，松手释放虚式「茈」。不按键顺时针画圈展开无量空处，逆时针画圈召出伏魔御厨子。点击每幅题图右侧，试试五位角色各自的招式。"
+      },
+      "en": {
+        "names": {
+          "1": "Gojo · Limitless",
+          "2": "Itadori · Black Flash",
+          "3": "Fushiguro · Ten Shadows",
+          "4": "Kugisaki · Straw Doll",
+          "5": "Sukuna · Shrine"
+        },
+        "hint": "Click for Black Flash, right-click for Resonance or middle-click for Chimera Shadow Garden. Hold to merge Blue and Red. Release for Hollow Purple. Circle without pressing a button, clockwise for Unlimited Void or counterclockwise for Malevolent Shrine. Click each cover on the right to try its technique."
+      }
+    },
+    "samples": {
+      "zh": "# 晴空结界\n\n> 风把合照吹上了天。离五条老师的鼻尖还差一毫米时，它停住了。\n\n## 东京咒术高专\n\n虎杖跳起来抓了两次。第三次，五条悟才笑着解开**无下限**。照片落到伏黑手里，背面写着一行小字，*今天全员到齐*。\n\n---\n\n<!-- tabs -->\n\n### | 苍与赫\n\n粉笔灰先向一点收束，又被推向窗外。五条悟把前者叫作「苍」，后者叫作「赫」。\n\n### | 虚式\n\n蓝光与红光交叠，玻璃上掠过一线紫色。虎杖眨了眨眼，粉笔已经不见了。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 拳落一瞬\n\n车门合上前，虎杖先把落单的小孩抱上站台。再回头时，咒力与拳锋几乎同时抵达，黑色的闪电划过白昼。\n\n# 十种影法术\n\n伏黑没有催他。脚边的影子向巷口延伸，直到最后一名乘客也走进了阳光里。\n\n| 术式 | 起手 | 现场残秽 |\n| :--- | :--- | :--- |\n| 十种影法术 | 双手结印 | 逆光流动的影子 |\n| 刍灵咒法 | 铁锤击钉 | 一串蓝色火星 |\n| 御厨子 | 发动斩击 | 瓷砖上笔直的切口 |\n\n# 蔷薇与钉\n\n钉崎抬手敲下最后一颗钉子，收起铁锤，又折回来把橱窗里的红裙子看了一遍。\n\n# 伏魔御厨子\n\n宿傩漫不经心地抬了抬眼。屋脊下的风铃还没来得及响，整条街的影子已被齐齐切断。\n",
+      "en": "# Clear Sky\n\n> The photo stopped a millimetre from Gojo’s nose.\n\n## Tokyo Jujutsu High\n\nGojo laughed and released **Infinity**. Megumi caught the photo. On the back, *Everyone made it today*.\n\n---\n\n<!-- tabs -->\n\n### | Blue and Red\n\nBlue draws dust in. Red sends it flying.\n\n### | Purple\n\nA violet line crosses the glass. The chalk is gone.\n\n<!-- /tabs -->\n\n[TOC]\n\n# Black Flash\n\nYuji sets the child down. Black lightning splits the day.\n\n# Ten Shadows\n\nMegumi holds his ground until the last passenger is safe.\n\n| Technique | First sign | Trace |\n| :--- | :--- | :--- |\n| Ten Shadows | Hand sign | Ink in the light |\n| Straw Doll | Hammer and nail | Blue sparks |\n| Shrine | Slash | A seam in the tiles |\n\n# Nails and Roses\n\nNobara pockets the last nail and turns back to admire a dress.\n\n# Malevolent Shrine\n\nA glance from Sukuna cuts the street’s shadows in two.\n"
+    }
+  },
+  "styles": [
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #fbfdff;\n  --editorColor: #222e45;\n  --themeColor: #105fbd;\n  --proseAccent: #1654a8;\n  --selectionColor: #c5e3ff;\n  --highlightColor: #fae6a9;\n  --sideBarBgColor: #f0f6fd;\n  --sideBarBorderColor: #d2e0f2;\n  --sideBarColor: #243859;\n  --sideBarTextColor: #465979;\n  --sideBarTitleColor: #142b55;\n  --sideBarIconColor: #536e93;\n  --sideBarItemHoverBgColor: #deeefe;\n  --itemBgColor: #fbfdff;\n  --floatBgColor: #fff;\n  --floatBorderColor: #ccdaef;\n  --floatHoverColor: #e7f2ff;\n  --floatFontColor: var(--editorColor);\n  --inputBgColor: #fff;\n  --iconColor: #4c648b;\n  --buttonBgColor: #e7f2ff;\n  --buttonPrimaryBgColor: #175aca;\n  --buttonPrimaryBgColorHover: #123f9a;\n  --buttonPrimaryBgColorActive: #133879;\n  --buttonPrimaryFontColor: white;\n  --strongColor: #084aa7;\n  --emColor: #ad2146;\n  --blockquoteTextColor: #254270;\n  --blockquoteBorderColor: #187ee2;\n  --codeBgColor: #ececff;\n  --codeColor: #6031aa;\n  --tableBorderColor: #c9daf1;\n  --h1Color: #0d1d3d;\n  --h2Color: #143669;\n  --h3Color: #99304a;\n  --h4Color: #234881;\n  --h5Color: #6a3f9c;\n  --h6Color: #465f79;\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n  --themeColor04: color-mix(in srgb, var(--themeColor) 4%, transparent);\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --jj-serif: Georgia, 'STKaiti', 'KaiTi', 'Kaiti SC', 'Noto Serif CJK SC', 'Songti SC', serif;\n  --jj-eye: am-file(iris.svg);\n  --jj-sky: am-file(skyline.svg);\n  --jj-divider: am-file(meridian.svg);\n  --am-art-1: am-file(gojo.webp);\n  --am-art-2: am-file(yuji.webp);\n  --am-art-3: am-file(megumi.webp);\n  --am-art-4: am-file(nobara.webp);\n  --am-art-5: am-file(sukuna.webp);\n  --cover-art: var(--am-art-1);\n}\n.mu-container {\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--themeColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: clamp(108px, 33.333cqi, 650px);\n    --jj-tint: var(--jj-accent, #0867c5);\n    position: relative;\n    isolation: isolate;\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    align-content: center;\n    gap: clamp(5px, 1.4cqi, 22px);\n    min-height: var(--am-height);\n    box-sizing: border-box;\n    padding: .3em 55% .4em 5.4%;\n    margin: 1.1rem 0 1.6rem;\n    border: none;\n    text-align: left;\n    text-shadow: 0 2px 0 #fff, 0 0 .22em #fff;\n    color: var(--h1Color);\n    font: 700 clamp(18px, var(--am-title-size, 8.7cqi), 84px)/1.18 var(--jj-serif);\n    letter-spacing: .03em;\n    overflow-wrap: anywhere;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    z-index: -1;\n    inset: 0;\n    pointer-events: none;\n    border-radius: 3px;\n    background:\n      linear-gradient(117deg, var(--jj-tint) 0 33%, transparent 34% 43%, var(--jj-tint) 44% 54%, transparent 55%) 0 0 / 8% 3.5% no-repeat,\n      linear-gradient(90deg, var(--jj-tint), transparent) left bottom / 67% 2px no-repeat,\n      linear-gradient(90deg, #fff 2%, #ffffffb0 29%, transparent 50%),\n      var(--am-picture, var(--cover-art)) 73% 43% / cover no-repeat #eef7ff;\n    box-shadow: inset 0 0 0 1px #11428223, 0 10px 20px -15px #08285875;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    grid-row: 1;\n    content: var(--jj-record, '01　/　GOJO');\n    box-sizing: border-box;\n    width: fit-content;\n    color: var(--jj-tint);\n    padding: .24em 0 .24em 2.7em;\n    font: 750 clamp(9px, 1.65cqi, 20px)/1.3 'Segoe UI', system-ui, sans-serif;\n    letter-spacing: .18em;\n    white-space: nowrap;\n    background: linear-gradient(90deg, currentColor 72%, transparent 73% 83%, currentColor 84%) left center / 1.95em 2px no-repeat;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    --strong-color: currentColor;\n    --link-color: currentColor;\n    min-width: 0;\n    white-space: pre-wrap;\n  }\n  :scope > h1.mu-active:is(.mu-atx-heading, .mu-setext-heading) {\n    font-size: max(16px, min(var(--am-title-size, 8cqi), 5.7cqi));\n  }\n  @container (width < 410px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background:\n        linear-gradient(90deg, white, #ffffffef 32%, transparent 59%),\n        var(--am-picture, var(--cover-art)) 73% 43% / cover no-repeat #eef7ff;\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      letter-spacing: .06em;\n      padding-inline-start: 0;\n      background: none;\n      white-space: normal;\n      max-width: 100%;\n    }\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    margin: 1.35em 0 .58em;\n    padding: .1em 0 .32em 1.56em;\n    font: 700 calc(var(--mu-font-size) * 1.7)/1.4 var(--jj-serif);\n    letter-spacing: .06em;\n    color: var(--h2Color);\n    border: none;\n    text-shadow: none;\n    box-shadow: none;\n    background:\n      var(--jj-eye) left 31% / 1.25em auto no-repeat,\n      linear-gradient(105deg, #146fc8 13%, transparent 13.1% 14%, #e13754 14.1% 16%, transparent 16.1% 17%, #8bc6f0 17.1%, transparent 95%) bottom / 100% 2px no-repeat;\n  }\n  :scope h3.mu-atx-heading {\n    color: var(--h3Color);\n    font: 700 calc(var(--mu-font-size) * 1.37)/1.4 var(--jj-serif);\n    letter-spacing: .045em;\n    box-shadow: none;\n    padding-left: .9em;\n    background: linear-gradient(107deg, transparent 27%, #ed3a55 28% 43%, transparent 44% 52%, #172c55 53% 68%, transparent 69%) left center / .65em .86em no-repeat;\n  }\n  :scope.mu-container :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    white-space: pre-wrap;\n    overflow-wrap: anywhere;\n    text-overflow: clip;\n  }\n  :scope h4.mu-atx-heading { color: var(--h4Color); }\n  :scope h5.mu-atx-heading { color: var(--h5Color); }\n  :scope h6.mu-atx-heading { color: var(--h6Color); }\n  :scope .mu-paragraph:not(.toc-container) {\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height));\n  }\n  :scope strong { color: var(--strong-color); }\n  :scope em { color: var(--em-color); }\n  :scope mark { color: #54219e; background: #e8ddff; }\n  :scope code.mu-inline-rule { color: var(--codeColor); background-color: var(--codeBgColor); }\n  :scope .mu-content::selection, :scope .mu-content *::selection { background-color: var(--selectionColor); }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker { color: #ce274b; }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.35em;\n    border: none;\n    border-radius: 2px;\n    background:\n      linear-gradient(100deg, #e8f4ff, #edf6ffab 60%, #f1eaff15),\n      var(--jj-sky) right bottom / auto 100% no-repeat #ecf4ff;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    width: 4px;\n    background: linear-gradient(#0c58b0 0 65%, #57cfed 65% 80%, #fff 80% 86%, #d43150 86%);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n    padding: .85em 17% .85em 1.35em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    color: var(--blockquoteTextColor);\n    margin-block: .1em;\n    font: 600 calc(var(--mu-font-size) * 1.14)/1.72 var(--jj-serif);\n    text-shadow: 0 0 3px white;\n  }\n  @container (width < 550px) {\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: clamp(18px, 10cqi, 27px);\n    }\n    :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n      padding: .78em 1em 2.3em;\n      background: var(--jj-sky) right bottom / auto 2.1em no-repeat #e9f4ff;\n    }\n  }\n  :scope .mu-github-alert {\n    border-radius: 2px 12px 2px 2px;\n    background: linear-gradient(100deg, #f0f8ff, #f0efff55);\n  }\n  :scope .mu-thematic-break:not(.mu-active) { margin: 1.25em 0; }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: clamp(25px, 5.8cqi, 44px);\n    border: none;\n    background:\n      var(--jj-divider) center / min(79%, 335px) auto no-repeat,\n      linear-gradient(90deg, transparent, #0078e4 19%, transparent 47% 53%, #e13152 81%, transparent) center / 100% 1px no-repeat;\n  }\n}\n\n.mu-container .mu-table-inner {\n  --table-border-color: var(--tableBorderColor);\n  background: white;\n  box-shadow: 0 8px 17px -15px #18365d87;\n}\n.mu-container .mu-table-inner tr :is(td, th) {\n  color: #1d3457;\n  padding: .58em .88em;\n}\n.mu-container .mu-table-inner tr:nth-child(even) td { background-color: #f0f7ff; }\n.mu-container .mu-table-inner tr:hover td { background-color: #e8ecff; }\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  --table-border-color: #416598;\n  --strong-color: #bdedff;\n  --link-color: #bce9ff;\n  color: #fff;\n  background: linear-gradient(115deg, #13254c, #183e77);\n  box-shadow: inset 0 -2px #40cfff;\n  font-weight: 600;\n  letter-spacing: .06em;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td):first-child {\n  padding-left: 2.75em;\n  background: var(--jj-eye) .55em center / 1.66em auto no-repeat, linear-gradient(115deg, #0c2556, #154794);\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td):last-child {\n  background:\n    repeating-linear-gradient(118deg, #8dbbfc30 0 3px, transparent 3px 7px) right center / 2.1em 100% no-repeat,\n    linear-gradient(115deg, #182953, #3c305f);\n  box-shadow: inset 0 -2px #ff607c;\n}\n.mu-container .mu-code-block { border-radius: 4px; box-shadow: 0 0 0 1px #27558e28; }\n\n.mu-container .mu-content-tabs-bar,\n:root .markdown-body .mu-export-tablist {\n  border-radius: 3px 3px 0 0;\n  border-bottom: 1px solid #6393ce;\n  padding: 5px 6px 0;\n  background:\n    linear-gradient(113deg, transparent 62%, #fff8 62% 65%, transparent 65% 68%, #fff8 68% 69%, transparent 69%),\n    linear-gradient(93deg, #e8f4ff, #dcedff 60%, #efeaff);\n}\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-content-tab-input),\n:root .markdown-body .mu-export-tablist > button {\n  font-size: .94em;\n  border-radius: 2px 2px 0 0;\n  color: #214871;\n}\n.mu-container .mu-content-tabs-bar .mu-content-tab,\n:root .markdown-body .mu-export-tablist > button {\n  padding: 10px 18px;\n  background: radial-gradient(circle at 50% 6px, white 1px, var(--jj-mark, #4585dd) 2px 3px, transparent 4px);\n}\n.mu-container .mu-content-tabs-list > span:nth-child(3n+2) > .mu-content-tab,\n:root .markdown-body .mu-export-tablist > button:nth-of-type(3n+2) { --jj-mark: #9744f0; }\n.mu-container .mu-content-tabs-list > span:nth-child(3n) > .mu-content-tab,\n:root .markdown-body .mu-export-tablist > button:nth-of-type(3n) { --jj-mark: #ed3655; }\n.mu-container .mu-content-tabs-bar .mu-content-tab:hover,\n.mu-container .mu-content-tab-input,\n:root .markdown-body .mu-export-tablist > button:hover { background-color: white; }\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  color: white;\n  background:\n    radial-gradient(circle at 50% 6px, white 1px, var(--jj-mark, #0cb8ff) 3px, transparent 6px),\n    linear-gradient(110deg, #102958, #193d72);\n  border-bottom-color: var(--jj-mark, #27c8ff);\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline: 2px solid currentColor;\n  outline-offset: -3px;\n}\n.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {\n  color: white;\n  background: #193d72;\n}\n.mu-container .mu-content-tabs-end {\n  height: 5px;\n  border: none;\n  background: linear-gradient(90deg, #428ddc, #8744d2 58%, #e72e55) center / 100% 1px no-repeat;\n}\n.mu-container .mu-paragraph.toc-container {\n  --toc-paper: #fff;\n  --toc-ink: #142b51;\n  --toc-text: #334e78;\n  --toc-accent: #0e5db3;\n  --toc-number: #bc2a48;\n  --toc-rule: #cfdff4;\n  --toc-twig: #80b1e6;\n  --toc-highlight: #e1f2ff;\n  --toc-heading: var(--jj-serif);\n  --toc-ribbon: var(--jj-eye) center 34% / 1.85em auto no-repeat, linear-gradient(145deg, #072249, #145195);\n  --toc-sky: linear-gradient(90deg, #eaf6ff 10%, #f0f7ffe8 32%, transparent 61%),\n    var(--jj-sky) right bottom / auto 100% no-repeat #eff6ff;\n  border-radius: 4px;\n  box-shadow: 0 6px 18px -13px #1244766b;\n}\n.mu-container .toc-container > .toc-title { border-radius: 3px 3px 0 0; box-shadow: inset 0 -2px #3267a7; }\n.mu-container .toc-container > .toc-title::after { content: none; }\n.mu-container .toc-container .toc-list > .toc-item { border-color: #dce8f6; }\n.mu-container .toc-container .toc-row [role='link']:hover { color: var(--toc-accent); }\n.title-bar-editor-bg .title-bar:is(.has-menubar, .native-menubar) {\n  background: linear-gradient(95deg, #edf7ff, #f7fbff 65%, #edf0ff);\n  color: var(--sideBarColor);\n}\n.title-bar .application-menubar__item:not(:disabled):is(:hover, .is-open) {\n  background: var(--sideBarItemHoverBgColor);\n  color: #133264;\n}\n.editor-tabs .tabs-container > li.active { color: #183766; font-weight: 600; }\n.editor-tabs .tabs-container > li.active::before {\n  background: linear-gradient(115deg, #e1efff, #f7fbff);\n  box-shadow: inset 0 -2px #1676d2;\n}\n.editor-tabs .tabs-container > li.unsaved > .unsaved-dot { background: #e12d4b; }\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content,\n.side-bar .side-bar-file.active {\n  background: linear-gradient(105deg, #c9e8ff, #eefaff 55%, #e3e6ff);\n  box-shadow: inset 3px 0 #0b68c8;\n  color: #123366;\n}\n.side-bar .side-bar-toc .el-tree-node__content:hover { background-color: #dceaff; }\n.side-bar .outline-heading { color: #163664; letter-spacing: .06em; }\n.theme-sidebar::before {\n  background: var(--am-art-1) 80% 50% / cover no-repeat;\n  mask-image: linear-gradient(transparent, #000 66%);\n  opacity: .24;\n}\ndialog.plugin-gallery:has(> iframe[data-plugin-layer='gallery']) > button {\n  top: 12px;\n  right: 12px;\n  width: 32px;\n  height: 32px;\n  padding: 0;\n  border: 1px solid #fff9;\n  border-radius: 50%;\n  color: white;\n  background: #0c234ee0;\n  cursor: pointer;\n}\ndialog.plugin-gallery:has(> iframe[data-plugin-layer='gallery']) > button:hover { background: #a82642; }\n@media print {\n  .mu-container > h1:is(.mu-atx-heading,.mu-setext-heading), .mu-container .toc-container,\n  .mu-container .mu-table-inner { print-color-adjust: exact; }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/jujutsu-daylight/preview.png",
+      "bytes": 509119,
+      "sha256": "cdcf3398560af43335b0bcac0fef37bc80bd9493d6014f3ef48713a68da6f741"
+    },
+    "gojo.webp": {
+      "path": "collection/jujutsu-daylight/gojo.webp",
+      "bytes": 229340,
+      "sha256": "cf75daca2ea3b3cbad79e8621d472b93c7ccbb9c2d9a8d4a9dcfdc038372e297"
+    },
+    "yuji.webp": {
+      "path": "collection/jujutsu-daylight/yuji.webp",
+      "bytes": 225246,
+      "sha256": "21472208797b2793858a6905d74fba451f2cf9187cd73eafc9433365e90ab766"
+    },
+    "megumi.webp": {
+      "path": "collection/jujutsu-daylight/megumi.webp",
+      "bytes": 190686,
+      "sha256": "9d2c481ad42be1fcef7597de392756fe98deaa4844cdf311bf81008a6360b2ab"
+    },
+    "nobara.webp": {
+      "path": "collection/jujutsu-daylight/nobara.webp",
+      "bytes": 209146,
+      "sha256": "ad91220cac3611e8555af8579394e86cb5a4842fd00785a747426aa9c5ec9a66"
+    },
+    "sukuna.webp": {
+      "path": "collection/jujutsu-daylight/sukuna.webp",
+      "bytes": 181868,
+      "sha256": "2145975ce40954aa2005267611729dc65489a761dfa4ad9c5bb3e9eb6f735a0b"
+    },
+    "iris.svg": {
+      "path": "collection/jujutsu-daylight/iris.svg",
+      "bytes": 830,
+      "sha256": "8a59bb968040faaa3beb7f9b39a4c8b9e8539f73b129b2f4e5e8f1e012daa9f2"
+    },
+    "meridian.svg": {
+      "path": "collection/jujutsu-daylight/meridian.svg",
+      "bytes": 1161,
+      "sha256": "7102aacb4f5073987cb12e5d425a6e296cb02be8ccfcc29e8096abaa0720d5a6"
+    },
+    "skyline.svg": {
+      "path": "collection/jujutsu-daylight/skyline.svg",
+      "bytes": 1456,
+      "sha256": "e2ae15e748dd7b3dcd016a948ed845f29635d673e8f1bb72a1943c6d65986a2a"
+    },
+    "main.js": {
+      "path": "plugins/jujutsu-daylight/2/main.js",
+      "bytes": 38733,
+      "sha256": "d838a2e5cfe480ac7483dde8d395abbada3fd4c91697c7b3449faf336f7dada4"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/space.ogg": {
+      "path": "src/themeAudio/sounds/space.ogg",
+      "bytes": 55741,
+      "sha256": "f6a291a57fb3b9774c98a74835d49581b34ee28d5960aa84ae359501a928cd73"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/rustle.ogg": {
+      "path": "src/themeAudio/sounds/rustle.ogg",
+      "bytes": 9992,
+      "sha256": "260741e28658a47de8a1601f29b03df0fb0dd95455c36c8d1c5bd7243abb081a"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    }
+  }
+}

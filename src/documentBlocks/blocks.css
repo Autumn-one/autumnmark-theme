@@ -100,9 +100,11 @@
 }
 
 :root .mu-container :is(.mu-content-tab, .mu-export-tablist > button) {
+  position: relative;
+  isolation: isolate;
   border-radius: var(--am-doc-tab-shape);
   color: color-mix(in srgb, var(--am-doc-text) 85%, var(--am-doc-page));
-  padding-inline: 18px 19px;
+  padding: 10px 19px;
   background: var(--am-doc-hint);
 }
 
@@ -119,20 +121,23 @@
 }
 
 :root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
-  padding-inline: 25px 12px;
-  background:
-    var(--am-doc-mark) left 6px center / 15px 15px no-repeat,
-    var(--am-doc-perforation),
-    linear-gradient(125deg, var(--am-doc-wash), var(--am-doc-hint));
+  background: var(--am-doc-tab-art);
   color: var(--am-doc-heading);
-  box-shadow: inset 0 0 0 1px var(--am-doc-edge);
   border-bottom-color: var(--am-doc-ink);
 }
 
-:root
-  .mu-container
-  :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']:not(:focus-visible) {
+/* Keep the cut outside the focus ring and the hit target. */
+:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: inherit;
   clip-path: var(--am-doc-tab-cut);
+  background: linear-gradient(145deg, color-mix(in srgb, var(--am-doc-ink) 16%, transparent), transparent 68%),
+    color-mix(in srgb, var(--am-doc-foil) 7%, transparent);
+  box-shadow: inset 0 0 0 1px var(--am-doc-edge);
 }
 
 :root .mu-container :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {
@@ -144,6 +149,10 @@
   background: var(--am-doc-wash);
   color: var(--am-doc-heading);
   border-color: var(--am-doc-ink);
+}
+
+:root .mu-container .mu-content-tab-input {
+  padding: 10px 19px;
 }
 
 @media screen {
