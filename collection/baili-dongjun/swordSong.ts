@@ -1,6 +1,7 @@
 import { clamp, ease, noise, tau, type Pen } from './api'
 import { current, foam, glow, gold, ink, jade, line, oval, pearl, petal, pink, rays, ribbon, rose, scatter, shape, star, wash, wine } from './ink'
 import { cup, gourd, moon, sword } from './relics'
+import { azureDragon } from './qinglong'
 
 function dragonHead(c: Pen, t: number) {
   const whisker = 5 * Math.sin(16 * t)
@@ -74,27 +75,41 @@ export function dragon(c: Pen, t: number, angle: number, radius: number) {
 export function swordSong(c: Pen, t: number, origin: number) {
   const phase = origin + t * tau
   const rise = ease(t * 3.1)
-  const open = ease((t - .13) * 3.7)
+  // Let the jaw clear the top of the circle before the blade reaches it.
+  const open = ease((t - .2) * 4)
+  const alpha = c.globalAlpha
+  c.save()
+  c.globalAlpha = alpha * .28
   glow(c, 0, 0, 132 * rise, '#1aa6bf')
+  c.globalAlpha = alpha * .1
   glow(c, 0, -36, 73 * open, '#ed6694')
+  c.globalAlpha = alpha * .4
   rays(c, t, phase * .49)
-  current(c, phase, tau * .94, 103 * rise, 6)
-  current(c, phase + 3, 4, 111 * rise, 2.6, true)
+  current(c, phase, tau * .94, 114 * rise, 3)
+  current(c, phase + 3, 4, 118 * rise, 1.9, true)
   ribbon(c, phase + 2.4, 5.87, 68 * rise, 5, pearl)
   for (let i = 0; i < 12; i++) {
     const a = phase + i * tau / 12
     const r = (59 + 3.4 * Math.sin(t * 33 + i)) * rise
     star(c, r * Math.cos(a), r * Math.sin(a), i % 3 ? 2.9 : 6, i % 3 ? pearl : gold)
   }
+  c.globalAlpha = alpha * .77
+  scatter(c, t, 56, 150, gold, true)
+  c.globalAlpha = alpha
+  azureDragon(c, t)
   c.save()
   c.scale(open, open)
+  c.globalAlpha = alpha * .5
   shape(c, 'M-24 48L-3 -49L0 -128L4 -50L24 48L0 94Z', wash(c, 0, -120, 0, 70, '#ffd7fc00', '#ffc2f277', '#fffefbc0', '#5fdcfa00'))
+  c.globalAlpha = alpha
+  c.shadowColor = '#fffacf88'
+  c.shadowBlur = c.getTransform().a * 2
   sword(c, 0, 38 - 13 * t, 148, .095 * Math.sin(t * 7))
   star(c, 0, 35 - t * 13, 13 * (1 + .32 * Math.sin(22 * t)), gold)
   c.restore()
-  dragon(c, t, origin, 88)
-  scatter(c, t, 76, 132, gold, true)
+  c.globalAlpha = alpha * .46
   current(c, phase * 1.7, 3.1, 44 * rise, 4.5, false, .43)
+  c.restore()
 }
 
 function risingWine(c: Pen, t: number, mouthX: number, mouthY: number) {

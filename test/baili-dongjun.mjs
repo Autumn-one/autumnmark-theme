@@ -98,6 +98,30 @@ async function painted (name, frame) {
   assert(visible, name + ' left a blank canvas')
 }
 
+async function checkWaterDragon (gallery) {
+  // The sword and the currents can still render when the dragon image is missing.
+  const coverage = await response('clockwise', gallery).evaluate(canvas => {
+    const scale = canvas.width / canvas.clientWidth
+    const radius = Math.min(canvas.clientWidth * .304, canvas.clientHeight * .226, 248) * scale
+    const sample = document.createElement('canvas')
+    sample.width = sample.height = 24
+    const pen = sample.getContext('2d', { willReadFrequently: true })
+    function darkPixels (x, y) {
+      pen.clearRect(0, 0, 24, 24)
+      pen.drawImage(canvas, canvas.width / 2 + (x - .14) * radius, canvas.height * .439 + (y - .14) * radius,
+        .28 * radius, .28 * radius, 0, 0, 24, 24)
+      const pixels = pen.getImageData(0, 0, 24, 24).data
+      let count = 0
+      for (let i = 0; i < pixels.length; i += 4) {
+        if (pixels[i + 3] > 200 && pixels[i] < 145 && pixels[i + 1] < 155 && pixels[i + 2] < 165) count++
+      }
+      return count / (24 * 24)
+    }
+    return { head: darkPixels(.78, -.4), body: darkPixels(-.84, .08) }
+  })
+  assert(coverage.head > .35 && coverage.body > .35, 'Expected the illustrated water dragon at 48%: ' + JSON.stringify(coverage))
+}
+
 async function pointer (type, button = 0, buttons = 0) {
   await host.evaluate((el, { type, button, buttons }) => {
     const r = el.getBoundingClientRect()
@@ -297,6 +321,7 @@ try {
       }
     })
     await painted(kind, gallery)
+    if (kind === 'clockwise') await checkWaterDragon(gallery)
     const image = await response(kind, gallery).evaluate(el => {
       const sample = document.createElement('canvas')
       sample.width = sample.height = 64

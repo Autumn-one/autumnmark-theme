@@ -2474,16 +2474,16 @@
       "id": "baili-dongjun",
       "name": "百里东君 · 酒剑成仙",
       "author": "AutumnMark",
-      "revision": 3,
+      "revision": 4,
       "minAppVersion": "0.32.16",
       "dark": false,
       "background": "#fffdf6",
       "keywords": "少年白马醉春风 少年白马醉春风2 少白 国漫 动画 动漫 百里东君 酒仙 白东君 东归酒肆 西楚剑歌 不染尘 问道于天 双手刀剑术 秋水诀 黄粱醉梦 乾东城小霸王 酒剑成仙 亮色 Baili Dongjun Bai Li Dong Jun The Young Brewmaster’s Adventure Shaonian Bai Ma Zui Chun Feng",
       "api": 1,
       "manifest": {
-        "path": "plugins/baili-dongjun/3/manifest.json",
-        "bytes": 37751,
-        "sha256": "5dc356a01e000fe1e2905222e657ba4e7189b0c366dd02280ad4b231df38d88c"
+        "path": "plugins/baili-dongjun/4/manifest.json",
+        "bytes": 37943,
+        "sha256": "1b3ff8bc97f5e2ca2026ff396647f9ad02d3f0b1195811e7f2d5c7dc502db88d"
       },
       "preview": {
         "path": "collection/baili-dongjun/preview.png",

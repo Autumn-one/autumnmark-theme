@@ -1,4 +1,5 @@
 import { api, clamp, reduced } from './api'
+import { qinglong } from './qinglong'
 import { render } from './stage'
 import { chapters, effects, type Action } from './techniques'
 
@@ -179,6 +180,10 @@ export function gallery() {
     if (reduced.matches) pause()
   })
   window.addEventListener('resize', resize)
+  // A paused or reduced-motion preview may have been painted before the image loaded.
+  qinglong?.addEventListener('load', () => {
+    if (selected === 'clockwise') paint()
+  }, { once: true })
   resize()
   choose(chapters[api.slot - 1] ?? 'clockwise', !reduced.matches)
 }
