@@ -1,0 +1,12 @@
+/* Paragraph leading and the editor's auxiliary controls must not set the height of the strip. */
+:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {
+  line-height: 1.375;
+}
+
+:root .mu-container :is(.mu-content-tabs-list, .mu-export-tablist) {
+  scrollbar-width: thin;
+}
+
+:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tablist > button) {
+  padding-block: 4px;
+}

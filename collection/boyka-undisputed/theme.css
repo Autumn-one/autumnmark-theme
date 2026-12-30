@@ -232,7 +232,7 @@
 }
 .mu-container .mu-code-block { border-radius: 3px; box-shadow: 0 0 0 1px #47383a; }
 :root :is(.mu-container,.markdown-body) :is(.mu-content-tabs-bar,.mu-export-tablist) {
-  padding: 6px 6px 0;
+  padding: 2px 6px 0;
   border-radius: 3px 3px 0 0;
   border-bottom: 1px solid #ad7f52;
   background: linear-gradient(105deg, #2f1e20, #18191e 44%, #192734);
@@ -241,10 +241,10 @@
 :root .markdown-body .mu-export-tablist > button {
   border-radius: 2px 8px 0 0;
   color: #e9dddd;
-  font: 600 .95em var(--bk-type);
+  font: 600 .95em/1.375 var(--bk-type);
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
 }
 .mu-container .mu-content-tab:hover, .mu-container .mu-content-tab-input,
 :root .markdown-body .mu-export-tablist > button:hover { background: #343337; }
@@ -254,7 +254,7 @@
   background: var(--bk-star) right 3px center / 16px 16px no-repeat,
     linear-gradient(#ffda85 0 0) left top / 14px 2px no-repeat,
     linear-gradient(#ffda85 0 0) left top / 2px 14px no-repeat,
-    repeating-linear-gradient(120deg, #ebba786e 0 2px, transparent 2px 6px) bottom / 100% 4px repeat-x,
+    repeating-linear-gradient(120deg, #ebba786e 0 2px, transparent 2px 6px) bottom / 100% 3px repeat-x,
     var(--bk-pad);
   border-bottom-color: #ffbf75;
   box-shadow: inset 0 2px #f67554;

@@ -278,7 +278,7 @@
 .mu-container .mu-content-tabs-bar,
 :root .markdown-body .mu-export-tablist {
   background: var(--crown-web) right top / auto 164% no-repeat, linear-gradient(105deg, #ebdcfb, #fff9f1);
-  padding: .32em .4em 0;
+  padding: 2px .4em 0;
   gap: .32em;
   border-bottom: 1px solid #b88b50;
   border-radius: 10px 10px 0 0;
@@ -293,7 +293,7 @@
   font-weight: 600;
   border-radius: 3px 12px 0 0;
   color: #572964;
-  padding: .52em .9em;
+  padding-inline: .9em;
 }
 .mu-container .mu-content-tabs-bar button:hover,
 :root .markdown-body .mu-export-tablist > button:hover { color: #49146b; background: #ddc8f4; }
@@ -305,7 +305,7 @@
     linear-gradient(#ffda85 0 0) left top / 2px 14px no-repeat,
     linear-gradient(#ffda85 0 0) right bottom / 14px 2px no-repeat,
     linear-gradient(#ffda85 0 0) right bottom / 2px 14px no-repeat,
-    radial-gradient(circle, #edc072 1px, transparent 1.6px) center bottom 2px / 16px 4px repeat-x,
+    radial-gradient(circle, #edc072 1px, transparent 1.6px) center bottom / 16px 4px repeat-x,
     var(--crown-enamel);
   box-shadow: inset 0 2px #f1cc82;
 }

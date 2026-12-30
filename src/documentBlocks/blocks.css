@@ -99,12 +99,15 @@
   border-bottom-color: var(--am-doc-edge);
 }
 
+:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-export-tablist > button) {
+  padding-inline: 19px;
+}
+
 :root .mu-container :is(.mu-content-tab, .mu-export-tablist > button) {
   position: relative;
   isolation: isolate;
   border-radius: var(--am-doc-tab-shape);
   color: color-mix(in srgb, var(--am-doc-text) 85%, var(--am-doc-page));
-  padding: 10px 19px;
   background: var(--am-doc-hint);
 }
 
@@ -126,7 +129,7 @@
   border-bottom-color: var(--am-doc-ink);
 }
 
-/* Keep the cut outside the focus ring and the hit target. */
+/* Clipping the button itself would also cut its focus ring and hit area. */
 :root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']::before {
   content: '';
   position: absolute;
@@ -149,10 +152,6 @@
   background: var(--am-doc-wash);
   color: var(--am-doc-heading);
   border-color: var(--am-doc-ink);
-}
-
-:root .mu-container .mu-content-tab-input {
-  padding: 10px 19px;
 }
 
 @media screen {

@@ -244,7 +244,7 @@
 .mu-container .mu-code-block { border-radius: 8px; box-shadow: 0 0 0 1px #91bfd366; }
 
 :root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {
-  padding: 5px 7px 0;
+  padding: 2px 7px 0;
   background: var(--moon-wash);
   border-radius: 16px 5px 0 0;
   border-bottom: 1px solid #82b8c6;
@@ -255,13 +255,13 @@
   font-size: .95em;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
 }
 :root .mu-container :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #fff; }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   background: var(--moon-sigil) right 3px center / 16px 16px no-repeat,
-    radial-gradient(ellipse at center bottom, transparent 62%, #9bddf4a3 69%, transparent 79%) center top / 100% 9px no-repeat,
-    radial-gradient(ellipse at center top, transparent 62%, #9bddf4a3 69%, transparent 79%) center bottom / 100% 9px no-repeat,
+    radial-gradient(ellipse at center bottom, transparent 57%, #9bddf4a3 69%, transparent 84%) center top / 100% 5px no-repeat,
+    radial-gradient(ellipse at center top, transparent 57%, #9bddf4a3 69%, transparent 84%) center bottom / 100% 5px no-repeat,
     var(--moon-deep);
   color: #fcffff;
   box-shadow: inset 0 -2px #e7c27e;

@@ -426,7 +426,7 @@
 }
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
   border-radius: 15px 15px 0 0;
   background: var(--yy-crown) left 3px bottom 2px / 16px 16px no-repeat,
     var(--yy-crown) right 3px top 2px / 16px 16px no-repeat,
@@ -440,7 +440,7 @@
   color: #fffbf9;
   background: var(--yy-plum) left 3px bottom 2px / 16px 16px no-repeat,
     var(--yy-plum) right 3px top 2px / 16px 16px no-repeat,
-    linear-gradient(90deg, transparent, #ffb6c6 26% 74%, transparent) center bottom 4px / 56% 1px no-repeat,
+    linear-gradient(90deg, transparent, #ffb6c6 26% 74%, transparent) center bottom 1px / 56% 1px no-repeat,
     radial-gradient(ellipse at top, #ffcbc456, transparent 56%) center top / 100% 52% no-repeat,
     linear-gradient(125deg, #6e2852, #a6345d);
   border-bottom-color: #ffdeb1;

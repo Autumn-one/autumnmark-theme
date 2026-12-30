@@ -3,13 +3,13 @@
   "themes": [
     {
       "id": "moss-trail",
-      "revision": 3,
+      "revision": 4,
       "name": "苔径 · Moss Trail",
       "author": "AutumnMark",
       "base": "graphite",
-      "path": "themes/moss-trail/3/theme.theme.json",
+      "path": "themes/moss-trail/4/theme.theme.json",
       "preview": "themes/moss-trail/1/preview.png",
-      "sha256": "d632948f78f228dbf51f881b350b396cb6cda8f40164680a779fe6103c17d9a1",
+      "sha256": "fc360e717eaec22fc8c7a461709570cce070d222dc31406a2a03d7f17a04b73a",
       "minAppVersion": "0.24.0"
     }
   ]

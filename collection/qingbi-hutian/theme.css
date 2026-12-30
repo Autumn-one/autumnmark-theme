@@ -281,7 +281,7 @@
 }
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
   border-radius: 18px 3px 0 0;
   background: var(--qb-bloom) right 3px center / 16px 16px no-repeat,
     #fbeeed;
@@ -293,8 +293,8 @@
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   background: var(--qb-eye) right 3px center / 16px 16px no-repeat,
-    radial-gradient(ellipse at center bottom, transparent 62%, #95ece468 69%, transparent 79%) center top / 100% 9px no-repeat,
-    radial-gradient(ellipse at center top, transparent 62%, #95ece468 69%, transparent 79%) center bottom / 100% 9px no-repeat,
+    radial-gradient(ellipse at center bottom, transparent 57%, #95ece468 69%, transparent 84%) center top / 100% 5px no-repeat,
+    radial-gradient(ellipse at center top, transparent 57%, #95ece468 69%, transparent 84%) center bottom / 100% 5px no-repeat,
     radial-gradient(ellipse at bottom, #ffe3894a, transparent 56%) center bottom / 100% 52% no-repeat,
     linear-gradient(110deg, #183f55, #28707a);
   color: #fff6e4;

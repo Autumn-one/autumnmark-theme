@@ -287,9 +287,9 @@
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
   color: #1b5076;
-  background: var(--ft-knot) center bottom 1px / 14px 14px no-repeat,
+  background: var(--ft-knot) left 2px center / 12px 12px no-repeat,
     #e3f3ff;
-  padding: 14px 16px;
+  padding-inline: 16px;
   border-radius: 3px 13px 0 0;
   box-shadow: inset 0 1px #accee3;
 }
@@ -297,8 +297,8 @@
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):hover { background-color: #ffefd2; }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected="true"] {
   color: #fff3c9;
-  background: var(--ft-guard) center bottom 1px / 14px 14px no-repeat,
-    linear-gradient(90deg, transparent, #caefff 26% 74%, transparent) center top 4px / 90% 2px no-repeat,
+  background: var(--ft-guard) left 2px center / 12px 12px no-repeat,
+    linear-gradient(90deg, transparent, #caefff 26% 74%, transparent) center top 1px / 90% 2px no-repeat,
     radial-gradient(ellipse at bottom, #62ebff4a, transparent 56%) center bottom / 100% 52% no-repeat,
     linear-gradient(115deg, #13365d, #16719c);
   border-bottom-color: #e7b75e;

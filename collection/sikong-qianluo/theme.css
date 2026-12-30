@@ -461,7 +461,7 @@
   border-bottom: 1px solid #7bafa8;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
   background: var(--ql-swallow) left 3px top 2px / 16px 16px no-repeat,
     var(--ql-swallow) right 3px bottom 2px / 16px 16px no-repeat,
     #e4f3ef;
@@ -475,7 +475,7 @@
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {
   background: var(--ql-twin) left 3px top 2px / 16px 16px no-repeat,
     var(--ql-twin) right 3px bottom 2px / 16px 16px no-repeat,
-    linear-gradient(90deg, transparent, #a7fcff 26% 74%, transparent) center bottom 4px / 65% 2px no-repeat,
+    linear-gradient(90deg, transparent, #a7fcff 26% 74%, transparent) center bottom 1px / 65% 2px no-repeat,
     linear-gradient(115deg, #164e6c, #04746e);
   box-shadow: inset 0 1px #8ad2c1;
   border-bottom-color: #e29b31;

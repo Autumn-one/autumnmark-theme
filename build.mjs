@@ -62,7 +62,10 @@ if (illustrated.length) {
   })
 }
 
+const tabStyles = read('src/documentBlocks/tabs.css')
+
 function addDocument(id, directory, files, styles) {
+  styles.unshift(tabStyles)
   const render = documents.get(id)
   if (!render) return
   const layer = render((key, svg) => {

@@ -22,6 +22,8 @@ pnpm test
 
 ## 文档区装饰
 
+构建时会将 `src/documentBlocks/tabs.css` 放在每个插件的样式之前。它统一设置文内选项卡、改名输入框和工具按钮的行高及上下留白。主题可用 `padding-inline` 给两侧图案留位，避免用 `padding` 覆盖上下留白。切换选中态时保持文字和按钮尺寸不变。
+
 每款主题可以在自己的 `collection/<id>/document.ts` 中定义分割线、表格、文内选项卡和目录的样式。已有完整样式的主题可以继续只用 `theme.css`。需要点缀原画时，参考 `collection/xianni-qing-shui/document.ts`。需要四个区域的整套样式时，参考 `collection/kimimaro/document.ts`。
 
 构建时，`src/documentBlocks/` 将每款主题的图案写到该修订版下的 `document/*.svg`，再把样式追加到当前清单。每个包只引用自己的文件。桌面端通过插件 API 1 加载，安装后可离线使用。修改共用绘制代码时，请先检查哪些已发布的图案或样式会变化，并为受影响的主题提高修订号。原有修订的清单和文件需继续可用。

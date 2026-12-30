@@ -251,7 +251,7 @@
     var(--ling-bough) right / auto 105% no-repeat #ffefdb;
   border-bottom: 1px solid #d8884e;
   border-radius: 4px 14px 0 0;
-  padding: 5px 7px 0;
+  padding: 2px 7px 0;
 }
 .mu-container .mu-content-tabs-bar :is(.mu-content-tab, .mu-content-tabs-source, .mu-content-tab-input, .mu-content-tabs-add),
 :root .markdown-body .mu-export-tablist > button {
@@ -261,7 +261,7 @@
   background-color: #fff8edca;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
 }
 .mu-container .mu-content-tabs-bar :is(.mu-content-tab:hover, .mu-content-tab-input),
 :root .markdown-body .mu-export-tablist > button:hover { background: #fffcf7; }

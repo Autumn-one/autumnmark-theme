@@ -294,7 +294,7 @@
 :root .markdown-body .mu-export-tablist {
   background: linear-gradient(90deg, #edf5e9, #fcfaed);
   border-bottom: 1px solid #b79655;
-  padding: .38em .5em 0;
+  padding: 2px .5em 0;
   border-radius: 10px 10px 0 0;
 }
 
@@ -305,7 +305,7 @@
 }
 
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
 }
 
 .mu-container .mu-content-tabs-bar :is(button:hover, .mu-content-tabs-source[aria-pressed='true'], .mu-content-tab-input),

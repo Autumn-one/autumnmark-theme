@@ -470,7 +470,7 @@
   border-bottom: 1px solid #c9a382;
 }
 :root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {
-  padding: 9px 22px;
+  padding-inline: 22px;
   background: var(--yl-mirror) left 3px bottom 2px / 16px 16px no-repeat,
     var(--yl-mirror) right 3px bottom 2px / 16px 16px no-repeat,
     #ebf5f3;
