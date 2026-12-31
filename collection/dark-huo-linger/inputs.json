@@ -3,6 +3,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/dark-huo-linger.theme.css",
   "src/assets/themes/folio.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/dark-huo-linger/effects.ts",
   "src/themeInteraction/dark-huo-linger/gallery.ts",

@@ -2,6 +2,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/nagato.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/nagato/effects.ts",
   "src/themeInteraction/nagato/gallery.ts",

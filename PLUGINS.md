@@ -16,6 +16,10 @@ pnpm test
 
 `src/` 保存绘制和交互的 TypeScript 源码。`compile.mjs` 按主题选择入口和绘制表。素材直接引用仓库内的文件，插件清单记录大小和 SHA-256。`pnpm test` 重新构建并比较清单和发布文件。
 
+选区的前景色和背景色由编辑器的 `::selection` 样式配对设置。构建时，`src/selectionClip.ts` 为交互层留出选中文字的区域，避免光晕和多层画布遮住字形。绘制下划线或图案时，请从选区矩形下沿 `y + height` 开始，尽量控制在下方 5 个 CSS 像素内。画廊不受此裁剪影响。
+
+桌面端构建后，运行 `node test/desktop.mjs ../autumnmark --selection` 可逐款检查带加粗文字的选区和取消选中后的恢复效果。命令末尾可追加主题 ID。
+
 替换已发布的封面时，请保留原文件，旧版清单仍会按原路径和哈希下载它。将新文件放在主题目录的版本子目录下，在 `source.json` 或 `plugin.json` 顶层写入 `"assetOverrides": { "preview.png": "2/preview.png", "rain.webp": "2/rain.webp" }`。这样 CSS 和脚本可以继续使用原素材名。
 
 在本机有已安装依赖并已构建的桌面仓库时，可运行 `node test/desktop.mjs ../autumnmark`。追加主题 ID 可以缩小检查范围。该测试使用一次性用户目录，加载本地插件，检查编辑器、封面、点击和画廊。`test/legacy` 保留原客户端内置主题时期的测试用例，供核对历史交互细节。它们依赖旧的桌面目录和 DOM，当前测试命令不会直接执行它们。

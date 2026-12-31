@@ -148,6 +148,7 @@ export async function compile(source, media) {
   const styles = []
   const result = await build({
     absWorkingDir: import.meta.dirname,
+    inject: [resolve('src/selectionClip.ts')],
     stdin: {
       resolveDir: resolve('src'), loader: 'ts',
       contents: source.standalone ? `import { mount } from './themeInteraction/${id}/main'

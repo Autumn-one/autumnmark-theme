@@ -4,6 +4,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/ten-crowns.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/pointerPath.ts",
   "src/themeInteraction/ten-crowns/dragon.ts",

@@ -4,6 +4,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/yun-xi.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/pointerPath.ts",
   "src/themeInteraction/yun-xi/api.ts",

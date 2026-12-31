@@ -2,6 +2,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/young-hao.theme.css",
+  "src/selectionClip.ts",
   "src/themeCovers/effectGallery.vue",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/pointerPath.ts",

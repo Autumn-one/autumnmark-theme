@@ -5,6 +5,7 @@
   "src/assets/themes/folio.css",
   "src/assets/themes/kikyo-starlight.theme.css",
   "src/run.ts",
+  "src/selectionClip.ts",
   "src/themeCovers/library.ts",
   "src/themeExperience/registry.ts",
   "src/themeInteraction/arcs/index.ts",

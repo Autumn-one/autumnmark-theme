@@ -4,6 +4,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/run.ts",
+  "src/selectionClip.ts",
   "src/themeCovers/bijuuGallery.vue",
   "src/themeCovers/library.ts",
   "src/themeExperience/registry.ts",

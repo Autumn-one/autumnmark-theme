@@ -8,8 +8,8 @@ export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, w, h] of rows) {
     const end = w * ease(t * 2.3)
     c.beginPath()
-    c.moveTo(x, y + h - 1)
-    c.quadraticCurveTo(x + end * .52, y + h + 2, x + end, y + h - 1)
+    c.moveTo(x, y + h + 1)
+    c.quadraticCurveTo(x + end * .52, y + h + 2, x + end, y + h + 1)
     fuse(c, false, .45)
     flame(c, x + end, y + h, 10 + h * .25, t)
   }

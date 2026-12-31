@@ -91,6 +91,12 @@
 .source-code .cm-s-default :is(.cm-variable-2, .cm-attribute) { color: #174f86; }
 
 @scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope .mu-content:not(.mu-hide)::selection, :scope .mu-content :not(.mu-hide)::selection,
+  :scope .mu-content:not(.mu-hide)::highlight(format-toolbar-selection), :scope .mu-content :not(.mu-hide)::highlight(format-toolbar-selection) {
+    background: var(--selectionColor);
+    color: var(--editorColor);
+  }
+
   :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
     --am-height: clamp(126px, 33.333cqi, 470px);
     position: relative;

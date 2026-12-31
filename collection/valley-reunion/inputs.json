@@ -4,6 +4,7 @@
   "src/assets/themes/valley-reunion.theme.css",
   "src/assets/themes/valley.css",
   "src/run.ts",
+  "src/selectionClip.ts",
   "src/themeCovers/library.ts",
   "src/themeExperience/registry.ts",
   "src/themeInteraction/arcs/index.ts",

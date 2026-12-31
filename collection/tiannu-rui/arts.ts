@@ -9,7 +9,7 @@ export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, w, h] of rows) {
     const extent = w * ease(t * 2.3)
     if (extent < 1) continue
-    const top = y + h - 1
+    const top = y + h + 1
     c.beginPath()
     c.moveTo(x, top)
     c.lineTo(x + extent, top)

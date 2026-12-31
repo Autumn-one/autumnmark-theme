@@ -210,7 +210,11 @@
   :scope code.mu-inline-rule { background: var(--codeBgColor); color: var(--codeColor); padding: .1em .32em; }
   :scope :is(.mu-bullet-list, .mu-order-list) > li::marker { color: #a92443; }
   :scope mark { background: linear-gradient(transparent 42%, #ffe2a5 42%); color: #563528; }
-  :scope .mu-content::selection, :scope .mu-content :not(.mu-hide)::selection { background: var(--selectionColor); }
+  :scope .mu-content:not(.mu-hide)::selection, :scope .mu-content :not(.mu-hide)::selection,
+  :scope .mu-content:not(.mu-hide)::highlight(format-toolbar-selection), :scope .mu-content :not(.mu-hide)::highlight(format-toolbar-selection) {
+    background: var(--selectionColor);
+    color: var(--editorColor);
+  }
 
   :scope .mu-block-quote:not(.mu-github-alert) {
     margin-block: 1.3em;

@@ -2,6 +2,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/katakuri.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/katakuri/art.ts",
   "src/themeInteraction/katakuri/combat.ts",

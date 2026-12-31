@@ -12,11 +12,11 @@ export function underline(c: Pen, rows: Rect[], t: number) {
     const r = Math.min(7, h * .28)
     c.beginPath()
     c.moveTo(x, y + h)
-    c.quadraticCurveTo(x + tip * .58, y + h + 2.4, x + tip, y + h - 1)
+    c.quadraticCurveTo(x + tip * .58, y + h + 2.4, x + tip, y + h + 1)
     stroke(c, jade, 1.6)
-    c.lineTo(x + tip - r, y + h - 3)
+    c.lineTo(x + tip - r, y + h - 1)
     stroke(c, gold, .83)
-    star(c, x + tip, y + h - 1, r)
+    star(c, x + tip, y + h + 1, r)
   }
 }
 

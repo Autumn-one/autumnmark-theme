@@ -7,7 +7,7 @@ import type { Action, Cast } from './techniques'
 
 export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, width, height] of rows) {
-    const baseline = y + height - 1
+    const baseline = y + height + 1
     const end = x + width * ease(t * 1.88)
     line(c, x, baseline, end, baseline, iris, 1.3)
     line(c, x, baseline + 2, end, baseline + 2, gold, .67)

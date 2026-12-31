@@ -46,7 +46,7 @@ export function ribbon(c: Pen, samples: Sample[], now: number, drawing: boolean)
 export function trim(c: Pen, rows: Rect[]) {
   for (const [x, y, w, h] of rows) {
     if (w < 3 || h < 3 || h > 96) continue
-    const b = y + h - 1
+    const b = y + h + 1
     c.beginPath()
     c.moveTo(x, b)
     c.lineTo(x + w, b)

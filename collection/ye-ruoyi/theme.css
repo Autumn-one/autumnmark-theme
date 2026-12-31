@@ -271,7 +271,10 @@
 :root .mu-container :is(.mu-reference-label, .mu-link-in-bracket) { color: #8c354c; }
 :root .mu-container :is(.mu-reference-title, .mu-gray:not(.mu-hide)) { color: #5c746c; }
 :root .mu-container .mu-content:not(.mu-hide)::selection, :root .mu-container .mu-content :not(.mu-hide)::selection,
-:root .mu-container .mu-content::highlight(format-toolbar-selection) { background: var(--selectionColor); }
+:root .mu-container .mu-content:not(.mu-hide)::highlight(format-toolbar-selection), :root .mu-container .mu-content :not(.mu-hide)::highlight(format-toolbar-selection) {
+  background: var(--selectionColor);
+  color: var(--editorColor);
+}
 
 :root :is(.mu-container, .markdown-body) .mu-thematic-break:not(.mu-active) {
   position: relative;

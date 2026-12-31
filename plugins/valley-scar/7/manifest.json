@@ -1,0 +1,462 @@
+{
+  "id": "valley-scar",
+  "api": 1,
+  "revision": 7,
+  "options": {
+    "sidebar": 76,
+    "illustratedSample": false,
+    "writing": false,
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:1;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-1,var(--cover-caption));\n    --am-picture:var(--am-art-1,var(--cover-art));\n    --am-panorama:var(--am-wide-1,none);\n    --am-light:var(--am-light-1,center);\n    --am-color:var(--am-color-1,transparent);\n    \n    --am-frame-name:--am-original;\n    --am-glow:none;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:2;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-2,var(--cover-caption));\n    --am-picture:var(--am-art-2,var(--cover-art));\n    --am-panorama:var(--am-wide-2,none);\n    --am-light:var(--am-light-2,center);\n    --am-color:var(--am-color-2,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:3;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-3,var(--cover-caption));\n    --am-picture:var(--am-art-3,var(--cover-art));\n    --am-panorama:var(--am-wide-3,none);\n    --am-light:var(--am-light-3,center);\n    --am-color:var(--am-color-3,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:4;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-4,var(--cover-caption));\n    --am-picture:var(--am-art-4,var(--cover-art));\n    --am-panorama:var(--am-wide-4,none);\n    --am-light:var(--am-light-4,center);\n    --am-color:var(--am-color-4,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){\n    --am-slot:5;\n    \n    \n    \n    \n    \n    \n    --am-caption:var(--cover-caption-5,var(--cover-caption));\n    --am-picture:var(--am-art-5,var(--cover-art));\n    --am-panorama:var(--am-wide-5,none);\n    --am-light:var(--am-light-5,center);\n    --am-color:var(--am-color-5,transparent);\n    \n    --am-frame-name:none;\n    --am-glow:am-cover-glow;\n  }",
+          "after": "",
+          "first": ""
+        }
+      ],
+      "all": false,
+      "fullWidth": false,
+      "matches": [],
+      "fit": false,
+      "long": "",
+      "vertical": "",
+      "wind": false,
+      "paper": ""
+    },
+    "labels": {
+      "de": {
+        "scores": {
+          "rift": "Getrennte Ufer",
+          "reunion": "Wiedersehen"
+        },
+        "names": {
+          "1": "Kampf der Jutsu",
+          "2": "Am Wasserfall",
+          "3": "Der erste Schweif",
+          "4": "Schwarzes Chidori",
+          "5": "Stirnband im Regen"
+        }
+      },
+      "en": {
+        "scores": {
+          "rift": "River Rift",
+          "reunion": "Reunion"
+        },
+        "names": {
+          "1": "Clashing Jutsu",
+          "2": "At the Falls",
+          "3": "One Tail Awakens",
+          "4": "Black Chidori",
+          "5": "A Headband in the Rain"
+        }
+      },
+      "es": {
+        "scores": {
+          "rift": "Riberas separadas",
+          "reunion": "Reencuentro"
+        },
+        "names": {
+          "1": "Choque de jutsus",
+          "2": "Frente a la cascada",
+          "3": "Despierta una cola",
+          "4": "Chidori negro",
+          "5": "Banda bajo la lluvia"
+        }
+      },
+      "fr": {
+        "scores": {
+          "rift": "Rives séparées",
+          "reunion": "Retrouvailles"
+        },
+        "names": {
+          "1": "Choc des techniques",
+          "2": "Face à la cascade",
+          "3": "Éveil de la première queue",
+          "4": "Chidori noir",
+          "5": "Bandeau sous la pluie"
+        }
+      },
+      "it": {
+        "scores": {
+          "rift": "Rive divise",
+          "reunion": "Ritrovo"
+        },
+        "names": {
+          "1": "Scontro di tecniche",
+          "2": "Alla cascata",
+          "3": "Il risveglio della prima coda",
+          "4": "Chidori nero",
+          "5": "Coprifronte sotto la pioggia"
+        }
+      },
+      "ja": {
+        "scores": {
+          "rift": "川の両岸",
+          "reunion": "再会"
+        },
+        "names": {
+          "1": "術の激突",
+          "2": "滝前の対峙",
+          "3": "一本尾の覚醒",
+          "4": "黒い千鳥",
+          "5": "雨の中の額当て"
+        }
+      },
+      "ko": {
+        "scores": {
+          "rift": "갈라진 강변",
+          "reunion": "재회"
+        },
+        "names": {
+          "1": "두 술법의 격돌",
+          "2": "폭포 앞의 대치",
+          "3": "첫 번째 꼬리의 각성",
+          "4": "검은 치도리",
+          "5": "빗속의 이마 보호대"
+        }
+      },
+      "nl": {
+        "scores": {
+          "rift": "Gescheiden oevers",
+          "reunion": "Weerzien"
+        },
+        "names": {
+          "1": "Botsende jutsu",
+          "2": "Bij de waterval",
+          "3": "De eerste staart ontwaakt",
+          "4": "Zwarte Chidori",
+          "5": "Hoofdband in de regen"
+        }
+      },
+      "pt": {
+        "scores": {
+          "rift": "Margens separadas",
+          "reunion": "Reencontro"
+        },
+        "names": {
+          "1": "Choque de jutsus",
+          "2": "Diante da cachoeira",
+          "3": "O despertar da primeira cauda",
+          "4": "Chidori negro",
+          "5": "Bandana na chuva"
+        }
+      },
+      "ru": {
+        "scores": {
+          "rift": "Разные берега",
+          "reunion": "Встреча"
+        },
+        "names": {
+          "1": "Столкновение техник",
+          "2": "У водопада",
+          "3": "Пробуждение первого хвоста",
+          "4": "Чёрный Чидори",
+          "5": "Повязка под дождём"
+        }
+      },
+      "tr": {
+        "scores": {
+          "rift": "Ayrı kıyılar",
+          "reunion": "Kavuşma"
+        },
+        "names": {
+          "1": "İki tekniğin çarpışması",
+          "2": "Şelalede karşılaşma",
+          "3": "İlk kuyruğun uyanışı",
+          "4": "Kara Chidori",
+          "5": "Yağmurda alın bandı"
+        }
+      },
+      "zh-CN": {
+        "scores": {
+          "rift": "山河两断",
+          "reunion": "和解之印"
+        },
+        "names": {
+          "1": "双术交锋",
+          "2": "瀑前对峙",
+          "3": "一尾觉醒",
+          "4": "黑色千鸟",
+          "5": "雨中护额"
+        }
+      },
+      "zh-TW": {
+        "scores": {
+          "rift": "山河兩斷",
+          "reunion": "和解之印"
+        },
+        "names": {
+          "1": "雙術交鋒",
+          "2": "瀑前對峙",
+          "3": "一尾覺醒",
+          "4": "黑色千鳥",
+          "5": "雨中護額"
+        }
+      }
+    },
+    "samples": {
+      "en": "---\nplace: Valley of the End\nteam: 7\n---\n\n# A Shallow Scar\n\n> It was a shallow scratch. For years, Naruto would read it with his thumb.\n\nA name above the falls\n----------------------\n\nOn the way there, Naruto had thought of a dozen things to yell at him. Then he saw the fan on the back of that blue shirt, and all he could manage was **“Sasuke!”**\n\nAcross the river, Sasuke stopped and slowly tied his forehead protector.\n\nNaruto knew that gesture. On missions, once Sasuke tugged the two ends tight, Naruto could charge straight ahead. Somebody had his back.\n\n![Two ripples beneath the falls](./featured/valley-scar.svg \"Opposite banks\")\n\n### One red tail\n\nThe water went red first. Chakra welled between Naruto’s fingers and wrapped around his shoulders. ==A single tail== curled up behind him. He dropped to all fours and pushed off, leaving two white wakes.\n\n- Water burst under his feet.\n- The cliffs threw his own shout back at him.\n- The third sound was quieter. Metal struck stone.[^scar]\n\n#### Chidori and Rasengan\n\nThe wings on Sasuke’s back opened like two enormous hands. Black lightning gathered in his palm. Across the river Naruto heard the birds from the hospital rooftop again.\n\nLast time, Kakashi had got between them just before their hands met.\n\n##### An inch short\n\nThis time there was nobody in the middle.\n\nAt the last instant Naruto opened his hand. His fingertips brushed cold metal and scored a thin line across the leaf.\n\n>>>\nYou said I couldn’t even touch your headband.\n\nWell, I did.\n>>>\n\n**Notebook entry.** Later, in his hospital bed, Naruto tried to draw the scratch from memory. It was faint on the left, with a tiny bend in the middle.\n\n<!-- fold open -->\n\n**A rubbing of the headband**\n\n<!-- drawing-layout: width=\"280\" -->\n\n![Forehead protector](data:application/x-excalidraw;base64,eyJ0eXBlIjoiZXhjYWxpZHJhdyIsInZlcnNpb24iOjIsImVsZW1lbnRzIjpbeyJ0eXBlIjoibGluZSIsIngiOjEwLCJ5IjoxMiwicG9pbnRzIjpbWzAsMF0sWzIyNiwwXSxbMjI2LDc4XSxbMCw3OF0sWzAsMF1dLCJzdHJva2VDb2xvciI6IiM5NmRiZWQiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjAxLCJ3aWR0aCI6MjI2LCJoZWlnaHQiOjc4fSx7InR5cGUiOiJsaW5lIiwieCI6ODIsInkiOjczLCJwb2ludHMiOltbMCwwXSxbMTcsLTMwXSxbMjksLTQ1XSxbNDcsLTQ3XSxbNjAsLTQyXSxbNjUsLTI5XSxbNjIsLTE0XSxbNTAsLTZdLFszMywtOF0sWzI4LC0xOF0sWzMxLC0yOV0sWzQzLC0zM10sWzQ4LC0yOF0sWzQ2LC0yMl1dLCJzdHJva2VDb2xvciI6IiM5NmRiZWQiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjAyLCJ3aWR0aCI6NjUsImhlaWdodCI6NDd9LHsidHlwZSI6ImxpbmUiLCJ4Ijo4MiwieSI6NzMsInBvaW50cyI6W1swLDBdLFs0MCwtNF1dLCJzdHJva2VDb2xvciI6IiM5NmRiZWQiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjAzLCJ3aWR0aCI6NDAsImhlaWdodCI6NH0seyJ0eXBlIjoibGluZSIsIngiOjE0MywieSI6MzIsInBvaW50cyI6W1swLDBdLFsxMywtMTBdXSwic3Ryb2tlQ29sb3IiOiIjOTZkYmVkIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjIwNCwid2lkdGgiOjEzLCJoZWlnaHQiOjEwfSx7InR5cGUiOiJsaW5lIiwieCI6MzMsInkiOjc0LCJwb2ludHMiOltbMCwwXSxbODMsLTE3XSxbMTAwLC0yM10sWzE4NCwtNDVdXSwic3Ryb2tlQ29sb3IiOiIjZmY5NDVlIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjIwNSwid2lkdGgiOjE4NCwiaGVpZ2h0Ijo0NX1dLCJhcHBTdGF0ZSI6eyJuYW1lIjoidmFsbGV5LXNjYXIiLCJ2aWV3QmFja2dyb3VuZENvbG9yIjoiIzBjMTkyMSJ9fQ==)\n\n1. Trace the leaf engraved in the plate.\n2. Press the paper flat and rub gently from the lower left.\n\n> [!TIP]\n> Hold the paper at an angle to the light to see the bend.\n\n<!-- /fold -->\n\n> [!CAUTION]\n> The rivet on the right is loose. Don’t let it roll under the bed.\n\n---\n\n###### Still raining\n\nRain trickled down Sasuke’s nose and fell on Naruto’s cheek. When Naruto woke, a little pool of rainwater had collected in the headband beside him.\n\nOn the way home he made a list.\n\n- [x] ~~Dry the ties~~\n- [x] Wrap up the plate\n- [ ] Give it back to Sasuke in person\n\nIn the margin he had crossed out two words. [-Lost property-] {+For safekeeping+}\n\n> [!IMPORTANT]\n> Left pocket. When you give it back, make sure the leaf faces up.\n\n<!-- fold -->\n\n**Team Seven’s route home**\n\n    Valley ── Bank ── Woods ── Gate\n\n<!-- /fold -->\n\nKakashi carried Naruto home on his back. Every so often Naruto would tap a finger on his teacher’s headband. Kakashi kept count.\n\n<!-- table-layout: col-widths=\"1:100\" -->\n\n| Place | Taps | Field notes |\n| :--- | ---: | :--- |\n| Valley | 2 | Heavy rain |\n| Bank | 4 | Shoes full of water |\n| Woods | 3 | He woke for a minute |\n| Gate | 1 | Lights ahead |\n\n> [!NOTE]\n> I almost missed the last one.\n\n$$\nN = 2 + 4 + 3 + 1 = 10\n$$\n\n```yaml title=\"On the way home\" {3-5} max-lines=5\nteam: 7\nweather: rain\ntaps:\n  valley: 2\n  bank: 4\n  woods: 3\n  gate: 1\n```\n\n> [!WARNING]\n> The flood washed out the shortcut along the river.\n\n<!-- tabs -->\n\n### | Route home\n\n```mermaid\nflowchart LR\n  A[Valley] --> B[Bank] --> C[Woods] --> D[Gate]\n```\n\n### | Taps\n\n```vega-lite\n{\n  \"width\": 248,\n  \"height\": 140,\n  \"data\": {\n    \"values\": [\n      {\n        \"x\": \"Valley\",\n        \"y\": 2\n      },\n      {\n        \"x\": \"Bank\",\n        \"y\": 4\n      },\n      {\n        \"x\": \"Woods\",\n        \"y\": 3\n      },\n      {\n        \"x\": \"Gate\",\n        \"y\": 1\n      }\n    ]\n  },\n  \"mark\": {\n    \"type\": \"bar\",\n    \"color\": \"#ff945e\",\n    \"cornerRadiusTopLeft\": 3,\n    \"cornerRadiusTopRight\": 3\n  },\n  \"encoding\": {\n    \"x\": {\n      \"field\": \"x\",\n      \"type\": \"ordinal\",\n      \"title\": null,\n      \"sort\": null,\n      \"axis\": {\n        \"labelAngle\": 0\n      }\n    },\n    \"y\": {\n      \"field\": \"y\",\n      \"type\": \"quantitative\",\n      \"title\": \"Taps\",\n      \"axis\": {\n        \"tickMinStep\": 1\n      }\n    }\n  }\n}\n```\n\n### | Fork in the road\n\n```flowchart\nst=>start: Bank\nroad=>condition: High water?\nhill=>operation: Take the forest path\nvillage=>end: Village gate\nst->road\nroad(yes)->hill->village\nroad(no)->village\n```\n\n### | Echo\n\n```sequence\nNaruto->Kakashi: How much farther?\nKakashi-->Naruto: Look up.\n```\n\n````markdown title=\"PlantUML\"\n```plantuml\n@startuml\nNaruto->Kakashi: How much farther?\nKakashi-->Naruto: Look up.\n@enduml\n```\n````\n\n<!-- /tabs -->\n\n<u>Whose headband was left in the valley?</u> <u data-blank=\"Sasuke\">＿＿＿＿</u>\n\n```input\nSasuke\n```\n\n<details>\n<summary>Note in the pocket</summary>\n<p><ruby>痕<rt>scar</rt></ruby> · Press <kbd>Esc</kbd> to leave the preview.</p>\n</details>\n\n[^scar]: For more Markdown examples see https://commonmark.org/help/\n",
+      "zh": "---\n地点: 终结谷\n小队: 第七班\n---\n\n# 终谷之痕\n\n> 那道划痕很浅，鸣人却用指腹读了许多年。\n\n瀑声里的名字\n------------------\n\n追来的路上，鸣人想好了十几句骂他的话。到了终结谷，一看见蓝衣服背后的团扇，他就只喊了一声**“佐助！”**\n\n对岸的人停下脚步，慢慢把护额系紧了。\n\n鸣人认得这个动作。以前出任务，佐助把那两条带子一勒紧，他就知道，接下来只管往前冲。总有人替他照看背后。\n\n![隔着瀑布的两岸](./featured/valley-scar.svg \"两道水纹\")\n\n### 一条赤红的尾巴\n\n水面先红了。查克拉从鸣人的指缝漫出来，裹住肩背，在身后卷起==一条尾巴==。他伏低身子，四肢一蹬，河面翻起两道白浪。\n\n- 第一声，脚下的水炸开了。\n- 第二声，山壁把他的喊声送回来。\n- 第三声比前两声都轻。是铁片撞上了石头。[^scar]\n\n#### 千鸟与螺旋丸\n\n佐助背后的双翼张开了，像两只巨大的手。黑色的电光在他掌心收拢。隔着整条河，鸣人又听见了木叶医院天台上的鸟鸣。\n\n上一次，两只手快要碰到的时候，卡卡西老师赶到了。\n\n##### 差一寸\n\n这一次，中间没有人。\n\n最后一瞬，鸣人伸开了手。指尖擦过冰凉的铁片，在木叶的纹样上留下一道细痕。\n\n>>>\n你说我连你的护额都碰不到。\n\n这下可算碰到了。\n>>>\n\n**手记：**后来，鸣人在病床上试着画出那条线。左端浅，正中间有一个小小的折角。\n\n<!-- fold open -->\n\n**护额拓片**\n\n<!-- drawing-layout: width=\"280\" -->\n\n![护额](data:application/x-excalidraw;base64,eyJ0eXBlIjoiZXhjYWxpZHJhdyIsInZlcnNpb24iOjIsImVsZW1lbnRzIjpbeyJ0eXBlIjoibGluZSIsIngiOjEwLCJ5IjoxMiwicG9pbnRzIjpbWzAsMF0sWzIyNiwwXSxbMjI2LDc4XSxbMCw3OF0sWzAsMF1dLCJzdHJva2VDb2xvciI6IiM5NmRiZWQiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjAxLCJ3aWR0aCI6MjI2LCJoZWlnaHQiOjc4fSx7InR5cGUiOiJsaW5lIiwieCI6ODIsInkiOjczLCJwb2ludHMiOltbMCwwXSxbMTcsLTMwXSxbMjksLTQ1XSxbNDcsLTQ3XSxbNjAsLTQyXSxbNjUsLTI5XSxbNjIsLTE0XSxbNTAsLTZdLFszMywtOF0sWzI4LC0xOF0sWzMxLC0yOV0sWzQzLC0zM10sWzQ4LC0yOF0sWzQ2LC0yMl1dLCJzdHJva2VDb2xvciI6IiM5NmRiZWQiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjAyLCJ3aWR0aCI6NjUsImhlaWdodCI6NDd9LHsidHlwZSI6ImxpbmUiLCJ4Ijo4MiwieSI6NzMsInBvaW50cyI6W1swLDBdLFs0MCwtNF1dLCJzdHJva2VDb2xvciI6IiM5NmRiZWQiLCJzdHJva2VXaWR0aCI6Miwic2VlZCI6MjAzLCJ3aWR0aCI6NDAsImhlaWdodCI6NH0seyJ0eXBlIjoibGluZSIsIngiOjE0MywieSI6MzIsInBvaW50cyI6W1swLDBdLFsxMywtMTBdXSwic3Ryb2tlQ29sb3IiOiIjOTZkYmVkIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjIwNCwid2lkdGgiOjEzLCJoZWlnaHQiOjEwfSx7InR5cGUiOiJsaW5lIiwieCI6MzMsInkiOjc0LCJwb2ludHMiOltbMCwwXSxbODMsLTE3XSxbMTAwLC0yM10sWzE4NCwtNDVdXSwic3Ryb2tlQ29sb3IiOiIjZmY5NDVlIiwic3Ryb2tlV2lkdGgiOjIsInNlZWQiOjIwNSwid2lkdGgiOjE4NCwiaGVpZ2h0Ijo0NX1dLCJhcHBTdGF0ZSI6eyJuYW1lIjoidmFsbGV5LXNjYXIiLCJ2aWV3QmFja2dyb3VuZENvbG9yIjoiIzBjMTkyMSJ9fQ==)\n\n1. 先描下护额上的木叶纹。\n2. 再把纸压平，从左下角轻轻擦过去。\n\n> [!TIP]\n> 把纸斜对着光，折角就显出来了。\n\n<!-- /fold -->\n\n> [!CAUTION]\n> 右边那颗铆钉松了，别让它滚进床缝里。\n\n---\n\n###### 雨还在下\n\n雨水落在佐助脸上，顺着他的鼻尖，滴到鸣人的脸上。鸣人醒来时，身旁的护额里积了一小汪雨水。\n\n他在回村的路上给自己列了一张清单。\n\n- [x] ~~晒干布带~~\n- [x] 把铁片包好\n- [ ] 亲手还给佐助\n\n页边留着他改过的两个字。[-失物-] {+寄存+}\n\n> [!IMPORTANT]\n> 护额放在左边的口袋里。交还的时候，记得把刻着木叶的那一面朝上。\n\n<!-- fold -->\n\n**第七班的归程**\n\n    终结谷 ── 河岸 ── 林道 ── 木叶\n\n<!-- /fold -->\n\n回程那天，卡卡西把鸣人背在背上。每走一段，鸣人就用指头敲几下老师的护额。卡卡西把这一路的敲击声都记了下来。\n\n<!-- table-layout: col-widths=\"1:100\" -->\n\n| 路段 | 敲击次数 | 随手记 |\n| :--- | ---: | :--- |\n| 谷底 | 2 | 雨还很密 |\n| 河岸 | 4 | 鞋里进了水 |\n| 林道 | 3 | 他醒了一会儿 |\n| 村口 | 1 | 瞧见灯了 |\n\n> [!NOTE]\n> 最后一下很轻，我差点没听见。\n\n$$\nN = 2 + 4 + 3 + 1 = 10\n$$\n\n```yaml title=\"归途手记\" {3-5} max-lines=5\nteam: 7\nweather: rain\ntaps:\n  谷底: 2\n  河岸: 4\n  林道: 3\n  村口: 1\n```\n\n> [!WARNING]\n> 山洪过后，河岸的近路已经不能走了。\n\n<!-- tabs -->\n\n### | 归途\n\n```mermaid\nflowchart LR\n  A[谷底] --> B[河岸] --> C[林道] --> D[村口]\n```\n\n### | 敲击声\n\n```vega-lite\n{\n  \"width\": 248,\n  \"height\": 140,\n  \"data\": {\n    \"values\": [\n      {\n        \"x\": \"谷底\",\n        \"y\": 2\n      },\n      {\n        \"x\": \"河岸\",\n        \"y\": 4\n      },\n      {\n        \"x\": \"林道\",\n        \"y\": 3\n      },\n      {\n        \"x\": \"村口\",\n        \"y\": 1\n      }\n    ]\n  },\n  \"mark\": {\n    \"type\": \"bar\",\n    \"color\": \"#ff945e\",\n    \"cornerRadiusTopLeft\": 3,\n    \"cornerRadiusTopRight\": 3\n  },\n  \"encoding\": {\n    \"x\": {\n      \"field\": \"x\",\n      \"type\": \"ordinal\",\n      \"title\": null,\n      \"sort\": null,\n      \"axis\": {\n        \"labelAngle\": 0\n      }\n    },\n    \"y\": {\n      \"field\": \"y\",\n      \"type\": \"quantitative\",\n      \"title\": \"敲击次数\",\n      \"axis\": {\n        \"tickMinStep\": 1\n      }\n    }\n  }\n}\n```\n\n### | 岔路\n\n```flowchart\nst=>start: 河岸\nroad=>condition: 涨水？\nhill=>operation: 走林道\nvillage=>end: 村口\nst->road\nroad(yes)->hill->village\nroad(no)->village\n```\n\n### | 回声\n\n```sequence\n鸣人->卡卡西: 还有多远？\n卡卡西-->鸣人: 你抬头看。\n```\n\n````markdown title=\"PlantUML\"\n```plantuml\n@startuml\n鸣人->卡卡西: 还有多远？\n卡卡西-->鸣人: 你抬头看。\n@enduml\n```\n````\n\n<!-- /tabs -->\n\n<u>谁的护额留在了终结谷？</u> <u data-blank=\"佐助\">＿＿＿＿</u>\n\n```input\n佐助\n```\n\n<details>\n<summary>口袋里的字条</summary>\n<p><ruby>痕<rt>hén</rt></ruby> · 按 <kbd>Esc</kbd> 退出预览。</p>\n</details>\n\n[^scar]: 这页手记的排版示例见 https://commonmark.org/help/\n"
+    },
+    "scene": {
+      "effect": "clash",
+      "music": "rift",
+      "ambient": "rain",
+      "effects": "spark",
+      "primary": "#ff945e",
+      "secondary": "#96dbed"
+    },
+    "link": "valley"
+  },
+  "styles": [
+    "/* Paragraph leading and the editor's auxiliary controls must not set the height of the strip. */\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  line-height: 1.375;\n}\n\n:root .mu-container :is(.mu-content-tabs-list, .mu-export-tablist) {\n  scrollbar-width: thin;\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tablist > button) {\n  padding-block: 4px;\n}\n",
+    ":root {\n  --themeThumbnailZoom: 0.46;\n  --themeThumbnailTitlePadding: 30px;\n  --themeThumbnailTitleWrap: normal;\n  --proseAccent: var(--themeColor);\n  --codeBlockBgColor: var(--folio-quote);\n  --codeBlockColor: var(--editorColor);\n  --inputBgColor: var(--folio-tint);\n  --iconColor: var(--folio-soft);\n  --headingColor: var(--folio-ink);\n  --h1-color: var(--h1Color);\n  --h2-color: var(--h2Color);\n  --h3-color: var(--h3Color);\n  --h4-color: var(--h4Color);\n  --h5-color: var(--h5Color);\n  --h6-color: var(--h6Color);\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --highlightColor: var(--folio-mark);\n  --selectionColor: var(--themeColor20);\n  --sideBarBorderColor: var(--folio-rule);\n  --sideBarColor: var(--editorColor);\n  --sideBarTitleColor: var(--folio-ink);\n  --sideBarTextColor: var(--folio-soft);\n  --sideBarIconColor: var(--folio-soft);\n  --sideBarItemHoverBgColor: var(--themeColor10);\n  --itemBgColor: var(--themeColor10);\n  --buttonPrimaryBgColor: var(--themeColor);\n  --buttonPrimaryBgColorHover: color-mix(in srgb, var(--themeColor), var(--folio-ink) 22%);\n  --buttonPrimaryFontColor: var(--editorBgColor);\n  --buttonPrimaryFontColorHover: var(--editorBgColor);\n  --buttonPrimaryBgColorActive: var(--buttonPrimaryBgColorHover);\n  --buttonPrimaryFontColorActive: var(--editorBgColor);\n  --floatBgColor: var(--folio-quote);\n  --floatFontColor: var(--editorColor);\n  --floatHoverColor: var(--themeColor10);\n  --floatBorderColor: var(--folio-rule);\n  --strongColor: var(--folio-ink);\n  --linkColor: var(--themeColor);\n  --emColor: var(--folio-second);\n  --blockquoteTextColor: var(--folio-soft);\n  --blockquoteBorderColor: var(--folio-print);\n  --hrColor: var(--folio-rule);\n  --listMarkerColor: var(--themeColor);\n  --tableBorderColor: var(--folio-rule);\n  --theme-color: var(--themeColor);\n  --editor-bg-color: var(--editorBgColor);\n  --editor-color: var(--editorColor);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --selection-color: var(--selectionColor);\n  --list-marker-color: var(--listMarkerColor);\n  --blockquote-text-color: var(--blockquoteTextColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n  --table-border-color: var(--tableBorderColor);\n  --hr-color: var(--hrColor);\n}\n.side-bar,\n.title-bar-editor-bg {\n  --editorColor: var(--sideBarColor);\n}\n.side-bar .side-bar-file.active,\n.side-bar\n  .side-bar-toc\n  .el-tree--highlight-current\n  .el-tree-node.is-current\n  > .el-tree-node__content {\n  background: var(--itemBgColor);\n  color: var(--themeColor);\n  box-shadow: none;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    margin-block: 0.5em 0.72em;\n    font-family: var(--proseFont, var(--mu-font-family));\n    font-size: 1em;\n    color: var(--editorColor);\n    line-height: max(1.8, var(--mu-line-height, 1.8));\n    letter-spacing: var(--folio-prose-spacing);\n    --strong-color: var(--folio-ink);\n    --link-color: var(--themeColor);\n  }\n  :scope .mu-tight-list > li > .mu-paragraph {\n    margin: 0;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) {\n    position: relative;\n    isolation: isolate;\n    box-sizing: border-box;\n    width: auto;\n    max-width: 100%;\n    margin-block: 1.25em 0.42em;\n    padding: 0;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n    font-weight: 700;\n    line-height: 1.45;\n    letter-spacing: var(--folio-heading-spacing);\n    text-align: start;\n    border: 0;\n    border-radius: 0;\n    box-shadow: none;\n    text-shadow: none;\n    background: none;\n    overflow-wrap: anywhere;\n    --strong-color: currentColor;\n    --link-color: currentColor;\n  }\n  :scope\n    :is(h1, h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > span.mu-content {\n    white-space: normal;\n    text-wrap: balance;\n    overflow: visible;\n    text-overflow: clip;\n    overflow-wrap: anywhere;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading)::after,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::before,\n  :scope :is(.mu-atx-heading, .mu-setext-heading) > .mu-content::after {\n    box-sizing: border-box;\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h1Color);\n    font-size: clamp(1.8em, 7.25cqi, 2.65em);\n    margin-block: 0.6em 0.5em;\n    line-height: 1.34;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h2Color);\n    font-size: 1.62em;\n    margin-block: 1.12em 0.46em;\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h3Color);\n    font-size: 1.34em;\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h4Color);\n    font-size: 1.16em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h5Color);\n    font-size: 1.06em;\n    font-weight: 650;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    color: var(--h6Color);\n    font-size: 0.96em;\n    font-weight: 600;\n    letter-spacing: 0.09em;\n  }\n  :scope .mu-atx-heading:not(.mu-active) .mu-header-tight-space {\n    margin-left: -0.22em;\n    letter-spacing: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.12em 1.32em;\n    border: 0;\n    border-radius: 0;\n    background: var(--folio-quote);\n  }\n  :scope\n    .mu-block-quote:not(.mu-github-alert):not(\n      :has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)\n    ) {\n    padding: 0.9em 1.36em 0.9em 1.7em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before {\n    inset: 0 auto 0 0;\n    width: 3px;\n    background: var(--folio-print);\n    border-radius: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph {\n    color: var(--folio-soft);\n    margin-block: 0.45em;\n    font-family: var(--proseHeadingFont, var(--proseFont, var(--mu-font-family)));\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:first-child {\n    margin-top: 0;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:last-child {\n    margin-bottom: 0;\n  }\n  :scope :is(.mu-bullet-list, .mu-order-list) > li::marker {\n    color: var(--themeColor);\n  }\n  :scope :is(a.mu-inline-rule, .mu-link) {\n    color: var(--link-color);\n    text-decoration: underline;\n    text-underline-offset: 0.24em;\n    text-decoration-color: color-mix(in srgb, currentColor 50%, transparent);\n  }\n  :scope mark {\n    background: var(--folio-mark);\n    color: var(--folio-mark-ink);\n    border-radius: 0.15em;\n    padding: 0.02em 0.16em;\n    box-decoration-break: clone;\n  }\n  :scope code.mu-inline-rule {\n    background: var(--codeBgColor);\n    color: var(--folio-inline);\n    padding: 0.1em 0.32em;\n    font-size: 0.92em;\n    border-radius: 0.26em;\n    box-decoration-break: clone;\n  }\n  :scope :is(.mu-atx-heading, .mu-setext-heading) code.mu-inline-rule {\n    padding: 0;\n    color: inherit;\n    background: transparent;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 1px;\n    border: none !important;\n    background: var(--folio-rule) !important;\n  }\n  :scope .mu-content:not(.mu-hide)::selection,\n  :scope .mu-content :not(.mu-hide)::selection {\n    background: var(--themeColor30);\n    color: inherit;\n  }\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox::before {\n  border: 1px solid var(--themeColor);\n  background: var(--folio-tint);\n}\n.mu-container .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n  background: var(--themeColor);\n}\n.mu-container .mu-task-list-item > .mu-checkbox-checked ~ .mu-paragraph {\n  color: var(--folio-soft);\n}\n.mu-container .mu-table-inner {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n  font-variant-numeric: tabular-nums;\n}\n.mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--folio-tint);\n  color: var(--folio-ink);\n}\n.mu-container .mu-code-block {\n  border: 1px solid var(--folio-rule);\n  border-radius: var(--folio-code-radius);\n}\n.mu-container .mu-code-panel {\n  --editor-color: var(--codeBlockColor);\n  --editor-color-50: var(--folio-soft);\n  --mu-code-line-highlight: var(--themeColor10);\n  --code-block-bg-color: var(--codeBlockBgColor);\n  --code-block-color: var(--codeBlockColor);\n}\n.mu-container pre.mu-code-panel > code.mu-code {\n  color: var(--codeBlockColor);\n  text-shadow: none;\n}\n.mu-container pre.mu-code-panel .token {\n  text-shadow: none;\n}\n.mu-container\n  pre.mu-code-panel\n  .token:is(.keyword, .atrule, .tag, .function, .class-name, .selector) {\n  color: var(--themeColor);\n}\n.mu-container pre.mu-code-panel .token:is(.operator, .boolean, .number, .property, .variable) {\n  color: var(--folio-second);\n  background: transparent;\n}\n.mu-container pre.mu-code-panel .token:is(.comment, .prolog, .punctuation) {\n  color: var(--folio-soft);\n}\n.mu-container pre.mu-code-panel .token:is(.string, .char, .attr-value, .builtin) {\n  color: var(--folio-literal);\n}\n.source-code .CodeMirror[class] {\n  color: var(--editorColor);\n  background: var(--editorBgColor);\n}\n.source-code .CodeMirror[class] :is(.cm-header, .cm-link, .cm-url, .cm-keyword) {\n  color: var(--themeColor);\n}\n.source-code .CodeMirror[class] :is(.cm-comment, .cm-quote, .CodeMirror-linenumber) {\n  color: var(--folio-soft);\n}\n.source-code .CodeMirror[class] :is(.cm-string, .cm-string-2, .cm-variable-2) {\n  color: var(--folio-literal);\n}\n",
+    "@font-face {\n  font-family: 'Valley Brush';\n  src: am-file(assets/themes/valley-scar-brush.woff2) format('woff2');\n  font-display: swap;\n}\n:root {\n  color-scheme: dark;\n  --editorBgColor: #0c1921;\n  --editorColor: #d1dce0;\n  --themeColor: #ff945e;\n  --sideBarBgColor: #0a161e;\n  --folio-ink: #e8ece6;\n  --folio-soft: #9cb4bf;\n  --folio-rule: #314853;\n  --folio-print: #e67445;\n  --folio-second: #b3dfee;\n  --folio-tint: #192f3a;\n  --folio-quote: #13232d;\n  --folio-inline: #a9dff2;\n  --folio-literal: #ffb181;\n  --folio-mark: #76442d;\n  --folio-mark-ink: #fff3d7;\n  --folio-prose-spacing: 0.035em;\n  --folio-heading-spacing: 0.064em;\n  --folio-code-radius: 4px;\n  --codeBgColor: var(--folio-tint);\n  --linkColor: #96dbed;\n  --strongColor: #ff9d69;\n  --h1Color: #fff5dd;\n  --h2Color: #fff1da;\n  --h3Color: #ff9d69;\n  --h4Color: #afe3f6;\n  --h5Color: #efbc91;\n  --h6Color: #bdd7de;\n  --cover-art: am-file(assets/themes/valley-scar.webp);\n  --cover-sky: #0a171f;\n  --cover-veil: #0613179e;\n  --am-gallery-anchor: --am-original;\n  --scar-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', SimSun, serif;\n  --scar-leaf: am-file(assets/themes/valley-scar-konoha.svg);\n  --scar-star: am-file(assets/themes/valley-scar-shuriken.svg);\n  --themeThumbnailTitlePadding: 0.14em;\n}\n.use-theme-font .mu-container {\n  --proseFont: var(--scar-serif);\n  --proseHeadingFont: var(--scar-serif);\n}\n.theme-sidebar::before {\n  background: am-file(assets/themes/valley-scar-side.webp) center 83% / cover no-repeat;\n  mask-image: linear-gradient(transparent, #000 53%, #000 82%, #0009);\n  opacity: 0.58;\n}\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-paragraph {\n    --strong-color: var(--strongColor);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-align: calc(100% - var(--am-width));\n    --am-feather: linear-gradient(90deg, transparent, black 23%);\n    align-content: center;\n    border-radius: 8px;\n    padding: 0.2em calc(var(--am-width) * 0.59) 0.2em min(5.3%, 52px);\n    box-shadow: 0 0 0 1px #b8d6df16;\n    text-shadow: 0 2px 8px #05141e;\n    font:\n      400 clamp(1.2em, min(4.45cqi, 0.2 * var(--am-height)), 3em) / 1.13 'Valley Brush',\n      KaiTi,\n      'Kaiti SC',\n      var(--scar-serif);\n    letter-spacing: 0.025em;\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) {\n    padding-bottom: calc(0.2em + min(3.6cqi, 32px));\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    justify-items: start;\n    row-gap: min(1.25cqi, 11px);\n  }\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active) > .mu-content {\n    position: relative;\n    max-width: 100%;\n    rotate: -2deg;\n  }\n  :scope\n    h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > .mu-content:not(:empty)::after {\n    content: '';\n    inset: auto -6% -0.06em 0;\n    height: 0.13em;\n    background: linear-gradient(108deg, #ff8d42, #e44226 45%, #be35222b);\n    clip-path: polygon(\n      0 90%,\n      4% 51%,\n      21% 30%,\n      13% 29%,\n      35% 14%,\n      30% 8%,\n      78% 0,\n      63% 11%,\n      96% 10%,\n      88% 21%,\n      100% 26%,\n      60% 56%,\n      74% 63%,\n      18% 78%,\n      32% 80%,\n      5% 100%\n    );\n  }\n  :scope\n    h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(\n      > .mu-content:not(:empty)\n    )::after {\n    content: '火影忍者 · 少年篇';\n    grid-row: 1;\n    position: static;\n    padding: 0 4em 0 2.2em;\n    color: #edc49e;\n    font: 600 clamp(10px, 1.44cqi, 13px) / 1.7 var(--scar-serif);\n    letter-spacing: 0.15em;\n    white-space: nowrap;\n    background:\n      var(--scar-leaf) left center / 1.7em auto no-repeat,\n      linear-gradient(90deg, #f5b17baa, transparent) right center / 3.4em 1px no-repeat;\n  }\n  :scope\n    h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > .mu-content:not(:empty)::before {\n    content: '漩涡鸣人　　 宇智波佐助';\n    top: calc(100% + min(1.6cqi, 14px));\n    left: 0.25em;\n    white-space: nowrap;\n    rotate: 2deg;\n    transform-origin: left;\n    font: 600 clamp(9px, 1.56cqi, 14px)/1.4 var(--scar-serif);\n    letter-spacing: 0.09em;\n    color: transparent;\n    text-shadow: none;\n    background:\n      linear-gradient(90deg, #ffac78 46%, #a7e1f3 46%) text,\n      var(--scar-star) left 5em center / 1.05em auto no-repeat;\n  }\n  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading) {\n    padding-left: 1.84em;\n    line-height: 1.5;\n  }\n  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    top: 50%;\n    translate: 0 -50%;\n    left: 0;\n    width: 1.4em;\n    height: 1.4em;\n    background: var(--scar-icon) center / contain no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    --scar-icon: var(--scar-leaf);\n    padding: 0.3em 2.45em 0.3em 2.4em;\n    background: linear-gradient(90deg, transparent, #6eb7cd55 95%, transparent) right center / 45%\n      1px no-repeat;\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::before {\n    left: 0.4em;\n    filter: drop-shadow(0 0 6px #ff712c59);\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading)::after {\n    content: '';\n    inset: 0;\n    z-index: -2;\n    background:\n      linear-gradient(\n          122deg,\n          transparent 28%,\n          #ff8144 28% 35%,\n          transparent 35% 46%,\n          #d9845c 46% 52%,\n          transparent 52% 63%,\n          #74bfce 63% 68%,\n          transparent 68%\n        )\n        right center / 1.8em 0.75em no-repeat,\n      linear-gradient(95deg, #a93d22, #8f351fee 14%, #6b2f23cd 35%, #36302c85 56%, transparent 80%),\n      repeating-linear-gradient(-3deg, #d45c3215 0 1px, transparent 1px 3px);\n    clip-path: polygon(\n      0 11%,\n      7% 9%,\n      2% 6%,\n      15% 4%,\n      38% 5%,\n      29% 3%,\n      55% 2%,\n      40% 4%,\n      75% 5%,\n      57% 11%,\n      90% 10%,\n      79% 14%,\n      100% 12%,\n      59% 26%,\n      100% 27%,\n      100% 76%,\n      70% 82%,\n      88% 89%,\n      59% 84%,\n      63% 92%,\n      39% 94%,\n      52% 98%,\n      22% 94%,\n      8% 99%,\n      14% 95%,\n      1% 94%,\n      2% 89%,\n      0 91%,\n      0.6% 72%,\n      0 76%,\n      0.4% 52%,\n      0 58%,\n      0.6% 38%,\n      0 31%,\n      1% 20%\n    );\n  }\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    --scar-icon: am-file(assets/themes/valley-scar-fox.svg);\n  }\n  :scope h4:is(.mu-atx-heading, .mu-setext-heading) {\n    --scar-icon: am-file(assets/themes/valley-scar-eye.svg);\n  }\n  :scope\n    :is(h3, h4):is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > .mu-content:not(:empty)::after {\n    content: '';\n    position: static;\n    display: inline-block;\n    height: 0.8em;\n    width: min(4em, 12cqi);\n    margin-left: 0.55em;\n    background: linear-gradient(105deg, #fa6636cc, transparent);\n    clip-path: polygon(0 0, 100% 40%, 0 18%, 5% 42%, 88% 62%, 0 60%, 2% 87%, 74% 91%, 1% 100%);\n  }\n  :scope\n    h4:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n    > .mu-content:not(:empty)::after {\n    width: min(10em, 24cqi);\n    height: 1.4em;\n    vertical-align: middle;\n    clip-path: none;\n    background: am-file(assets/themes/valley-scar-bolt.svg) center / contain no-repeat;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading) {\n    --scar-icon: am-file(assets/themes/valley-scar-kunai.svg);\n    padding-left: 2.75em;\n  }\n  :scope h5:is(.mu-atx-heading, .mu-setext-heading)::before {\n    width: 2.2em;\n  }\n  :scope h6:is(.mu-atx-heading, .mu-setext-heading) {\n    --scar-icon: am-file(assets/themes/valley-scar-rain.svg);\n  }\n  :scope .mu-thematic-break:not(.mu-active)::after {\n    content: '';\n    position: absolute;\n    inset: calc(50% - 0.75em) auto auto calc(50% - 1.3em);\n    width: 2.6em;\n    height: 1.5em;\n    background: var(--scar-star) center / 1.3em auto no-repeat var(--editorBgColor);\n  }\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child) {\n    text-align: center;\n    background: none;\n    padding: 0.25em 0;\n  }\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert):has(> .mu-paragraph:only-child)::before {\n    display: none;\n  }\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child {\n    color: var(--folio-ink);\n    font-size: 1.1em;\n    font-weight: 600;\n    text-wrap: balance;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n  }\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child > .mu-content {\n    min-width: 0;\n    width: auto;\n  }\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child::before,\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child::after {\n    content: '';\n    display: inline-block;\n    position: static;\n    flex-shrink: 0;\n    margin-inline: 1em;\n    width: min(8em, 12cqi);\n    height: 0.5em;\n    vertical-align: middle;\n    background:\n      linear-gradient(90deg, transparent, currentColor) left center / 100% 1px no-repeat,\n      var(--scar-star) right center / contain no-repeat;\n    color: var(--themeColor);\n  }\n  :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child::after {\n    rotate: 180deg;\n    color: var(--linkColor);\n  }\n  @container (width < 670px) {\n    :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child::before,\n    :scope > h1 + .mu-block-quote:not(.mu-github-alert) > .mu-paragraph:only-child::after {\n      display: none;\n    }\n  }\n  @container (width < 560px) {\n    :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n      font-size: 1.32em;\n    }\n    :scope\n      h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(\n        > .mu-content:not(:empty)\n      )::after {\n      padding-right: 0;\n      background-size:\n        1.6em auto,\n        0 0;\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      padding-inline: 6%;\n    }\n    :scope\n      h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active)\n      > .mu-content:not(:empty)::before {\n      display: none;\n    }\n    :scope\n      h1:is(.mu-atx-heading, .mu-setext-heading):not(.mu-active):has(\n        > .mu-content:not(:empty)\n      )::after {\n      display: none;\n    }\n  }\n}\n.mu-container::after {\n  content: '';\n  display: block;\n  height: min(16cqi, 185px);\n  pointer-events: none;\n  background: am-file(assets/themes/valley-scar-end.webp) right 70% / 100% auto no-repeat;\n  mask-image:\n    linear-gradient(transparent, black 45%, black 75%, transparent),\n    linear-gradient(90deg, transparent 22%, black 75%);\n  mask-composite: intersect;\n}\n@media screen {\n  @scope ([data-motion-theme='valley-scar']) to (pre, figure, table) {\n    :scope:has(.am-air) h1:not(.mu-active) > .mu-content::after {\n      animation: am-gleam 5s ease-in-out infinite;\n    }\n    :scope:has(.am-air) :is(h2, h3, h6):is(.mu-atx-heading, .mu-setext-heading)::before,\n    :scope:has(.am-air) h4:not(.mu-active) > .mu-content::after {\n      animation: am-gleam 4s ease-in-out infinite;\n    }\n    :scope[data-motion-paused] :is(h3, h6)::before {\n      animation-play-state: paused !important;\n    }\n  }\n}\n@property --scar-ring {\n  syntax: '<percentage>';\n  inherits: false;\n  initial-value: 0%;\n}\n@keyframes am-scar-ripple {\n  from {\n    --scar-ring: 0%;\n  }\n  to {\n    --scar-ring: 100%;\n  }\n}\n@keyframes am-scar-falls {\n  from {\n    background-position-y: -18%;\n  }\n  to {\n    background-position-y: 118%;\n  }\n}\n@media screen {\n  [data-motion-theme='valley-scar']:has(.am-air) .mu-container::after {\n    animation: am-scar-ripple 4.2s linear infinite;\n    background-image:\n      radial-gradient(\n        ellipse 18% 18% at 81% 65%,\n        transparent calc(var(--scar-ring) - 1.3%),\n        rgb(170 225 255 / calc(70% - var(--scar-ring) * 0.7)) var(--scar-ring),\n        transparent calc(var(--scar-ring) + 4%)\n      ),\n      am-file(assets/themes/valley-scar-end.webp);\n    background-size:\n      100% 100%,\n      100% auto;\n  }\n  body[data-sidebar-motion='valley-scar'] .theme-sidebar::after {\n    content: '';\n    position: absolute;\n    z-index: -1;\n    pointer-events: none;\n    inset: auto 0 0;\n    aspect-ratio: 2 / 3;\n    max-height: 52%;\n    background: linear-gradient(transparent, #bae2ff32, transparent) center / 12% 15% no-repeat;\n    mask-image: radial-gradient(ellipse 9% 21% at 50% 68%, black, transparent);\n    animation: am-scar-falls 2.8s linear infinite;\n  }\n  [data-motion-theme='valley-scar'][data-motion-paused] .mu-container::after,\n  body[data-sidebar-motion='valley-scar'][data-sidebar-paused] .theme-sidebar::after {\n    animation-play-state: paused;\n  }\n}\n",
+    ":root {\n  --am-scene-anchor: --am-original;\n}\n@property --am-glint {\n  syntax: '<color>';\n  inherits: false;\n  initial-value: transparent;\n}\n@keyframes am-cover-glow {\n  0%, 100% { --am-glint: transparent; }\n  50% { --am-glint: color-mix(in srgb, var(--am-color) 45%, transparent); }\n}\n@media screen {\n  [data-motion-theme] .mu-container > h1:is(:first-of-type, :hover, .mu-active)::before {\n    animation: var(--am-glow, none) 4s ease-in-out infinite;\n  }\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n    /* Beyond the 10:1 panorama, grow the whole scene at its native aspect ratio. */\n    --am-height: var(--cover-height, max(10cqi, min(100cqi / 3, 15.4cqi + 73px, 210px)));\n    --am-width: calc(3 * var(--am-height));\n    --am-wash: transparent;\n    --am-tint: color-mix(in srgb, var(--cover-sky) 60%, transparent);\n    --am-landscape:\n      linear-gradient(var(--am-tint), var(--am-tint)),\n      var(--am-panorama, none) right center / auto var(--am-height) no-repeat;\n    min-height: var(--am-height);\n    margin-block: 22px 18px;\n    background: var(--am-extension, var(--am-landscape)) var(--cover-sky);\n    overflow-wrap: anywhere;\n  }\n\n  /* The 3:1 frame is also the anchor for effects when the title needs extra lines. */\n  :scope h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: calc(50% - var(--am-height) / 2) auto auto var(--am-align);\n    width: var(--am-width);\n    height: var(--am-height);\n    border-radius: inherit;\n    mask-image: var(--am-feather);\n    background:\n      radial-gradient(circle at var(--am-light, center), var(--am-glint, transparent), transparent 11%),\n      linear-gradient(var(--am-wash), var(--am-wash)), var(--am-picture, var(--cover-art)) center / contain no-repeat;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type::before {\n    anchor-name: var(--am-gallery-anchor, var(--am-frame-name, --am-original));\n  }\n  @container (width < 440px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-feather: none;\n      --am-wash: color-mix(in srgb, var(--cover-veil) 52%, transparent);\n    }\n  }\n  @container (width < 340px) {\n    :scope h1:is(.mu-atx-heading, .mu-setext-heading) {\n      --am-wash: var(--cover-veil);\n      background: var(--cover-sky);\n    }\n  }\n}\n",
+    ":root{--am-art-1:var(--cover-art);--am-wide-1:am-file(themeCovers/art/valley-scar-1-wide.webp);--am-wide-2:am-file(themeCovers/art/valley-scar-2-wide.webp);--am-art-2:am-file(themeCovers/art/valley-scar-2.webp);--am-light-2:70% 80%;--am-color-2:#96dbed;--am-wide-3:am-file(themeCovers/art/valley-scar-3-wide.webp);--am-art-3:am-file(themeCovers/art/valley-scar-3.webp);--am-light-3:58% 89%;--am-color-3:#ff8144;--am-wide-4:am-file(themeCovers/art/valley-scar-4-wide.webp);--am-art-4:am-file(themeCovers/art/valley-scar-4.webp);--am-light-4:87% 77%;--am-color-4:#7ddfff;--am-wide-5:am-file(themeCovers/art/valley-scar-5-wide.webp);--am-art-5:am-file(themeCovers/art/valley-scar-5.webp);--am-light-5:71% 55%;--am-color-5:#ffd695}",
+    "@keyframes am-rain-ripple {\n  from { scale: 0.1; opacity: 0; }\n  22% { opacity: 0.72; }\n  to { scale: 1.3; opacity: 0; }\n}\n.theme-motion-scene .am-rain-ripple {\n  position: absolute;\n  aspect-ratio: 5;\n  border: 1px solid #edbdffa8;\n  border-radius: 50%;\n}\n@keyframes am-bell-rain {\n  from { translate: 0 -28px; opacity: 0; }\n  30%, 75% { opacity: 0.55; }\n  to { translate: -18cqh 100cqh; opacity: 0; }\n}\n.theme-motion-scene .am-bell-rain {\n  top: 0;\n  width: 1px;\n  rotate: 10deg;\n  background: linear-gradient(transparent, #d5d8e798);\n}\n@keyframes am-dial {\n  from {\n    transform: scale(var(--dial)) translateX(-78px) rotate(0turn) translateX(78px);\n  }\n  to {\n    transform: scale(var(--dial)) translateX(-78px) rotate(1turn) translateX(78px);\n  }\n}\n@keyframes am-eyes {\n  from {\n    transform: scale(var(--tsukuyomi)) translateX(-58px) rotate(0turn) translateX(58px);\n  }\n  to {\n    transform: scale(var(--tsukuyomi)) translateX(-58px) rotate(1turn) translateX(58px);\n  }\n}\n@keyframes am-seal {\n  from {\n    transform: scale(var(--konoha)) translateX(-62px) rotate(0turn) translateX(62px);\n  }\n  to {\n    transform: scale(var(--konoha)) translateX(-62px) rotate(1turn) translateX(62px);\n  }\n}\n@keyframes am-blue-disk {\n  from {\n    transform: rotate(-17deg) scale(var(--gal)) scaleY(0.56) rotate(0turn) scaleY(1.786);\n  }\n  to {\n    transform: rotate(-17deg) scale(var(--gal)) scaleY(0.56) rotate(1turn) scaleY(1.786);\n  }\n}\n@keyframes am-dust-disk {\n  from {\n    transform: rotate(-23deg) scaleY(0.46) scale(min(1.04, tan(atan2(22cqi, 143px)))) rotate(0turn);\n  }\n  to {\n    transform: rotate(-23deg) scaleY(0.46) scale(min(1.04, tan(atan2(22cqi, 143px)))) rotate(1turn);\n  }\n}\n@keyframes am-gleam {\n  0%,\n  100% {\n    opacity: 0.53;\n  }\n  50% {\n    opacity: 1;\n  }\n}\n@keyframes am-swivel {\n  from {\n    rotate: -2deg;\n  }\n  to {\n    rotate: 2deg;\n  }\n}\n@keyframes am-glide {\n  from {\n    translate: -6px 3px;\n  }\n  to {\n    translate: 4px -4px;\n  }\n}\n@keyframes am-sunrise {\n  from {\n    translate: 0 1px;\n    opacity: 0.55;\n  }\n  to {\n    translate: -32px -3px;\n    opacity: 1;\n  }\n}\n@keyframes am-tide {\n  from {\n    translate: 0 2px;\n  }\n  to {\n    translate: 0 -4px;\n  }\n}\n@keyframes am-orbit-wobble {\n  from {\n    rotate: -5deg;\n  }\n  to {\n    rotate: 6deg;\n  }\n}\n@keyframes am-near {\n  from {\n    opacity: 0.6;\n    translate: 0 0;\n  }\n  to {\n    translate: 9px -4px;\n    opacity: 1;\n  }\n}\n@keyframes am-ripple {\n  from {\n    scale: 0.4;\n    opacity: 0;\n  }\n  36% {\n    opacity: 0.85;\n  }\n  to {\n    scale: 1.65;\n    opacity: 0;\n  }\n}\n@keyframes am-spin {\n  from {\n    rotate: 0turn;\n  }\n  to {\n    rotate: 1turn;\n  }\n}\n@keyframes am-breathe {\n  0%,\n  100% {\n    opacity: 0.23;\n    scale: 0.86;\n  }\n  50% {\n    opacity: 0.91;\n    scale: 1.15;\n  }\n}\n@keyframes am-shimmer {\n  0%,\n  12% {\n    opacity: 0;\n    transform: translateX(-135%) skewX(-24deg);\n  }\n  30% {\n    opacity: 0.9;\n  }\n  53%,\n  100% {\n    opacity: 0;\n    transform: translateX(440%) skewX(-24deg);\n  }\n}\n@keyframes am-mist {\n  from {\n    translate: -12% 6%;\n  }\n  to {\n    translate: 12% -8%;\n  }\n}\n@keyframes am-path {\n  from {\n    offset-distance: 0%;\n  }\n  to {\n    offset-distance: 100%;\n  }\n}\n@keyframes am-bloom {\n  from {\n    scale: 0.82;\n    opacity: 0.42;\n  }\n  to {\n    scale: 1;\n    opacity: 0.9;\n  }\n}\n@keyframes am-glimmer {\n  0%,\n  100% {\n    opacity: 0.1;\n    scale: 0.7;\n  }\n  43% {\n    opacity: 0.96;\n    scale: 1.15;\n  }\n  55% {\n    opacity: 0.7;\n    scale: 0.85;\n  }\n}\n@keyframes am-halo {\n  0%,\n  100% {\n    opacity: 0.46;\n    translate: -10% 5%;\n    scale: 1;\n  }\n  55% {\n    opacity: 1;\n    translate: 10% -6%;\n    scale: 1.15;\n  }\n}\n@keyframes am-tilt {\n  from {\n    rotate: -11deg;\n  }\n  to {\n    rotate: 12deg;\n  }\n}\n@keyframes am-slide {\n  from {\n    translate: -4% 0;\n  }\n  to {\n    translate: 4% 5%;\n  }\n}\n@keyframes am-dash {\n  to {\n    stroke-dashoffset: -110;\n  }\n}\n@keyframes am-beam {\n  from {\n    rotate: -14deg;\n    opacity: 0.35;\n  }\n  to {\n    rotate: 16deg;\n    opacity: 1;\n  }\n}\n@keyframes am-drift {\n  0% {\n    translate: 0 -7cqh;\n    opacity: 0;\n  }\n  10% {\n    opacity: var(--strength);\n  }\n  23% {\n    translate: var(--travel) 19cqh;\n  }\n  53% {\n    translate: calc(-0.48 * var(--travel)) 52cqh;\n  }\n  75% {\n    translate: calc(0.55 * var(--travel)) 77cqh;\n  }\n  90% {\n    opacity: var(--strength);\n  }\n  100% {\n    translate: 0 105cqh;\n    opacity: 0;\n  }\n}\n@keyframes am-turn {\n  0% {\n    transform: rotateZ(0) rotateY(14deg) rotateX(35deg);\n  }\n  24% {\n    transform: rotateZ(68deg) rotateY(73deg) rotateX(-10deg);\n  }\n  56% {\n    transform: rotateZ(195deg) rotateY(6deg) rotateX(-34deg);\n  }\n  74% {\n    transform: rotateZ(232deg) rotateY(58deg) rotateX(20deg);\n  }\n  100% {\n    transform: rotateZ(360deg) rotateY(14deg) rotateX(35deg);\n  }\n}\n@keyframes am-mote {\n  0%,\n  100% {\n    opacity: 0;\n    transform: translate(-3px, 55px) scale(0.4);\n  }\n  25% {\n    opacity: 0.67;\n    transform: translate(10px, 18px) scale(0.84);\n  }\n  50% {\n    opacity: 0.88;\n    transform: translate(-8px, -10px) scale(1);\n  }\n  78% {\n    opacity: 0.25;\n    transform: translate(13px, -36px) scale(0.7);\n  }\n  99% {\n    opacity: 0;\n    transform: translate(8px, -61px) scale(0.4);\n  }\n}\n@keyframes am-shoot {\n  0%,\n  65% {\n    opacity: 0;\n    translate: 80px -37px;\n  }\n  70% {\n    opacity: 0.95;\n  }\n  83% {\n    opacity: 0;\n    translate: -180px 84px;\n  }\n  100% {\n    opacity: 0;\n    translate: -180px 84px;\n  }\n}\n@keyframes am-flight {\n  0%,\n  100% {\n    transform: translate(0, 0) rotate(-16deg);\n  }\n  22% {\n    transform: translate(18px, -38px) rotate(16deg);\n  }\n  45% {\n    transform: translate(-18px, -80px) rotate(-18deg);\n  }\n  70% {\n    transform: translate(10px, -32px) rotate(22deg);\n  }\n}\n@keyframes am-flap {\n  from {\n    scale: 1 1;\n  }\n  to {\n    scale: 0.22 0.95;\n  }\n}\n@keyframes am-satellite {\n  0% {\n    transform: rotate(0turn) translateX(var(--am-reach)) rotate(0turn);\n  }\n  50% {\n    transform: rotate(0.5turn) translateX(var(--am-reach)) rotate(-0.5turn);\n  }\n  100% {\n    transform: rotate(1turn) translateX(var(--am-reach)) rotate(-1turn);\n  }\n}\n\n@media screen {\n  @scope ([data-motion-theme]) to (pre, figure, table, :is(.mu-atx-heading,.mu-setext-heading):has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)) {\n    :scope {\n      anchor-scope: --am-title, --split-preview-active-block;\n    }\n    .mu-container > h1:is(.mu-atx-heading, .mu-setext-heading):first-of-type {\n      anchor-name: --am-title;\n    }\n    :scope.split-preview-pane[data-caret-highlight] .mu-container > h1[data-split-caret-block]:first-of-type {\n      anchor-name: --am-title, --split-preview-active-block;\n    }\n    :scope[data-motion-paused] :is(h1, h2, .mu-content)::before, :scope[data-motion-paused] :is(h1, h2, .mu-content)::after, :scope[data-motion-paused] .theme-motion-scene * {\n      animation-play-state: paused !important;\n    }\n  }\n}\n/* Preserve bright glyphs under the black core of a passing blade. */\n.theme-response[data-response='bleach-click'],\n.theme-response[data-response='bleach-double'],\n.theme-response[data-response='bleach-trail'],\n.theme-response[data-design='bleach']:not([data-response='dwell']) {\n  mix-blend-mode: lighten;\n}\n\n.theme-response[data-design='youji']:is([data-response='circle'], [data-response='arrival'], [data-response='departure'], [data-response='flick']), .theme-response[data-arc='youji']:is([data-response='open'], [data-response='leave']), .youji-gallery canvas {\n  mask-image:\n    linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent),\n    linear-gradient(transparent, #000 6%, #000 94%, transparent);\n  mask-composite: intersect;\n}\n\n@media print {\n  .theme-response,\n  .theme-motion-scene {\n    display: none !important;\n  }\n}\n[data-haku-wind-only] .theme-motion-scene .am-air {\n  display: none;\n}\n@scope (.theme-motion-scene) {\n  :scope {\n    /* The heading and its overlay must share the pane as their positioning context. */\n    display: contents;\n    user-select: none;\n  }\n  :scope,\n  * {\n    box-sizing: border-box;\n    pointer-events: none;\n  }\n  .am-title-fx,\n  .am-air {\n    position: absolute;\n    overflow: clip;\n    container-type: size;\n  }\n  .am-title-fx {\n    z-index: 2;\n    position-anchor: var(--am-scene-anchor, --am-title);\n    position-visibility: anchors-visible;\n    left: anchor(left, 0);\n    top: anchor(top, 0);\n    width: anchor-size(width, 0px);\n    height: anchor-size(height, 0px);\n    border-radius: 8px;\n    mask-image: linear-gradient(90deg, #0006 0 40%, #000 62%);\n  }\n  .am-title-fx:empty {\n    display: none;\n  }\n  .am-title-fx.am-cover-layer {\n    position-anchor: none;\n    position-visibility: always;\n    inset: 0;\n    width: auto;\n    height: auto;\n    overflow: visible;\n    mask-image: none;\n  }\n  .am-anime {\n    border-radius: var(--cover-radius, 10px);\n    mask-image: linear-gradient(90deg, #0003 0 42%, black 55%);\n    animation: am-gleam 5.6s ease-in-out infinite;\n  }\n  .am-spore {\n    display: block;\n    height: 100%;\n    background: var(--chapter-icon) center / contain no-repeat;\n  }\n  .am-tempest {\n    border-radius: 5px;\n  }\n  .am-haku {\n    border-radius: 8px;\n  }\n  .am-namek-awakening {\n    border-radius: 8px;\n    /* The editable title and its caption occupy the left 43% of the illustration. */\n    mask-image: linear-gradient(90deg, transparent 43%, black 51%);\n  }\n  .am-parasyte,\n  .am-fujihana {\n    border-radius: 8px;\n    animation: am-gleam 5.6s ease-in-out infinite;\n  }\n  .am-air:has(+ .am-cover-layer) {\n    mask-image: linear-gradient(\n      90deg,\n      black,\n      transparent calc(50% - var(--am-col) / 2),\n      transparent calc(50% + var(--am-col) / 2),\n      black\n    );\n  }\n  @container (width: 0px) {\n    .am-title-fx > * {\n      display: none;\n    }\n  }\n  .am-air {\n    inset: 0;\n    z-index: -1;\n    --am-col: min(92%, max(0px, var(--editor-area-width, 800px) - 105px));\n    mask-image: linear-gradient(\n      90deg,\n      #000 calc(46% - var(--am-col) / 2),\n      #0002 calc(54% - var(--am-col) / 2),\n      #0002 calc(46% + var(--am-col) / 2),\n      #000 calc(54% + var(--am-col) / 2)\n    );\n  }\n  .am-air > *,\n  .am-title-fx > * {\n    position: absolute;\n  }\n  .am-petal,\n  .am-leaf,\n  .am-feather {\n    background: linear-gradient(115deg, var(--petal-a) 0%, var(--petal-b) 65%, var(--petal-a));\n    height: 100%;\n    width: 100%;\n    display: block;\n  }\n  .am-petal {\n    clip-path: polygon(\n      50% 16%,\n      69% 1%,\n      87% 5%,\n      99% 23%,\n      98% 46%,\n      88% 65%,\n      54% 100%,\n      42% 96%,\n      14% 69%,\n      1% 46%,\n      0 24%,\n      9% 7%,\n      29% 0\n    );\n  }\n  .am-leaf {\n    border-radius: 100% 0 96% 0;\n    box-shadow: inset 1px 0 1px #ffedb577;\n  }\n  .am-feather {\n    clip-path: polygon(\n      0% 100%,\n      18% 69%,\n      5% 74%,\n      22% 62%,\n      2% 66%,\n      18% 37%,\n      33% 29%,\n      23% 28%,\n      54% 12%,\n      100% 0,\n      93% 26%,\n      80% 46%,\n      62% 50%,\n      78% 50%,\n      63% 64%,\n      42% 69%,\n      51% 69%,\n      20% 79%,\n      10% 100%\n    );\n  }\n  .am-leaf::after,\n  .am-feather::after {\n    content: '';\n    position: absolute;\n    top: 6%;\n    height: 95%;\n    left: 48%;\n    width: 1px;\n    rotate: 32deg;\n    background: #ffffec99;\n  }\n  .am-flower > i {\n    position: absolute;\n    left: 29%;\n    width: 42%;\n    bottom: 47%;\n    height: 56%;\n    transform-origin: 50% 100%;\n    border-radius: 71% 71% 60% 60%;\n    background: linear-gradient(var(--petal-a), var(--petal-b));\n  }\n  .am-flower::after {\n    content: '';\n    position: absolute;\n    inset: 40%;\n    border-radius: 50%;\n    background: #d89955;\n    box-shadow: 0 0 5px #ffe29f;\n  }\n  .am-glint {\n    background: currentColor;\n    clip-path: polygon(50% 0, 59% 39%, 100% 50%, 59% 60%, 50% 100%, 40% 60%, 0 50%, 40% 39%);\n  }\n  .am-dot {\n    background: currentColor;\n    border-radius: 50%;\n    box-shadow: 0 0 6px currentColor;\n  }\n  .am-meteor {\n    height: 1.2px;\n    rotate: -25deg;\n    background: linear-gradient(90deg, currentColor, transparent);\n    border-radius: 60%;\n  }\n  .am-meteor::before {\n    content: '';\n    position: absolute;\n    width: 3px;\n    height: 3px;\n    top: -1px;\n    left: -1px;\n    border-radius: 50%;\n    background: currentColor;\n    box-shadow: 0 0 6px currentColor;\n  }\n  .am-wing {\n    position: absolute;\n    width: 53%;\n    height: 100%;\n    left: 0;\n    transform-origin: right center;\n    animation: am-flap 0.38s ease-in-out alternate infinite;\n  }\n  .am-wing:last-child {\n    left: 48%;\n    transform-origin: left center;\n  }\n  .am-wing::before,\n  .am-wing::after {\n    content: '';\n    position: absolute;\n    inset: 0 0 38% 0;\n    border-radius: 90% 10% 95% 10%;\n    rotate: 90deg;\n    background: linear-gradient(140deg, #e78f40, #e05a4f 66%, #ca3544);\n  }\n  .am-wing::after {\n    inset: 52% 3% 0 25%;\n    rotate: 6deg;\n  }\n  .am-wing:last-child::before,\n  .am-wing:last-child::after {\n    scale: -1 1;\n    rotate: 0deg;\n  }\n  .am-wing:last-child::after {\n    rotate: 90deg;\n    left: 3%;\n    right: 25%;\n  }\n  .am-crescent {\n    border-radius: 50%;\n    box-shadow:\n      inset 7px -5px #ffdcbb,\n      -6px 5px 18px #ffcf9252;\n    animation: am-tilt 8s ease-in-out alternate infinite;\n  }\n  .am-light {\n    height: 120%;\n    width: 37%;\n    top: -10%;\n    left: 0;\n    background: linear-gradient(90deg, transparent, #ffecb95e, transparent);\n    animation: am-shimmer 6s infinite;\n  }\n  .am-fall {\n    top: 0;\n    animation: am-drift var(--dur) linear infinite;\n  }\n  .am-fall i {\n    animation: am-turn var(--flip) ease-in-out infinite;\n  }\n  .am-rim {\n    border-radius: 50%;\n    border: 1px solid currentColor;\n    box-shadow:\n      0 0 23px currentColor,\n      inset 0 0 32px currentColor;\n  }\n  .am-sky-line {\n    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);\n    mask-image: linear-gradient(90deg, #000 6%, #0002 28%, #0002 72%, #000 94%);\n  }\n  .am-spinner {\n    border-radius: 50%;\n    border: 1px solid currentColor;\n    animation: am-spin 49s linear infinite;\n  }\n  .am-dial-track {\n    border-radius: 50%;\n    mask: radial-gradient(closest-side, transparent 91%, #000 92%);\n    background: repeating-conic-gradient(currentColor 0 0.3deg, transparent 0.32deg 4deg);\n    animation: am-spin 90s linear infinite;\n  }\n  .am-axis > .am-spinner {\n    display: block;\n  }\n  .am-air svg.am-sky-line {\n    max-width: none;\n  }\n}\n",
+    ":root {\n    --am-doc-ink: #ff945e;\n    --am-doc-shift: translateX(5px) skewX(-9deg);\n    --am-doc-duration: 630ms;\n    --am-doc-foil: #96dbed;\n    --am-doc-rail: am-file(document/rail.svg);\n    --am-doc-still: am-file(document/still.svg);\n    --am-doc-moving: am-file(document/moving.svg);\n    --am-doc-band: am-file(document/band.svg);\n    --am-doc-band-edge: bottom;\n    --am-doc-corner-edge: top;\n    --am-doc-corner: am-file(document/corner.svg);\n    --am-doc-tab-shape: 3px;\n    --am-doc-tab-cut: none;\n    --am-doc-tab-art: var(--am-doc-mark) right 2px center / 16px 16px no-repeat, var(--am-doc-corner) left 2px center / 16px 12px no-repeat,\n    linear-gradient(var(--am-doc-foil) 0 0) center top 2px / 78% 1px no-repeat, var(--am-doc-end) center bottom / min(78%, 32px) 5px no-repeat;\n    --am-doc-seal-shape: 3px;\n    --am-doc-mark: am-file(document/mark.svg);\n    --am-doc-end: am-file(document/end.svg);\n    --am-doc-seal: am-file(document/seal.svg);\n    --am-doc-landscape: am-file(document/landscape.svg);\n  }\n  /* Resolve the ink on the page itself. Illustrated themes can switch paper without changing the window palette. */\n:is(.mu-container, .markdown-body) {\n  --am-doc-text: var(--editorColor);\n  --am-doc-page: var(--editorBgColor);\n  --am-doc-heading: color-mix(in srgb, var(--am-doc-text) 80%, var(--am-doc-ink));\n  --am-doc-edge: color-mix(in srgb, var(--am-doc-ink) 28%, var(--am-doc-page));\n  --am-doc-wash: color-mix(in srgb, var(--am-doc-ink) 10%, var(--am-doc-page));\n  --am-doc-hint: color-mix(in srgb, var(--am-doc-ink) 6%, var(--am-doc-page));\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active, .illustrated-sample .mu-container > *) {\n  position: relative;\n  height: auto;\n  min-height: 28px;\n  overflow: visible;\n  background: var(--am-doc-still) center / min(100%, 72px) auto no-repeat;\n}\n\n:root .mu-container hr.mu-thematic-break:not(.mu-active) {\n  height: 28px;\n}\n\n/* Older packs draw rules on either pseudo-element, sometimes with a sprite sheet. */\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before,\n:root body .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  margin: auto;\n  width: min(72px, 100%);\n  height: 28px;\n  padding: 0;\n  border: 0 !important;\n  box-shadow: none;\n  background: var(--am-doc-moving) center / contain no-repeat !important;\n  transform: none;\n  pointer-events: none;\n  animation: none;\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before {\n  width: 100%;\n  background: var(--am-doc-rail) center / 100px 10px repeat-x !important;\n  mask: linear-gradient(\n    to right,\n    transparent,\n    #0009 15%,\n    #000 calc(50% - 36px),\n    transparent calc(50% - 34px) calc(50% + 34px),\n    #000 calc(50% + 36px),\n    #0009 85%,\n    transparent\n  );\n}\n\n:root .mu-container .mu-table-inner {\n  --table-border-color: var(--am-doc-edge);\n  background: var(--am-doc-page);\n  color: var(--am-doc-text);\n  font-variant-numeric: tabular-nums;\n  box-shadow: inset 0 -1.5px color-mix(in srgb, var(--am-doc-foil) 55%, transparent);\n}\n\n:root .mu-container .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) {\n  background-color: var(--am-doc-hint);\n}\n\n/* Live tables use a first row of td, while the HTML exporter emits a thead. Leave ::before to selection and resize. */\n:root .mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  font-weight: 650;\n  box-shadow: inset 0 -1px var(--am-doc-edge);\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td)::after {\n  position: absolute;\n  inset: 0;\n  content: '';\n  pointer-events: none;\n  background: var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n  opacity: 0.62;\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td):is(:last-child, .mu-table-cell-last-column)::after {\n  background:\n    var(--am-doc-corner) right 3px var(--am-doc-corner-edge) 2px /\n      min(10px, var(--mu-cell-padding-x, 13px) - 3px) 8px no-repeat,\n    var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n}\n\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  border-bottom-color: var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-export-tablist > button) {\n  padding-inline: 19px;\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button) {\n  position: relative;\n  isolation: isolate;\n  border-radius: var(--am-doc-tab-shape);\n  color: color-mix(in srgb, var(--am-doc-text) 85%, var(--am-doc-page));\n  background: var(--am-doc-hint);\n}\n\n:root\n  .mu-container\n  :is(\n    .mu-content-tab,\n    .mu-content-tabs-add,\n    .mu-content-tabs-source,\n    .mu-export-tablist > button\n  ):hover {\n  color: var(--am-doc-text);\n  background-color: var(--am-doc-wash);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  background: var(--am-doc-tab-art);\n  color: var(--am-doc-heading);\n  border-bottom-color: var(--am-doc-ink);\n}\n\n/* Clipping the button itself would also cut its focus ring and hit area. */\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: -1;\n  pointer-events: none;\n  border-radius: inherit;\n  clip-path: var(--am-doc-tab-cut);\n  background: linear-gradient(145deg, color-mix(in srgb, var(--am-doc-ink) 16%, transparent), transparent 68%),\n    color-mix(in srgb, var(--am-doc-foil) 7%, transparent);\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline-color: var(--am-doc-text);\n}\n\n:root .mu-container .mu-content-tabs-source[aria-pressed='true'],\n:root .mu-container .mu-content-tab-input {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  border-color: var(--am-doc-ink);\n}\n\n@media screen {\n  :root .mu-container :is(.mu-content-tabs-end, .mu-export-tabs) {\n    border-bottom: none;\n    background:\n      var(--am-doc-end) center bottom / 64px 10px no-repeat,\n      linear-gradient(\n          to right,\n          transparent,\n          var(--am-doc-edge) 15% calc(50% - 32px),\n          transparent calc(50% - 32px) calc(50% + 32px),\n          var(--am-doc-edge) calc(50% + 32px) 85%,\n          transparent\n        )\n        center bottom 5px / 100% 1px no-repeat;\n  }\n  :root .mu-container .mu-content-tabs-end {\n    height: 10px;\n  }\n}\n\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: color-mix(in srgb, var(--am-doc-ink) 3%, var(--am-doc-page));\n  --toc-ink: var(--am-doc-heading);\n  --toc-text: var(--am-doc-text);\n  --toc-accent: var(--am-doc-heading);\n  --toc-number: color-mix(in srgb, var(--am-doc-text) 66%, var(--am-doc-foil));\n  --toc-rule: var(--am-doc-edge);\n  --toc-twig: color-mix(in srgb, var(--am-doc-ink) 58%, var(--am-doc-page));\n  --toc-highlight: var(--am-doc-wash);\n  --toc-sky: linear-gradient(110deg, var(--am-doc-hint), var(--toc-paper) 49%, var(--am-doc-wash));\n  --toc-ribbon: var(--am-doc-seal) center / 72% auto no-repeat var(--am-doc-wash);\n  border-radius: 10px;\n  box-shadow: 0 4px 16px color-mix(in srgb, var(--am-doc-ink) 7%, transparent);\n}\n\n:root .mu-container .toc-container > .toc-title::before {\n  top: 50%;\n  height: 2.55em;\n  transform: translateY(-50%);\n  border-radius: var(--am-doc-seal-shape);\n  clip-path: none;\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container .toc-container > .toc-title::after {\n  inset: 0 0 0 52%;\n  background: var(--am-doc-landscape) right center / contain no-repeat;\n  border-top-right-radius: 9px;\n  mask: linear-gradient(to right, transparent, #000 26%);\n  pointer-events: none;\n}\n\n:root .mu-container .toc-container .toc-children .toc-row::before {\n  border-radius: var(--am-doc-tab-shape);\n  background-color: var(--am-doc-foil);\n}\n\n:root .mu-container .toc-container .toc-row:has(> [aria-current])::before {\n  background-color: var(--am-doc-ink);\n}\n\n@container (max-width: 450px) {\n  :root .mu-container .toc-container > .toc-title::after {\n    background-size: contain;\n    inset-inline-start: 55%;\n  }\n}\n\n@media print {\n  :root .mu-container .toc-container {\n    box-shadow: none;\n  }\n  :root .mu-container :is(.mu-thematic-break, .mu-table-inner) {\n    print-color-adjust: exact;\n  }\n}\n\n  \n  .side-bar-toc .el-tree-node.is-current > .el-tree-node__content {\n  position: relative;\n}\n\n.side-bar-toc\n  .el-tree-node.is-current\n  > .el-tree-node__content:not(:has(.toc-drop-before, .toc-drop-after))::after {\n  position: absolute;\n  bottom: 1px;\n  inset-inline-end: 4px;\n  content: '';\n  width: 24px;\n  height: 4px;\n  background: var(--am-doc-band) center / contain no-repeat;\n  pointer-events: none;\n}\n\n@media screen and (prefers-reduced-motion: no-preference) {\n  @keyframes am-doc-reveal {\n    from {\n      transform: var(--am-doc-shift);\n      opacity: 0.45;\n    }\n    to {\n      transform: none;\n      opacity: 1;\n    }\n  }\n  @keyframes am-doc-reply {\n    42% {\n      transform: var(--am-doc-shift);\n      opacity: 0.72;\n    }\n  }\n  :root [data-decoration-motion='full'] .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: am-doc-reveal var(--am-doc-duration) ease-out;\n  }\n  :root\n    [data-motion-theme]\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation: am-doc-reply var(--am-doc-duration) ease-in-out;\n  }\n  :root\n    [data-decoration-motion='full']\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation-name: am-doc-reveal, am-doc-reply;\n  }\n  :root\n    [data-motion-theme][data-motion-paused]\n    .mu-container\n    .mu-thematic-break:not(.mu-active)::after {\n    animation-play-state: paused;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-table-inner td) {\n    transition: background-color 140ms ease-out;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    .toc-container:hover\n    > .toc-title::before {\n    box-shadow: inset 0 0 0 1px var(--am-doc-ink, var(--themeColor));\n    transition: box-shadow 180ms ease-out;\n  }\n}\n"
+  ],
+  "files": {
+    "assets/themes/valley-scar-bolt.svg": {
+      "path": "src/assets/themes/valley-scar-bolt.svg",
+      "bytes": 505,
+      "sha256": "8152e13e72043908e6080669a99595b91eba59f68faf07b970502e93ce621958"
+    },
+    "assets/themes/valley-scar-brush.woff2": {
+      "path": "src/assets/themes/valley-scar-brush.woff2",
+      "bytes": 38200,
+      "sha256": "5e83c153e7084d9b1194c8a766c56a9ba46641a71c9ac76bd413e2c9e6c5e170"
+    },
+    "assets/themes/valley-scar-end.webp": {
+      "path": "src/assets/themes/valley-scar-end.webp",
+      "bytes": 26088,
+      "sha256": "dc3893ea04af8e9bf240b9edd1aa77dd84218c5d262d0a5fca215b41cef5338e"
+    },
+    "assets/themes/valley-scar-eye.svg": {
+      "path": "src/assets/themes/valley-scar-eye.svg",
+      "bytes": 813,
+      "sha256": "5c4498b2e8c0c087bfc98b9e3873ccdfdef69c398ac1717f9aba25fbdfbdd09d"
+    },
+    "assets/themes/valley-scar-fox.svg": {
+      "path": "src/assets/themes/valley-scar-fox.svg",
+      "bytes": 402,
+      "sha256": "39f7853a58a1a989b98a4d4a047a650997a8462bd99d01fcd7d6b0a042bdce52"
+    },
+    "assets/themes/valley-scar-konoha.svg": {
+      "path": "src/assets/themes/valley-scar-konoha.svg",
+      "bytes": 417,
+      "sha256": "e72ed81d4ea7d23868cf56c8d756c129f24f1abf874b27d6505fe3668aba8d79"
+    },
+    "assets/themes/valley-scar-kunai.svg": {
+      "path": "src/assets/themes/valley-scar-kunai.svg",
+      "bytes": 483,
+      "sha256": "2707fa2b8554800aa5609ab5a783ac55755165a548ac651e530386b57d95ed3b"
+    },
+    "assets/themes/valley-scar-rain.svg": {
+      "path": "src/assets/themes/valley-scar-rain.svg",
+      "bytes": 257,
+      "sha256": "d8dafc6faead28a6a1fa3e7a668093d2321f0056f50a9650b82e1d270c598c6a"
+    },
+    "assets/themes/valley-scar-shuriken.svg": {
+      "path": "src/assets/themes/valley-scar-shuriken.svg",
+      "bytes": 188,
+      "sha256": "ae8cc111f242e171826a47d5047bd95d383cb2cb291994a7ced4f932167f67d0"
+    },
+    "assets/themes/valley-scar-side.webp": {
+      "path": "src/assets/themes/valley-scar-side.webp",
+      "bytes": 97420,
+      "sha256": "dc19f8bf215dd1949cee68c140e2cad493f79fd8c9598792b60d5f86f5ec09a9"
+    },
+    "assets/themes/valley-scar.webp": {
+      "path": "src/assets/themes/valley-scar.webp",
+      "bytes": 317182,
+      "sha256": "e944ee5e2e7823aa36bbf4ad226db64d49c21fe511a5ba450fbab165fff129d2"
+    },
+    "document/band.svg": {
+      "path": "plugins/valley-scar/7/document/band.svg",
+      "bytes": 342,
+      "sha256": "114bb78d0cf75b04f316c84ff8f1110f6763f3bb07ada2f4456df512d728bb8f"
+    },
+    "document/corner.svg": {
+      "path": "plugins/valley-scar/7/document/corner.svg",
+      "bytes": 582,
+      "sha256": "c6a16001c6dbe6e23e7708fdcd586285c563313c24ec05feadd94bc281995087"
+    },
+    "document/end.svg": {
+      "path": "plugins/valley-scar/7/document/end.svg",
+      "bytes": 273,
+      "sha256": "e1c54f84eef26eb1706271319e7324f910d1dfb10267a8165a0a029ab37683b8"
+    },
+    "document/landscape.svg": {
+      "path": "plugins/valley-scar/7/document/landscape.svg",
+      "bytes": 2791,
+      "sha256": "ddedba43a4831a9e7c9d267a8a8eefd15b867488fdde9f9a9f8330798acd71f4"
+    },
+    "document/mark.svg": {
+      "path": "plugins/valley-scar/7/document/mark.svg",
+      "bytes": 282,
+      "sha256": "923bb9c172fcff802569b750b4f90106305b457de66d0b2ebcceed95d1edf048"
+    },
+    "document/moving.svg": {
+      "path": "plugins/valley-scar/7/document/moving.svg",
+      "bytes": 274,
+      "sha256": "8bc00ea9406a67f312c171c39d583a54151e52dd1b71ec809f0bcd446f0f321d"
+    },
+    "document/rail.svg": {
+      "path": "plugins/valley-scar/7/document/rail.svg",
+      "bytes": 304,
+      "sha256": "584f22c0eadc5b92bad816d45a7323b6397198470d32588ea7b514a00c0c68c7"
+    },
+    "document/seal.svg": {
+      "path": "plugins/valley-scar/7/document/seal.svg",
+      "bytes": 557,
+      "sha256": "7569a4843d62906d40bfb9a49e9fa928faae5f09704725da09bc0f2746ccb7f6"
+    },
+    "document/still.svg": {
+      "path": "plugins/valley-scar/7/document/still.svg",
+      "bytes": 603,
+      "sha256": "1778fde449f2cc0f74df0948b353d9fe099828f5adc31a0810949748267bc038"
+    },
+    "main.js": {
+      "path": "plugins/valley-scar/7/main.js",
+      "bytes": 105157,
+      "sha256": "ef3e4ce983c5e4fd8a180550f74e76d7295b9c198c218c47491ab7ea731ab3f4"
+    },
+    "preview.png": {
+      "path": "collection/valley-scar/preview.png",
+      "bytes": 12619,
+      "sha256": "cbfad34c7e009476f5728fdb0830c1428361bd1e70ea660de4f22e8f0542cbeb"
+    },
+    "preview.svg": {
+      "path": "collection/valley-scar/preview.svg",
+      "bytes": 1313,
+      "sha256": "72d8e3c1a1a6a6e70186fa244400c74ed2c0ce90591308ce2642f10c82122f9f"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/rain.ogg": {
+      "path": "src/themeAudio/sounds/rain.ogg",
+      "bytes": 56474,
+      "sha256": "a47fffc6d52261a94749e854a35b2a0bdb9e2be38baf8cb23b098af5806a9111"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeCovers/art/valley-scar-1-wide.webp": {
+      "path": "src/themeCovers/art/valley-scar-1-wide.webp",
+      "bytes": 43850,
+      "sha256": "d2f4124519d9498e7550ba833683afdc261dcebec7a3c35a9210972e2ec16575"
+    },
+    "themeCovers/art/valley-scar-2-wide.webp": {
+      "path": "src/themeCovers/art/valley-scar-2-wide.webp",
+      "bytes": 39816,
+      "sha256": "875bb5257881eb4f15a57adda85b4bbee81331211aac9ef47fe8ace38f123b5a"
+    },
+    "themeCovers/art/valley-scar-2.webp": {
+      "path": "src/themeCovers/art/valley-scar-2.webp",
+      "bytes": 123120,
+      "sha256": "0498716b255182eafba9f34dde8485d23e40cd2fc0792725ed8c6cc318ffe369"
+    },
+    "themeCovers/art/valley-scar-3-wide.webp": {
+      "path": "src/themeCovers/art/valley-scar-3-wide.webp",
+      "bytes": 59726,
+      "sha256": "de4ff803eb8454a72dd809e359e80f2da16b31c959252a5bb0e900ab7817b694"
+    },
+    "themeCovers/art/valley-scar-3.webp": {
+      "path": "src/themeCovers/art/valley-scar-3.webp",
+      "bytes": 171874,
+      "sha256": "28b61afb9b39b9e6e5bfa4788d8519787d4b465170e5b0d8acc1bbbfd3a045e4"
+    },
+    "themeCovers/art/valley-scar-4-wide.webp": {
+      "path": "src/themeCovers/art/valley-scar-4-wide.webp",
+      "bytes": 33840,
+      "sha256": "04fb5416bd2b2154617fb793dafc7b34c519d8ce4c828d12396ac0de430fca10"
+    },
+    "themeCovers/art/valley-scar-4.webp": {
+      "path": "src/themeCovers/art/valley-scar-4.webp",
+      "bytes": 127514,
+      "sha256": "10773d60a40036709f8611123735e3fbdfb89153f7be9b70573315bbdb97ab4d"
+    },
+    "themeCovers/art/valley-scar-5-wide.webp": {
+      "path": "src/themeCovers/art/valley-scar-5-wide.webp",
+      "bytes": 44546,
+      "sha256": "32fe0c5dde2e941178f74bf59ae96bffef2224f0e856cc1c0e519aec9c2b5039"
+    },
+    "themeCovers/art/valley-scar-5.webp": {
+      "path": "src/themeCovers/art/valley-scar-5.webp",
+      "bytes": 104814,
+      "sha256": "b30eed6ae5c36724d5cab42db550a2f22cc61b74b58eff06b1fd776485d614fb"
+    }
+  }
+}

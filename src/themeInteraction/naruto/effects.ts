@@ -296,7 +296,7 @@ export function stage(parent: HTMLElement, full: boolean) {
       for (const [x, y, w, h] of rows.slice(0, 48)) {
         if (!w || !h) continue
         c.fillStyle = '#61dfffad'
-        c.fillRect(x, y + h - 1, w * p, 1.5)
+        c.fillRect(x, y + h, w * p, 1.5)
         leaf(c, x + w * p, y + h, 6, 5 * p, '#ffc768')
       }
     })

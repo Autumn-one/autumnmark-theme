@@ -2,6 +2,7 @@
   "src/assets/themes/bibi-dong.theme.css",
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/bibi-dong/api.ts",
   "src/themeInteraction/bibi-dong/domains.ts",
   "src/themeInteraction/bibi-dong/effects.ts",

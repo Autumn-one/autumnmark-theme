@@ -2,6 +2,7 @@
   "src/assets/themes/eight-gates.theme.css",
   "src/assets/themes/folio.css",
   "src/run.ts",
+  "src/selectionClip.ts",
   "src/themeCovers/library.ts",
   "src/themeExperience/registry.ts",
   "src/themeInteraction/arcs/index.ts",

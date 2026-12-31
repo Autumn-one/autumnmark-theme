@@ -216,8 +216,8 @@ export function paint(c: Pen, kind: Effect, data: Cast, width: number, height: n
   if (kind === 'selection') {
     c.globalAlpha *= 1 - smooth(t, 0.42, 1)
     for (const [left, top, w, h] of rows ?? []) {
-      c.fillStyle = '#b998ff35'
-      c.fillRect(left, top, w * spread(t * 3), h)
+      c.fillStyle = '#b998ffac'
+      c.fillRect(left, top + h, w * spread(t * 3), 1.5)
       flare(c, left + w * spread(t * 3), top + h, 17, teal)
     }
     return

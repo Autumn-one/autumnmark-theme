@@ -9,7 +9,7 @@ export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, width, height] of rows) {
     if (width < 3 || height < 4 || height > 120) continue
     const end = x + width * ease(t * 2.75)
-    const line = y + height - 1
+    const line = y + height + 1
     c.fillStyle = bronze
     c.fillRect(x, line, end - x, 1.3)
     for (let i = 0; i * 15 < end - x; i++) pearl(c, x + i * 15, line, 2.2, i % 6 ? ink : cinnabar)

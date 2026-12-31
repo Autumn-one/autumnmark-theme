@@ -8,9 +8,9 @@ import type { Action, Cast } from './techniques'
 export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, w, h] of rows) {
     const length = w * ease(t * 2)
-    line(c, x, y + h - 2, x + length, y + h - 2, blue, 1.4)
-    line(c, x, y + h + 1, x + length * .67, y + h + 1, red, .8)
-    gleam(c, x + length, y + h - 2, 6, gold)
+    line(c, x, y + h + 2, x + length, y + h + 2, blue, 1.4)
+    line(c, x, y + h, x + length * .67, y + h, red, .8)
+    gleam(c, x + length, y + h + 2, 6, gold)
   }
 }
 

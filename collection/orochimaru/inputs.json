@@ -2,6 +2,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/orochimaru.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/orochimaru/gallery.ts",
   "src/themeInteraction/orochimaru/ink.ts",

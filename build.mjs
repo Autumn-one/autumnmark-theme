@@ -188,7 +188,7 @@ for (const id of ids) {
     const files = Object.fromEntries(local.map(key => [key, fileInfo(home + '/' + (assetOverrides?.[key] ?? key))]))
     if (typed) {
       const result = await build({
-        entryPoints: [home + '/main.ts'], bundle: true, format: 'iife', target: 'chrome130',
+        entryPoints: [home + '/main.ts'], inject: [resolve('src/selectionClip.ts')], bundle: true, format: 'iife', target: 'chrome130',
         minify: true, metafile: true, write: false
       })
       files['main.js'] = output(directory + '/main.js', result.outputFiles[0].text)

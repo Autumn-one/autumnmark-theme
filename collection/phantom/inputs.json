@@ -4,6 +4,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/phantom.theme.css",
+  "src/selectionClip.ts",
   "src/themeCovers/effectGallery.vue",
   "src/themeInteraction/arcs/ink.ts",
   "src/themeInteraction/canvas.ts",

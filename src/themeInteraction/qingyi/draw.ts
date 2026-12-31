@@ -218,7 +218,7 @@ export function draw(c: Pen, cast: Cast, now: number, w: number, h: number, full
   } else if (kind === 'selection') {
     for (const [x, y, width, height] of cast.rows ?? []) {
       c.save()
-      c.translate(x + width / 2, y + height - 1)
+      c.translate(x + width / 2, y + height + 1)
       silk(c, width / 2, 2.7, t * 8, jade, 3)
       star(c, (t - 0.5) * width, -2, 4, gold)
       c.restore()

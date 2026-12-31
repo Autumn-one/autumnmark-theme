@@ -21,7 +21,7 @@ function selection(c: Pen, { rows }: Cast, t: number) {
     color.addColorStop(.5, ruby)
     color.addColorStop(1, gold)
     c.fillStyle = color
-    c.fillRect(x, end - 2, r, 2)
+    c.fillRect(x, end, r, 2)
     if (w > 10) {
       star(c, x + r, end, 8, gold)
       feather(c, x + r, end, .85, Math.min(h + 8, 22))

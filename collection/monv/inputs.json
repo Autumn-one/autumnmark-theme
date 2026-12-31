@@ -4,6 +4,7 @@
   "src/assets/themes/folio.css",
   "src/assets/themes/monv.theme.css",
   "src/run.ts",
+  "src/selectionClip.ts",
   "src/themeCovers/effectGallery.vue",
   "src/themeCovers/library.ts",
   "src/themeExperience/registry.ts",

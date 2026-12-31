@@ -1,4 +1,3 @@
-import { isDarkThemeId } from 'common/theme'
 import { positionCanvas, responseCanvas } from './canvas'
 import { designFor } from './designs'
 import { unit } from './designs/motion'
@@ -27,6 +26,8 @@ export function selectedRows(rects: Row[], box: Row): Row[] {
     ) {
       previous.left = Math.min(left, previous.left)
       previous.right = Math.max(right, previous.right)
+      previous.top = Math.min(previous.top, r.top)
+      previous.bottom = Math.max(previous.bottom, r.bottom)
     } else rows.push({ left, right, top: r.top, bottom: r.bottom })
   }
   return rows
@@ -92,7 +93,6 @@ export function selectionArt(
     cancelAnimationFrame(frame)
     frame = 0
     dirty = false
-    host.removeAttribute('data-selection-art')
     pen?.canvas.remove()
     pen = undefined
     rows = []
@@ -131,8 +131,6 @@ export function selectionArt(
       pen = responseCanvas(width, height, 'selection', 2000000, host)
       if (!pen) return
       pen.canvas.dataset.design = scene.effect
-      // Keep the text ink visible even over an opaque illustration, code block or table.
-      pen.canvas.style.mixBlendMode = isDarkThemeId(id) ? 'lighten' : 'darken'
       pen.canvas.style.zIndex = '1'
       positionCanvas(pen, bounds, viewport)
       pen.translate(-left, -top)
@@ -167,17 +165,18 @@ export function selectionArt(
     const firstNew = births.length
     let index = 0
     let growing = false
+    // The theme's native highlight owns the entire text box, including its foreground color.
     for (const row of rows) {
       const width = row.right - row.left
       const height = row.bottom - row.top
-      const pitch = Math.min(64, Math.max(28, height * 2))
+      const band = Math.min(5, height / 4)
+      const pitch = Math.min(32, Math.max(16, height))
       const edge = fromRight ? row.right : row.left
-      const extent = height * 0.89
       c.save()
-      c.translate(edge, row.top + height / 2)
+      c.translate(edge, row.bottom + band / 2)
       c.scale(fromRight ? -1 : 1, 1)
       c.beginPath()
-      c.rect(0, -extent, width, extent * 2)
+      c.rect(0, -band / 2, width, band)
       c.clip()
       for (let x = 0; x < width; x += pitch) {
         if (index >= firstNew) births[index] = now + Math.min(115, (index - firstNew) * 12)
@@ -186,7 +185,7 @@ export function selectionArt(
         const span = id === 'kimimaro' ? pitch : Math.min(width - x, pitch)
         c.save()
         c.translate(x + span / 2, 0)
-        c.scale(span / 40, height / 20)
+        c.scale(span / 40, band / 20)
         c.globalAlpha = opacity * (0.42 + t * 0.58)
         draw(c, {
           t, a: (now - start) / 270, i: index, power: opacity, accent: scene.primary,
@@ -195,21 +194,13 @@ export function selectionArt(
         c.restore()
         index++
       }
-      const mask = c.createLinearGradient(0, -height / 2, 0, height / 2)
-      mask.addColorStop(0, '#000')
-      mask.addColorStop(0.18, '#000c')
-      mask.addColorStop(0.36, '#0006')
-      mask.addColorStop(0.65, '#0006')
-      mask.addColorStop(0.85, '#000c')
-      mask.addColorStop(1, '#000')
-      c.globalCompositeOperation = 'destination-in'
-      c.fillStyle = mask
-      c.fillRect(0, -extent, width, extent * 2)
       c.restore()
     }
+    // Tight lines and mixed font sizes can put another run inside the decoration band.
+    for (const row of rows) {
+      c.clearRect(row.left, row.top, row.right - row.left, row.bottom - row.top)
+    }
     births.length = index
-    // Hide the native highlight only once its replacement has actually painted.
-    host.toggleAttribute('data-selection-art', true)
     if (growing) frame = requestAnimationFrame(paint)
   }
 

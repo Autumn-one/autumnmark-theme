@@ -1,3 +1,4 @@
 [
+  "src/selectionClip.ts",
   "src/themeInteraction/pointerPath.ts"
 ]

@@ -41,7 +41,7 @@ export function traces(host: HTMLElement, gentle: boolean) {
     marks.clearRect(0, 0, innerWidth, innerHeight)
     for (const [x, y, w, h] of rows) {
       if (w < 4 || h < 6 || h > 92 || y + h < 0 || y >= innerHeight) continue
-      const end = y + h - 1
+      const end = y + h + 1
       marks.beginPath()
       marks.moveTo(x, end)
       marks.quadraticCurveTo(x + w * .5, end + 2, x + w, end)

@@ -1,0 +1,237 @@
+{
+  "id": "xianni-frost-rose",
+  "api": 1,
+  "revision": 6,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--fr-number:'壹';--fr-ink:#123d68}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--fr-number:'贰';--fr-ink:#813715}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--fr-number:'叁';--fr-ink:#543577}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--fr-number:'肆';--fr-ink:#86243d}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--fr-number:'伍';--fr-ink:#0e5358}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fullWidth": true,
+      "fit": true,
+      "all": true
+    },
+    "sidebar": 72,
+    "gallery": "replay",
+    "writing": true,
+    "scene": {
+      "music": "pines",
+      "ambient": "brook",
+      "effects": "spark",
+      "primary": "#a62644",
+      "secondary": "#1965a6"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "altar",
+      "middle": "shatter"
+    },
+    "labels": {
+      "zh": {
+        "hint": "轻点开出蓝玫瑰，长按聚拢双蕊，松手绽放。右键布四灵杀阵，中键破冰。移动鼠标画圈，顺时针唤五行之灵，逆时针挥慧剑斩情丝。五幅题图各有一招，可在特效画廊逐一回看。",
+        "names": {
+          "1": "雪域天骄",
+          "2": "五灵相随",
+          "3": "一花双蕊",
+          "4": "慧剑斩情",
+          "5": "雪尽花留"
+        }
+      },
+      "en": {
+        "hint": "Click for a blue rose. Hold to gather its twin stamens, then release to bloom. Right-click for the Four Spirits, middle-click for an icefall. Move clockwise for the Five Spirits or counterclockwise to cut the threads of attachment. Click each cover for its own effect.",
+        "names": {
+          "1": "Snowborn",
+          "2": "Five Spirits",
+          "3": "Twin Hearts",
+          "4": "Severance",
+          "5": "The Last Rose"
+        }
+      }
+    },
+    "samples": {
+      "zh": "# 雪域天骄\n\n> 雪落在金冠上。红蝶没有抬手去拂，山下万千修士却已仰起了头。\n\n## 风从北境来\n\n雪域国的人说，她出生那一夜，**五行之灵**绕着屋檐，照得雪原一片通明。\n\n百年后，她独自立在风雪里。有人唤她天骄，有人避她如寒刃。她的目光越过人群，落向更远的朱雀国。\n\n# 五灵相随\n\n金、木、水、火、土，五道光随她而来。少了一道，雪地上便多出一块她从未留意过的空白。\n\n### 四派联盟旧事\n\n- 土灵离去的地方，雪化得格外早。\n- 余下四灵依旧听命，结阵时却已换了方位。\n\n# 一花双蕊\n\n她把绝情意境藏进了一朵**蓝玫瑰**。\n\n花瓣一片片落尽，露出两条纤细的花蕊。一个念头要赢，另一个念头静静看着她。\n\n---\n\n# 慧剑斩情\n\n## 问道\n\n剑光落下之前，她先看清了那些牵扯自己的丝线。\n\n| 所见 | 所系 |\n| --- | --- |\n| 雪域的灯火 | 故土 |\n| 一道旧伤 | 不甘 |\n| 掌心的蓝花 | 道心 |\n\n# 雪尽花留\n\n风停了，湖面上漾开一圈细纹。那一点蓝被水托着，迟迟没有沉下去。\n\n- [x] 收起最后一瓣花\n- [ ] 待来年雪落，再回北境\n",
+      "en": "# Snowborn\n\n> Snow settled on her crown. Hong Die stood still. Below the ridge, thousands of cultivators looked up.\n\n## A north wind\n\nOn the night of her birth the **Five Spirits** lit the snowfields beyond the eaves.\n\nA century later she stood alone in the gale. Some called her a prodigy. Others stepped aside as if a blade had passed. Her eyes were already on the horizon.\n\n# Five Spirits\n\nMetal, wood, water, fire and earth had followed her since birth. Now there was a gap in the circle of light.\n\n### After the battle\n\n- The snow melted first where the Earth Spirit had stood.\n- The four that remained took new positions.\n\n# Twin Hearts\n\nShe sealed her resolve in a **blue rose**. The last petal fell away to reveal two slender stamens. One part of her still needed to win. The other watched in silence.\n\n---\n\n# Severance\n\n## A question\n\nBefore her sword descended, she saw the threads that held her.\n\n| Sight | Bond |\n| --- | --- |\n| Lights in the snow | Home |\n| An old wound | Pride |\n| A flower in her hand | The path |\n\n# The Last Rose\n\nThe wind dropped. A ripple spread across the lake, holding a single fleck of blue afloat.\n\n- [x] Gather the final petal\n- [ ] Return when the snow falls again\n"
+    }
+  },
+  "styles": [
+    "/* Paragraph leading and the editor's auxiliary controls must not set the height of the strip. */\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  line-height: 1.375;\n}\n\n:root .mu-container :is(.mu-content-tabs-list, .mu-export-tablist) {\n  scrollbar-width: thin;\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tablist > button) {\n  padding-block: 4px;\n}\n",
+    ":root {\n  color-scheme: light;\n  --editorBgColor: #f8fbff;\n  --editorColor: #263954;\n  --themeColor: #a62644;\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --selectionColor: #80c8ff70;\n  --highlightColor: #ffdf9b;\n  --sideBarBgColor: #edf5fc;\n  --sideBarColor: #3c516e;\n  --sideBarTextColor: #4a6080;\n  --sideBarTitleColor: #79223e;\n  --sideBarBorderColor: #d7e3f0;\n  --sideBarIconColor: #4c6e8d;\n  --sideBarItemHoverBgColor: #daeaf9;\n  --itemBgColor: #fff;\n  --floatBgColor: #fff;\n  --floatBorderColor: #cbdaeb;\n  --floatHoverColor: #eaf3fd;\n  --floatFontColor: var(--editorColor);\n  --iconColor: #566d88;\n  --inputBgColor: #f8fcff;\n  --buttonBgColor: #e4effa;\n  --buttonPrimaryBgColor: #a62644;\n  --buttonPrimaryBgColorHover: #871836;\n  --buttonPrimaryBgColorActive: #6e132c;\n  --buttonPrimaryFontColor: #fff;\n  --buttonPrimaryFontColorHover: #fff;\n  --buttonPrimaryFontColorActive: #fff;\n  --strongColor: #a22341;\n  --emColor: #644686;\n  --blockquoteTextColor: #345982;\n  --blockquoteBorderColor: #c59550;\n  --codeBgColor: #e4f1fa;\n  --codeBlockBgColor: #edf5fc;\n  --codeBlockColor: #213f5f;\n  --footnoteBgColor: #e5f1ff;\n  --hrColor: #c1d8e9;\n  --tableBorderColor: #cddfed;\n  --linkColor: #15588f;\n  --listMarkerColor: #ad3450;\n  --headingColor: #233e69;\n  --h1Color: #123d68;\n  --h2Color: #1d4876;\n  --h3Color: #992943;\n  --h4Color: #415b89;\n  --h5Color: #155c70;\n  --h6Color: #555473;\n  --fr-serif: 'STKaiti', 'Kaiti SC', KaiTi, 'Noto Serif CJK SC', 'Songti SC', serif;\n  --fr-crown: am-file(crown.svg);\n  --am-art-1: am-file(snow.webp);\n  --am-art-2: am-file(spirits.webp);\n  --am-art-3: am-file(rose.webp);\n  --am-art-4: am-file(blade.webp);\n  --am-art-5: am-file(lake.webp);\n  --cover-art: var(--am-art-1);\n}\n\n.theme-sidebar::before {\n  background: var(--am-art-5) 76% 50% / cover no-repeat;\n  mask-image: linear-gradient(transparent, #0006 32%, black 82%, #0009);\n  opacity: .28;\n}\n\n.side-bar .side-bar-file.active,\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content {\n  background: #ffffffd9;\n  color: #8d2141;\n  box-shadow: inset 2px 0 #b43253;\n}\n\n.source-code .cm-s-default :is(.cm-link, .cm-header, .cm-quote) { color: #9c254a; }\n.source-code .cm-s-default :is(.cm-variable-2, .cm-attribute) { color: #174f86; }\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope .mu-content:not(.mu-hide)::selection, :scope .mu-content :not(.mu-hide)::selection,\n  :scope .mu-content:not(.mu-hide)::highlight(format-toolbar-selection), :scope .mu-content :not(.mu-hide)::highlight(format-toolbar-selection) {\n    background: var(--selectionColor);\n    color: var(--editorColor);\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: clamp(126px, 33.333cqi, 470px);\n    position: relative;\n    isolation: isolate;\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    align-content: center;\n    row-gap: clamp(4px, 1.4cqi, 18px);\n    box-sizing: border-box;\n    min-height: var(--am-height);\n    margin-block: 1em 0.56em;\n    padding: .55em 52% .55em 6.4%;\n    border: 0;\n    border-radius: 5px;\n    text-align: start;\n    color: var(--fr-ink, var(--h1Color));\n    font: 600 min(var(--am-title-size, 8.4cqi), 80px) / 1.18 var(--fr-serif);\n    letter-spacing: .055em;\n    overflow-wrap: anywhere;\n    text-shadow: 0 1px 3px #fff, 0 0 18px #fffe;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading):first-child {\n    margin-top: 10px;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    border-radius: inherit;\n    pointer-events: none;\n    z-index: -1;\n    background:\n      linear-gradient(96deg, #fcfdffb8, #fcfdff67 33%, transparent 56%),\n      var(--am-picture, var(--cover-art)) 74% 43% / cover no-repeat #eaf3fe;\n    box-shadow: inset 0 0 0 1px #82a0bd40, 0 8px 19px -12px #274b7a55;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    grid-row: 1;\n    content: '红蝶　 雪域 · ' var(--fr-number, '壹');\n    width: max-content;\n    padding: 0 4.1em 0 .39em;\n    font: 600 clamp(10px, 1.75cqi, 19px) / 1.82 var(--fr-serif);\n    letter-spacing: .13em;\n    border-radius: 2px;\n    color: transparent;\n    text-shadow: none;\n    user-select: none;\n    pointer-events: none;\n    background:\n      linear-gradient(90deg, #fff 2.98em, var(--fr-ink, #163957) 2.98em) text,\n      linear-gradient(#b7354e, #901a3a) left / 2.98em 100% no-repeat,\n      radial-gradient(closest-side, #bc8849 74%, transparent 80%) right .07em center / .51em .51em no-repeat,\n      linear-gradient(90deg, #b67a37, #ddb879) right .34em center / 3em 1px no-repeat;\n  }\n\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    min-width: 0;\n    white-space: pre-wrap;\n    overflow-wrap: anywhere;\n    text-wrap: balance;\n  }\n\n  :scope :is(h2, h3, h4, h5, h6):is(.mu-atx-heading, .mu-setext-heading) {\n    font-family: var(--fr-serif);\n    line-height: 1.46;\n    letter-spacing: .055em;\n    border: none;\n    text-shadow: none;\n    box-shadow: none;\n  }\n\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: 0 0 .21em 1.72em;\n    margin: 1.4em 0 .6em;\n    color: var(--h2Color);\n    background:\n      var(--fr-crown) left .17em / 1.44em auto no-repeat,\n      linear-gradient(90deg, #c69b60, #b4cde1 32%, transparent 96%) left bottom / 100% 1px no-repeat;\n  }\n\n  :scope h3:is(.mu-atx-heading, .mu-setext-heading) {\n    padding-left: .94em;\n    color: var(--h3Color);\n    background: conic-gradient(from 45deg, #be3751, #f7bdb8, #99233b, #d77e60, #be3751)\n      left center / .49em .49em no-repeat;\n  }\n\n  :scope .mu-paragraph {\n    color: var(--editorColor);\n    --strong-color: var(--strongColor);\n    --link-color: var(--linkColor);\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    background: linear-gradient(101deg, #e1effb, #f0f6ff 55%, #fff7f960);\n    padding: .68em 1.35em;\n    border: 0;\n    border-left: 2px solid var(--blockquoteBorderColor);\n    border-radius: 0 4px 4px 0;\n    margin: 1.28em 0;\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    color: var(--blockquoteTextColor);\n    font-family: var(--fr-serif);\n    font-size: 1.12em;\n  }\n\n  :scope .mu-block-quote:not(.mu-github-alert)::before { content: none; }\n\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    height: 25px;\n    border: 0;\n    background:\n      var(--fr-crown) center / 33px no-repeat,\n      linear-gradient(90deg, transparent, #b7894e) left center / calc(50% - 26px) 1px no-repeat,\n      linear-gradient(90deg, #b7894e, transparent) right center / calc(50% - 26px) 1px no-repeat;\n  }\n\n  :scope li::marker { color: var(--listMarkerColor); }\n}\n\n.mu-container table th { background-color: #e3f0fc; color: #1e466e; }\n.mu-container table tr:nth-child(even) td { background-color: #edf5fcaa; }\n",
+    ":root {\n    --am-doc-ink: #1965a6;\n    --am-doc-shift: scale(1.12,1.04);\n    --am-doc-duration: 1520ms;\n    --am-doc-foil: #a62644;\n    --am-doc-rail: am-file(document/rail.svg);\n    --am-doc-still: am-file(document/still.svg);\n    --am-doc-moving: am-file(document/moving.svg);\n    --am-doc-band: am-file(document/band.svg);\n    --am-doc-band-edge: bottom;\n    --am-doc-corner-edge: top;\n    --am-doc-corner: am-file(document/corner.svg);\n    --am-doc-tab-shape: 50% 50% 0 0 / 6px 6px 0 0;\n    --am-doc-tab-cut: none;\n    --am-doc-tab-art: var(--am-doc-mark) left 2px center / 16px 16px no-repeat, var(--am-doc-rail) center bottom / 50px 5px repeat-x,\n    radial-gradient(circle, var(--am-doc-foil) 1px, transparent 1.5px) center top / 18px 4px repeat-x;\n    --am-doc-seal-shape: 50% 50% 0 0 / 6px 6px 0 0;\n    --am-doc-mark: am-file(document/mark.svg);\n    --am-doc-end: am-file(document/end.svg);\n    --am-doc-seal: am-file(document/seal.svg);\n    --am-doc-landscape: am-file(document/landscape.svg);\n  }\n  /* Resolve the ink on the page itself. Illustrated themes can switch paper without changing the window palette. */\n:is(.mu-container, .markdown-body) {\n  --am-doc-text: var(--editorColor);\n  --am-doc-page: var(--editorBgColor);\n  --am-doc-heading: color-mix(in srgb, var(--am-doc-text) 80%, var(--am-doc-ink));\n  --am-doc-edge: color-mix(in srgb, var(--am-doc-ink) 28%, var(--am-doc-page));\n  --am-doc-wash: color-mix(in srgb, var(--am-doc-ink) 10%, var(--am-doc-page));\n  --am-doc-hint: color-mix(in srgb, var(--am-doc-ink) 6%, var(--am-doc-page));\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active, .illustrated-sample .mu-container > *) {\n  position: relative;\n  height: auto;\n  min-height: 28px;\n  overflow: visible;\n  background: var(--am-doc-still) center / min(100%, 72px) auto no-repeat;\n}\n\n:root .mu-container hr.mu-thematic-break:not(.mu-active) {\n  height: 28px;\n}\n\n/* Older packs draw rules on either pseudo-element, sometimes with a sprite sheet. */\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before,\n:root body .mu-container .mu-thematic-break:not(.mu-active)::after {\n  content: '';\n  position: absolute;\n  inset: 0;\n  margin: auto;\n  width: min(72px, 100%);\n  height: 28px;\n  padding: 0;\n  border: 0 !important;\n  box-shadow: none;\n  background: var(--am-doc-moving) center / contain no-repeat !important;\n  transform: none;\n  pointer-events: none;\n  animation: none;\n}\n\n:root body .mu-container .mu-thematic-break:not(.mu-active)::before {\n  width: 100%;\n  background: var(--am-doc-rail) center / 100px 10px repeat-x !important;\n  mask: linear-gradient(\n    to right,\n    transparent,\n    #0009 15%,\n    #000 calc(50% - 36px),\n    transparent calc(50% - 34px) calc(50% + 34px),\n    #000 calc(50% + 36px),\n    #0009 85%,\n    transparent\n  );\n}\n\n:root .mu-container .mu-table-inner {\n  --table-border-color: var(--am-doc-edge);\n  background: var(--am-doc-page);\n  color: var(--am-doc-text);\n  font-variant-numeric: tabular-nums;\n  box-shadow: inset 0 -1.5px color-mix(in srgb, var(--am-doc-foil) 55%, transparent);\n}\n\n:root .mu-container .mu-table-inner tr:not(:first-child):hover > td:not(.mu-table-cell-selected) {\n  background-color: var(--am-doc-hint);\n}\n\n/* Live tables use a first row of td, while the HTML exporter emits a thead. Leave ::before to selection and resize. */\n:root .mu-container .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th, td) {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  font-weight: 650;\n  box-shadow: inset 0 -1px var(--am-doc-edge);\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td)::after {\n  position: absolute;\n  inset: 0;\n  content: '';\n  pointer-events: none;\n  background: var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n  opacity: 0.62;\n}\n:root\n  .mu-container\n  .mu-table-inner\n  tr:first-of-type:not(:where(thead ~ tbody > tr))\n  > :is(th, td):is(:last-child, .mu-table-cell-last-column)::after {\n  background:\n    var(--am-doc-corner) right 3px var(--am-doc-corner-edge) 2px /\n      min(10px, var(--mu-cell-padding-x, 13px) - 3px) 8px no-repeat,\n    var(--am-doc-band) left var(--am-doc-band-edge) / 24px 4.5px repeat-x;\n}\n\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  border-bottom-color: var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-export-tablist > button) {\n  padding-inline: 19px;\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button) {\n  position: relative;\n  isolation: isolate;\n  border-radius: var(--am-doc-tab-shape);\n  color: color-mix(in srgb, var(--am-doc-text) 85%, var(--am-doc-page));\n  background: var(--am-doc-hint);\n}\n\n:root\n  .mu-container\n  :is(\n    .mu-content-tab,\n    .mu-content-tabs-add,\n    .mu-content-tabs-source,\n    .mu-export-tablist > button\n  ):hover {\n  color: var(--am-doc-text);\n  background-color: var(--am-doc-wash);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  background: var(--am-doc-tab-art);\n  color: var(--am-doc-heading);\n  border-bottom-color: var(--am-doc-ink);\n}\n\n/* Clipping the button itself would also cut its focus ring and hit area. */\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true']::before {\n  content: '';\n  position: absolute;\n  inset: 0;\n  z-index: -1;\n  pointer-events: none;\n  border-radius: inherit;\n  clip-path: var(--am-doc-tab-cut);\n  background: linear-gradient(145deg, color-mix(in srgb, var(--am-doc-ink) 16%, transparent), transparent 68%),\n    color-mix(in srgb, var(--am-doc-foil) 7%, transparent);\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline-color: var(--am-doc-text);\n}\n\n:root .mu-container .mu-content-tabs-source[aria-pressed='true'],\n:root .mu-container .mu-content-tab-input {\n  background: var(--am-doc-wash);\n  color: var(--am-doc-heading);\n  border-color: var(--am-doc-ink);\n}\n\n@media screen {\n  :root .mu-container :is(.mu-content-tabs-end, .mu-export-tabs) {\n    border-bottom: none;\n    background:\n      var(--am-doc-end) center bottom / 64px 10px no-repeat,\n      linear-gradient(\n          to right,\n          transparent,\n          var(--am-doc-edge) 15% calc(50% - 32px),\n          transparent calc(50% - 32px) calc(50% + 32px),\n          var(--am-doc-edge) calc(50% + 32px) 85%,\n          transparent\n        )\n        center bottom 5px / 100% 1px no-repeat;\n  }\n  :root .mu-container .mu-content-tabs-end {\n    height: 10px;\n  }\n}\n\n:root :is(.mu-container, .markdown-body) .toc-container {\n  --toc-paper: color-mix(in srgb, var(--am-doc-ink) 3%, var(--am-doc-page));\n  --toc-ink: var(--am-doc-heading);\n  --toc-text: var(--am-doc-text);\n  --toc-accent: var(--am-doc-heading);\n  --toc-number: color-mix(in srgb, var(--am-doc-text) 66%, var(--am-doc-foil));\n  --toc-rule: var(--am-doc-edge);\n  --toc-twig: color-mix(in srgb, var(--am-doc-ink) 58%, var(--am-doc-page));\n  --toc-highlight: var(--am-doc-wash);\n  --toc-sky: linear-gradient(110deg, var(--am-doc-hint), var(--toc-paper) 49%, var(--am-doc-wash));\n  --toc-ribbon: var(--am-doc-seal) center / 72% auto no-repeat var(--am-doc-wash);\n  border-radius: 10px;\n  box-shadow: 0 4px 16px color-mix(in srgb, var(--am-doc-ink) 7%, transparent);\n}\n\n:root .mu-container .toc-container > .toc-title::before {\n  top: 50%;\n  height: 2.55em;\n  transform: translateY(-50%);\n  border-radius: var(--am-doc-seal-shape);\n  clip-path: none;\n  box-shadow: inset 0 0 0 1px var(--am-doc-edge);\n}\n\n:root .mu-container .toc-container > .toc-title::after {\n  inset: 0 0 0 52%;\n  background: var(--am-doc-landscape) right center / contain no-repeat;\n  border-top-right-radius: 9px;\n  mask: linear-gradient(to right, transparent, #000 26%);\n  pointer-events: none;\n}\n\n:root .mu-container .toc-container .toc-children .toc-row::before {\n  border-radius: var(--am-doc-tab-shape);\n  background-color: var(--am-doc-foil);\n}\n\n:root .mu-container .toc-container .toc-row:has(> [aria-current])::before {\n  background-color: var(--am-doc-ink);\n}\n\n@container (max-width: 450px) {\n  :root .mu-container .toc-container > .toc-title::after {\n    background-size: contain;\n    inset-inline-start: 55%;\n  }\n}\n\n@media print {\n  :root .mu-container .toc-container {\n    box-shadow: none;\n  }\n  :root .mu-container :is(.mu-thematic-break, .mu-table-inner) {\n    print-color-adjust: exact;\n  }\n}\n\n  \n  .side-bar-toc .el-tree-node.is-current > .el-tree-node__content {\n  position: relative;\n}\n\n.side-bar-toc\n  .el-tree-node.is-current\n  > .el-tree-node__content:not(:has(.toc-drop-before, .toc-drop-after))::after {\n  position: absolute;\n  bottom: 1px;\n  inset-inline-end: 4px;\n  content: '';\n  width: 24px;\n  height: 4px;\n  background: var(--am-doc-band) center / contain no-repeat;\n  pointer-events: none;\n}\n\n@media screen and (prefers-reduced-motion: no-preference) {\n  @keyframes am-doc-reveal {\n    from {\n      transform: var(--am-doc-shift);\n      opacity: 0.45;\n    }\n    to {\n      transform: none;\n      opacity: 1;\n    }\n  }\n  @keyframes am-doc-reply {\n    42% {\n      transform: var(--am-doc-shift);\n      opacity: 0.72;\n    }\n  }\n  :root [data-decoration-motion='full'] .mu-container .mu-thematic-break:not(.mu-active)::after {\n    animation: am-doc-reveal var(--am-doc-duration) ease-out;\n  }\n  :root\n    [data-motion-theme]\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation: am-doc-reply var(--am-doc-duration) ease-in-out;\n  }\n  :root\n    [data-decoration-motion='full']\n    .mu-container\n    .mu-thematic-break:not(.mu-active):hover::after {\n    animation-name: am-doc-reveal, am-doc-reply;\n  }\n  :root\n    [data-motion-theme][data-motion-paused]\n    .mu-container\n    .mu-thematic-break:not(.mu-active)::after {\n    animation-play-state: paused;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    :is(.mu-content-tab, .mu-content-tabs-add, .mu-content-tabs-source, .mu-table-inner td) {\n    transition: background-color 140ms ease-out;\n  }\n  :root\n    [data-motion-theme]:not([data-motion-paused])\n    .mu-container\n    .toc-container:hover\n    > .toc-title::before {\n    box-shadow: inset 0 0 0 1px var(--am-doc-ink, var(--themeColor));\n    transition: box-shadow 180ms ease-out;\n  }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/xianni-frost-rose/preview.png",
+      "bytes": 1319703,
+      "sha256": "61228b693d5be7a95af6df883be40ee9f44c8748364dac7156bb4f1b83346060"
+    },
+    "snow.webp": {
+      "path": "collection/xianni-frost-rose/snow.webp",
+      "bytes": 435088,
+      "sha256": "1313aba5421133cc961a89b24533b15ca0a321e1c4028bb860abf99ff186eb47"
+    },
+    "spirits.webp": {
+      "path": "collection/xianni-frost-rose/spirits.webp",
+      "bytes": 442988,
+      "sha256": "01906e39dfcf84bd93db8df234b808e3df4a14dfa493e9e3fefc9f605e640d59"
+    },
+    "rose.webp": {
+      "path": "collection/xianni-frost-rose/rose.webp",
+      "bytes": 302234,
+      "sha256": "f334a23fe9aed78185a6c36f9d9a5ef5abe4bd0ee5f5b8e9cbc3c2c6d1820a71"
+    },
+    "blade.webp": {
+      "path": "collection/xianni-frost-rose/blade.webp",
+      "bytes": 441004,
+      "sha256": "8ece9dcb2485dbd76d72bc265d40df79df924dfc97796b42940109c7e359bec8"
+    },
+    "lake.webp": {
+      "path": "collection/xianni-frost-rose/lake.webp",
+      "bytes": 329306,
+      "sha256": "4f272a15d5786bdf74a6c0767e5c8892c33d2051a48a88c7e27ee155670feb2f"
+    },
+    "crown.svg": {
+      "path": "collection/xianni-frost-rose/crown.svg",
+      "bytes": 1199,
+      "sha256": "0fb28e3acd8e1159793cb9e8fce943d1e1509bcc0efefb8a96628984b7adac40"
+    },
+    "main.js": {
+      "path": "plugins/xianni-frost-rose/6/main.js",
+      "bytes": 37987,
+      "sha256": "6f7cb934712d59aa45a81009be1657c1585ee650a42ef177061e1c22ebd16f68"
+    },
+    "document/rail.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/rail.svg",
+      "bytes": 425,
+      "sha256": "d9c1395c19e82e73193aea32271337ea268236d7656206cf9bae11d14849d5ac"
+    },
+    "document/still.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/still.svg",
+      "bytes": 672,
+      "sha256": "ca24048d7059403fb8d2b2d259520f33d03791d7dbeedd51bd2ae7c8373144c6"
+    },
+    "document/moving.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/moving.svg",
+      "bytes": 1472,
+      "sha256": "1402ee45ff49745a45a71dbed2f3f9c5b8545630ce9bc40cf8884608f68a9212"
+    },
+    "document/band.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/band.svg",
+      "bytes": 303,
+      "sha256": "ea6aadd3b9d9cb90ae7d3243c6c89924666dae30b5fd4cbe105d2e37634664e9"
+    },
+    "document/corner.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/corner.svg",
+      "bytes": 461,
+      "sha256": "416c9222be7d4dc84ca8d63301e856df65b3d9df5125b61b642ab68ebb9d69ee"
+    },
+    "document/mark.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/mark.svg",
+      "bytes": 563,
+      "sha256": "14fe996bd0d02ac2b491b24c3a8c2e3a4fc61f8ecc8efe38b505fe1ec06db5a6"
+    },
+    "document/end.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/end.svg",
+      "bytes": 458,
+      "sha256": "639c808619aa6b077bfac037dc75d6f1c47fbae6362d23058570c560c6b61442"
+    },
+    "document/seal.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/seal.svg",
+      "bytes": 1224,
+      "sha256": "178e8fb61e1ed7760de86c0f7c16676d8c9383d7e194563f8861183e949466b7"
+    },
+    "document/landscape.svg": {
+      "path": "plugins/xianni-frost-rose/6/document/landscape.svg",
+      "bytes": 3842,
+      "sha256": "05342b179a6e03c7bad5a763a13d57cc794a156a23ea9e080abdf3b960fbc62e"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/brook.ogg": {
+      "path": "src/themeAudio/sounds/brook.ogg",
+      "bytes": 57298,
+      "sha256": "521b437260e4174076b76e28d314aeb17a81107547468d4c6da649ca2b1ee625"
+    },
+    "themeAudio/sounds/spark.ogg": {
+      "path": "src/themeAudio/sounds/spark.ogg",
+      "bytes": 10548,
+      "sha256": "a9d8d81c8c3ecc5230fb5a0084ecd1c62e382ae8f8af31aa740ae4d4c4bde1c8"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/altar.ogg": {
+      "path": "src/themeAudio/sounds/altar.ogg",
+      "bytes": 43947,
+      "sha256": "d654b3700bc3782c6dfd61fc791ca44c707945342da6d88140432502067c95ba"
+    },
+    "themeAudio/sounds/shatter.ogg": {
+      "path": "src/themeAudio/sounds/shatter.ogg",
+      "bytes": 71542,
+      "sha256": "b5ec928591234bd066be7a2adb3038179b9f0b72091c12ac21e719f7362977a4"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    }
+  }
+}

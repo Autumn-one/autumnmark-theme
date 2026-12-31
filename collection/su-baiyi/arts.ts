@@ -10,7 +10,7 @@ export function underline(c: Pen, rows: Rect[], t: number) {
     if (w < 3 || h <= 0) continue
     const end = x + w * ease(t * 1.7)
     line(c, x, y + h, end, y + h, blue, 1.64)
-    line(c, x, y + h - 2, end, y + h - 2, gold, 1.04)
+    line(c, x, y + h + 2, end, y + h + 2, gold, 1.04)
     crystal(c, end, y + h, 5.4, Math.PI / 2)
     flare(c, end, y + h, 5.3)
   }

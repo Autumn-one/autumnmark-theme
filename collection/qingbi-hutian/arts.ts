@@ -53,7 +53,7 @@ export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, w, h] of rows) {
     if (w < 1 || h < 1) continue
     const tip = x + ease(t * 1.8) * w
-    const base = y + h - 1
+    const base = y + h + 1
     c.beginPath()
     c.moveTo(x, base)
     c.quadraticCurveTo((x + tip) / 2, base + 3, tip, base)

@@ -35,7 +35,7 @@ export function ribbon(c: Pen, samples: Sample[], now: number, stroke: boolean) 
 export function trim(c: Pen, rows: Rect[]) {
   for (const [x, y, w, h] of rows) {
     if (w < 3 || h < 3 || h > 100) continue
-    const bottom = y + h - 1
+    const bottom = y + h + 1
     line(c, x, bottom, x + w, bottom, '#a91e41a8', 1.3)
     glint(c, x, bottom, 5, bronze)
     glint(c, x + w, bottom, 5, ruby)

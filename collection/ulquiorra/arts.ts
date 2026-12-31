@@ -8,7 +8,7 @@ import { trace } from './trail'
 export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, width, height] of rows) {
     const end = x + width * ease(t * 1.4)
-    const base = y + height - 1
+    const base = y + height + 1
     line(c, x, base, end, base, jade, 1.6)
     line(c, x, base + 1, end, base + 1, mint, 1.1)
     shard(c, x, base, 4, Math.PI / 2)

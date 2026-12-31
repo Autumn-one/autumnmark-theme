@@ -106,7 +106,7 @@ function breeze(c: Pen, t: number, count: number) {
 export function underline(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, w, h] of rows) {
     const end = x + w * ease(t * 1.46)
-    const base = y + h - 1
+    const base = y + h + 1
     line(c, x, base, end, base, jade, 1.6)
     line(c, x, base + 2, end, base + 2, gold)
     halo(c, end, base, 10, gold)

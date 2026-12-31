@@ -37,10 +37,8 @@ export function ribbon(c: Pen, samples: Sample[], now: number, stroke: boolean) 
 export function trim(c: Pen, rows: Rect[]) {
   for (const [x, y, w, h] of rows) {
     if (w < 3 || h < 3 || h > 100) continue
-    const b = y + h - 1
+    const b = y + h + 1
     c.save()
-    c.fillStyle = '#72d6ff24'
-    c.fillRect(x, y, w, h)
     c.beginPath()
     c.moveTo(x, b)
     c.lineTo(x + w, b)

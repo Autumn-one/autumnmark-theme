@@ -1,0 +1,210 @@
+{
+  "id": "boyka-undisputed",
+  "api": 1,
+  "revision": 4,
+  "options": {
+    "cover": {
+      "slots": [
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:1;--am-picture:var(--am-art-1);--bk-round:'01';--bk-corner:#ff735a}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:2;--am-picture:var(--am-art-2);--bk-round:'02';--bk-corner:#90d6ff}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:3;--am-picture:var(--am-art-3);--bk-round:'03';--bk-corner:#ff6556}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:4;--am-picture:var(--am-art-4);--bk-round:'04';--bk-corner:#ffc578}",
+          "first": "",
+          "after": ""
+        },
+        {
+          "item": ".mu-container > h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video)):nth-child(1n+1 of h1:is(.mu-atx-heading,.mu-setext-heading):not(:has(.mu-inline-image,.mu-embedded-image,.mu-embedded-video,video))){--am-slot:5;--am-picture:var(--am-art-5);--bk-round:'05';--bk-corner:#ffe2a5}",
+          "first": "",
+          "after": ""
+        }
+      ],
+      "fit": true,
+      "fullWidth": true
+    },
+    "gallery": "replay",
+    "writing": true,
+    "sidebar": 74,
+    "scene": {
+      "music": "rift",
+      "ambient": "space",
+      "effects": "boyka-jab",
+      "primary": "#ff735a",
+      "secondary": "#f1ba70"
+    },
+    "cues": {
+      "wheel": "wing",
+      "circle": "boyka-spin",
+      "middle": "bell"
+    },
+    "labels": {
+      "zh": {
+        "names": {
+          "1": "红角迎战",
+          "2": "铁网寒夜",
+          "3": "凌空破阵",
+          "4": "烛光誓言",
+          "5": "终场怒吼"
+        },
+        "hint": "左键刺拳，右键反身扫踢，中键敲响擂台钟。按住左键收紧拳绷带，松手打出重拳，蓄力越久冲击越强。松开按键移动鼠标画圈，顺时针使出 540° 腾空旋踢，逆时针触发博伊卡踢（Guyver Kick）。点击五张题图的右半边，分别体验红角、铁网、侧踢、祈祷和终场的特效。"
+      },
+      "en": {
+        "names": {
+          "1": "Red Corner",
+          "2": "The Yard",
+          "3": "High Kick",
+          "4": "The Vow",
+          "5": "Final Roar"
+        },
+        "hint": "Click for a jab, right-click for a spinning back kick or middle-click to ring the bell. Hold to tighten the wraps, then release a heavy cross. Circle without pressing a button, clockwise for the 540° kick or counterclockwise for the Guyver Kick. Click the right half of each chapter cover for its own effect."
+      }
+    },
+    "samples": {
+      "zh": "# 终极斗士\n\n> 他把绷带的末端塞进掌心，握了两次拳。第三次，钟响了。\n\n## 红角备战\n\n膝盖受过伤以后，博伊卡每天都从最慢的动作练起。脚跟离地，转髋，收腿。等到**落地没有声音**，他才肯加速。\n\n---\n\n<!-- tabs -->\n\n#### | 腾空旋踢\n\n顺时针画一个圈。红色足迹绕过擂台，在升到最高点时扫出最后半圈。\n\n#### | 博伊卡踢\n\n逆时针画圈。冷白的弧线先向后折，再从下方翻起，落地时震开一片碎屑。\n\n<!-- /tabs -->\n\n[TOC]\n\n# 铁网寒夜\n\n灯照到铁网上，雪一粒一粒地亮起来。别人的脚步声都远了，他还在原地练那条伤腿。\n\n| 回合 | 招式 | 落点 |\n| :--- | :--- | :--- |\n| 01 | 前手刺拳 | 试探距离，收拳护颌 |\n| 02 | 反身后踢 | 视线先越过肩头 |\n| 03 | 腾空旋踢 | 起跳转髋，单腿落地 |\n\n# 凌空破阵\n\n半步，足够了。博伊卡从绳边腾起，脚跟扫过灯下的粉尘。对手刚转过肩，他已经落回原位。\n\n# 烛光誓言\n\n他在长椅上坐了很久。烛芯轻轻地响了一下，他才把那枚小十字攥进掌心。\n\n# 终场怒吼\n\n最后一声钟响过去，博伊卡伸出手，把倒在垫子上的人拉了起来。\n",
+      "en": "# Undisputed\n\n> He tucked the loose end of the wrap into his palm. Two practice fists. On the third, the bell.\n\n## Red corner\n\nAfter the knee injury, Boyka started each morning slowly. Heel up, turn, recover. He only picked up speed when he could **land in silence**.\n\n---\n\n<!-- tabs -->\n\n#### | The 540° kick\n\nTrace a clockwise circle. A red arc climbs above the ropes and sweeps through its final half turn.\n\n#### | The Guyver Kick\n\nCircle counterclockwise. Two cold white arcs fold back, kick upward and hit the canvas in a spray of grit.\n\n<!-- /tabs -->\n\n[TOC]\n\n# The Yard\n\nSnow caught in the wire under the floodlights. The other footsteps had faded. He was still working the weaker leg.\n\n| Round | Technique | Detail |\n| :--- | :--- | :--- |\n| 01 | Jab | Find the distance |\n| 02 | Spinning back kick | Look over the shoulder |\n| 03 | 540° kick | Land on one foot |\n\n# High Kick\n\nHalf a step was enough. He rose above the ropes, his heel cutting through the chalk. By the time his opponent turned, Boyka was back on his feet.\n\n# The Vow\n\nHe sat in the chapel until the wick crackled. Then he closed his fingers around the little cross.\n\n# Final Roar\n\nWhen the last bell faded, Boyka reached down and helped his opponent to his feet.\n"
+    }
+  },
+  "styles": [
+    "/* Paragraph leading and the editor's auxiliary controls must not set the height of the strip. */\n:root .mu-container :is(.mu-content-tabs-bar, .mu-export-tablist) {\n  line-height: 1.375;\n}\n\n:root .mu-container :is(.mu-content-tabs-list, .mu-export-tablist) {\n  scrollbar-width: thin;\n}\n\n:root .mu-container :is(.mu-content-tab, .mu-content-tab-input, .mu-content-tabs-add, .mu-content-tabs-source, .mu-export-tablist > button) {\n  padding-block: 4px;\n}\n",
+    ":root {\n  color-scheme: dark;\n  --editorBgColor: #121418;\n  --editorColor: #e0ddd7;\n  --themeColor: #ff8169;\n  --proseAccent: #ff896d;\n  --selectionColor: #944035aa;\n  --highlightColor: #996632;\n  --sideBarBgColor: #0e1013;\n  --sideBarColor: #e8dfd7;\n  --sideBarTitleColor: #ffdfac;\n  --sideBarIconColor: #c3b7ad;\n  --sideBarTextColor: #b6b5b3;\n  --sideBarBorderColor: #322d2f;\n  --sideBarItemHoverBgColor: #2b2525;\n  --itemBgColor: #252528;\n  --iconColor: #c9c3bd;\n  --floatBgColor: #202125;\n  --floatHoverColor: #373033;\n  --floatFontColor: #eee6db;\n  --floatBorderColor: #494043;\n  --inputBgColor: #16171b;\n  --buttonBgColor: #353135;\n  --buttonPrimaryFontColor: white;\n  --buttonPrimaryBgColor: #b53626;\n  --buttonPrimaryBgColorHover: #c3412b;\n  --buttonPrimaryBgColorActive: #962b20;\n  --strongColor: #ffcb86;\n  --emColor: #f59c84;\n  --blockquoteTextColor: #f3ddc2;\n  --blockquoteBorderColor: #e3543e;\n  --codeBgColor: #32282a;\n  --codeColor: #fbb784;\n  --codeBlockBgColor: #0d0f13;\n  --tableBorderColor: #454047;\n  --headingColor: #fff3e3;\n  --h1Color: #fff5e7;\n  --h2Color: #f6dfc2;\n  --h3Color: #ffa98a;\n  --h4Color: #edc993;\n  --h5Color: #efb4a1;\n  --h6Color: #c2c8cf;\n  --linkColor: #ff917d;\n  --listMarkerColor: #f16a50;\n  --themeColor90: color-mix(in srgb, var(--themeColor) 90%, transparent);\n  --themeColor80: color-mix(in srgb, var(--themeColor) 80%, transparent);\n  --themeColor70: color-mix(in srgb, var(--themeColor) 70%, transparent);\n  --themeColor60: color-mix(in srgb, var(--themeColor) 60%, transparent);\n  --themeColor50: color-mix(in srgb, var(--themeColor) 50%, transparent);\n  --themeColor40: color-mix(in srgb, var(--themeColor) 40%, transparent);\n  --themeColor30: color-mix(in srgb, var(--themeColor) 30%, transparent);\n  --themeColor20: color-mix(in srgb, var(--themeColor) 20%, transparent);\n  --themeColor10: color-mix(in srgb, var(--themeColor) 10%, transparent);\n  --themeColor04: color-mix(in srgb, var(--themeColor) 4%, transparent);\n  --editorColor90: color-mix(in srgb, var(--editorColor) 90%, transparent);\n  --editorColor80: color-mix(in srgb, var(--editorColor) 80%, transparent);\n  --editorColor70: color-mix(in srgb, var(--editorColor) 70%, transparent);\n  --editorColor60: color-mix(in srgb, var(--editorColor) 60%, transparent);\n  --editorColor50: color-mix(in srgb, var(--editorColor) 50%, transparent);\n  --editorColor40: color-mix(in srgb, var(--editorColor) 40%, transparent);\n  --editorColor30: color-mix(in srgb, var(--editorColor) 30%, transparent);\n  --editorColor20: color-mix(in srgb, var(--editorColor) 20%, transparent);\n  --editorColor10: color-mix(in srgb, var(--editorColor) 10%, transparent);\n  --editorColor04: color-mix(in srgb, var(--editorColor) 4%, transparent);\n  --bk-type: 'Bahnschrift', 'Arial Narrow', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif;\n  --bk-star: am-file(star.svg);\n  --bk-belt: am-file(belt.svg);\n  --bk-ropes: am-file(ropes.svg);\n  --bk-tape: repeating-linear-gradient(114deg, transparent 0 5px, #ffdfad40 5px 8px);\n  --am-art-1: am-file(guard.webp);\n  --am-art-2: am-file(yard.webp);\n  --am-art-3: am-file(strike.webp);\n  --am-art-4: am-file(prayer.webp);\n  --am-art-5: am-file(victory.webp);\n  --cover-art: var(--am-art-1);\n}\n.mu-container {\n  --strong-color: var(--strongColor);\n  --em-color: var(--emColor);\n  --link-color: var(--linkColor);\n  --blockquote-border-color: var(--blockquoteBorderColor);\n}\n\n@scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {\n    --am-height: clamp(128px, 33.3333cqi, 600px);\n    position: relative;\n    isolation: isolate;\n    display: grid;\n    grid-template-columns: minmax(0, 1fr);\n    align-content: center;\n    gap: clamp(6px, 1.4cqi, 22px);\n    padding: .35em 52% .46em 6.2%;\n    margin: 1.2rem 0 1.8rem;\n    min-height: var(--am-height);\n    box-sizing: border-box;\n    text-align: left;\n    border: 0;\n    color: var(--h1Color);\n    font: 900 clamp(18px, var(--am-title-size, 8.1cqi), 84px)/1.19 var(--bk-type);\n    letter-spacing: .04em;\n    text-shadow: 0 2px #6a4737, 0 4px 15px #0c0605;\n    overflow-wrap: anywhere;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n    content: '';\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    pointer-events: none;\n    background:\n      var(--bk-tape) 6.6% 89% / 10% 5px no-repeat,\n      linear-gradient(90deg, var(--bk-corner, #ff735a), transparent) left bottom / 58% 3px no-repeat,\n      linear-gradient(99deg, #08090b66, #08090b22 40%, transparent 58%),\n      var(--am-picture, var(--cover-art)) 76% center / auto var(--am-height) no-repeat #0a0b0d;\n    box-shadow: inset 0 0 0 1px #ffdcab36, 0 12px 25px -15px #000;\n    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n    grid-row: 1;\n    content: 'BOYKA   /   ROUND ' var(--bk-round, '01');\n    color: var(--bk-corner, #ff735a);\n    font: 700 clamp(11px, 1.83cqi, 21px)/1.8 var(--bk-type);\n    letter-spacing: .155em;\n    white-space: pre;\n    background: var(--bk-star) left center / 1.65em no-repeat;\n    padding-inline-start: 2.1em;\n    text-shadow: 0 1px 6px #000;\n    pointer-events: none;\n    user-select: none;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading) > .mu-content {\n    --strong-color: currentColor;\n    --link-color: currentColor;\n    min-width: 0;\n    white-space: pre-wrap;\n  }\n  :scope > h1:is(.mu-atx-heading, .mu-setext-heading).mu-active {\n    font-size: clamp(16px, var(--am-title-size, 6cqi), 6cqi);\n  }\n  @container (width < 475px) {\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::after {\n      content: 'RD   /   ' var(--bk-round, '01');\n    }\n    :scope > h1:is(.mu-atx-heading, .mu-setext-heading)::before {\n      background: linear-gradient(98deg, #090a0cf5, #08090acc 34%, transparent 60%),\n        var(--am-picture, var(--cover-art)) 76% center / auto 128px no-repeat #090a0c;\n    }\n  }\n  :scope h2:is(.mu-atx-heading, .mu-setext-heading) {\n    padding: .28em 0 .43em 1.55em;\n    margin: 1.1em 0 .58em;\n    color: var(--h2Color);\n    font: 800 calc(var(--mu-font-size) * 1.6)/1.38 var(--bk-type);\n    letter-spacing: .055em;\n    border: none;\n    background:\n      var(--bk-star) left 39% / 1.21em no-repeat,\n      linear-gradient(90deg, #ef5039 11%, #8b4433 11.4%, #64534d 39%, transparent) left bottom / 100% 2px no-repeat;\n  }\n  :scope h3.mu-atx-heading {\n    color: var(--h3Color);\n    padding: .22em .88em;\n    border: none;\n    box-shadow: inset 3px 0 #df4936;\n    background: linear-gradient(100deg, #58252088, transparent 60%);\n  }\n  :scope .mu-paragraph { color: var(--editorColor); line-height: max(1.8, var(--mu-line-height)); }\n  :scope strong { color: var(--strong-color); }\n  :scope em { color: var(--em-color); }\n  :scope mark { color: #ffe9c5; background: #734126; }\n  :scope code.mu-inline-rule { color: var(--codeColor); background: var(--codeBgColor); }\n  :scope .mu-task-list-checkbox::before { box-shadow: inset 0 0 0 1px #ba9571; border-radius: 2px; }\n  :scope .mu-task-list-item > .mu-task-list-checkbox.mu-checkbox-checked::before {\n    background: linear-gradient(125deg, #ee6a43, #962720);\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) {\n    margin-block: 1.4em;\n    border: none;\n    border-radius: 0;\n    background: var(--bk-tape) right 1em top .55em / 2.6em 4px no-repeat,\n      linear-gradient(110deg, #342121, #231f20 55%, #1b1c21);\n    box-shadow: inset 3px 0 #ce4932;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert)::before { content: none; }\n  :scope .mu-block-quote:not(.mu-github-alert):not(:has(pre, figure, table, .mu-inline-image, .mu-embedded-image, video)) {\n    padding: .9em 1.4em;\n  }\n  :scope .mu-block-quote:not(.mu-github-alert) .mu-paragraph {\n    margin-block: .15em;\n    color: var(--blockquoteTextColor);\n    font: 500 calc(var(--mu-font-size) * 1.08)/1.7 var(--bk-type);\n  }\n  :scope .mu-thematic-break:not(.mu-active) {\n    height: clamp(34px, 6cqi, 56px);\n    position: relative;\n    margin: 1.3em 0;\n  }\n  :scope .mu-thematic-break:not(.mu-active)::before {\n    content: '';\n    height: 100%;\n    width: 100%;\n    border: 0 !important;\n    background: var(--bk-star) center / auto 94% no-repeat, var(--bk-ropes) center / 100% 100% no-repeat !important;\n    transform: none;\n    top: 0;\n  }\n}\n\n:is(.mu-container, .markdown-body) .mu-table-inner {\n  --table-border-color: var(--tableBorderColor);\n  background: #181b20;\n  font-variant-numeric: tabular-nums;\n  box-shadow: inset 0 -2px #b78e60;\n}\n.mu-container .mu-table-inner tr > :is(td,th) { padding: .66em .85em; color: #eee7df; }\n.mu-container .mu-table-inner tr:nth-child(even) td:not(.mu-table-cell-selected) { background: #20232a; }\n.mu-container .mu-table-inner tr:not(:first-child):hover td:not(.mu-table-cell-selected) { background: #392827; }\n:is(.mu-container,.markdown-body) .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th,td) {\n  --table-border-color: #71534b;\n  --strong-color: #ffe0a2;\n  --link-color: #ffe0a2;\n  color: #fff2dc;\n  font-weight: 700;\n  letter-spacing: .045em;\n  background: var(--bk-tape) right 6px bottom 5px / 24px 4px no-repeat, linear-gradient(110deg, #402823, #252327);\n  box-shadow: inset 0 -2px #c18c57;\n}\n:is(.mu-container,.markdown-body) .mu-table-inner tr:first-of-type:not(:where(thead ~ tbody > tr)) > :is(th,td):first-child {\n  padding-inline-start: 2.55em;\n  background: var(--bk-star) .5em center / 1.45em no-repeat, linear-gradient(112deg, #97271d, #50221e);\n}\n.mu-container .mu-code-block { border-radius: 3px; box-shadow: 0 0 0 1px #47383a; }\n:root :is(.mu-container,.markdown-body) :is(.mu-content-tabs-bar,.mu-export-tablist) {\n  padding: 2px 6px 0;\n  border-radius: 3px 3px 0 0;\n  border-bottom: 1px solid #ad7f52;\n  background: linear-gradient(105deg, #2f1e20, #18191e 44%, #192734);\n}\n.mu-container .mu-content-tabs-bar :is(.mu-content-tab,.mu-content-tabs-add,.mu-content-tabs-source,.mu-content-tab-input),\n:root .markdown-body .mu-export-tablist > button {\n  border-radius: 2px 8px 0 0;\n  color: #e9dddd;\n  font: 600 .95em/1.375 var(--bk-type);\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button) {\n  padding-inline: 22px;\n}\n.mu-container .mu-content-tab:hover, .mu-container .mu-content-tab-input,\n:root .markdown-body .mu-export-tablist > button:hover { background: #343337; }\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button)[aria-selected='true'] {\n  --bk-pad: linear-gradient(110deg, #a42c21, #642019);\n  color: #fff2d9;\n  background: var(--bk-star) right 3px center / 16px 16px no-repeat,\n    linear-gradient(#ffda85 0 0) left top / 14px 2px no-repeat,\n    linear-gradient(#ffda85 0 0) left top / 2px 14px no-repeat,\n    repeating-linear-gradient(120deg, #ebba786e 0 2px, transparent 2px 6px) bottom / 100% 3px repeat-x,\n    var(--bk-pad);\n  border-bottom-color: #ffbf75;\n  box-shadow: inset 0 2px #f67554;\n}\n:root :is(.mu-container, .markdown-body) :is(.mu-content-tab, .mu-export-tablist > button):focus-visible {\n  outline: 2px solid currentColor;\n  outline-offset: -3px;\n}\n.mu-container .mu-content-tabs-bar .mu-content-tabs-source[aria-pressed='true'] {\n  color: #fff2d9;\n  background: #74312e;\n}\n.mu-container .mu-content-tabs-list > span:nth-child(even) > .mu-content-tab[aria-selected=true],\n:root .markdown-body .mu-export-tablist > button[aria-selected=true]:nth-of-type(even) {\n  --bk-pad: linear-gradient(110deg, #215a7a, #203a54);\n  box-shadow: inset 0 2px #94dafa;\n}\n.mu-container .mu-content-tabs-end {\n  height: 21px;\n  border: 0;\n  background: var(--bk-belt) center / auto 21px no-repeat,\n    linear-gradient(90deg, #a63528, #db9e67 46%, #85a9bd 54%, #41658d) center / 100% 1px no-repeat;\n}\n:is(.mu-container, .markdown-body) .mu-paragraph.toc-container {\n  --toc-paper: #191b20;\n  --toc-ink: #fff0d7;\n  --toc-text: #e5dfd7;\n  --toc-accent: #ff9474;\n  --toc-number: #efbb73;\n  --toc-rule: #423c3d;\n  --toc-twig: #b16349;\n  --toc-highlight: #402b27;\n  --toc-heading: var(--bk-type);\n  --toc-ribbon: var(--bk-star) center 35% / 88% auto no-repeat, linear-gradient(125deg, #b92f25,#591a19);\n  --toc-sky: linear-gradient(90deg, #261d1c, #171619 max(40%, 100% - 334px), transparent max(75%, 100% - 165px)),\n    var(--am-art-3) right center / auto 100% no-repeat #060608;\n  border-radius: 3px;\n  box-shadow: inset 0 0 0 1px #4c3b37, 0 8px 22px -11px #000a;\n}\n:is(.mu-container, .markdown-body) .toc-container > .toc-title { border-radius: 3px; box-shadow: inset 0 -2px #b5804f; }\n:is(.mu-container, .markdown-body) .toc-container > .toc-title::after { content: none; }\n.mu-container .toc-container .toc-row:has(> [aria-current])::before { background-color: #fa7459; }\n.mu-container .toc-container .toc-children .toc-row::before { border-radius: 0; transform: rotate(45deg); }\n.editor-tabs .tabs-container > li.active { font-weight: 600; color: #ffe7c7; }\n.editor-tabs .tabs-container > li.active::before {\n  background: linear-gradient(110deg, #422623,#201f22);\n  box-shadow: inset 0 -2px #db563c;\n}\n.editor-tabs .tabs-container > li.unsaved > .unsaved-dot { background: #e7b061; }\n.side-bar .side-bar-toc .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content,\n.side-bar .side-bar-file.active {\n  background: var(--bk-tape) right 8px bottom 4px / 24px 4px no-repeat, linear-gradient(110deg,#45231f, #211f23 82%);\n  color: #ffe6c9;\n  box-shadow: inset 3px 0 #d94a34;\n}\n.side-bar .side-bar-toc .el-tree-node__content:hover { background-color: #312421; }\n.side-bar .outline-heading { color: #edbd85; letter-spacing: .06em; }\n.theme-sidebar::before {\n  background: var(--am-art-2) 76% bottom / auto 49% no-repeat;\n  mask-image: linear-gradient(transparent 52%,#000);\n  opacity: .33;\n}\ndialog.plugin-gallery:has(> iframe[data-plugin-layer=gallery]) > button {\n  top: 12px;\n  right: 12px;\n  width: 32px;\n  height: 32px;\n  background: #141317e8;\n  color: #fff1dc;\n  border: 1px solid #b68b62;\n  border-radius: 3px;\n  cursor: pointer;\n}\n@media screen and (prefers-reduced-motion: no-preference) {\n  [data-decoration-motion]:not([data-motion-paused]) .mu-container .mu-thematic-break:not(.mu-active):hover::before {\n    animation: bk-rebound 480ms ease-out;\n  }\n  @keyframes bk-rebound {\n    28% { transform: scaleY(.67); filter: brightness(1.7); }\n    55% { transform: scaleY(1.12); }\n    78% { transform: scaleY(.94); }\n  }\n}\n@media print {\n  .mu-container > h1, .mu-container .toc-container, .mu-container .mu-table-inner { print-color-adjust: exact; }\n}\n"
+  ],
+  "files": {
+    "preview.png": {
+      "path": "collection/boyka-undisputed/preview.png",
+      "bytes": 825809,
+      "sha256": "2657ba8c43effbc200041e76e14fd65a71d22003cbb26775631d1278d53fb224"
+    },
+    "guard.webp": {
+      "path": "collection/boyka-undisputed/guard.webp",
+      "bytes": 190494,
+      "sha256": "d682eafaa4e7b57a60032cc1a6b5694883060e011be653587f0056b1b77050e9"
+    },
+    "yard.webp": {
+      "path": "collection/boyka-undisputed/yard.webp",
+      "bytes": 190464,
+      "sha256": "6230687d90545fc8b0886beda3669eb98e18648c0c5a398c47b0896af66d3fe7"
+    },
+    "strike.webp": {
+      "path": "collection/boyka-undisputed/strike.webp",
+      "bytes": 190468,
+      "sha256": "bad31cfdb26ccbfce8290797e4e14519922a74fdda95a159fc81bc186f1a9818"
+    },
+    "prayer.webp": {
+      "path": "collection/boyka-undisputed/prayer.webp",
+      "bytes": 144108,
+      "sha256": "13a229dfce0241e82838f6b7625356401818fa8a4e6692ab0463a2acde20da0c"
+    },
+    "victory.webp": {
+      "path": "collection/boyka-undisputed/victory.webp",
+      "bytes": 224958,
+      "sha256": "b54bac538efd8aadb9a3abbe134c89d0c30cfd6b6a4046f1350fa1ac12fe989a"
+    },
+    "star.svg": {
+      "path": "collection/boyka-undisputed/star.svg",
+      "bytes": 959,
+      "sha256": "7302bd044e656226b1f579bd4cf0e80bb23f96255881b716f1c5ae6a829a029c"
+    },
+    "ropes.svg": {
+      "path": "collection/boyka-undisputed/ropes.svg",
+      "bytes": 975,
+      "sha256": "f9d9bcb3ffe91850b35a4833bc739754dc8b2430fc92f4588f961f509ad44dbf"
+    },
+    "belt.svg": {
+      "path": "collection/boyka-undisputed/belt.svg",
+      "bytes": 1506,
+      "sha256": "8bb5d31b4469502388a968a6979dab1df87520b0ba80d28f48b7c77dd4e78e18"
+    },
+    "main.js": {
+      "path": "plugins/boyka-undisputed/4/main.js",
+      "bytes": 35455,
+      "sha256": "b62eae619c101d22d4efd31a328ec6140986525362719874ce1649d22c417723"
+    },
+    "themeAudio/sounds/boyka-jab.ogg": {
+      "path": "src/themeAudio/sounds/boyka-jab.ogg",
+      "bytes": 11559,
+      "sha256": "32bebf5075f85f713bc848da28e6e425fd963549637047dd784cb032a0abf1b5"
+    },
+    "themeAudio/sounds/boyka-spin.ogg": {
+      "path": "src/themeAudio/sounds/boyka-spin.ogg",
+      "bytes": 27290,
+      "sha256": "fbb31f5d37c8e725aa684aa17bd30ec1a96b0f6b3d5726988b8650ea27f97b11"
+    },
+    "themeAudio/sounds/bell.ogg": {
+      "path": "src/themeAudio/sounds/bell.ogg",
+      "bytes": 15647,
+      "sha256": "1d038b7ffcb73b0ae3464b0e4178e349b57f66534ab067b939bfbe76173df45a"
+    },
+    "themeAudio/sounds/wing.ogg": {
+      "path": "src/themeAudio/sounds/wing.ogg",
+      "bytes": 9421,
+      "sha256": "e0979cfe85f7606df3fcc231f4c2d0dc829e3e2a97f4ad06870987da3085a569"
+    },
+    "themeAudio/sounds/space.ogg": {
+      "path": "src/themeAudio/sounds/space.ogg",
+      "bytes": 55741,
+      "sha256": "f6a291a57fb3b9774c98a74835d49581b34ee28d5960aa84ae359501a928cd73"
+    },
+    "themeAudio/sounds/rift.ogg": {
+      "path": "src/themeAudio/sounds/rift.ogg",
+      "bytes": 321150,
+      "sha256": "c9999e6e71c663261ff652931e13c03d2cf7cfce72226eadc7976221beb412f7"
+    },
+    "themeAudio/sounds/paper.ogg": {
+      "path": "src/themeAudio/sounds/paper.ogg",
+      "bytes": 6828,
+      "sha256": "8d51eb25a6626c8e605ca94829e5dbc8dfabd3fdeeb24d4ecbd493c1506bb28c"
+    },
+    "themeAudio/sounds/chime.ogg": {
+      "path": "src/themeAudio/sounds/chime.ogg",
+      "bytes": 18187,
+      "sha256": "07564973f61c1e321ad2229867292e60f8d57e2c976a9b748d5252fbab9d5b4a"
+    },
+    "themeAudio/sounds/pines.ogg": {
+      "path": "src/themeAudio/sounds/pines.ogg",
+      "bytes": 346263,
+      "sha256": "88ff0aff9de9aea743243bc2257c122fe8d7e41d07c47f25f53017eeb9b34d07"
+    },
+    "themeAudio/sounds/spring.ogg": {
+      "path": "src/themeAudio/sounds/spring.ogg",
+      "bytes": 352949,
+      "sha256": "0c183ba026e7a32e47a5bb6da5c288dd11ba81969d134f74f8121a233ad02fbe"
+    },
+    "themeAudio/sounds/orbit.ogg": {
+      "path": "src/themeAudio/sounds/orbit.ogg",
+      "bytes": 348972,
+      "sha256": "1a1baad17632086bac95771f363f6ffb6b95d7a2cc7ffb0c6aa32b9e362201ec"
+    },
+    "themeAudio/sounds/flight.ogg": {
+      "path": "src/themeAudio/sounds/flight.ogg",
+      "bytes": 349461,
+      "sha256": "d8145d47979330d908c98f36733d659b34b8532027e9a07132e4552e3726b1d1"
+    },
+    "themeAudio/sounds/midnight.ogg": {
+      "path": "src/themeAudio/sounds/midnight.ogg",
+      "bytes": 319589,
+      "sha256": "2cc17290ca6a0df1f268a95c2281a0cb2d3a89b43c7bdfeb719d0ae3e64cc353"
+    },
+    "themeAudio/sounds/theatre.ogg": {
+      "path": "src/themeAudio/sounds/theatre.ogg",
+      "bytes": 338139,
+      "sha256": "8cf907224ab1d68fe412f31d0ce36a83b619dc3289caa5d0615e1f00bb4440d6"
+    },
+    "themeAudio/sounds/reunion.ogg": {
+      "path": "src/themeAudio/sounds/reunion.ogg",
+      "bytes": 322538,
+      "sha256": "d5713b71323a23038c94a824a0839c80a4d342ed82105ba0bd74c62d0b41afcb"
+    }
+  }
+}

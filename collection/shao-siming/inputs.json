@@ -2,6 +2,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/shao-siming.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/canvas.ts",
   "src/themeInteraction/pointerPath.ts",
   "src/themeInteraction/shao-siming/api.ts",

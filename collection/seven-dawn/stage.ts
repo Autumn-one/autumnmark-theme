@@ -21,7 +21,7 @@ function selection(c: Pen, { rows }: Cast, t: number) {
     color.addColorStop(.5, '#27b9a9')
     color.addColorStop(1, gold)
     c.fillStyle = color
-    c.fillRect(x, end - 2, r, 2)
+    c.fillRect(x, end, r, 2)
     star(c, x + r, end, 8, gold)
   }
 }

@@ -4,6 +4,7 @@
   "src/assets/themes/folio.css",
   "src/assets/themes/xianni-sun-tai.theme.css",
   "src/assets/themes/xianni.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/pointerPath.ts",
   "src/themeInteraction/xianni-sun-tai/ambient.ts",
   "src/themeInteraction/xianni-sun-tai/api.ts",

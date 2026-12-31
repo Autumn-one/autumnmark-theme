@@ -122,8 +122,8 @@ export function render(c: Pen, cast: Cast, ms: number, scale: number) {
     for (const [x, y, w, h] of cast.rows ?? []) {
       const reach = ease(t * 2.5) * w
       c.fillStyle = gold
-      c.fillRect(x, y + h - 2, reach, 1)
-      glint(c, x + reach, y + h - 2, 9, mint)
+      c.fillRect(x, y + h + 1, reach, 1)
+      glint(c, x + reach, y + h + 1, 9, mint)
     }
   } else {
     c.translate(cast.x, cast.y)

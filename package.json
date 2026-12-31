@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node build.mjs --check && node test/document-blocks.mjs && node test/unlist.mjs",
+    "test": "node build.mjs --check && node test/selection.mjs && node test/document-blocks.mjs && node test/unlist.mjs",
     "unlist": "node unlist.mjs"
   },
   "devDependencies": {

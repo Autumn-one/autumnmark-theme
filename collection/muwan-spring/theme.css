@@ -81,6 +81,12 @@
 }
 
 @scope (.mu-container) to (pre, figure, table, :is(.mu-paragraph, .mu-atx-heading, .mu-setext-heading):has(.mu-inline-image, .mu-embedded-image, .mu-embedded-video, video)) {
+  :scope .mu-content:not(.mu-hide)::selection, :scope .mu-content :not(.mu-hide)::selection,
+  :scope .mu-content:not(.mu-hide)::highlight(format-toolbar-selection), :scope .mu-content :not(.mu-hide)::highlight(format-toolbar-selection) {
+    background: var(--selectionColor);
+    color: var(--editorColor);
+  }
+
   :scope > h1:is(.mu-atx-heading, .mu-setext-heading) {
     --am-height: max(115px, 33.3333cqi);
     isolation: isolate;

@@ -228,10 +228,8 @@ export function trail(c: Pen, samples: Sample[], now: number, dragging: boolean)
 }
 
 export function selection(c: Pen, { x, y }: Point, width: number, height: number) {
-  c.fillStyle = '#c5325f3d'
-  c.fillRect(x, y, width, height)
   c.fillStyle = gold
-  c.fillRect(x, y + height - 1, width, 1)
+  c.fillRect(x, y + height, width, 1)
   for (let i = 0; i < width; i += 16) glint(c, x + i, y + height, 2.7, '#fff2bc')
   butterfly(c, x + width, y + height, Math.min(13, height * 0.64), 1)
 }

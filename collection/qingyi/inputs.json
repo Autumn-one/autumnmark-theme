@@ -3,6 +3,7 @@
   "src/assets/themes/covers.css",
   "src/assets/themes/folio.css",
   "src/assets/themes/qingyi.theme.css",
+  "src/selectionClip.ts",
   "src/themeInteraction/pointerPath.ts",
   "src/themeInteraction/qingyi/draw.ts",
   "src/themeInteraction/qingyi/gallery.ts",

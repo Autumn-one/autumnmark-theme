@@ -34,7 +34,7 @@ export function seal(c: Pen, rows: Rect[], t: number) {
   for (const [x, y, w, h] of rows) {
     if (w <= 0) continue
     const end = x + w * ease(t * 1.9)
-    const lineY = y + h - 1
+    const lineY = y + h + 1
     line(c, gold, 1.2, x, lineY, end, lineY)
     line(c, lilac, 0.8, x, lineY + 2.3, end, lineY + 2.3)
     jewel(c, x, lineY, 4, purple)

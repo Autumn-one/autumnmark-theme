@@ -28,7 +28,7 @@ export function paint(c: Pen, move: Move, origin: Origin, age: number, w: number
       if (width < 4 || height > 100) continue
       const end = x + width * open(t * 2)
       line(c, jade, 1.3, x, y + height, end, y + height)
-      leaf(c, end, y + height - 2, Math.min(19, width), -0.31, limeLeaf)
+      leaf(c, end, y + height + 1, Math.min(19, width), -0.31, limeLeaf)
     }
   } else {
     const { x, y } = origin

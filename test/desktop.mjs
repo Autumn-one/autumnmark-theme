@@ -23,8 +23,10 @@ const { expect } = require('@playwright/test')
 const dir = mkdtempSync(join(tmpdir(), 'am-plugin-test-'))
 const folder = join(dir, 'theme-plugins')
 mkdirSync(join(folder, 'files'), {recursive:true})
+const selectionOnly = process.argv.includes('--selection')
+const requested = process.argv.slice(3).filter(arg => arg !== '--selection')
 const releases = JSON.parse(readFileSync(join(themes, 'plugins.json'))).plugins
-  .filter(entry => process.argv.length <= 3 || process.argv.slice(3).includes(entry.id))
+  .filter(entry => !requested.length || requested.includes(entry.id))
 assert(releases.length)
 const manifests = new Map()
 for(const release of releases){
@@ -60,7 +62,8 @@ const rainOnly = releases.length === 1 && manifests.has('nagato-rain-vow')
 const markdown = rainOnly ? manifests.get('nagato-rain-vow').options.samples.zh : story
 const sandOnly = releases.length === 1 && manifests.has('sand-bone')
 const marOnly = releases.length === 1 && manifests.has('mar-heaven')
-const { app, page } = await launchWithMarkdown(markdown, {
+const selectionSample = '松风 **明月** · Select a passage.\n\nA second line.'
+const { app, page } = await launchWithMarkdown(selectionOnly ? selectionSample : markdown, {
   windowLayout: sandOnly || marOnly ? { showSideBar: true } : undefined,
   env: stargazerEnv,
   userDataDir:dir, suppressErrorDialog:true, preferences:{language:'en', theme:'light', followSystemTheme:false,
@@ -70,6 +73,31 @@ const errors = []
 let name = ''
 page.on('pageerror', error=>{ errors.push([name,error.message,error.stack?.slice(0,280)]) })
 page.on('console', msg=>{if(msg.type()==='error'&&/am-theme:|Content Security Policy/.test(msg.text()))errors.push([name,msg.text().slice(0,250)])})
+
+async function checkSelection(selector, frame) {
+  const panel = page.locator(selector)
+  await expect(panel).toBeVisible()
+  const rects = await panel.evaluate(el => {
+    const bounds = el.getBoundingClientRect()
+    const content = document.querySelector('.editor-wrapper .mu-paragraph .mu-content')
+    const selection = document.getSelection()
+    selection.selectAllChildren(content)
+    return Array.from(selection.getRangeAt(0).getClientRects(), r =>
+      [r.left - bounds.left, r.top - bounds.top, r.width, r.height]).filter(([, , w, h]) => w > 0 && h > 0)
+  })
+  assert(rects.length > 1)
+  const root = frame.locator('html')
+  await expect(root).toHaveCSS('clip-path', /^path\(evenodd,/)
+  const protectedText = await root.evaluate((el, rects) => {
+    const path = new Path2D(getComputedStyle(el).clipPath.split('"')[1])
+    const c = document.createElement('canvas').getContext('2d')
+    const visible = (x, y) => c.isPointInPath(path, x, y, 'evenodd')
+    return visible(1, 1) && rects.every(([x, y, w, h]) => !visible(x + w / 2, y + h / 2))
+  }, rects)
+  assert(protectedText, name + ' left selected text exposed')
+  await page.evaluate(() => document.getSelection().removeAllRanges())
+  await expect(root).toHaveCSS('clip-path', 'none')
+}
 
 async function checkTenCrowns(frame, motion, manifest) {
   const host = page.locator('.editor-wrapper')
@@ -307,6 +335,11 @@ try{
     try{
       const selector = layer => 'iframe[data-plugin-layer="'+layer+'"][src="am-theme://effects/'+name+'/'+release.revision+'"]'
       const frame = page.frameLocator(selector('interaction'))
+      if (selectionOnly) {
+        await checkSelection(selector('interaction'), frame)
+        console.log(name, 'selection ok')
+        continue
+      }
       const motion = page.frameLocator(selector('motion'))
       await expect(motion.locator('.theme-motion-scene')).toBeAttached({timeout:3500})
       const background = page.frameLocator(selector('background'))
@@ -425,8 +458,9 @@ try{
         document.getSelection().selectAllChildren(el)
       })
       if (name === 'zoro') await expect(frame.locator('canvas[data-technique="middle"]')).toBeAttached()
-      await page.waitForTimeout(100)
+      await expect(frame.locator('html')).toHaveCSS('clip-path', /^path\(evenodd,/)
       await line.evaluate(()=>document.getSelection().removeAllRanges())
+      await expect(frame.locator('html')).toHaveCSS('clip-path', 'none')
       if (name === 'yun-xi') {
         const covers = await page.locator('.mu-container > h1').first().evaluate(heading => {
           const style = getComputedStyle(heading)
